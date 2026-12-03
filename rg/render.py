@@ -234,7 +234,11 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     total = len(audio) / tts.SR
     wav = out_dir / "narration.wav"
     _write_wav(wav, audio)
-    mp4 = out_dir / f"{post['id']}.mp4"
+    engine_used = tts.resolve_engine(voice_cfg, engine)
+    voice_id = tts.current_voice_id(voice_cfg) if engine_used in tts.PAID_ENGINES else None
+    # A new voice gets a new file name, so Buffer never fetches a cached old render.
+    suffix = f"-{engine_used[:2]}{voice_id[:6]}" if voice_id else ""
+    mp4 = out_dir / f"{post['id']}{suffix}.mp4"
     ins, maps = _audio_args(total, wav, music, music_db)
     proc = _ffmpeg(mp4, ins, maps)
     n_frames = int(total * FPS)
@@ -267,7 +271,7 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     lo, hi = 20, 40
     return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
             "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5,
-            "voice_engine": tts.resolve_engine(voice_cfg, engine), "music": music.name if music else None}
+            "voice_engine": engine_used, "voice_id": voice_id, "music": music.name if music else None}
 
 
 def _ffmpeg(mp4: Path, audio_inputs: list, maps: list) -> subprocess.Popen:

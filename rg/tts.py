@@ -52,9 +52,13 @@ def _eleven_request(path: str, body: dict | None = None, method: str = "POST") -
         raise TTSError(f"ElevenLabs unreachable: {e}") from e
 
 
+def current_voice_id(voice_cfg: dict) -> str:
+    return os.environ.get("RG_ELEVENLABS_VOICE_ID") or voice_cfg.get("elevenlabs_voice_id") or DEFAULT_ELEVEN_VOICE
+
+
 def _elevenlabs(text: str, voice_cfg: dict, prev: str | None, nxt: str | None) -> np.ndarray:
     import soundfile as sf
-    vid = os.environ.get("RG_ELEVENLABS_VOICE_ID") or voice_cfg.get("elevenlabs_voice_id") or DEFAULT_ELEVEN_VOICE
+    vid = current_voice_id(voice_cfg)
     body = {
         "text": text,
         "model_id": voice_cfg.get("elevenlabs_model", "eleven_multilingual_v2"),

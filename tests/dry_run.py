@@ -264,6 +264,37 @@ def main():
     finally:
         render.MUSIC_DIR = real_music_dir
 
+    # 17. Switching voices re-renders Reels already queued in Buffer, in the same slot.
+    fb2, d_rv = FakeBuffer(), dt.date(2026, 12, 21)
+    pipeline.prepare(cfg, d_rv, False, ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg, d_rv, False, fb2)
+    lg = ledger.Ledger(False)
+    reel_key = next(k for k, e in lg.entries.items() if k.startswith(str(d_rv)) and e.get("state") == "scheduled"
+                    and pipeline.load_manifest(e["manifest"])["format"] == "reel")
+    old_id = lg.get(reel_key)["buffer_id"]
+    env_before = {k: os.environ.get(k) for k in ("RG_VOICE_ENGINE", "RG_ELEVENLABS_VOICE_ID")}
+    os.environ.update(RG_VOICE_ENGINE="elevenlabs", RG_ELEVENLABS_VOICE_ID="testvoice123")
+    real_eleven = tts._elevenlabs
+    tts._elevenlabs = lambda text, vc, prev, nxt: tts.speak(text, vc, "silent")  # stand-in, no network
+    try:
+        dates = pipeline.revoice(cfg, False, fb2, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
+        still_queued = old_id in fb2.queue  # old post stays until the new render is ready
+        for d in dates:
+            pipeline.prepare(cfg, dt.date.fromisoformat(d), False, None, today=dt.date(2026, 12, 8))
+            pipeline.schedule(cfg, dt.date.fromisoformat(d), False, fb2)
+        e_new = ledger.Ledger(False).get(reel_key)
+        m_new = pipeline.load_manifest(e_new["manifest"])
+        again = pipeline.revoice(cfg, False, fb2, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
+        check("Voice switch re-renders queued Reels and swaps them in Buffer",
+              dates == [str(d_rv)] and still_queued and old_id not in fb2.queue and e_new["state"] == "scheduled"
+              and e_new["buffer_id"] in fb2.queue and m_new["media"]["voice_engine"] == "elevenlabs"
+              and m_new["files"][0].endswith("-eltestvo.mp4") and again == [],
+              f"{reel_key}: {old_id} -> {e_new['buffer_id']}")
+    finally:
+        tts._elevenlabs = real_eleven
+        for k, v in env_before.items():
+            os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
+
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     check("Dry run left live data untouched", after == live_files_before)

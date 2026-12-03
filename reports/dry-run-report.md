@@ -1,6 +1,6 @@
 # Dry-run report (2026-12-03)
 
-24 of 24 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
+25 of 25 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -27,6 +27,7 @@
 | Slideshow Reel renders 1080x1920 with music and no AI-voice label | PASS | 39.2s |
 | Narrated Reel mixes a music bed under the voice | PASS | 36.4s |
 | Carousels that say 'swipe' stay carousels | PASS |  |
+| Voice switch re-renders queued Reels and swaps them in Buffer | PASS | 2026-12-21:A: dry_5769b6c256 -> dry_0f520a5763 |
 | Dry run left live data untouched | PASS |  |
 
 ## Alerts raised during the dry run

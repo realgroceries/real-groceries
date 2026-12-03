@@ -36,9 +36,15 @@ jobs:
         with: {path: ~/.cache/rg-kokoro, key: kokoro-v1.0-int8}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
+      - name: Pick dates (next 2 days, plus any queued Reel still in an old voice)
+        run: |
+          dates="$(TZ=America/Chicago date -d '+1 day' +%F) $(TZ=America/Chicago date -d '+2 day' +%F)"
+          if [ "$RG_LIVE_MODE" = "true" ]; then dates="$(python -m rg revoice) $dates"; fi
+          echo "RG_DATES=$(echo $dates | tr ' ' '\n' | sort -u | tr '\n' ' ')" >> "$GITHUB_ENV"
       - name: Prepare (choose, verify, render)
         run: |
-          for n in 1 2; do python -m rg prepare --date "$(TZ=America/Chicago date -d "+$n day" +%F)"; done
+          echo "dates: $RG_DATES"
+          for d in $RG_DATES; do python -m rg prepare --date "$d"; done
       - name: Publish signup page and media
         run: bash scripts/publish_pages.sh
       - uses: actions/upload-pages-artifact@v3
@@ -49,7 +55,7 @@ jobs:
         run: python scripts/wait_media.py
       - name: Queue in Buffer
         run: |
-          for n in 1 2; do python -m rg schedule --date "$(TZ=America/Chicago date -d "+$n day" +%F)"; done
+          for d in $RG_DATES; do python -m rg schedule --date "$d"; done
       - name: Save records
         if: always()
         run: bash scripts/commit_data.sh "daily run"

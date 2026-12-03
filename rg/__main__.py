@@ -11,6 +11,7 @@
   cancel  (--date D | --all-future)   remove queued posts from Buffer
   render  --post ID [--engine silent] [--slideshow]  render one post into out/preview/
   buffer-ids                     print Buffer organization and channel ids (needs BUFFER_API_KEY)
+  revoice                        mark queued Reels with an old voice for re-render (prints dates)
   voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
   voice-samples [--post ID]      render one Reel in 4 ElevenLabs voices into out/voice-samples/
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
@@ -98,6 +99,8 @@ def main(argv=None):
         else:
             res = render.render_carousel(p, out)
         print(json.dumps(res, indent=1))
+    elif a.cmd == "revoice":
+        print(" ".join(pipeline.revoice(cfg, live, client_for(cfg))))
     elif a.cmd == "voices":
         print(json.dumps(tts.list_eleven_voices(), indent=1))
     elif a.cmd == "voice-samples":

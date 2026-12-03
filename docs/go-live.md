@@ -101,7 +101,9 @@ Off until you turn it on. Everything below is reversible.
 3. **Hear the voices:** run `controls` > `voice-samples`. Open the run's *Summary* page and download
    **voice-samples**: the egg-labels Reel in 4 voices, with music. Pick one. The folder name ends in its voice id.
 4. **Switch on:** *Variables*: `RG_ELEVENLABS_VOICE_ID` = the id you picked, `RG_VOICE_ENGINE` = `elevenlabs`.
-   New posts use it from the next daily run. Posts already in Buffer keep the old voice.
+   Then run *Actions* > *daily-posts* once. It re-renders every Reel already queued in Buffer with the new
+   voice and swaps it into the same time slot (the old post stays queued until the new one is ready). Reels due
+   within 90 minutes, or already posted, are left alone. The daily run does this check every morning too.
 - **Slideshow Reels:** once music exists, even-numbered days turn the 6 PM carousel into a music slideshow
   Reel (no narration, no AI label). Change with `music.slideshow` in config.yaml: `off`, `alternate` or `all`.
   The weekly report compares slideshow Reels, narrated Reels and carousels separately.

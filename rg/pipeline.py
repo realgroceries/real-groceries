@@ -256,6 +256,9 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
             alerts.send("Media not reachable", f"{key}: {bad[0]} is not reachable; post not scheduled.", live, "error")
             ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail="media unreachable")
             continue
+        if e.get("replaces"):
+            if not _retire_old_post(ledger, client, key, e, date, slot):
+                continue
         post = {"format": manifest["format"], "first_comment": manifest.get("first_comment"),
                 "ai_voice": manifest.get("ai_voice", manifest["format"] == "reel")}
         ledger.put(key, state="pending")
@@ -310,6 +313,68 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="failed", buffer_id=e["buffer_id"])
         elif now - due > dt.timedelta(minutes=grace_min):
             alerts.send("Post late", f"{key} ({e['post_id']}) is still '{p['status']}' {grace_min}+ min after due.", live)
+
+
+def _voice_tag(cfg) -> tuple[str, str | None]:
+    engine = tts.resolve_engine(cfg["voice"])
+    return engine, (tts.current_voice_id(cfg["voice"]) if engine in tts.PAID_ENGINES else None)
+
+
+def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: int = 90) -> list[str]:
+    """Mark queued narrated Reels whose voice differs from the current voice for re-rendering.
+
+    The old Buffer post stays queued until the new render is hosted and ready; schedule()
+    then deletes it and queues the new one in the same slot. Returns the dates to re-prepare.
+    """
+    if cfg.get("paused"):
+        return []
+    engine, vid = _voice_tag(cfg)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    ledger = Ledger(live)
+    dates = set()
+    for key, e in list(ledger.entries.items()):
+        if e.get("state") != "scheduled" or not e.get("manifest") or not e.get("buffer_id"):
+            continue
+        manifest = load_manifest(e["manifest"])
+        if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
+            continue
+        media = manifest.get("media", {})
+        if media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid:
+            continue
+        due = dt.datetime.fromisoformat(manifest["due_at_utc"].replace("Z", "+00:00"))
+        if due - now < dt.timedelta(minutes=lead_min):
+            continue  # too close to posting time; leave it alone
+        try:
+            status = client.get(e["buffer_id"]).get("status")
+        except PublishError:
+            status = None
+        if status != "scheduled":
+            continue
+        ledger.put(key, state="revoice", replaces=e["buffer_id"])
+        ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="revoice_marked",
+                   buffer_id=e["buffer_id"], detail=f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}")
+        dates.add(key[:10])
+    return sorted(dates)
+
+
+def _retire_old_post(ledger, client, key, e, date, slot) -> bool:
+    """Delete the old-voice Buffer post before queuing its replacement. False = keep the old one."""
+    old = e["replaces"]
+    try:
+        status = client.get(old).get("status")
+    except PublishError:
+        status = "missing"
+    if status in ("sent", "sending"):
+        ledger.put(key, state="scheduled", buffer_id=old, replaces=None)
+        ledger.log(date=str(date), slot=slot, post_id=e.get("post_id"), event="revoice_skipped",
+                   buffer_id=old, detail=f"old post already {status}")
+        return False
+    if status != "missing":
+        client.delete(old)
+    ledger.put(key, replaces=None, buffer_id=None)
+    ledger.log(date=str(date), slot=slot, post_id=e.get("post_id"), event="revoice_replaced", buffer_id=old,
+               detail="old-voice post removed; new render queued next")
+    return True
 
 
 def cancel(cfg, live: bool, client, date: str | None = None, all_future: bool = False) -> list[str]:

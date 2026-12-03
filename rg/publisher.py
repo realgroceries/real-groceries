@@ -119,6 +119,8 @@ class FakeBuffer:
         return self.queue[pid]
 
     def get(self, post_id):
+        if post_id not in self.queue:
+            raise PublishError(f"post {post_id} not found")
         return self.queue[post_id]
 
     def find_existing(self, org_id, channel_id, due_at, text):
