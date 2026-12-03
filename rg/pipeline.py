@@ -237,7 +237,7 @@ def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
     try:
         res = client.create(channel, text, manifest["due_at_utc"],
                             assets_for({"format": "reel"}, urls, manifest["media"].get("thumbnail_offset_ms", 500)),
-                            {})
+                            {"tiktok": {"isAiGenerated": bool(manifest.get("ai_voice", True))}})
     except PublishError as err:
         alerts.send("TikTok upload failed", f"{key} ({e.get('post_id')}): {err}. Instagram is unaffected.", live)
         ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_failed", detail=str(err))
