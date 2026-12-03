@@ -1,0 +1,66 @@
+id: c09-no-antibiotics
+day: 9
+slot: C
+format: reel
+series: label_breakdown
+topic: No antibiotics added label
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: question
+  say: Who checks 'no antibiotics' on meat labels?
+  screen: Who checks 'no antibiotics'?
+- style: myth
+  say: '''No antibiotics added'' needs paperwork behind it.'
+  screen: '''No antibiotics'' needs paperwork'
+- style: warning
+  say: Read this before paying extra for 'no antibiotics'.
+  screen: Before paying extra for it
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: What backs the claim
+- visual: fact
+  kicker: USDA rule
+  screen: Allowed with producer documentation
+  say: USDA allows 'no antibiotics added' on meat and poultry labels if the producer provides enough documentation.
+- visual: fact
+  kicker: Not the same
+  screen: Unlike hormones, antibiotics are allowed
+  say: That's different from hormones, which aren't allowed in poultry at all. So this claim does say something.
+- visual: fact
+  kicker: Shop smarter
+  screen: Look for a third-party certifier too
+  say: If it matters to you, look for a third-party certifier on the package as well.
+- visual: cta
+  screen: Follow for label breakdowns
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for more label breakdowns.
+caption: '''No antibiotics added'' may appear on meat and poultry labels if the producer gives USDA enough documentation
+  (FSIS). Hormones are banned in poultry, but antibiotics aren''t, so this claim means more.'
+cta: Follow for more label breakdowns.
+first_comment: 'Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.'
+claims:
+- id: abx
+  text: '''No antibiotics added'' allowed with producer documentation'
+  type: definition
+  sources:
+  - &id001
+    url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so ''no hormones added''
+      on pork or poultry must say federal regulations prohibit hormones; ''no antibiotics added'' allowed with producer
+      documentation; ''fresh'' poultry has never been below 26 F'
+- id: ban
+  text: Hormones not allowed in raising poultry
+  type: definition
+  sources:
+  - *id001
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []

@@ -1,0 +1,72 @@
+id: c06-eggs-fridge-door
+day: 6
+slot: C
+format: reel
+series: smart_tip
+topic: Where to keep eggs in the fridge
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: warning
+  say: Stop keeping your eggs in the fridge door.
+  screen: Stop keeping eggs in the door
+- style: question
+  say: Where should eggs go in your fridge?
+  screen: Where do eggs go in the fridge?
+- style: myth
+  say: The egg tray in your fridge door is the wrong spot.
+  screen: The egg tray is the wrong spot
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Where eggs keep best
+- visual: fact
+  kicker: Where
+  screen: Coldest part of the fridge, not the door
+  say: USDA says keep eggs in the coldest part of the fridge, not in the door.
+- visual: fact
+  kicker: How
+  screen: In the original carton, at 40°F or below
+  say: FDA says leave them in the original carton, with the fridge at 40 degrees or below.
+- visual: fact
+  kicker: How long
+  screen: Use within 3 weeks for best quality
+  say: And use them within three weeks for the best quality.
+- visual: cta
+  screen: Save this for your next grocery run
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Save this for your next grocery run.
+caption: Eggs go in the coldest part of the fridge, not the door (USDA FSIS). Keep them in the carton at 40°F or
+  below and use within 3 weeks for best quality (FDA).
+cta: Save this for your next grocery run.
+first_comment: 'Sources: USDA FSIS, Food Product Dating; FDA, Egg Safety: What You Need to Know. Checked Dec 3,
+  2026.'
+claims:
+- id: door
+  text: Coldest part of fridge, not the door
+  type: health
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used
+      By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for
+      inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula;
+      product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the
+      refrigerator, not in the door'
+- id: carton
+  text: Original carton, 40F or below, within 3 weeks for best quality
+  type: health
+  sources:
+  - url: https://www.fda.gov/food/buy-store-serve-safe-food/egg-safety-what-you-need-know
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FDA Egg Safety: store eggs in their original carton and use within 3 weeks for best quality; refrigerate
+      at 40 F or below'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

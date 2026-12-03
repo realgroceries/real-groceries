@@ -5,18 +5,25 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 2,B,18:00,carousel,ask_austin,d02b-ask-which-store,Which Austin store should we price-check next?,sourced,
 3,A,12:00,reel,label_breakdown,d03a-free-range,What free-range means under USDA,sourced,
 3,B,18:00,carousel,label_breakdown,d03b-egg-cheat-sheet,Egg label cheat sheet,sourced,
+3,C,20:30,reel,smart_tip,c03-best-if-used-by,Best if Used By is not a safety date,sourced,
 4,A,12:00,reel,smart_tip,d04a-egg-price-range,"Twelve eggs, one Austin store: $1.67 to $9.49",sourced,
 4,B,18:00,carousel,ask_austin,d04b-ask-buy-from-farm,What's the one grocery you'd buy directly from a farm?,sourced,
+4,C,20:30,reel,smart_tip,c04-sell-by,Sell-By dates are for the store,sourced,
 5,A,12:00,reel,label_breakdown,d05a-organic-eggs,What the USDA Organic seal requires for eggs,sourced,
 5,B,18:00,carousel,smart_tip,d05b-five-checks,Five checks before paying more for eggs,sourced,
+5,C,20:30,reel,label_breakdown,c05-no-hormones-chicken,No hormones added on chicken,sourced,
 6,A,12:00,reel,label_breakdown,d06a-natural-label,'Natural' on meat and poultry,sourced,
 6,B,18:00,carousel,smart_tip,d06b-unit-tag-anatomy,How to read a shelf tag,sourced,
+6,C,20:30,reel,smart_tip,c06-eggs-fridge-door,Where to keep eggs in the fridge,sourced,
 7,A,12:00,reel,smart_tip,d07a-store-vs-name-brand,Store brand vs name brand pasture-raised eggs,sourced,
 7,B,18:00,carousel,ask_austin,d07b-austin-markets,"Austin farmers markets this winter, and which one people use",sourced,
+7,C,20:30,reel,label_breakdown,c07-product-of-usa,"New Product of USA rule for meat, poultry and eggs",sourced,
 8,A,12:00,reel,farm_price,d08a-farm-eggs-cheaper,Pasture-raised eggs: grocery store vs market vendor vs farm direct,verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
 8,B,18:00,carousel,farm_price,d08b-farm-eggs-details,"How to buy pasture-raised eggs direct near Austin: who, where, when, cost",verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
+8,C,20:30,reel,label_breakdown,c08-fresh-chicken,What 'fresh' means on chicken,sourced,
 9,A,12:00,reel,label_breakdown,d09a-grass-fed,Grass-fed beef label,verification gap,Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)
 9,B,18:00,reel,how_raised,d09b-how-raised-outdoor-access,Outdoor access: what two egg farms actually show (real footage),needs footage approval,
+9,C,20:30,reel,label_breakdown,c09-no-antibiotics,No antibiotics added label,sourced,
 10,A,12:00,reel,farm_price,d10a-farm-veg-sweet-potato,"Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",verification gap,"Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront | Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"
 10,B,18:00,carousel,ask_austin,d10b-ask-find-locally,What do you want to find locally? (guide demand test),sourced,
 11,A,12:00,reel,smart_tip,d11a-sale-tag,Price cuts: compare against the regular price,sourced,

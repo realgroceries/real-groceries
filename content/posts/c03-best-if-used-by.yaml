@@ -1,0 +1,73 @@
+id: c03-best-if-used-by
+day: 3
+slot: C
+format: reel
+series: smart_tip
+topic: Best if Used By is not a safety date
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: myth
+  say: That date on your food isn't a safety deadline.
+  screen: That date isn't a safety deadline
+- style: question
+  say: Do you toss food the day after the date?
+  screen: Toss it the day after the date?
+- style: warning
+  say: Stop throwing out food because of this date.
+  screen: Stop tossing food over this date
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: What the dates on food mean
+- visual: fact
+  kicker: Best if used by
+  screen: Best flavor or quality
+  say: USDA says Best if Used By is about flavor and quality. It is not a purchase or safety date.
+- visual: fact
+  kicker: Not required
+  screen: Federal law only requires dates on infant formula
+  say: Except for infant formula, federal rules don't even require a date on food.
+- visual: fact
+  kicker: The real test
+  screen: Handled right, it's safe until it spoils
+  say: If it was stored properly, USDA says it should be safe until you see signs of spoilage.
+- visual: cta
+  screen: Follow for grocery label facts
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for more grocery label facts.
+caption: Best if Used By = best flavor or quality, not a safety date (USDA FSIS). Except infant formula, federal
+  rules don't require food dates at all. Stored properly, food should be safe until spoilage shows.
+cta: Follow for more grocery label facts.
+first_comment: 'Source: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.'
+claims:
+- id: bbd
+  text: Best if Used By is about quality, not safety
+  type: definition
+  sources:
+  - &id001
+    url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used
+      By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for
+      inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula;
+      product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the
+      refrigerator, not in the door'
+- id: req
+  text: Dating not required except infant formula
+  type: definition
+  sources:
+  - *id001
+- id: safe
+  text: Safe until spoilage if handled properly
+  type: health
+  sources:
+  - *id001
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

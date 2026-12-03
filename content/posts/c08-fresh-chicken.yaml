@@ -1,0 +1,60 @@
+id: c08-fresh-chicken
+day: 8
+slot: C
+format: reel
+series: label_breakdown
+topic: What 'fresh' means on chicken
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: '''Fresh'' chicken has a temperature rule: 26 degrees.'
+  screen: '''Fresh'' chicken: the 26° rule'
+- style: question
+  say: What does 'fresh' on chicken actually mean?
+  screen: What does 'fresh' chicken mean?
+- style: myth
+  say: '''Fresh'' chicken doesn''t mean it came in today.'
+  screen: '''Fresh'' doesn''t mean today'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: One word, one temperature
+- visual: fact
+  kicker: USDA rule
+  screen: Never below 26°F
+  say: On whole chicken and cuts, USDA says 'fresh' means it has never been below 26 degrees.
+- visual: fact
+  kicker: What it isn't
+  screen: Not a promise about when it was packed
+  say: It's a temperature rule. It doesn't tell you when the chicken was packed.
+- visual: fact
+  kicker: Shop smarter
+  screen: Frozen can be the better deal
+  say: So compare price per pound on fresh and frozen before you pick.
+- visual: cta
+  screen: Follow for label breakdowns
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for more label breakdowns.
+caption: '''Fresh'' on whole poultry and cuts means it has never been below 26°F (USDA FSIS). It''s a temperature
+  rule, not a packing date. Compare price per pound on fresh and frozen.'
+cta: Follow for more label breakdowns.
+first_comment: 'Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.'
+claims:
+- id: fresh
+  text: '''Fresh'' poultry never below 26F'
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so ''no hormones added''
+      on pork or poultry must say federal regulations prohibit hormones; ''no antibiotics added'' allowed with producer
+      documentation; ''fresh'' poultry has never been below 26 F'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []

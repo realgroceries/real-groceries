@@ -733,6 +733,180 @@ post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_aust
      cta="Get the free guide from the link in bio.",
      claims=[claim("markets", "market schedules", "general", S["sfc"], S["tfm_mueller"], S["barton"], S["tfm_bell"])])
 
+# =========================================================== TIKTOK-ONLY EVENING REELS (slot C, 8:30 PM)
+# Label and food-safety facts from federal sources. No prices, so they never go stale.
+C3 = "2026-12-03"
+S3 = {
+    "dating": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+                  "standard", "FSIS Food Product Dating: except infant formula, dating not required by federal rules; "
+                  "Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long "
+                  "to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date "
+                  "except infant formula; product should be safe if handled properly until spoilage is evident; store eggs "
+                  "in the coldest part of the refrigerator, not in the door", C3),
+    "fda_eggs": src("https://www.fda.gov/food/buy-store-serve-safe-food/egg-safety-what-you-need-know", "standard",
+                    "FDA Egg Safety: store eggs in their original carton and use within 3 weeks for best quality; "
+                    "refrigerate at 40 F or below", C3),
+    "terms": src("https://www.fsis.usda.gov/es/node/3311", "standard",
+                 "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork "
+                 "or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer "
+                 "documentation; 'fresh' poultry has never been below 26 F", C3),
+    "pusa": src("https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm", "standard",
+                "FSIS final rule, Mar 18, 2024: 'Product of USA' and 'Made in the USA' on meat, poultry and egg products "
+                "only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026", C3),
+}
+TT_TAGS = ["#groceryshopping", "#foodlabels", "#austin", "#grocerytips"]
+
+post(id="c03-best-if-used-by", day=3, slot="C", format="reel", series="smart_tip",
+     topic="Best if Used By is not a safety date", hashtags=TT_TAGS,
+     hooks=[H("myth", "That date on your food isn't a safety deadline.", "That date isn't a safety deadline"),
+            H("question", "Do you toss food the day after the date?", "Toss it the day after the date?"),
+            H("warning", "Stop throwing out food because of this date.", "Stop tossing food over this date")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "What the dates on food mean"},
+         {"visual": "fact", "kicker": "Best if used by", "screen": "Best flavor or quality",
+          "say": "USDA says Best if Used By is about flavor and quality. It is not a purchase or safety date."},
+         {"visual": "fact", "kicker": "Not required", "screen": "Federal law only requires dates on infant formula",
+          "say": "Except for infant formula, federal rules don't even require a date on food."},
+         {"visual": "fact", "kicker": "The real test", "screen": "Handled right, it's safe until it spoils",
+          "say": "If it was stored properly, USDA says it should be safe until you see signs of spoilage."},
+         {"visual": "cta", "screen": "Follow for grocery label facts", "sub": FOLLOW,
+          "say": "Follow for more grocery label facts."}],
+     caption="Best if Used By = best flavor or quality, not a safety date (USDA FSIS). Except infant formula, federal "
+             "rules don't require food dates at all. Stored properly, food should be safe until spoilage shows.",
+     cta="Follow for more grocery label facts.",
+     first_comment="Source: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.",
+     claims=[claim("bbd", "Best if Used By is about quality, not safety", "definition", S3["dating"]),
+             claim("req", "Dating not required except infant formula", "definition", S3["dating"]),
+             claim("safe", "Safe until spoilage if handled properly", "health", S3["dating"])])
+
+post(id="c04-sell-by", day=4, slot="C", format="reel", series="smart_tip",
+     topic="Sell-By dates are for the store", hashtags=TT_TAGS,
+     hooks=[H("myth", "The Sell-By date isn't for you. It's for the store.", "Sell-By is for the store"),
+            H("question", "Who is the Sell-By date actually for?", "Who is Sell-By for?"),
+            H("number", "3 food dates. Only 1 rule matters for safety.", "3 food dates, decoded")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Sell-By, Use-By, Best if Used By"},
+         {"visual": "fact", "kicker": "Sell-By", "screen": "Tells the store how long to display it",
+          "say": "USDA says Sell-By tells the store how long to keep a product on display. It is not a safety date."},
+         {"visual": "fact", "kicker": "Use-By", "screen": "Last date for peak quality",
+          "say": "Use-By is the last date recommended for peak quality. It's not a safety date either, except on infant formula."},
+         {"visual": "fact", "kicker": "Best if used by", "screen": "Best flavor or quality",
+          "say": "And Best if Used By is about flavor and quality."},
+         {"visual": "cta", "screen": "Send this to the person who cleans out the fridge", "sub": FOLLOW,
+          "say": "Send this to whoever cleans out your fridge."}],
+     caption="Sell-By = how long the store displays it. Use-By = last date for peak quality. Best if Used By = best "
+             "flavor or quality. None is a safety date, except Use-By on infant formula (USDA FSIS).",
+     cta="Send this to whoever cleans out your fridge.",
+     first_comment="Source: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.",
+     claims=[claim("sell", "Sell-By is for store inventory, not safety", "definition", S3["dating"]),
+             claim("use", "Use-By is peak quality, not safety except infant formula", "definition", S3["dating"])])
+
+post(id="c05-no-hormones-chicken", day=5, slot="C", format="reel", series="label_breakdown",
+     topic="No hormones added on chicken", hashtags=TT_TAGS,
+     hooks=[H("myth", "Every chicken in the store is raised without added hormones.", "All chicken: no added hormones"),
+            H("warning", "Paying more for 'no hormones' chicken? Read this.", "Paying more for 'no hormones'?"),
+            H("question", "Is 'no hormones added' chicken worth extra?", "Is 'no hormones' worth extra?")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "What the label really tells you"},
+         {"visual": "fact", "kicker": "USDA rule", "screen": "Hormones aren't allowed in raising poultry or hogs",
+          "say": "USDA says hormones are not allowed in raising poultry or hogs. That's every chicken and every pork chop."},
+         {"visual": "fact", "kicker": "The fine print", "screen": "'Federal regulations prohibit the use of hormones'",
+          "say": "So a 'no hormones added' chicken label has to add that federal regulations prohibit hormones."},
+         {"visual": "fact", "kicker": "Shop smarter", "screen": "Compare price per pound instead",
+          "say": "On chicken and pork, that claim isn't a reason to pay more. Compare the price per pound instead."},
+         {"visual": "cta", "screen": "Follow for label breakdowns", "sub": FOLLOW, "say": "Follow for more label breakdowns."}],
+     caption="Hormones aren't allowed in raising poultry or hogs (USDA FSIS), so 'no hormones added' on chicken or pork "
+             "must say federal regulations prohibit them. Compare price per pound instead.",
+     cta="Follow for more label breakdowns.",
+     first_comment="Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+     claims=[claim("ban", "Hormones not allowed in raising poultry or hogs", "definition", S3["terms"]),
+             claim("stmt", "'No hormones added' on poultry/pork must state federal prohibition", "definition", S3["terms"])])
+
+post(id="c06-eggs-fridge-door", day=6, slot="C", format="reel", series="smart_tip",
+     topic="Where to keep eggs in the fridge", hashtags=TT_TAGS,
+     hooks=[H("warning", "Stop keeping your eggs in the fridge door.", "Stop keeping eggs in the door"),
+            H("question", "Where should eggs go in your fridge?", "Where do eggs go in the fridge?"),
+            H("myth", "The egg tray in your fridge door is the wrong spot.", "The egg tray is the wrong spot")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Where eggs keep best"},
+         {"visual": "fact", "kicker": "Where", "screen": "Coldest part of the fridge, not the door",
+          "say": "USDA says keep eggs in the coldest part of the fridge, not in the door."},
+         {"visual": "fact", "kicker": "How", "screen": "In the original carton, at 40°F or below",
+          "say": "FDA says leave them in the original carton, with the fridge at 40 degrees or below."},
+         {"visual": "fact", "kicker": "How long", "screen": "Use within 3 weeks for best quality",
+          "say": "And use them within three weeks for the best quality."},
+         {"visual": "cta", "screen": "Save this for your next grocery run", "sub": FOLLOW, "say": "Save this for your next grocery run."}],
+     caption="Eggs go in the coldest part of the fridge, not the door (USDA FSIS). Keep them in the carton at 40°F or "
+             "below and use within 3 weeks for best quality (FDA).",
+     cta="Save this for your next grocery run.",
+     first_comment="Sources: USDA FSIS, Food Product Dating; FDA, Egg Safety: What You Need to Know. Checked Dec 3, 2026.",
+     claims=[claim("door", "Coldest part of fridge, not the door", "health", S3["dating"]),
+             claim("carton", "Original carton, 40F or below, within 3 weeks for best quality", "health", S3["fda_eggs"])])
+
+post(id="c07-product-of-usa", day=7, slot="C", format="reel", series="label_breakdown",
+     topic="New Product of USA rule for meat, poultry and eggs", hashtags=TT_TAGS,
+     hooks=[H("myth", "'Product of USA' on meat used to mean a lot less.", "'Product of USA' used to mean less"),
+            H("question", "What does 'Product of USA' on meat mean now?", "'Product of USA' means what now?"),
+            H("number", "4 steps have to happen in the US now.", "4 steps, all in the US")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "The 2026 label rule"},
+         {"visual": "fact", "kicker": "Since Jan 1, 2026", "screen": "Born, raised, slaughtered and processed in the US",
+          "say": "Since January first, 2026, 'Product of USA' on meat, poultry and egg products means the animal was born, raised, slaughtered and processed here."},
+         {"visual": "fact", "kicker": "Who sets it", "screen": "USDA's Food Safety and Inspection Service",
+          "say": "That's a USDA rule, finalized in March 2024."},
+         {"visual": "fact", "kicker": "Still optional", "screen": "Brands choose whether to use it",
+          "say": "The claim is voluntary, so no label doesn't mean imported. It just means the brand didn't claim it."},
+         {"visual": "cta", "screen": "Follow for label breakdowns", "sub": FOLLOW, "say": "Follow for more label breakdowns."}],
+     caption="Since Jan 1, 2026, 'Product of USA' or 'Made in the USA' on meat, poultry and egg products means born, "
+             "raised, slaughtered and processed in the US (USDA FSIS rule, Mar 2024). The claim is voluntary.",
+     cta="Follow for more label breakdowns.",
+     first_comment="Source: Federal Register, Mar 18, 2024, Voluntary Labeling of FSIS-Regulated Products With "
+                   "U.S.-Origin Claims. Checked Dec 3, 2026.",
+     claims=[claim("pusa", "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026", "definition",
+                   S3["pusa"]),
+             claim("vol", "The claim is voluntary", "definition", S3["pusa"])])
+
+post(id="c08-fresh-chicken", day=8, slot="C", format="reel", series="label_breakdown",
+     topic="What 'fresh' means on chicken", hashtags=TT_TAGS,
+     hooks=[H("number", "'Fresh' chicken has a temperature rule: 26 degrees.", "'Fresh' chicken: the 26° rule"),
+            H("question", "What does 'fresh' on chicken actually mean?", "What does 'fresh' chicken mean?"),
+            H("myth", "'Fresh' chicken doesn't mean it came in today.", "'Fresh' doesn't mean today")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "One word, one temperature"},
+         {"visual": "fact", "kicker": "USDA rule", "screen": "Never below 26°F",
+          "say": "On whole chicken and cuts, USDA says 'fresh' means it has never been below 26 degrees."},
+         {"visual": "fact", "kicker": "What it isn't", "screen": "Not a promise about when it was packed",
+          "say": "It's a temperature rule. It doesn't tell you when the chicken was packed."},
+         {"visual": "fact", "kicker": "Shop smarter", "screen": "Frozen can be the better deal",
+          "say": "So compare price per pound on fresh and frozen before you pick."},
+         {"visual": "cta", "screen": "Follow for label breakdowns", "sub": FOLLOW, "say": "Follow for more label breakdowns."}],
+     caption="'Fresh' on whole poultry and cuts means it has never been below 26°F (USDA FSIS). It's a temperature "
+             "rule, not a packing date. Compare price per pound on fresh and frozen.",
+     cta="Follow for more label breakdowns.",
+     first_comment="Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+     claims=[claim("fresh", "'Fresh' poultry never below 26F", "definition", S3["terms"])])
+
+post(id="c09-no-antibiotics", day=9, slot="C", format="reel", series="label_breakdown",
+     topic="No antibiotics added label", hashtags=TT_TAGS,
+     hooks=[H("question", "Who checks 'no antibiotics' on meat labels?", "Who checks 'no antibiotics'?"),
+            H("myth", "'No antibiotics added' needs paperwork behind it.", "'No antibiotics' needs paperwork"),
+            H("warning", "Read this before paying extra for 'no antibiotics'.", "Before paying extra for it")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "What backs the claim"},
+         {"visual": "fact", "kicker": "USDA rule", "screen": "Allowed with producer documentation",
+          "say": "USDA allows 'no antibiotics added' on meat and poultry labels if the producer provides enough documentation."},
+         {"visual": "fact", "kicker": "Not the same", "screen": "Unlike hormones, antibiotics are allowed",
+          "say": "That's different from hormones, which aren't allowed in poultry at all. So this claim does say something."},
+         {"visual": "fact", "kicker": "Shop smarter", "screen": "Look for a third-party certifier too",
+          "say": "If it matters to you, look for a third-party certifier on the package as well."},
+         {"visual": "cta", "screen": "Follow for label breakdowns", "sub": FOLLOW, "say": "Follow for more label breakdowns."}],
+     caption="'No antibiotics added' may appear on meat and poultry labels if the producer gives USDA enough "
+             "documentation (FSIS). Hormones are banned in poultry, but antibiotics aren't, so this claim means more.",
+     cta="Follow for more label breakdowns.",
+     first_comment="Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+     claims=[claim("abx", "'No antibiotics added' allowed with producer documentation", "definition", S3["terms"]),
+             claim("ban", "Hormones not allowed in raising poultry", "definition", S3["terms"])])
+
 # =========================================================== EVERGREEN QUEUE
 post(id="e01-pack-date", evergreen=True, priority=1, format="carousel", series="evergreen",
      topic="Read the pack date on an egg carton",
@@ -860,7 +1034,7 @@ def write():
         for p in sorted(POSTS, key=lambda p: (p["day"], p["slot"])):
             status = "needs footage approval" if p["requires_footage_approval"] else (
                 "verification gap" if p["verification_gaps"] else "sourced")
-            w.writerow([p["day"], p["slot"], {"A": "12:00", "B": "18:00"}[p["slot"]], p["format"], p["series"],
+            w.writerow([p["day"], p["slot"], {"A": "12:00", "B": "18:00", "C": "20:30"}[p["slot"]], p["format"], p["series"],
                         p["id"], p["topic"], status, " | ".join(p["verification_gaps"])])
     print(len(POSTS), "calendar posts,", len(EVERGREEN), "evergreen")
 

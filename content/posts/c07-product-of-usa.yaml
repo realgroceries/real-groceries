@@ -1,0 +1,67 @@
+id: c07-product-of-usa
+day: 7
+slot: C
+format: reel
+series: label_breakdown
+topic: New Product of USA rule for meat, poultry and eggs
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: myth
+  say: '''Product of USA'' on meat used to mean a lot less.'
+  screen: '''Product of USA'' used to mean less'
+- style: question
+  say: What does 'Product of USA' on meat mean now?
+  screen: '''Product of USA'' means what now?'
+- style: number
+  say: 4 steps have to happen in the US now.
+  screen: 4 steps, all in the US
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: The 2026 label rule
+- visual: fact
+  kicker: Since Jan 1, 2026
+  screen: Born, raised, slaughtered and processed in the US
+  say: Since January first, 2026, 'Product of USA' on meat, poultry and egg products means the animal was born,
+    raised, slaughtered and processed here.
+- visual: fact
+  kicker: Who sets it
+  screen: USDA's Food Safety and Inspection Service
+  say: That's a USDA rule, finalized in March 2024.
+- visual: fact
+  kicker: Still optional
+  screen: Brands choose whether to use it
+  say: The claim is voluntary, so no label doesn't mean imported. It just means the brand didn't claim it.
+- visual: cta
+  screen: Follow for label breakdowns
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for more label breakdowns.
+caption: Since Jan 1, 2026, 'Product of USA' or 'Made in the USA' on meat, poultry and egg products means born,
+  raised, slaughtered and processed in the US (USDA FSIS rule, Mar 2024). The claim is voluntary.
+cta: Follow for more label breakdowns.
+first_comment: 'Source: Federal Register, Mar 18, 2024, Voluntary Labeling of FSIS-Regulated Products With U.S.-Origin
+  Claims. Checked Dec 3, 2026.'
+claims:
+- id: pusa
+  text: Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026
+  type: definition
+  sources:
+  - &id001
+    url: https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS final rule, Mar 18, 2024: ''Product of USA'' and ''Made in the USA'' on meat, poultry and egg
+      products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026'
+- id: vol
+  text: The claim is voluntary
+  type: definition
+  sources:
+  - *id001
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []

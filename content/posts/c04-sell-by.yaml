@@ -1,0 +1,68 @@
+id: c04-sell-by
+day: 4
+slot: C
+format: reel
+series: smart_tip
+topic: Sell-By dates are for the store
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: myth
+  say: The Sell-By date isn't for you. It's for the store.
+  screen: Sell-By is for the store
+- style: question
+  say: Who is the Sell-By date actually for?
+  screen: Who is Sell-By for?
+- style: number
+  say: 3 food dates. Only 1 rule matters for safety.
+  screen: 3 food dates, decoded
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Sell-By, Use-By, Best if Used By
+- visual: fact
+  kicker: Sell-By
+  screen: Tells the store how long to display it
+  say: USDA says Sell-By tells the store how long to keep a product on display. It is not a safety date.
+- visual: fact
+  kicker: Use-By
+  screen: Last date for peak quality
+  say: Use-By is the last date recommended for peak quality. It's not a safety date either, except on infant formula.
+- visual: fact
+  kicker: Best if used by
+  screen: Best flavor or quality
+  say: And Best if Used By is about flavor and quality.
+- visual: cta
+  screen: Send this to the person who cleans out the fridge
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever cleans out your fridge.
+caption: Sell-By = how long the store displays it. Use-By = last date for peak quality. Best if Used By = best flavor
+  or quality. None is a safety date, except Use-By on infant formula (USDA FSIS).
+cta: Send this to whoever cleans out your fridge.
+first_comment: 'Source: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.'
+claims:
+- id: sell
+  text: Sell-By is for store inventory, not safety
+  type: definition
+  sources:
+  - &id001
+    url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used
+      By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for
+      inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula;
+      product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the
+      refrigerator, not in the door'
+- id: use
+  text: Use-By is peak quality, not safety except infant formula
+  type: definition
+  sources:
+  - *id001
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
