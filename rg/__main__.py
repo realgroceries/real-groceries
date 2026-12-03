@@ -9,8 +9,11 @@
   metrics                        pull metrics snapshots
   review                         write reports/what-works.md
   cancel  (--date D | --all-future)   remove queued posts from Buffer
-  render  --post ID [--engine silent]  render one post into out/preview/
+  render  --post ID [--engine silent] [--slideshow]  render one post into out/preview/
   buffer-ids                     print Buffer organization and channel ids (needs BUFFER_API_KEY)
+  voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
+  voice-samples [--post ID]      render one Reel in 4 ElevenLabs voices into out/voice-samples/
+  make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
 """
 from __future__ import annotations
 
@@ -21,7 +24,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import budget, metrics, pipeline, posts, render, review, verify
+from . import budget, metrics, pipeline, posts, render, review, tts, verify
 from .config import OUT, load
 from .publisher import BufferClient, FakeBuffer
 
@@ -40,6 +43,8 @@ def main(argv=None):
     ap.add_argument("--engine")
     ap.add_argument("--all", action="store_true")
     ap.add_argument("--all-future", action="store_true")
+    ap.add_argument("--slideshow", action="store_true")
+    ap.add_argument("--count", type=int, default=3)
     a = ap.parse_args(argv)
     cfg = load()
     live = bool(cfg["live_mode"])
@@ -83,9 +88,55 @@ def main(argv=None):
         idx, _ = hooks.choose(p)
         p = dict(p, chosen_hook=idx)
         out = OUT / "preview" / p["id"]
-        res = render.render_reel(p, out, cfg["voice"], a.engine) if p["format"] == "reel" \
-            else render.render_carousel(p, out)
+        track = render.pick_track(p["id"])
+        if p["format"] == "reel":
+            res = render.render_reel(p, out, cfg["voice"], a.engine, track, cfg["music"]["under_voice_db"])
+        elif a.slideshow:
+            if not track:
+                raise SystemExit("no music in brand/music; run make-music first")
+            res = render.render_slideshow(p, out, track, cfg["music"]["slideshow_db"])
+        else:
+            res = render.render_carousel(p, out)
         print(json.dumps(res, indent=1))
+    elif a.cmd == "voices":
+        print(json.dumps(tts.list_eleven_voices(), indent=1))
+    elif a.cmd == "voice-samples":
+        from . import hooks
+        p = posts.find(a.post or "d01a-egg-labels")
+        p = dict(p, chosen_hook=hooks.choose(p)[0])
+        voices = [v for v in tts.list_eleven_voices() if v.get("category") == "premade"]
+        us = [v for v in voices if "american" in json.dumps(v.get("labels") or {}).lower()] or voices
+        picks, seen = [], set()
+        for v in us:  # up to 4, mixing genders when labels say so
+            g = (v.get("labels") or {}).get("gender")
+            if len(picks) < 4 and (g not in seen or len(seen) >= 2):
+                picks.append(v)
+                seen.add(g)
+        for v in picks:
+            os.environ["RG_ELEVENLABS_VOICE_ID"] = v["voice_id"]
+            name = f"{v['name']}-{v['voice_id']}".replace(" ", "_")
+            res = render.render_reel(p, OUT / "voice-samples" / name, cfg["voice"], "elevenlabs",
+                                     render.pick_track(p["id"]), cfg["music"]["under_voice_db"])
+            print(f"{v['name']:<20} {v['voice_id']}  {res['seconds']}s  {v.get('labels')}")
+    elif a.cmd == "make-music":
+        prompts = [
+            "Warm upbeat acoustic guitar and soft hand percussion, friendly farmers-market morning, light and"
+            " positive, steady groove, no vocals, background bed for a short food video",
+            "Mellow lo-fi hip hop beat with soft Rhodes piano and vinyl texture, calm kitchen vibe, relaxed tempo,"
+            " no vocals, background bed under spoken narration",
+            "Bright playful indie pop with ukulele, claps and light bass, cheerful grocery shopping montage,"
+            " no vocals, loopable background bed",
+            "Laid-back Texas country shuffle with clean electric guitar and brushed drums, sunny Saturday"
+            " market, no vocals, background bed",
+        ]
+        render.MUSIC_DIR.mkdir(parents=True, exist_ok=True)
+        for i, prompt in enumerate(prompts[: a.count], start=1):
+            path = render.MUSIC_DIR / f"bed-{i:02d}.mp3"
+            if path.exists():
+                print("exists", path.name)
+                continue
+            path.write_bytes(tts.compose_music(prompt, 60))
+            print("wrote", path.name)
     else:
         ap.print_help()
         return 2

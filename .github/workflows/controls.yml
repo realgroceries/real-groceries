@@ -4,9 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       action:
-        description: "status | buffer-ids | cancel-all-queued | cancel-date | dry-run-today"
+        description: "What to do"
+        type: choice
         required: true
         default: status
+        options: [status, buffer-ids, cancel-all-queued, cancel-date, dry-run-today, voices, voice-samples, make-music]
       date:
         description: "YYYY-MM-DD (for cancel-date)"
         required: false
@@ -16,6 +18,9 @@ env:
   RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
   RG_PAUSED: ${{ vars.RG_PAUSED }}
   BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+  RG_VOICE_ENGINE: ${{ vars.RG_VOICE_ENGINE }}
+  RG_ELEVENLABS_VOICE_ID: ${{ vars.RG_ELEVENLABS_VOICE_ID }}
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 jobs:
   run:
@@ -32,7 +37,14 @@ jobs:
             cancel-date) python -m rg cancel --date "${{ inputs.date }}" ;;
             dry-run-today) python tests/dry_run.py ;;
             buffer-ids) python -m rg buffer-ids ;;
+            voices) python -m rg voices ;;
+            voice-samples) python -m rg voice-samples ;;
+            make-music) python -m rg make-music --count 4 ;;
             *) python -m rg status ;;
           esac
+      - name: Upload voice samples (download from this run's Summary page)
+        if: inputs.action == 'voice-samples'
+        uses: actions/upload-artifact@v4
+        with: {name: voice-samples, path: "out/voice-samples/**/*.mp4"}
       - if: always()
         run: bash scripts/commit_data.sh "controls ${{ inputs.action }}"

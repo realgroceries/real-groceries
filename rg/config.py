@@ -34,4 +34,8 @@ def load(path: Path | None = None) -> dict:
         cfg["media_base_url"] = os.environ["RG_MEDIA_BASE_URL"].rstrip("/")
     if os.environ.get("RG_MONTHLY_CAP_USD"):
         cfg["budget"]["monthly_cap_usd"] = float(os.environ["RG_MONTHLY_CAP_USD"])
+    engine = os.environ.get("RG_VOICE_ENGINE") or cfg["voice"].get("engine")
+    if engine == "elevenlabs":  # count the subscription against the monthly cap
+        fixed = cfg["budget"]["fixed_monthly_usd"]
+        fixed["elevenlabs"] = max(float(fixed.get("elevenlabs") or 0), 6.0)
     return cfg

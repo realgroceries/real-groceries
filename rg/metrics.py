@@ -52,7 +52,7 @@ def pull(live: bool, client, now: dt.datetime | None = None, path: Path | None =
                 continue
             m = client.metrics(e["buffer_id"])
             manifest = load_manifest(e["manifest"])
-            row = {"post_id": e["post_id"], "date": key[:10], "slot": key[11:], "format": manifest["format"],
+            row = {"post_id": e["post_id"], "date": key[:10], "slot": key[11:], "format": manifest.get("kind", manifest["format"]),
                    "series": manifest.get("series"), "hook_style": manifest["hook"].get("style"),
                    "permalink": e.get("permalink"), "published_at": sent,
                    "snapshot_at": now.isoformat(timespec="seconds"), "age_hours": round(age, 1)}

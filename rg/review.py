@@ -1,5 +1,6 @@
 """Weekly review: compare posts at the same age (48 h) against the account
-median, within format (Reels vs Reels, carousels vs carousels), and write
+median, within format (narrated Reels, slideshow Reels and carousels each
+compared only with their own kind), and write
 reports/what-works.md plus data/hook_scores.json for the planner.
 
 Guardrails:
@@ -20,6 +21,7 @@ from .config import DATA, ROOT
 
 REPORT = ROOT / "reports" / "what-works.md"
 TARGET_AGE, LO, HI = 48, 40, 72
+FMT_TITLES = {"reel": "Narrated Reels", "slideshow": "Slideshow Reels (music)", "carousel": "Carousels"}
 
 
 def _f(v):
@@ -87,13 +89,13 @@ def run(live: bool = True, today: dt.date | None = None, report: Path | None = N
              "Compared at 48 h after posting, within format, against the account median. "
              "A pattern counts only when 2 or more posts show it.", ""]
     hook_scores: dict = {}
-    for fmt in ("reel", "carousel"):
+    for fmt in ("reel", "slideshow", "carousel"):
         fr = [dict(r, **ratios(r)) for r in rows if r["format"] == fmt]
-        lines.append(f"## {fmt.title()}s ({len(fr)} posts with a 48 h snapshot)")
+        lines.append(f"## {FMT_TITLES[fmt]} ({len(fr)} posts with a 48 h snapshot)")
         if len(fr) < 3:
             lines += ["Not enough data yet (need 3+).", ""]
             continue
-        keys = ["reach", "saves_rate", "shares_rate", "follows_rate"] + (["avg_watch_s"] if fmt == "reel" else [])
+        keys = ["reach", "saves_rate", "shares_rate", "follows_rate"] + (["avg_watch_s"] if fmt in ("reel", "slideshow") else [])
         med = {k: _med([r[k] for r in fr]) for k in keys}
         lines.append("Median: " + ", ".join(f"{k} {_fmt(k, med[k])}" for k in keys if med[k] is not None))
         lines.append("")

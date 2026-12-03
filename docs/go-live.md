@@ -90,3 +90,21 @@ guard refuses calls that would pass the cap. API usage stays near 360 Buffer req
 - Instagram's AI-generated profile label is for profiles featuring AI-generated people; we have none. Reels with AI
   narration are flagged as AI-generated and say "Narration: AI voice" in the caption.
 - Details and sources: `docs/platform-verification.md`, `docs/fact-check-2026-12-02.md`.
+
+## Upgrade: human-sounding voice and background music (added Dec 3)
+Off until you turn it on. Everything below is reversible.
+1. **ElevenLabs Starter** ($6/mo, first month $1 per elevenlabs.io/pricing on Dec 3) at elevenlabs.io with the brand
+   email. Then *Profile* > *API keys* > create a key. In GitHub: *Settings* > *Secrets and variables* >
+   *Actions* > *Secrets* > `ELEVENLABS_API_KEY`. Never paste it in chat.
+2. **Make the music:** *Actions* > *controls* > action `make-music`. It composes 4 instrumental beds into
+   `brand/music/` (about 4 minutes of music from your plan's allowance).
+3. **Hear the voices:** run `controls` > `voice-samples`. Open the run's *Summary* page and download
+   **voice-samples**: the egg-labels Reel in 4 voices, with music. Pick one. The folder name ends in its voice id.
+4. **Switch on:** *Variables*: `RG_ELEVENLABS_VOICE_ID` = the id you picked, `RG_VOICE_ENGINE` = `elevenlabs`.
+   New posts use it from the next daily run. Posts already in Buffer keep the old voice.
+- **Slideshow Reels:** once music exists, even-numbered days turn the 6 PM carousel into a music slideshow
+  Reel (no narration, no AI label). Change with `music.slideshow` in config.yaml: `off`, `alternate` or `all`.
+  The weekly report compares slideshow Reels, narrated Reels and carousels separately.
+- **Turn off:** set `RG_VOICE_ENGINE` = `kokoro`. If ElevenLabs fails or runs out, a post falls back to the free
+  voice automatically and you get an alert.
+- Budget: the guard counts $6/mo for ElevenLabs once the variable is set. A Reel uses about 600 characters.

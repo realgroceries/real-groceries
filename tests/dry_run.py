@@ -10,7 +10,9 @@ from __future__ import annotations
 import copy
 import datetime as dt
 import json
+import os
 import shutil
+import subprocess
 import sys
 import tempfile
 from pathlib import Path
@@ -20,8 +22,8 @@ sys.path.insert(0, str(ROOT))
 
 import yaml  # noqa: E402
 
-from rg import (alerts, budget, config, hooks, ledger, metrics, pipeline, posts, review,  # noqa: E402
-                verify)
+from rg import (alerts, budget, config, hooks, ledger, metrics, pipeline, posts, render, review,  # noqa: E402
+                tts, verify)
 from rg.publisher import FakeBuffer  # noqa: E402
 
 ENGINE = None if "--voice" in sys.argv else "silent"
@@ -185,7 +187,8 @@ def main():
 
     # 11. Budget cap: a paid engine is refused once the cap is reached.
     cfg_b = copy.deepcopy(cfg)
-    cfg_b["budget"]["monthly_cap_usd"] = 0
+    cfg_b["budget"]["monthly_cap_usd"] = 5
+    cfg_b["budget"]["fixed_monthly_usd"]["elevenlabs"] = 6  # ElevenLabs Starter on, cap set below it
     try:
         budget.permission(cfg_b, "paid_tts_reel", live=False)
         check("Budget cap blocks paid calls", False)
@@ -218,6 +221,48 @@ def main():
           "Hook style **myth** beat median reach on 2 of 2" in text and "Not enough data yet" in text)
     check("3 distinct Austin askers trigger a weekend roundup suggestion", "3 different people asked" in text)
     shutil.copy(rep, ROOT / "reports" / "what-works.dryrun-example.md")
+
+    # 15. Paid voice failure falls back to the free engine with an alert (no key in the sandbox).
+    saved_key = os.environ.pop("ELEVENLABS_API_KEY", None)
+    cfg_v = copy.deepcopy(cfg)
+    cfg_v["voice"]["fallback_engine"] = ENGINE or "kokoro"
+    p_v = dict(posts.find("d01a-egg-labels"), chosen_hook=0)
+    seen_alerts, real_send = [], alerts.send
+    alerts.send = lambda title, body, live, level="warning": seen_alerts.append(title)
+    try:
+        res_v = pipeline._render_narrated(cfg_v, p_v, Path(tmp) / "voice-fallback", "elevenlabs", None,
+                                          False, dt.date(2026, 12, 8), "2026-12-08:A")
+    finally:
+        alerts.send = real_send
+    check("ElevenLabs failure falls back to free voice and alerts",
+          res_v["voice_engine"] == (ENGINE or "kokoro") and any("fell back" in t for t in seen_alerts),
+          f"fell back to {res_v['voice_engine']}")
+    if saved_key:
+        os.environ["ELEVENLABS_API_KEY"] = saved_key
+
+    # 16. Music: slideshow Reel from a carousel, and a music bed ducked under narration.
+    mdir = Path(tmp) / "music"
+    mdir.mkdir()
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=330:duration=20",
+                    "-ac", "2", str(mdir / "test-bed.mp3")], check=True)  # synthetic tone, test only
+    real_music_dir, render.MUSIC_DIR = render.MUSIC_DIR, mdir
+    try:
+        car = dict(posts.find("d01b-carton-size-math"), chosen_hook=0)
+        ss = render.render_slideshow(car, Path(tmp) / "slideshow", render.pick_track("x"), -6)
+        probe = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "stream=codec_type,width,height",
+                                "-of", "json", ss["video"]], capture_output=True, text=True).stdout
+        streams = json.loads(probe)["streams"]
+        check("Slideshow Reel renders 1080x1920 with music and no AI-voice label",
+              ss["length_ok"] and {s_["codec_type"] for s_ in streams} == {"video", "audio"}
+              and any(s_.get("height") == 1920 for s_ in streams) and render.slideshow_ok(car)
+              and "Narration: AI voice" not in pipeline.caption_text(dict(car, format="reel", ai_voice=False)),
+              f"{ss['seconds']}s")
+        rr = render.render_reel(p_v, Path(tmp) / "reel-music", cfg["voice"], ENGINE, render.pick_track("y"), -20)
+        check("Narrated Reel mixes a music bed under the voice", rr["music"] == "test-bed.mp3" and
+              Path(rr["video"]).stat().st_size > 0, f"{rr['seconds']}s")
+        check("Carousels that say 'swipe' stay carousels", not render.slideshow_ok(posts.find("d03b-egg-cheat-sheet")))
+    finally:
+        render.MUSIC_DIR = real_music_dir
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}

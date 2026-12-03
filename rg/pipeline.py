@@ -13,7 +13,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, budget, hooks, posts, render, verify
+from . import alerts, budget, hooks, posts, render, tts, verify
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
 from .publisher import PublishError, assets_for, ig_metadata
@@ -45,6 +45,33 @@ def day_number(cfg, date: dt.date) -> int | None:
     if not cfg.get("start_date"):
         return None
     return (date - dt.date.fromisoformat(str(cfg["start_date"]))).days + 1
+
+
+def _slideshow_day(cfg, n, slot) -> bool:
+    """Which carousel slots become music slideshow Reels: off | alternate | all."""
+    mode = str(cfg.get("music", {}).get("slideshow", "alternate")).lower()
+    if mode == "all":
+        return True
+    if mode == "alternate":
+        return slot == "B" and bool(n) and n % 2 == 0
+    return False
+
+
+def _render_narrated(cfg, post, out_dir, engine, track, live, today, key) -> dict:
+    """Narrated Reel. A paid voice that fails falls back to the free voice, with an alert."""
+    vcfg = cfg["voice"]
+    chosen = tts.resolve_engine(vcfg, engine)
+    db = float(cfg.get("music", {}).get("under_voice_db", -20))
+    if chosen in tts.PAID_ENGINES:
+        try:
+            budget.permission(cfg, "paid_tts_reel", live, today)
+            return render.render_reel(post, out_dir, vcfg, chosen, track, db)
+        except (tts.TTSError, budget.OverBudget) as err:
+            fallback = vcfg.get("fallback_engine", "kokoro")
+            alerts.send("Voice fell back to free engine", f"{key}: {chosen} failed ({err}). Rendered with {fallback}.",
+                        live, "info")
+            chosen = fallback
+    return render.render_reel(post, out_dir, vcfg, chosen, track, db)
 
 
 def caption_text(post: dict, plan: str = "free") -> str:
@@ -138,18 +165,28 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         out_dir = OUT / ("live" if live else "dryrun") / str(date) / slot
         if out_dir.exists():
             shutil.rmtree(out_dir)
-        if cfg["voice"].get("paid_engine") and post["format"] == "reel":
-            budget.permission(cfg, "paid_tts_reel", live, today)
-        if post["format"] == "reel":
-            media = render.render_reel(post, out_dir, cfg["voice"], engine)
+        mcfg = cfg.get("music", {})
+        track = render.pick_track(f"{date}:{slot}") if mcfg.get("enabled", True) else None
+        kind = post["format"]
+        if kind == "carousel" and track and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
+            kind = "slideshow"
+        if kind == "reel":
+            media = _render_narrated(cfg, post, out_dir, engine, track if mcfg.get("under_voice", True) else None,
+                                     live, today, key)
+            files = [media["video"]]
+        elif kind == "slideshow":
+            media = render.render_slideshow(post, out_dir, track, float(mcfg.get("slideshow_db", -6)))
             files = [media["video"]]
         else:
             media = render.render_carousel(post, out_dir)
             files = media["images"]
+        publish_format = "carousel" if kind == "carousel" else "reel"
+        ai_voice = kind == "reel"
         manifest = {
-            "key": key, "date": str(date), "slot": slot, "post_id": post["id"], "format": post["format"],
+            "key": key, "date": str(date), "slot": slot, "post_id": post["id"], "format": publish_format,
             "series": post.get("series"), "topic": post.get("topic"), "hook_index": idx, "hook_reason": why,
-            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(post, cfg.get("buffer_plan", "free")),
+            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(dict(post, format=publish_format, ai_voice=ai_voice), cfg.get("buffer_plan", "free")),
+            "kind": kind, "ai_voice": ai_voice,
             "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": post.get("cta"),
             "beats": post.get("beats"), "slides": post.get("slides"), "sources": post.get("claims"),
             "files": files, "due_at_utc": due_at_utc(cfg, date, slot), "content_hash": posts.content_hash(post),
@@ -162,7 +199,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         mpath.write_text(json.dumps(manifest, indent=1, default=str))
         ledger.put(key, state="prepared", post_id=post["id"], manifest=_rel(mpath),
                    content_hash=manifest["content_hash"], due_at_utc=manifest["due_at_utc"])
-        ledger.log(date=str(date), slot=slot, post_id=post["id"], format=post["format"], series=post.get("series"),
+        ledger.log(date=str(date), slot=slot, post_id=post["id"], format=kind, series=post.get("series"),
                    event="prepared", due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
                    content_hash=manifest["content_hash"], detail=f"swapped_from={swapped_from}" if swapped_from else "")
         manifests.append(manifest)
@@ -219,7 +256,8 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
             alerts.send("Media not reachable", f"{key}: {bad[0]} is not reachable; post not scheduled.", live, "error")
             ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail="media unreachable")
             continue
-        post = {"format": manifest["format"], "first_comment": manifest.get("first_comment")}
+        post = {"format": manifest["format"], "first_comment": manifest.get("first_comment"),
+                "ai_voice": manifest.get("ai_voice", manifest["format"] == "reel")}
         ledger.put(key, state="pending")
         last_err = None
         for attempt in range(retries + 1):

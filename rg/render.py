@@ -6,6 +6,7 @@ so nothing can be mistaken for footage of a real farm or store.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import subprocess
 import wave
@@ -20,6 +21,37 @@ from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, 
 
 FPS = 30
 PAD = 0.28  # seconds of breath after each beat
+MUSIC_DIR = Path(__file__).resolve().parent.parent / "brand" / "music"
+
+
+def music_tracks() -> list[Path]:
+    """Licensed instrumental beds in brand/music (see brand/music/LICENSE.md)."""
+    return sorted(p for p in MUSIC_DIR.glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a"))
+
+
+def pick_track(seed: str) -> Path | None:
+    tracks = music_tracks()
+    if not tracks:
+        return None
+    return tracks[int(hashlib.sha1(seed.encode()).hexdigest(), 16) % len(tracks)]
+
+
+def _audio_args(total: float, voice_wav: Path | None, music: Path | None, music_db: float) -> tuple[list, list]:
+    """ffmpeg inputs and mapping for narration, music, or narration over ducked music."""
+    if music is None:
+        return ["-i", str(voice_wav)], ["-map", "0:v", "-map", "1:a"]
+    gain = 10 ** (music_db / 20)
+    fade = max(total - 1.5, 0)
+    m = (f"[{2 if voice_wav else 1}:a]aresample=44100,atrim=0:{total:.2f},volume={gain:.3f},"
+         f"afade=t=in:d=0.6,afade=t=out:st={fade:.2f}:d=1.5")
+    if voice_wav is None:
+        return (["-stream_loop", "-1", "-i", str(music)],
+                ["-filter_complex", m + "[a]", "-map", "0:v", "-map", "[a]"])
+    graph = (f"[1:a]aresample=44100,asplit=2[v1][v2];{m}[m];"
+             "[m][v1]sidechaincompress=threshold=0.02:ratio=8:attack=15:release=350[md];"
+             "[v2][md]amix=inputs=2:duration=first:normalize=0[a]")
+    return (["-i", str(voice_wav), "-stream_loop", "-1", "-i", str(music)],
+            ["-filter_complex", graph, "-map", "0:v", "-map", "[a]"])
 
 
 # ---------------------------------------------------------------- Reel frames
@@ -182,15 +214,18 @@ def _write_wav(path: Path, audio: np.ndarray):
         w.writeframes(pcm.tobytes())
 
 
-def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None = None) -> dict:
+def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None = None,
+                music: Path | None = None, music_db: float = -20.0) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     beats = post["beats"]
     hook = post["hooks"][post["chosen_hook"]]
     beats = [dict(beats[0], say=hook["say"], screen=hook["screen"])] + beats[1:]
     audio_parts, timeline = [], []
     tcur = 0.0
-    for b in beats:
-        a = tts.speak(b["say"], voice_cfg, engine)
+    says = [b["say"] for b in beats]
+    for i, b in enumerate(beats):
+        a = tts.speak(b["say"], voice_cfg, engine,
+                      prev=" ".join(says[:i])[-500:] or None, nxt=" ".join(says[i + 1:])[:500] or None)
         dur = len(a) / tts.SR + PAD
         audio_parts.append(np.concatenate([a, np.zeros(int(PAD * tts.SR), dtype=np.float32)]))
         timeline.append((tcur, dur, b))
@@ -200,11 +235,8 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     wav = out_dir / "narration.wav"
     _write_wav(wav, audio)
     mp4 = out_dir / f"{post['id']}.mp4"
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
-           "-s", f"{REEL_SIZE[0]}x{REEL_SIZE[1]}", "-r", str(FPS), "-i", "-", "-i", str(wav),
-           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
-           "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(mp4)]
-    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    ins, maps = _audio_args(total, wav, music, music_db)
+    proc = _ffmpeg(mp4, ins, maps)
     n_frames = int(total * FPS)
     cache_key, cache_bytes = None, None
     captions = []
@@ -234,11 +266,71 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     (out_dir / "captions.json").write_text(json.dumps(captions, indent=1))
     lo, hi = 20, 40
     return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
-            "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5}
+            "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5,
+            "voice_engine": tts.resolve_engine(voice_cfg, engine), "music": music.name if music else None}
+
+
+def _ffmpeg(mp4: Path, audio_inputs: list, maps: list) -> subprocess.Popen:
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+           "-s", f"{REEL_SIZE[0]}x{REEL_SIZE[1]}", "-r", str(FPS), "-i", "-", *audio_inputs, *maps,
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(mp4)]
+    return subprocess.Popen(cmd, stdin=subprocess.PIPE)
+
+
+# ------------------------------------------------------------ Slideshow Reels
+def slideshow_ok(post: dict) -> bool:
+    """Carousels that read well as a music slideshow (no 'swipe' wording, 3+ slides)."""
+    if post.get("format") != "carousel" or post.get("slideshow") is False:
+        return False
+    text = json.dumps(post.get("slides", [])).lower()
+    return "swipe" not in text and len(post.get("slides", [])) >= 3
+
+
+def _slide_secs(spec: dict) -> float:
+    words = len(" ".join(str(v) for v in spec.values() if isinstance(v, str)).split())
+    return min(6.0, max(2.6, 1.6 + words / 4.0))
+
+
+def render_slideshow(post: dict, out_dir: Path, music: Path, music_db: float = -6.0) -> dict:
+    """Carousel slides as a vertical Reel over a music bed. No narration."""
+    out_dir.mkdir(parents=True, exist_ok=True)
+    hook = post["hooks"][post["chosen_hook"]]
+    specs = [dict(post["slides"][0], title=hook["screen"])] + post["slides"][1:]
+    frames = []
+    for i, s in enumerate(specs, start=1):
+        canvas = new_canvas(REEL_SIZE, "field")
+        canvas.paste(slide(s, i, len(specs), post, swipe=False), (0, (REEL_SIZE[1] - SLIDE_SIZE[1]) // 2))
+        d = ImageDraw.Draw(canvas)
+        wordmark(d, 80, 120, scale=0.8)
+        if s.get("type", "text") not in ("cover", "cta"):  # those slides carry their own handle
+            handle_tag(d, 80, REEL_SIZE[1] - 190)
+        frames.append((canvas, _slide_secs(s)))
+    xf = 0.35
+    total = sum(sec for _, sec in frames)
+    mp4 = out_dir / f"{post['id']}.mp4"
+    ins, maps = _audio_args(total, None, music, music_db)
+    proc = _ffmpeg(mp4, ins, maps)
+    frames[0][0].save(out_dir / "cover.jpg", quality=92)
+    for k, (img, sec) in enumerate(frames):
+        n = int(round(sec * FPS))
+        nxt = frames[k + 1][0] if k + 1 < len(frames) else None
+        still = img.tobytes()
+        for f in range(n):
+            remain = (n - f) / FPS
+            if nxt is not None and remain <= xf:
+                proc.stdin.write(Image.blend(img, nxt, 1 - remain / xf).tobytes())
+            else:
+                proc.stdin.write(still)
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
+            "thumbnail_offset_ms": 500, "length_ok": 7 <= total <= 90, "music": music.name}
 
 
 # ------------------------------------------------------------- Carousel slides
-def slide(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
+def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
     bg = "field" if kind in ("cover", "cta") else "cream"
     img = new_canvas(SLIDE_SIZE, bg)
@@ -256,7 +348,8 @@ def slide(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
                 d.text((80, y), ln, font=ff, fill=PALETTE["butter"])
                 y += 58
         handle_tag(d, 80, 1250)
-        d.text((830, 1250), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])
+        if swipe:
+            d.text((830, 1250), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])
         return img
     d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=fg)
     big = kind in ("text", "cta")

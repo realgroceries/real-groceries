@@ -25,7 +25,7 @@ def ig_metadata(post: dict, ai_disclosure: bool) -> dict:
     return {"instagram": {
         "type": "reel" if is_reel else "post",
         "shouldShareToFeed": True,
-        "isAiGenerated": bool(ai_disclosure and is_reel),
+        "isAiGenerated": bool(ai_disclosure and is_reel and post.get("ai_voice", True)),
         **({"firstComment": post["first_comment"]} if post.get("first_comment") else {}),
     }}
 

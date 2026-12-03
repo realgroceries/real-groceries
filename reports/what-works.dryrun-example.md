@@ -2,7 +2,7 @@
 
 Compared at 48 h after posting, within format, against the account median. A pattern counts only when 2 or more posts show it.
 
-## Reels (4 posts with a 48 h snapshot)
+## Narrated Reels (4 posts with a 48 h snapshot)
 Median: reach 1,000, saves_rate 2.00%, shares_rate 0.75%, follows_rate 0.50%, avg_watch_s 10.0s
 
 | post | series | hook style | reach | saves_rate | shares_rate | follows_rate | avg_watch_s |
@@ -15,6 +15,9 @@ Median: reach 1,000, saves_rate 2.00%, shares_rate 0.75%, follows_rate 0.50%, av
 ### Findings
 - Hook style **myth** beat median reach on 2 of 2 posts (median 1.35x). Keep using it; retest against a new style.
 - Series **label_breakdown** beat median save rate on 2 posts. Give it a saveable slot.
+
+## Slideshow Reels (music) (0 posts with a 48 h snapshot)
+Not enough data yet (need 3+).
 
 ## Carousels (2 posts with a 48 h snapshot)
 Not enough data yet (need 3+).

@@ -36,10 +36,18 @@ authoritative_domains:         # accepted for health and label-definition claims
 
 # ---- Rendering -------------------------------------------------------------
 voice:
-  engine: kokoro          # free, Apache-2.0 model, runs inside GitHub Actions
-  voice: af_heart
+  engine: kokoro          # RG_VOICE_ENGINE. kokoro = free; elevenlabs = human-sounding, paid (John approves)
+  voice: af_heart         # Kokoro voice
   speed: 1.05
-  paid_engine: null       # set to "elevenlabs" only after John approves the spend
+  elevenlabs_voice_id: null    # RG_ELEVENLABS_VOICE_ID; list choices with controls > voices
+  elevenlabs_model: eleven_multilingual_v2
+  elevenlabs_speed: 1.05
+music:                    # licensed instrumental beds live in brand/music (see LICENSE.md there)
+  enabled: true           # no tracks in brand/music = no music, nothing breaks
+  under_voice: true       # quiet bed under narrated Reels, ducked while the voice talks
+  under_voice_db: -20
+  slideshow: alternate    # carousel slot B as music slideshow Reel: off | alternate (even days) | all
+  slideshow_db: -6
 reel_seconds: [20, 40]
 ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels
 
@@ -54,10 +62,11 @@ budget:
   monthly_cap_usd: 25
   fixed_monthly_usd:      # subscriptions counted at the start of each month
     buffer: 0             # 6 once Buffer Essentials is approved
+    elevenlabs: 0         # 6 once ElevenLabs Starter is approved
     domain: 0
   unit_costs_usd:         # charged per call when a paid engine is switched on
     llm_call: 0.03        # ESTIMATE
-    paid_tts_reel: 0.15   # ESTIMATE
+    paid_tts_reel: 0      # covered by the ElevenLabs Starter allowance (~600 characters per Reel)
 
 # ---- Alerts ----------------------------------------------------------------
 alerts:

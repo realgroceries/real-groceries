@@ -1,6 +1,6 @@
 # Dry-run report (2026-12-03)
 
-20 of 20 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
+24 of 24 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -19,10 +19,14 @@
 | Pause prepares and queues nothing, alerts once | PASS |  |
 | Cancel removes every queued post | PASS | cancelled 11 |
 | Publication verified and permalink logged | PASS |  |
-| Budget cap blocks paid calls | PASS | paid_tts_reel would push spend past the $0 cap |
+| Budget cap blocks paid calls | PASS | paid_tts_reel would push spend past the $5 cap |
 | Third post stays off unless enabled | PASS |  |
 | Weekly review compares within format at 48 h and needs 2+ wins | PASS |  |
 | 3 distinct Austin askers trigger a weekend roundup suggestion | PASS |  |
+| ElevenLabs failure falls back to free voice and alerts | PASS | fell back to silent |
+| Slideshow Reel renders 1080x1920 with music and no AI-voice label | PASS | 39.2s |
+| Narrated Reel mixes a music bed under the voice | PASS | 36.4s |
+| Carousels that say 'swipe' stay carousels | PASS |  |
 | Dry run left live data untouched | PASS |  |
 
 ## Alerts raised during the dry run
