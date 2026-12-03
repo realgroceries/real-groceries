@@ -147,8 +147,11 @@ def shared_voices(limit: int = 4) -> list[dict]:
     for q in ("&use_cases=social_media&sort=trending", "&use_cases=social_media", "&descriptives=casual", ""):
         try:
             found = json.loads(_eleven_request(base + q, method="GET")).get("voices", [])
-        except TTSError:
+        except TTSError as e:
+            print("voice library query failed:", q or "(no filter)", e)
             continue
+        print(f"voice library {q or '(no filter)'}: {len(found)} voices"
+              + (f"; fields {sorted(found[0])[:12]}" if found else ""))
         if len(found) >= limit:
             break
     picks, by_gender = [], {}

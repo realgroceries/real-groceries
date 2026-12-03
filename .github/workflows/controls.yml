@@ -49,6 +49,7 @@ jobs:
       - name: Save voice samples to the voice-samples branch (so Claude can share them in chat)
         if: inputs.action == 'voice-samples'
         run: |
+          [ -d out/voice-samples ] || { echo "no samples were rendered; see the Run step"; exit 1; }
           cd out/voice-samples
           find . -type f ! -name '*.mp4' -delete
           git init -q -b voice-samples && git add -A

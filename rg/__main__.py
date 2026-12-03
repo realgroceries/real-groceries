@@ -117,6 +117,9 @@ def main(argv=None):
                                   "labels": {k: v.get(k) for k in ("gender", "age", "accent", "use_case")}})
                 except tts.TTSError as err:
                     print("skip", v.get("name"), err)
+            if not picks:
+                print("No library voices available; using premade voices with the new one-take narration.")
+                picks = [v for v in tts.list_eleven_voices() if v.get("category") == "premade"][:4]
         for v in picks:
             os.environ["RG_ELEVENLABS_VOICE_ID"] = v["voice_id"]
             name = f"{v['name']}-{v['voice_id']}".replace(" ", "_").replace("/", "_")
