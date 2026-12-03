@@ -308,7 +308,7 @@ def main():
         check("Voice switch re-renders queued Reels and swaps them in Buffer",
               dates == [str(d_rv)] and still_queued and old_id not in fb2.queue and e_new["state"] == "scheduled"
               and e_new["buffer_id"] in fb2.queue and m_new["media"]["voice_engine"] == "elevenlabs"
-              and m_new["files"][0].endswith("-eltestvo.mp4") and again == [],
+              and m_new["files"][0].endswith(f"-eltestvo-{render.STYLE}.mp4") and again == [],
               f"{reel_key}: {old_id} -> {e_new['buffer_id']}")
     finally:
         tts._eleven_request = real_req

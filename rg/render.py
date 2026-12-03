@@ -9,6 +9,7 @@ from __future__ import annotations
 import os
 import hashlib
 import json
+import re
 import subprocess
 import wave
 from pathlib import Path
@@ -21,6 +22,7 @@ from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, 
                     handle_tag, hexrgb, new_canvas, price_card, wordmark, wrap)
 
 FPS = 30
+STYLE = "m2"  # bump when the Reel look changes; queued Reels in an older style get re-rendered
 PAD = 0.28  # seconds of breath after each beat
 MUSIC_DIR = Path(__file__).resolve().parent.parent / "brand" / "music"
 
@@ -115,7 +117,7 @@ def photo_layers(beat, post, photo) -> tuple[Image.Image, Image.Image]:
     f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 560 if title else 420,
                               start=140 if title else 112)
     kick = 80 if beat.get("kicker") and not title else 0
-    bottom = 1500 if title else 1340
+    bottom = 1500 if title else 1260
     y = bottom - kick - len(lines) * size * 1.06
     if kick:
         d.text((x0, y), beat["kicker"].upper(), font=font("xbold", 48), fill=hexrgb(PALETTE["butter"]))
@@ -169,8 +171,27 @@ def frame_fact(beat, post, t):
     return img
 
 
+def _count(display: str, k: float) -> str:
+    """Tick the number inside a price label up from zero (k from 0 to 1)."""
+    m = re.search(r"\d+(?:\.\d+)?", display)
+    if not m or k >= 1:
+        return display
+    num = m.group()
+    dec = len(num.split(".")[1]) if "." in num else 0
+    val = float(num) * k
+    return display[:m.start()] + (f"{val:.{dec}f}") + display[m.end():]
+
+
+BAR_STAGGER, BAR_GROW = 0.32, 0.55
+
+
+def bar_landings(beat) -> list[float]:
+    """Seconds into the beat when each bar finishes growing (for sound hits)."""
+    return [i * BAR_STAGGER + BAR_GROW for i in range(len(beat.get("data", [])))]
+
+
 def frame_bars(beat, post, t):
-    """Animated horizontal price bars; grow over the first 0.9 s."""
+    """Price bars that grow one after another while their numbers tick up."""
     img = new_canvas(REEL_SIZE, "cream")
     d = ImageDraw.Draw(img)
     x0, y0, x1, _ = REEL_SAFE
@@ -178,18 +199,19 @@ def frame_bars(beat, post, t):
     y = draw_lines(d, (x0, y0 + 40), lines, f, PALETTE["field"], size) + 40
     rows = beat["data"]
     vmax = max(r["value"] for r in rows)
-    grow = min(1.0, t / 0.9)
-    grow = 1 - (1 - grow) ** 3
     bar_h, gap = 64, 64
     for i, r in enumerate(rows):
+        k = min(1.0, max(0.0, (t - i * BAR_STAGGER) / BAR_GROW))
+        grow = 1 - (1 - k) ** 3
         yy = y + i * (bar_h + gap + 44)
         d.text((x0, yy), r["label"], font=font("semi", 38), fill=PALETTE["ink"])
+        if k <= 0:
+            continue
         w = int((x1 - x0 - 220) * r["value"] / vmax * grow)
         col = PALETTE["tomato"] if r.get("hi") else PALETTE["field"]
         d.rounded_rectangle((x0, yy + 50, x0 + max(w, 8), yy + 50 + bar_h), radius=14, fill=hexrgb(col))
-        if grow > 0.6:
-            txt = r.get("display") or f"${r['value']:.2f}"
-            d.text((x0 + w + 18, yy + 52), txt, font=font("black", 56), fill=col)
+        txt = r.get("display") or f"${r['value']:.2f}"
+        d.text((x0 + w + 18, yy + 52), _count(txt, grow), font=font("black", 56), fill=col)
     if beat.get("source"):
         sf = font("regular", 28)
         yy = 1500
@@ -244,26 +266,149 @@ def frame_cta(beat, post, t):
 FRAMES = {"title": frame_title, "fact": frame_fact, "bars": frame_bars, "list": frame_list, "cta": frame_cta}
 
 
-def _subtitle(img, text):
-    """Burned-in caption in a dark band inside the safe zone."""
-    d = ImageDraw.Draw(img, "RGBA")
-    x0, _, x1, y1 = REEL_SAFE
-    f = font("bold", 50)
-    lines = wrap(d, text, f, x1 - x0 - 60)[:2]
-    h = len(lines) * 62 + 40
-    top = y1 - h - 10
-    d.rounded_rectangle((x0, top, x1, top + h), radius=22, fill=(27, 27, 27, 225))
-    y = top + 20
+# Captions: two or three words at a time, synced to the voice, current word highlighted.
+CAP_Y = {"bars": 1250}
+CAP_Y_DEFAULT = 1440
+NO_CAPTION = ("title", "cta")
+
+
+def caption_groups(words: list[tuple], timeline: list[tuple]) -> list[dict]:
+    """Group timed words into short on-screen phrases that never cross a beat boundary."""
+    groups = []
+    for bi, (start, dur, b) in enumerate(timeline):
+        if b["visual"] in NO_CAPTION:
+            continue
+        mine = [w for w in words if start - 0.05 <= w[0] < start + dur - 0.05]
+        cur: list[tuple] = []
+        for w in mine:
+            cur.append(w)
+            text = " ".join(x[2] for x in cur)
+            if len(cur) == 3 or len(text) > 16 or w[2][-1] in ".,!?;:":
+                groups.append({"beat": bi, "words": cur})
+                cur = []
+        if cur:
+            groups.append({"beat": bi, "words": cur})
+    for g in groups:
+        g["start"] = g["words"][0][0]
+    for i, g in enumerate(groups):
+        nxt = groups[i + 1]["start"] if i + 1 < len(groups) and groups[i + 1]["beat"] == g["beat"] else None
+        s, d, _ = timeline[g["beat"]]
+        g["end"] = nxt if nxt is not None else s + d
+    return groups
+
+
+def even_words(timeline: list[tuple], pad: float) -> list[tuple]:
+    """Approximate word timings (by length) when the voice engine gives none."""
+    out = []
+    for start, dur, b in timeline:
+        ws = b["say"].split()
+        span = max(dur - pad, 0.3)
+        n = sum(len(w) + 1 for w in ws) or 1
+        t = start
+        for w in ws:
+            d = span * (len(w) + 1) / n
+            out.append((t, t + d, w))
+            t += d
+    return out
+
+
+def _caption(img: Image.Image, g: dict, t: float, y: int) -> Image.Image:
+    f = font("black", 84)
+    d = ImageDraw.Draw(img)
+    x0, _, x1, _ = REEL_SAFE
+    words = [w[2] for w in g["words"]]
+    active = max([i for i, w in enumerate(g["words"]) if w[0] <= t] or [0])
+    space = d.textlength(" ", font=f)
+    widths = [d.textlength(w, font=f) for w in words]
+    lines, cur, cw = [], [], 0.0
+    for i, w in enumerate(widths):
+        if cur and cw + space + w > x1 - x0:
+            lines.append(cur)
+            cur, cw = [], 0.0
+        cw += (space if cur else 0) + w
+        cur.append(i)
+    lines.append(cur)
+    # Pop in: the phrase starts a little larger and settles over 0.12 s.
+    k = min(1.0, max(0.0, (t - g["start"]) / 0.12))
+    scale = 1.18 - 0.18 * (1 - (1 - k) ** 2)
+    W = x1 - x0 + 80
+    H = len(lines) * 100 + 40
+    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    ld = ImageDraw.Draw(layer)
+    yy = 20
     for ln in lines:
-        w = d.textlength(ln, font=f)
-        d.text((x0 + (x1 - x0 - w) / 2, y), ln, font=f, fill=(255, 255, 255))
-        y += 62
+        lw = sum(widths[i] for i in ln) + space * (len(ln) - 1)
+        xx = (W - lw) / 2
+        for i in ln:
+            col = hexrgb(PALETTE["butter"]) if i == active else (255, 255, 255)
+            ld.text((xx, yy), words[i], font=f, fill=col, stroke_width=9, stroke_fill=hexrgb(PALETTE["ink"]))
+            xx += widths[i] + space
+        yy += 100
+    if scale != 1.0:
+        layer = layer.resize((round(W * scale), round(H * scale)), Image.BILINEAR)
+    cx = (x0 + x1) // 2
+    img.paste(layer, (cx - layer.width // 2, y - layer.height // 2), layer)
     return img
 
 
-def _chunks(text: str, n_words=6) -> list[str]:
-    words = text.split()
-    return [" ".join(words[i:i + n_words]) for i in range(0, len(words), n_words)] or [""]
+ENTRY = 0.22   # seconds for the zoom-settle at each cut
+PUNCH = 2.1    # seconds between punch-in cuts inside a long beat
+
+
+def _motion(img: Image.Image, local: float, dur: float, bi: int) -> Image.Image:
+    """Cut energy: each beat lands with a quick zoom-settle, and long beats punch in
+    (1.0x / 1.07x) every couple of seconds so no shot holds still too long."""
+    k = min(1.0, local / ENTRY)
+    z = 1 + 0.10 * (1 - k) ** 3
+    if dur > PUNCH * 1.5 and local >= PUNCH:
+        z *= 1.07 if int(local / PUNCH) % 2 else 1.0
+    if z <= 1.0005:
+        return img
+    W, H = img.size
+    cw, ch = round(W / z), round(H / z)
+    l, top = (W - cw) // 2, (H - ch) // 2 - (40 if bi % 2 else 0) * (z - 1)
+    top = int(max(0, min(H - ch, top)))
+    return img.crop((l, top, l + cw, top + ch)).resize((W, H), Image.BILINEAR)
+
+
+def _sfx_whoosh(n: int) -> np.ndarray:
+    rng = np.random.default_rng(7)
+    noise = rng.standard_normal(n).astype(np.float32)
+    out = np.empty_like(noise)
+    acc = 0.0
+    for i in range(n):  # one-pole low-pass that opens up, then closes
+        a = 0.04 + 0.5 * np.sin(np.pi * i / n) ** 2
+        acc += a * (noise[i] - acc)
+        out[i] = acc
+    env = np.sin(np.pi * np.linspace(0, 1, n)) ** 2
+    return (out * env / (np.abs(out).max() + 1e-6)).astype(np.float32)
+
+
+def _sfx_pop(n: int) -> np.ndarray:
+    tt = np.arange(n) / tts.SR
+    freq = 900 - 500 * np.linspace(0, 1, n)
+    return (np.sin(2 * np.pi * np.cumsum(freq) / tts.SR) * np.exp(-tt * 38)).astype(np.float32)
+
+
+def add_sfx(audio: np.ndarray, timeline: list[tuple], whoosh_gain=0.10, pop_gain=0.16) -> np.ndarray:
+    """Soft whoosh on every cut and a pop as each price bar lands."""
+    out = audio.copy()
+    wh = _sfx_whoosh(int(0.32 * tts.SR)) * whoosh_gain
+    pop = _sfx_pop(int(0.09 * tts.SR)) * pop_gain
+
+    def mix(clip, at):
+        i = int(max(at, 0) * tts.SR)
+        j = min(len(out), i + len(clip))
+        if i < j:
+            out[i:j] += clip[:j - i]
+
+    for bi, (start, dur, b) in enumerate(timeline):
+        if bi:
+            mix(wh, start - 0.16)
+        if b["visual"] == "bars":
+            for land in bar_landings(b):
+                mix(pop, start + land - 0.03)
+    return np.clip(out, -1, 1)
 
 
 def _write_wav(path: Path, audio: np.ndarray):
@@ -287,7 +432,7 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     voice_model = None
     if tts.resolve_engine(voice_cfg, engine) in tts.PAID_ENGINES:
         # One continuous take sounds far more natural than stitching lines together.
-        audio, starts, voice_model = tts.speak_script(says, voice_cfg)
+        audio, starts, voice_model, words = tts.speak_script_words(says, voice_cfg)
         audio = np.concatenate([audio, np.zeros(int(PAD * 2 * tts.SR), dtype=np.float32)])
         ends = starts[1:] + [len(audio) / tts.SR]
         timeline = [(st, max(en - st, 0.3), b) for st, en, b in zip(starts, ends, beats)]
@@ -300,13 +445,16 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
             timeline.append((tcur, dur, b))
             tcur += dur
         audio = np.concatenate(audio_parts)
+        words = even_words(timeline, PAD)
+    audio = add_sfx(audio, timeline)
+    groups = caption_groups(words, timeline)
     total = len(audio) / tts.SR
     wav = out_dir / "narration.wav"
     _write_wav(wav, audio)
     engine_used = tts.resolve_engine(voice_cfg, engine)
     voice_id = tts.current_voice_id(voice_cfg) if engine_used in tts.PAID_ENGINES else None
     # A new voice gets a new file name, so Buffer never fetches a cached old render.
-    suffix = f"-{engine_used[:2]}{voice_id[:6]}" if voice_id else ""
+    suffix = (f"-{engine_used[:2]}{voice_id[:6]}" if voice_id else "") + f"-{STYLE}"
     mp4 = out_dir / f"{post['id']}{suffix}.mp4"
     ins, maps = _audio_args(total, wav, music, music_db)
     proc = _ffmpeg(mp4, ins, maps)
@@ -315,27 +463,33 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     captions = []
     pics = photos.for_post(post, beats) if use_photos else {}
     layers = {id(beats[i]): photo_layers(beats[i], post, ph) for i, ph in pics.items()}
+    gi = 0
     for i in range(n_frames):
         t = i / FPS
         for bi, (start, dur, b) in enumerate(timeline):
             if start <= t < start + dur:
                 break
         local = t - start
-        animated = b["visual"] in ("bars", "list") and local < 1.6
-        chunks = _chunks(b["say"]) if b["visual"] != "title" else [""]
-        ci = min(int(local / dur * len(chunks)), len(chunks) - 1)
+        while gi + 1 < len(groups) and groups[gi + 1]["start"] <= t:
+            gi += 1
+        g = groups[gi] if groups and groups[gi]["start"] <= t < groups[gi]["end"] else None
+        active = sum(1 for w in g["words"] if w[0] <= t) if g else 0
         lay = layers.get(id(b))
-        key = (id(b), ci, round(local, 2) if (animated or lay) else None)
+        moving = (lay is not None or local < ENTRY + 0.05 or (b["visual"] == "bars" and local < 2.5)
+                  or (b["visual"] == "list" and local < 1.6) or (g is not None and t - g["start"] < 0.15))
+        punch = int(local / PUNCH) if dur > PUNCH * 1.5 else 0
+        key = (id(b), gi if g else None, active, punch, round(local, 3) if moving else None)
         if key != cache_key:
             if lay:
                 img = frame_photo_at(*lay, local / dur, 1 if bi % 2 else -1)
             else:
                 img = FRAMES[b["visual"]](b, post, local)
-            if chunks[ci]:
-                img = _subtitle(img, chunks[ci])
-            cache_key, cache_bytes = key, img.tobytes()
             if i == 0:
                 img.save(out_dir / "cover.jpg", quality=92)
+            img = _motion(img, local, dur, bi) if i else img
+            if g:
+                img = _caption(img, g, t, CAP_Y.get(b["visual"], CAP_Y_DEFAULT))
+            cache_key, cache_bytes = key, img.tobytes()
         proc.stdin.write(cache_bytes)
     for start, dur, b in timeline:
         captions.append({"start": round(start, 2), "end": round(start + dur, 2), "text": b["say"]})
@@ -348,7 +502,8 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
             "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5,
             "voice_engine": engine_used, "voice_id": voice_id, "voice_model": voice_model,
             "photos": {str(i): ph["credit"] for i, ph in pics.items()},
-            "photo_search": bool(use_photos and os.environ.get("PIXABAY_API_KEY")), "music": music.name if music else None}
+            "photo_search": bool(use_photos and os.environ.get("PIXABAY_API_KEY")), "music": music.name if music else None,
+            "style": STYLE}
 
 
 def _ffmpeg(mp4: Path, audio_inputs: list, maps: list) -> subprocess.Popen:

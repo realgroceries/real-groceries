@@ -334,7 +334,9 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
     ledger = Ledger(live)
     dates = set()
     for key, e in list(ledger.entries.items()):
-        if e.get("state") != "scheduled" or not e.get("manifest") or not e.get("buffer_id"):
+        if e.get("state") not in ("scheduled", "prepared") or not e.get("manifest") or not e.get("buffer_id"):
+            continue
+        if e["state"] == "prepared" and not e.get("replaces"):
             continue
         manifest = load_manifest(e["manifest"])
         if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
@@ -342,7 +344,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         media = manifest.get("media", {})
         same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid
         wants_photos = bool(os.environ.get("PIXABAY_API_KEY")) and not media.get("photo_search")
-        if same_voice and not wants_photos:
+        old_style = media.get("style") != render.STYLE
+        if same_voice and not wants_photos and not old_style:
             continue
         due = dt.datetime.fromisoformat(manifest["due_at_utc"].replace("Z", "+00:00"))
         if due - now < dt.timedelta(minutes=lead_min):
@@ -353,9 +356,9 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
             status = None
         if status != "scheduled":
             continue
-        ledger.put(key, state="revoice", replaces=e["buffer_id"])
+        ledger.put(key, state="revoice", replaces=e.get("replaces") or e["buffer_id"])
         ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="revoice_marked",
-                   buffer_id=e["buffer_id"], detail=("add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
+                   buffer_id=e["buffer_id"], detail=("new look" if same_voice and old_style else "add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
         dates.add(key[:10])
     return sorted(dates)
 

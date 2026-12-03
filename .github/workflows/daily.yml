@@ -53,6 +53,13 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with: {path: pages}
       - uses: actions/deploy-pages@v4
+        id: deploy
+        continue-on-error: true
+      - name: Retry Pages deploy once if it hiccuped
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 30
+      - uses: actions/deploy-pages@v4
+        if: steps.deploy.outcome == 'failure'
       - name: Wait for media URLs
         if: env.RG_LIVE_MODE == 'true'
         run: python scripts/wait_media.py

@@ -46,6 +46,22 @@ QUERIES = [
 ]
 
 
+# Decorative or off-topic shots read as "generic AI video". Skip any hit tagged with these.
+BAD_TAGS = {"easter", "easter egg", "easter eggs", "painted", "decoration", "decorative", "chocolate",
+            "christmas", "illustration", "art", "toy", "cartoon", "nest", "bird", "quail", "holiday",
+            "bunny", "rabbit", "pastel", "colorful", "colourful", "spring", "dye", "dyed", "3d",
+            "render", "background", "texture", "wallpaper", "isolated", "white background"}
+
+
+def _relevant(hit: dict, q: str) -> bool:
+    tags = {t.strip().lower() for t in hit.get("tags", "").split(",") if t.strip()}
+    if tags & BAD_TAGS or any(w in BAD_TAGS for t in tags for w in t.split()):
+        return False
+    words = {w.rstrip("s") for w in q.lower().split() if len(w) > 3}
+    tag_words = {w.rstrip("s") for t in tags for w in t.split()}
+    return bool(words & tag_words)
+
+
 def query_for(beat: dict, post: dict) -> str:
     if beat.get("photo_query"):
         return beat["photo_query"]
@@ -120,7 +136,8 @@ def for_post(post: dict, beats: list[dict]) -> dict[int, dict]:
     for i in slots:
         if i in out:
             continue
-        hits = [h for h in _search(query_for(beats[i], post)) if h["id"] not in used]
+        q = query_for(beats[i], post)
+        hits = [h for h in _search(q) if h["id"] not in used and _relevant(h, q)]
         if not hits:
             continue
         # Vary the pick by post and beat, from the 10 most popular results.

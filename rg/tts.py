@@ -10,6 +10,7 @@ from __future__ import annotations
 import base64
 import io
 import json
+import re
 import os
 import urllib.error
 import urllib.request
@@ -118,6 +119,12 @@ def _elevenlabs(text: str, voice_cfg: dict, prev: str | None, nxt: str | None) -
 def speak_script(says: list[str], voice_cfg: dict) -> tuple[np.ndarray, list[float], str]:
     """Read the whole script in one take (natural flow between lines) and return
     the audio, each line's start time from ElevenLabs' character timestamps, and the model used."""
+    audio, starts, model, _ = speak_script_words(says, voice_cfg)
+    return audio, starts, model
+
+
+def speak_script_words(says: list[str], voice_cfg: dict):
+    """Like speak_script, plus word timings [(start, end, word), ...] for synced captions."""
     parts = [s.strip() for s in says]
     text, offsets = "", []
     for p in parts:
@@ -132,12 +139,23 @@ def speak_script(says: list[str], voice_cfg: dict) -> tuple[np.ndarray, list[flo
     total = len(audio) / SR
     al = data.get("alignment") or {}
     starts_c = al.get("character_start_times_seconds") or []
-    if len(starts_c) == len(text):
+    ends_c = al.get("character_end_times_seconds") or []
+    aligned = len(starts_c) == len(text)
+    if aligned:
         starts = [float(starts_c[min(o, len(text) - 1)]) for o in offsets]
     else:  # no usable alignment: split by text length
         starts = [total * o / max(len(text), 1) for o in offsets]
     starts[0] = 0.0
-    return audio, starts, model
+    words = []
+    for m in re.finditer(r"\S+", text):
+        a, b = m.start(), m.end() - 1
+        if aligned:
+            ws = float(starts_c[a])
+            we = float(ends_c[b]) if len(ends_c) == len(text) else float(starts_c[min(b + 1, len(text) - 1)])
+        else:
+            ws, we = total * a / max(len(text), 1), total * (b + 1) / max(len(text), 1)
+        words.append((ws, max(we, ws + 0.05), m.group()))
+    return audio, starts, model, words
 
 
 def shared_voices(limit: int = 4) -> list[dict]:
