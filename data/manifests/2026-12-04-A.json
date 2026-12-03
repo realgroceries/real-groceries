@@ -31,6 +31,8 @@
   }
  ],
  "caption": "The unit price on the shelf tag is the fastest way to compare.\n\nAt H-E-B SoCo (online, Dec 2, 2026): 14\u00a2 per egg for Hill Country Fare large white up to 79\u00a2 for Vital Farms organic pasture-raised.\n\nFollow for weekly Austin price checks.\n\nNarration: AI voice.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
  "first_comment": null,
  "cta": "Follow for weekly Austin price checks.",
  "beats": [
@@ -130,17 +132,21 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/A/d02a-unit-price-tag.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/A/d02a-unit-price-tag-el8DzKSP.mp4"
  ],
  "due_at_utc": "2026-12-04T18:00:00.000Z",
  "content_hash": "8d2db943191798fc",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/A/d02a-unit-price-tag.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/A/d02a-unit-price-tag-el8DzKSP.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/A/cover.jpg",
-  "seconds": 21.6,
+  "seconds": 25.1,
   "thumbnail_offset_ms": 500,
-  "length_ok": true
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "music": "bed-02.mp3"
  }
 }

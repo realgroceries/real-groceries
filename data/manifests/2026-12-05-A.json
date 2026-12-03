@@ -122,19 +122,21 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range-el8DzKSP.mp4"
  ],
  "due_at_utc": "2026-12-05T18:00:00.000Z",
  "content_hash": "8682b85e4b9ce1bb",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range-el8DzKSP.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/cover.jpg",
-  "seconds": 20.9,
+  "seconds": 24.3,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
-  "voice_engine": "kokoro",
-  "music": null
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "music": "bed-01.mp3"
  }
 }
