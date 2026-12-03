@@ -79,6 +79,7 @@ def main():
     real_data = ROOT / "data"
     live_files_before = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     cfg = config.load()
+    cfg["buffer_tiktok_channel_id"] = None  # Instagram-only by default; test 20 covers TikTok
     cfg.update(live_mode=False, paused=False, start_date="2026-12-08")
     d1 = dt.date(2026, 12, 8)
     tmp, data = sandbox()
