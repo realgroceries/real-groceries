@@ -131,12 +131,18 @@
  "media": {
   "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range-el8DzKSP.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/cover.jpg",
-  "seconds": 24.3,
+  "seconds": 24.8,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
   "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:10041654",
+   "1": "pixabay:10478889",
+   "2": "pixabay:10395839"
+  },
+  "photo_search": true,
   "music": "bed-01.mp3"
  }
 }

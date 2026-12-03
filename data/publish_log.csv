@@ -27,3 +27,9 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-03T15:31:44+00:00,live,2026-12-05,A,d03a-free-range,,,revoice_replaced,6b115b2c366e19fadbbee784,,,,,old-voice post removed; new render queued next
 2026-12-03T15:31:44+00:00,live,2026-12-05,A,d03a-free-range,reel,label_breakdown,scheduled,6b118b601a97fb6045e46777,2026-12-05T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
 2026-12-03T15:31:44+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
+2026-12-03T16:00:48+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,revoice_marked,6b118b5ffae4f09c913bfcbb,,,,,add photos
+2026-12-03T16:00:48+00:00,live,2026-12-05,A,d03a-free-range,,,revoice_marked,6b118b601a97fb6045e46777,,,,,add photos
+2026-12-03T16:01:20+00:00,live,2026-12-04,A,d02a-unit-price-tag,reel,smart_tip,prepared,,2026-12-04T18:00:00.000Z,,14¢ to 79¢ per egg,8d2db943191798fc,
+2026-12-03T16:01:20+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_already_handled,,,,,,scheduled
+2026-12-03T16:01:50+00:00,live,2026-12-05,A,d03a-free-range,reel,label_breakdown,prepared,,2026-12-05T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
+2026-12-03T16:01:50+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_already_handled,,,,,,scheduled
