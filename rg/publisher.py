@@ -8,6 +8,7 @@ be told to fail on purpose so the failure paths get exercised.
 from __future__ import annotations
 
 import json
+import re
 import os
 import urllib.error
 import urllib.request
@@ -28,6 +29,21 @@ def ig_metadata(post: dict, ai_disclosure: bool) -> dict:
         "isAiGenerated": bool(ai_disclosure and is_reel and post.get("ai_voice", True)),
         **({"firstComment": post["first_comment"]} if post.get("first_comment") else {}),
     }}
+
+
+def tiktok_caption(caption: str, ai_voice: bool, max_tags: int = 5) -> str:
+    """TikTok via Buffer allows 5 hashtags. Buffer's API has no TikTok AI label, so say it in words."""
+    kept, out = 0, []
+    for w in caption.split(" "):
+        if w.startswith("#") and len(w) > 1:
+            kept += 1
+            if kept > max_tags:
+                continue
+        out.append(w)
+    text = re.sub(r"[ \t]+\n", "\n", " ".join(out)).strip()
+    if ai_voice and "ai voice" not in text.lower():
+        text += "\n\nNarrated with an AI voice."
+    return text[:2200]
 
 
 def assets_for(post: dict, media_urls: list[str], thumb_ms: int = 500) -> list[dict]:

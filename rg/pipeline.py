@@ -17,7 +17,7 @@ import yaml
 from . import alerts, budget, hooks, posts, render, tts, verify
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
-from .publisher import PublishError, assets_for, ig_metadata
+from .publisher import PublishError, assets_for, ig_metadata, tiktok_caption
 
 
 def _rel(p: Path) -> str:
@@ -227,6 +227,26 @@ def url_reachable(url: str) -> bool:
         return False
 
 
+def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
+    """Mirror a video post to TikTok in the same slot. A TikTok failure alerts but never blocks Instagram."""
+    channel = cfg.get("buffer_tiktok_channel_id")
+    if not channel or manifest["format"] != "reel" or e.get("tiktok_id"):
+        return
+    date, slot = key[:10], key[11:]
+    text = tiktok_caption(manifest["caption"], manifest.get("ai_voice", True))
+    try:
+        res = client.create(channel, text, manifest["due_at_utc"],
+                            assets_for({"format": "reel"}, urls, manifest["media"].get("thumbnail_offset_ms", 500)),
+                            {})
+    except PublishError as err:
+        alerts.send("TikTok upload failed", f"{key} ({e.get('post_id')}): {err}. Instagram is unaffected.", live)
+        ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_failed", detail=str(err))
+        return
+    ledger.put(key, tiktok_id=res["id"])
+    ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_scheduled", buffer_id=res["id"],
+               due_at_utc=manifest["due_at_utc"])
+
+
 def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, retries: int = 2) -> None:
     """Hand prepared posts to Buffer. Never creates the same slot twice."""
     ledger = Ledger(live)
@@ -241,6 +261,12 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
         if e["state"] in ("scheduled", "published"):
             ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="skip_duplicate",
                        buffer_id=e.get("buffer_id"), detail="already in Buffer")
+            if e["state"] == "scheduled" and cfg.get("buffer_tiktok_channel_id") and not e.get("tiktok_id"):
+                m = load_manifest(e["manifest"])  # TikTok switched on after this post was queued
+                if m["format"] == "reel":
+                    u = media_urls(cfg, m, live)
+                    if all(url_reachable(x) for x in u):
+                        _tiktok(cfg, ledger, client, key, e, m, u, live)
             continue
         manifest = load_manifest(e["manifest"])
         channel = cfg.get("buffer_channel_id") or "dry-channel"
@@ -290,6 +316,7 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                    series=manifest.get("series"), event="scheduled", buffer_id=res["id"],
                    due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
                    content_hash=manifest["content_hash"])
+        _tiktok(cfg, ledger, client, key, ledger.get(key), manifest, urls, live)
 
 
 def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: int = 30) -> None:
@@ -297,6 +324,20 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
     ledger = Ledger(live)
     now = now or dt.datetime.now(dt.timezone.utc)
     for key, e in list(ledger.entries.items()):
+        if e.get("tiktok_id") and not e.get("tiktok_permalink") and e.get("due_at_utc"):
+            if now >= dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00")):
+                try:
+                    tp = client.get(e["tiktok_id"])
+                except PublishError:
+                    tp = {}
+                if tp.get("status") == "sent" and tp.get("externalLink"):
+                    ledger.put(key, tiktok_permalink=tp["externalLink"])
+                    ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="tiktok_published",
+                               buffer_id=e["tiktok_id"], permalink=tp["externalLink"])
+                elif tp.get("status") == "error":
+                    ledger.put(key, tiktok_permalink="failed")
+                    alerts.send("TikTok post failed", f"{key} ({e.get('post_id')}) failed on TikTok: "
+                                f"{(tp.get('error') or {}).get('message')}", live)
         if e.get("state") != "scheduled":
             continue
         due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
@@ -377,7 +418,13 @@ def _retire_old_post(ledger, client, key, e, date, slot) -> bool:
         return False
     if status != "missing":
         client.delete(old)
-    ledger.put(key, replaces=None, buffer_id=None)
+    if e.get("tiktok_id"):
+        try:
+            if client.get(e["tiktok_id"]).get("status") not in ("sent", "sending"):
+                client.delete(e["tiktok_id"])
+        except PublishError:
+            pass
+    ledger.put(key, replaces=None, buffer_id=None, tiktok_id=None)
     ledger.log(date=str(date), slot=slot, post_id=e.get("post_id"), event="revoice_replaced", buffer_id=old,
                detail="old-voice post removed; new render queued next")
     return True
@@ -394,8 +441,9 @@ def cancel(cfg, live: bool, client, date: str | None = None, all_future: bool = 
             continue
         if not date and not all_future:
             continue
-        if e.get("buffer_id"):
-            client.delete(e["buffer_id"])
+        for pid in (e.get("buffer_id"), e.get("tiktok_id")):
+            if pid:
+                client.delete(pid)
         ledger.put(key, state="cancelled")
         ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="cancelled", buffer_id=e.get("buffer_id"))
         done.append(key)

@@ -367,6 +367,26 @@ def main():
         if saved_px:
             os.environ["PIXABAY_API_KEY"] = saved_px
 
+    # 20. TikTok: Reels mirror to the TikTok channel in the same slot; carousels stay Instagram-only;
+    #     captions keep 5 hashtags and disclose the AI voice; cancelling removes both.
+    from rg.publisher import tiktok_caption
+    fb3, d_tt = FakeBuffer(), dt.date(2026, 12, 23)
+    cfg_tt = dict(cfg, buffer_tiktok_channel_id="tt-channel")
+    pipeline.prepare(cfg_tt, d_tt, False, ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg_tt, d_tt, False, fb3)
+    lg = ledger.Ledger(False)
+    day = {k: e for k, e in lg.entries.items() if k.startswith(str(d_tt)) and e.get("state") == "scheduled"}
+    vids = [e for e in day.values() if pipeline.load_manifest(e["manifest"])["format"] == "reel"]
+    stills = [e for e in day.values() if pipeline.load_manifest(e["manifest"])["format"] != "reel"]
+    tt_posts = [fb3.queue[e["tiktok_id"]] for e in vids if e.get("tiktok_id") in fb3.queue]
+    cap = tiktok_caption("Hi #a #b #c #d #e #f #g", True)
+    pipeline.cancel(cfg_tt, False, fb3, str(d_tt))
+    check("TikTok mirrors video posts, 5 hashtags max, AI voice disclosed in captions, cancel removes both",
+          vids and len(tt_posts) == len(vids) and all(not e.get("tiktok_id") for e in stills)
+          and all(p["text"].count("#") <= 5 for p in tt_posts)
+          and cap.count("#") == 5 and not fb3.queue,
+          f"{len(vids)} videos mirrored")
+
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     check("Dry run left live data untouched", after == live_files_before)

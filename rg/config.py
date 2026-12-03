@@ -30,6 +30,8 @@ def load(path: Path | None = None) -> dict:
         cfg["start_date"] = os.environ["RG_START_DATE"]
     if os.environ.get("RG_BUFFER_CHANNEL_ID"):
         cfg["buffer_channel_id"] = os.environ["RG_BUFFER_CHANNEL_ID"]
+    if os.environ.get("RG_BUFFER_TIKTOK_CHANNEL_ID"):
+        cfg["buffer_tiktok_channel_id"] = os.environ["RG_BUFFER_TIKTOK_CHANNEL_ID"]
     if os.environ.get("RG_MEDIA_BASE_URL"):
         cfg["media_base_url"] = os.environ["RG_MEDIA_BASE_URL"].rstrip("/")
     if os.environ.get("RG_MONTHLY_CAP_USD"):
