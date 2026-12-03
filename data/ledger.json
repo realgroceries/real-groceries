@@ -34,5 +34,23 @@
   "post_id": "d02b-ask-which-store",
   "state": "scheduled",
   "updated_at_utc": "2026-12-03T04:05:47+00:00"
+ },
+ "2026-12-05:A": {
+  "buffer_id": "6b115b2c366e19fadbbee784",
+  "content_hash": "8682b85e4b9ce1bb",
+  "due_at_utc": "2026-12-05T18:00:00.000Z",
+  "manifest": "data/manifests/2026-12-05-A.json",
+  "post_id": "d03a-free-range",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T12:06:04+00:00"
+ },
+ "2026-12-05:B": {
+  "buffer_id": "6b115b2c366e19fadbbee9bc",
+  "content_hash": "0132356b2a7dd914",
+  "due_at_utc": "2026-12-06T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-05-B.json",
+  "post_id": "d03b-egg-cheat-sheet",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T12:06:05+00:00"
  }
 }

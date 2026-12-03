@@ -7,3 +7,11 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-03T04:05:46+00:00,live,2026-12-03,B,d01b-carton-size-math,carousel,smart_tip,scheduled,6b10ea9af0f85dd52c532b14,2026-12-04T00:00:00.000Z,,Is the 18-pack of eggs actually cheaper?,f0a91c5946e09b22,
 2026-12-03T04:05:47+00:00,live,2026-12-04,A,d02a-unit-price-tag,reel,smart_tip,scheduled,6b10ea9bd3dcc50e951244bb,2026-12-04T18:00:00.000Z,,14¢ to 79¢ per egg,8d2db943191798fc,
 2026-12-03T04:05:47+00:00,live,2026-12-04,B,d02b-ask-which-store,carousel,ask_austin,scheduled,6b10ea9bf0f85dd52c532b71,2026-12-05T00:00:00.000Z,,Which Austin store should we price-check next?,81fb2bfd788f2104,
+2026-12-03T12:05:33+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,skip_already_handled,,,,,,scheduled
+2026-12-03T12:05:33+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_already_handled,,,,,,scheduled
+2026-12-03T12:05:50+00:00,live,2026-12-05,A,d03a-free-range,reel,label_breakdown,prepared,,2026-12-05T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
+2026-12-03T12:05:50+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,carousel,label_breakdown,prepared,,2026-12-06T00:00:00.000Z,,The egg label cheat sheet (save it),0132356b2a7dd914,
+2026-12-03T12:06:03+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,skip_duplicate,6b10ea9bd3dcc50e951244bb,,,,,already in Buffer
+2026-12-03T12:06:03+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_duplicate,6b10ea9bf0f85dd52c532b71,,,,,already in Buffer
+2026-12-03T12:06:04+00:00,live,2026-12-05,A,d03a-free-range,reel,label_breakdown,scheduled,6b115b2c366e19fadbbee784,2026-12-05T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
+2026-12-03T12:06:05+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,carousel,label_breakdown,scheduled,6b115b2c366e19fadbbee9bc,2026-12-06T00:00:00.000Z,,The egg label cheat sheet (save it),0132356b2a7dd914,
