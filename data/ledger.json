@@ -4,9 +4,11 @@
   "content_hash": "8dc662edb6eac2fb",
   "due_at_utc": "2026-12-03T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-03-A.json",
+  "permalink": "https://www.instagram.com/reel/DgeP71DSQln/",
   "post_id": "d01a-egg-labels",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-03T04:05:45+00:00"
+  "sent_at": "2026-12-03T04:17:59.026Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-03T18:35:29+00:00"
  },
  "2026-12-03:B": {
   "buffer_id": "6b10ea9af0f85dd52c532b14",

@@ -45,3 +45,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-03T16:51:27+00:00,live,2026-12-05,A,d03a-free-range,,,revoice_replaced,6b118b601a97fb6045e46777,,,,,old-voice post removed; new render queued next
 2026-12-03T16:51:27+00:00,live,2026-12-05,A,d03a-free-range,reel,label_breakdown,scheduled,6b119e0f3492fe7ac0c71d9f,2026-12-05T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
 2026-12-03T16:51:27+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
+2026-12-03T18:35:29+00:00,live,2026-12-03,A,d01a-egg-labels,,,published,6b10ea996393f7b525da5ef7,,https://www.instagram.com/reel/DgeP71DSQln/,,,
