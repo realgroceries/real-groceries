@@ -1,0 +1,200 @@
+{
+ "key": "2026-12-03:A",
+ "date": "2026-12-03",
+ "slot": "A",
+ "post_id": "d01a-egg-labels",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Cage-free, free-range, pasture-raised and organic eggs",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "say": "Cage-free doesn't mean the hens went outside.",
+  "screen": "Cage-free doesn't mean outside"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "Cage-free doesn't mean the hens went outside.",
+   "screen": "Cage-free doesn't mean outside"
+  },
+  {
+   "style": "number",
+   "say": "Four egg labels. Four very different promises.",
+   "screen": "4 egg labels, 4 different promises"
+  },
+  {
+   "style": "local",
+   "say": "Standing at the egg wall in Austin? Here's what the labels mean.",
+   "screen": "Reading the Austin egg wall"
+  }
+ ],
+ "caption": "Four egg labels, four different promises.\n\nCage-free: hens move freely inside a barn.\nFree-range: cage-free plus outdoor access. USDA sets no minimum time or space.\nPasture-raised: no USDA definition. Certified Humane's standard is 108 sq ft of rotated pasture per bird.\nOrganic: organic feed, no antibiotics, year-round outdoor access.\n\nSave this for your next egg run.\n\nNarration: AI voice.\n\nSources: USDA AMS shell egg Q&A (ams.usda.gov/publications/qa-shell-eggs), USDA blog on cage-free and free-range, Certified Humane pasture-raised standard (certifiedhumane.org), USDA organic livestock requirements (ams.usda.gov). Checked Dec 2, 2026.\n\n#austin #atx #austinfood #groceryshopping",
+ "first_comment": null,
+ "cta": "Save this for your next egg run.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "What each egg label tells you",
+   "eggs": [
+    "cream",
+    "butter",
+    "cream"
+   ]
+  },
+  {
+   "visual": "fact",
+   "kicker": "Cage-free",
+   "screen": "Indoors, room to move",
+   "sub": "USDA: hens roam inside the barn. No outdoor access required.",
+   "say": "Cage-free means hens can move around inside a barn. USDA doesn't require any time outdoors."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Free-range",
+   "screen": "Cage-free plus outdoor access",
+   "sub": "USDA sets no minimum time or space outside.",
+   "say": "Free-range adds access to the outdoors. USDA sets no minimum for how much space or time."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Pasture-raised",
+   "screen": "No USDA definition",
+   "sub": "Certified Humane's standard: 108 sq ft of rotated pasture per bird.",
+   "say": "Pasture-raised has no USDA definition, so look for a certifier. Certified Humane requires about 108 square feet of pasture per bird."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Organic",
+   "screen": "Organic feed. No antibiotics. Outdoor access.",
+   "say": "Organic means organic feed, no antibiotics, and outdoor access all year."
+  },
+  {
+   "visual": "list",
+   "screen": "Still worth asking",
+   "items": [
+    {
+     "mark": "q",
+     "text": "Which certifier is on the carton?"
+    },
+    {
+     "mark": "q",
+     "text": "How much time do hens spend outside?"
+    },
+    {
+     "mark": "q",
+     "text": "What does 'outdoors' look like there?"
+    }
+   ],
+   "say": "Still worth asking: which certifier, and what outdoors actually looks like."
+  },
+  {
+   "visual": "cta",
+   "screen": "Save this for your next egg run",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Save this for your next egg run, and follow for Austin prices."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "cagefree",
+   "text": "Cage-free hens roam indoors; no outdoor access required",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    }
+   ]
+  },
+  {
+   "id": "freerange",
+   "text": "Free-range adds outdoor access; USDA sets no minimum",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    },
+    {
+     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
+    },
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    }
+   ]
+  },
+  {
+   "id": "pasture",
+   "text": "Pasture-raised has no USDA definition; Certified Humane requires 108 sq ft per bird, rotated",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    },
+    {
+     "url": "https://certifiedhumane.org/?p=151",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"
+    },
+    {
+     "url": "https://certifiedhumane.org/truth-in-labeling/",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"
+    }
+   ]
+  },
+  {
+   "id": "organic",
+   "text": "Organic: organic feed, no antibiotics, year-round outdoor access",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"
+    },
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/A/d01a-egg-labels.mp4"
+ ],
+ "due_at_utc": "2026-12-03T18:00:00.000Z",
+ "content_hash": "8dc662edb6eac2fb",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/A/d01a-egg-labels.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/A/cover.jpg",
+  "seconds": 38.4,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true
+ }
+}

@@ -1,0 +1,200 @@
+{
+ "key": "2026-12-03:B",
+ "date": "2026-12-03",
+ "slot": "B",
+ "post_id": "d01b-carton-size-math",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Does a bigger egg carton save money? H-E-B SoCo prices",
+ "hook_index": 1,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "Is the 18-pack of eggs actually cheaper?",
+  "screen": "Is the 18-pack of eggs actually cheaper?"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Bigger carton saved me 7 cents a dozen",
+   "screen": "Bigger carton saved me 7 cents a dozen"
+  },
+  {
+   "style": "question",
+   "say": "Is the 18-pack of eggs actually cheaper?",
+   "screen": "Is the 18-pack of eggs actually cheaper?"
+  },
+  {
+   "style": "local",
+   "say": "Austin egg math: 12 vs 18 at H-E-B",
+   "screen": "Austin egg math: 12 vs 18 at H-E-B"
+  }
+ ],
+ "caption": "We compared 12 vs 18 egg cartons at H-E-B SoCo (online prices, checked Dec 2, 2026).\n\nCentral Market pasture-raised: 7\u00a2 per dozen cheaper in the 18 ct.\nVital Farms pasture-raised (regular price): 3\u00a2.\nH-E-B cage-free white: 0\u00a2.\n\nPrices change and vary by store. Online listings don't confirm shelf stock.\n\nComment the Austin store we should price-check next.\n\n#austin #atx #austinfood #groceryshopping",
+ "first_comment": null,
+ "cta": "Comment the Austin store we should price-check next.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "We checked egg prices at H-E-B SoCo on Dec 2"
+  },
+  {
+   "type": "compare",
+   "title": "Central Market pasture-raised",
+   "cards": [
+    {
+     "label": "12 ct \u00b7 $5.98",
+     "price": "$5.98"
+    },
+    {
+     "label": "18 ct \u00b7 $8.87",
+     "price": "$5.91",
+     "hi": true
+    }
+   ],
+   "body": "The 18-pack saves 7 cents per dozen.",
+   "source": "H-E-B SoCo, Austin \u00b7 heb.com listing \u00b7 checked Dec 2, 2026"
+  },
+  {
+   "type": "compare",
+   "title": "Vital Farms pasture-raised, regular price",
+   "cards": [
+    {
+     "label": "12 ct \u00b7 $7.46",
+     "price": "$7.46"
+    },
+    {
+     "label": "18 ct \u00b7 $11.14",
+     "price": "$7.43",
+     "hi": true
+    }
+   ],
+   "body": "3 cents per dozen. Both were on a price cut that day ($6.57 and $9.67), so check the sale tag too.",
+   "source": "H-E-B SoCo, Austin \u00b7 heb.com listing \u00b7 checked Dec 2, 2026"
+  },
+  {
+   "type": "compare",
+   "title": "H-E-B cage-free large white",
+   "cards": [
+    {
+     "label": "12 ct \u00b7 $2.86",
+     "price": "$2.86"
+    },
+    {
+     "label": "18 ct \u00b7 $4.29",
+     "price": "$2.86"
+    }
+   ],
+   "body": "Zero savings. Same price per egg.",
+   "source": "H-E-B SoCo, Austin \u00b7 heb.com listing \u00b7 checked Dec 2, 2026"
+  },
+  {
+   "type": "text",
+   "title": "The label changed the price more than the size",
+   "body": "Same store, per dozen: $2.86 for H-E-B cage-free white vs $5.98 for Central Market pasture-raised. Carton size moved the price 0 to 7 cents. The label tier moved it about $3."
+  },
+  {
+   "type": "list",
+   "title": "Before you pay more for eggs, check",
+   "items": [
+    {
+     "text": "The unit price on the shelf tag (per count)"
+    },
+    {
+     "text": "Whether the lower price is a temporary price cut"
+    },
+    {
+     "text": "Egg size: large vs extra large"
+    },
+    {
+     "text": "Which label and certifier you're paying for"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Which Austin store should we price-check next?",
+   "body": "Comment the store. We'll post what we find."
+  }
+ ],
+ "sources": [
+  {
+   "id": "cm",
+   "text": "Central Market pasture-raised 12ct $5.98, 18ct $8.87 ($5.91/doz)",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/search?q=pasture%20raised%20eggs",
+     "checked": "2026-12-02",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised 12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98"
+    }
+   ]
+  },
+  {
+   "id": "vital",
+   "text": "Vital Farms pasture-raised reg $7.46 (12) and $11.14 (18); price cut $6.57/$9.67",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/search?q=pasture%20raised%20eggs",
+     "checked": "2026-12-02",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised 12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98"
+    }
+   ]
+  },
+  {
+   "id": "hebcf",
+   "text": "H-E-B cage-free large white 12ct $2.86, 18ct $4.29",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/search?q=cage%20free%20large%20eggs",
+     "checked": "2026-12-02",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: H-E-B Grade AA Cage Free Large White 12ct $2.86, 18ct $4.29; H-E-B Grade AA Cage Free Large Brown 12ct $2.66"
+    }
+   ]
+  },
+  {
+   "id": "unit",
+   "text": "Unit price lets you compare across package sizes",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.nist.gov/document/2026-hb-130-section-iv-c",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands; applies where stores provide unit pricing"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-06.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-07.jpg"
+ ],
+ "due_at_utc": "2026-12-04T00:00:00.000Z",
+ "content_hash": "f0a91c5946e09b22",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-06.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-03/B/d01b-carton-size-math-07.jpg"
+  ]
+ }
+}

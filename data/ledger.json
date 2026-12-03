@@ -1,0 +1,38 @@
+{
+ "2026-12-03:A": {
+  "buffer_id": "6b10ea996393f7b525da5ef7",
+  "content_hash": "8dc662edb6eac2fb",
+  "due_at_utc": "2026-12-03T18:00:00.000Z",
+  "manifest": "data/manifests/2026-12-03-A.json",
+  "post_id": "d01a-egg-labels",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T04:05:45+00:00"
+ },
+ "2026-12-03:B": {
+  "buffer_id": "6b10ea9af0f85dd52c532b14",
+  "content_hash": "f0a91c5946e09b22",
+  "due_at_utc": "2026-12-04T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-03-B.json",
+  "post_id": "d01b-carton-size-math",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T04:05:46+00:00"
+ },
+ "2026-12-04:A": {
+  "buffer_id": "6b10ea9bd3dcc50e951244bb",
+  "content_hash": "8d2db943191798fc",
+  "due_at_utc": "2026-12-04T18:00:00.000Z",
+  "manifest": "data/manifests/2026-12-04-A.json",
+  "post_id": "d02a-unit-price-tag",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T04:05:47+00:00"
+ },
+ "2026-12-04:B": {
+  "buffer_id": "6b10ea9bf0f85dd52c532b71",
+  "content_hash": "81fb2bfd788f2104",
+  "due_at_utc": "2026-12-05T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-04-B.json",
+  "post_id": "d02b-ask-which-store",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T04:05:47+00:00"
+ }
+}

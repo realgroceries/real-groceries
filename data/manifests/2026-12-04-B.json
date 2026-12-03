@@ -1,0 +1,109 @@
+{
+ "key": "2026-12-04:B",
+ "date": "2026-12-04",
+ "slot": "B",
+ "post_id": "d02b-ask-which-store",
+ "format": "carousel",
+ "series": "ask_austin",
+ "topic": "Which Austin store should we price-check next?",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "question",
+  "say": "Which Austin store should we price-check next?",
+  "screen": "Which Austin store should we price-check next?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Which Austin store should we price-check next?",
+   "screen": "Which Austin store should we price-check next?"
+  },
+  {
+   "style": "local",
+   "say": "Austin, pick our next grocery price check",
+   "screen": "Austin, pick our next grocery price check"
+  },
+  {
+   "style": "number",
+   "say": "1 store down. Where next, Austin?",
+   "screen": "1 store down. Where next, Austin?"
+  }
+ ],
+ "caption": "Austin, where should we check prices next? Tell us the store and the item you buy every week.\n\nComment one store and one item.\n\n#austin #atx #austinfood #groceryshopping",
+ "first_comment": null,
+ "cta": "Comment one store and one item.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "We started with eggs at H-E-B SoCo"
+  },
+  {
+   "type": "text",
+   "title": "What we're tracking",
+   "body": "Price per dozen or per pound, the store and the date we checked. No guesses."
+  },
+  {
+   "type": "list",
+   "title": "Vote in the comments",
+   "items": [
+    {
+     "mark": "q",
+     "text": "Another H-E-B (tell us which one)"
+    },
+    {
+     "mark": "q",
+     "text": "Central Market, Whole Foods, Sprouts or Trader Joe's"
+    },
+    {
+     "mark": "q",
+     "text": "Costco or another warehouse store"
+    },
+    {
+     "mark": "q",
+     "text": "A farmers market or a farm stand"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Comment one store and one item",
+   "body": "Most-requested pair gets checked first."
+  }
+ ],
+ "sources": [
+  {
+   "id": "started",
+   "text": "We checked egg prices at H-E-B SoCo on Dec 2, 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.heb.com/search?q=pasture%20raised%20eggs",
+     "checked": "2026-12-02",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised 12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-04.jpg"
+ ],
+ "due_at_utc": "2026-12-05T00:00:00.000Z",
+ "content_hash": "81fb2bfd788f2104",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-04/B/d02b-ask-which-store-04.jpg"
+  ]
+ }
+}
