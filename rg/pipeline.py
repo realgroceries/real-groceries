@@ -5,6 +5,7 @@ Slot keys are "<YYYY-MM-DD>:<slot>". Every step is safe to re-run.
 from __future__ import annotations
 
 import datetime as dt
+import os
 import json
 import shutil
 import urllib.request
@@ -339,7 +340,9 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
             continue
         media = manifest.get("media", {})
-        if media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid:
+        same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid
+        wants_photos = bool(os.environ.get("PIXABAY_API_KEY")) and not media.get("photo_search")
+        if same_voice and not wants_photos:
             continue
         due = dt.datetime.fromisoformat(manifest["due_at_utc"].replace("Z", "+00:00"))
         if due - now < dt.timedelta(minutes=lead_min):
@@ -352,7 +355,7 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
             continue
         ledger.put(key, state="revoice", replaces=e["buffer_id"])
         ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="revoice_marked",
-                   buffer_id=e["buffer_id"], detail=f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}")
+                   buffer_id=e["buffer_id"], detail=("add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
         dates.add(key[:10])
     return sorted(dates)
 

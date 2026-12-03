@@ -6,6 +6,7 @@ so nothing can be mistaken for footage of a real farm or store.
 """
 from __future__ import annotations
 
+import os
 import hashlib
 import json
 import subprocess
@@ -15,7 +16,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 
-from . import tts
+from . import photos, tts
 from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, fit_text, font,
                     handle_tag, hexrgb, new_canvas, price_card, wordmark, wrap)
 
@@ -80,6 +81,66 @@ def frame_title(beat, post, t):
         for i, c in enumerate(beat["eggs"]):
             egg(d, x0 + 90 + i * 170, 1420, 62, fill=PALETTE[c])
     wordmark(d, x0, 1700, scale=0.9)
+    return img
+
+
+def _cover(img: Image.Image, size) -> Image.Image:
+    """Scale and center-crop to fill size."""
+    w, h = img.size
+    k = max(size[0] / w, size[1] / h)
+    img = img.resize((max(size[0], round(w * k)), max(size[1], round(h * k))), Image.LANCZOS)
+    l, t = (img.width - size[0]) // 2, (img.height - size[1]) // 2
+    return img.crop((l, t, l + size[0], t + size[1]))
+
+
+ZOOM = 1.08
+
+
+def photo_layers(beat, post, photo) -> tuple[Image.Image, Image.Image]:
+    """Base photo (oversized for a slow zoom) and the text overlay for one beat."""
+    W, H = REEL_SIZE
+    base = _cover(photo["image"], (round(W * ZOOM), round(H * ZOOM)))
+    ov = Image.new("RGBA", REEL_SIZE, (0, 0, 0, 0))
+    d = ImageDraw.Draw(ov)
+    ink = hexrgb(PALETTE["ink"])
+    title = beat["visual"] == "title"
+    # Darken toward the text so it stays readable on any photo.
+    start = 380 if title else 620
+    for y in range(H):
+        a = 70 if y < start else min(235, 70 + int(165 * (y - start) / (H - start) * 1.6))
+        d.line([(0, y), (W, y)], fill=(*ink, a))
+    x0, y0, x1, y1 = REEL_SAFE
+    if title:
+        _series_pill(d, x0, y0 + 40, post["series_label"])
+    f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 560 if title else 420,
+                              start=140 if title else 112)
+    kick = 80 if beat.get("kicker") and not title else 0
+    bottom = 1500 if title else 1340
+    y = bottom - kick - len(lines) * size * 1.06
+    if kick:
+        d.text((x0, y), beat["kicker"].upper(), font=font("xbold", 48), fill=hexrgb(PALETTE["butter"]))
+        y += kick
+    draw_lines(d, (x0, y), lines, f, hexrgb(PALETTE["cream"]), size, spacing=1.04 if title else 1.06)
+    if title:
+        wordmark(d, x0, 1700, scale=0.9)
+    if photo["source"] == "stock":
+        fl = font("semi", 28)
+        label = "Stock photo"
+        lw = d.textlength(label, font=fl)
+        d.rounded_rectangle((x1 - lw - 30, 150, x1 + 10, 196), radius=20, fill=(27, 27, 27, 150))
+        d.text((x1 - lw - 10, 157), label, font=fl, fill=(255, 255, 255, 220))
+    return base, ov
+
+
+def frame_photo_at(base, ov, p: float, drift: int) -> Image.Image:
+    """Slow push-in across the beat (p from 0 to 1), with a slight sideways drift."""
+    W, H = REEL_SIZE
+    z = 1 + (ZOOM - 1) * min(max(p, 0), 1)
+    cw, ch = round(base.width / z), round(base.height / z)
+    cx = (base.width - cw) / 2 + drift * (base.width - cw) / 2 * (p - 0.5)
+    cy = (base.height - ch) / 2
+    img = base.crop((round(cx), round(cy), round(cx) + cw, round(cy) + ch)).resize((W, H), Image.BILINEAR)
+    img.paste(ov, (0, 0), ov)
     return img
 
 
@@ -215,7 +276,7 @@ def _write_wav(path: Path, audio: np.ndarray):
 
 
 def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None = None,
-                music: Path | None = None, music_db: float = -20.0) -> dict:
+                music: Path | None = None, music_db: float = -20.0, use_photos: bool = True) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     beats = post["beats"]
     hook = post["hooks"][post["chosen_hook"]]
@@ -252,18 +313,24 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     n_frames = int(total * FPS)
     cache_key, cache_bytes = None, None
     captions = []
+    pics = photos.for_post(post, beats) if use_photos else {}
+    layers = {id(beats[i]): photo_layers(beats[i], post, ph) for i, ph in pics.items()}
     for i in range(n_frames):
         t = i / FPS
-        for start, dur, b in timeline:
+        for bi, (start, dur, b) in enumerate(timeline):
             if start <= t < start + dur:
                 break
         local = t - start
         animated = b["visual"] in ("bars", "list") and local < 1.6
         chunks = _chunks(b["say"]) if b["visual"] != "title" else [""]
         ci = min(int(local / dur * len(chunks)), len(chunks) - 1)
-        key = (id(b), ci, round(local, 2) if animated else None)
+        lay = layers.get(id(b))
+        key = (id(b), ci, round(local, 2) if (animated or lay) else None)
         if key != cache_key:
-            img = FRAMES[b["visual"]](b, post, local)
+            if lay:
+                img = frame_photo_at(*lay, local / dur, 1 if bi % 2 else -1)
+            else:
+                img = FRAMES[b["visual"]](b, post, local)
             if chunks[ci]:
                 img = _subtitle(img, chunks[ci])
             cache_key, cache_bytes = key, img.tobytes()
@@ -279,7 +346,9 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     lo, hi = 20, 40
     return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
             "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5,
-            "voice_engine": engine_used, "voice_id": voice_id, "voice_model": voice_model, "music": music.name if music else None}
+            "voice_engine": engine_used, "voice_id": voice_id, "voice_model": voice_model,
+            "photos": {str(i): ph["credit"] for i, ph in pics.items()},
+            "photo_search": bool(use_photos and os.environ.get("PIXABAY_API_KEY")), "music": music.name if music else None}
 
 
 def _ffmpeg(mp4: Path, audio_inputs: list, maps: list) -> subprocess.Popen:

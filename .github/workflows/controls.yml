@@ -19,6 +19,7 @@ env:
   RG_PAUSED: ${{ vars.RG_PAUSED }}
   BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
   ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+  PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
   RG_VOICE_ENGINE: ${{ vars.RG_VOICE_ENGINE }}
   RG_ELEVENLABS_VOICE_ID: ${{ vars.RG_ELEVENLABS_VOICE_ID }}
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -29,6 +30,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/rg-photos, key: "photos-${{ github.run_id }}", restore-keys: "photos-"}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -r requirements.txt
       - name: Run
         run: |

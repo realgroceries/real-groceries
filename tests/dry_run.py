@@ -341,6 +341,32 @@ def main():
         tts._eleven_request = real_req
         tts._model_ok.clear()
 
+    # 19. Stock photos: generic queries, labelled, never on How It Was Raised, graphics when unavailable.
+    from rg import photos
+    from PIL import Image
+    saved_px = os.environ.pop("PIXABAY_API_KEY", None)
+    reel = dict(posts.find("d01a-egg-labels"), chosen_hook=0)
+    no_key = photos.for_post(reel, reel["beats"])
+    real_search, real_dl = photos._search, photos._download
+    img_path = Path(tmp) / "stock.jpg"
+    Image.new("RGB", (900, 1600), (180, 140, 90)).save(img_path)
+    photos._search = lambda q: [{"id": hash(q) % 10_000 + k, "url": "x", "tags": q, "page": ""} for k in range(5)]
+    photos._download = lambda h: img_path
+    try:
+        got = photos.for_post(reel, reel["beats"])
+        raised = posts.find("d09b-how-raised-outdoor-access")
+        none_raised = photos.for_post(dict(raised, chosen_hook=0), raised.get("beats") or raised.get("slides") or [])
+        rr = render.render_reel(reel, Path(tmp) / "reel-photos", cfg["voice"], ENGINE)
+        check("Reels get labelled stock photos; How It Was Raised never does; no key = graphics",
+              no_key == {} and len(got) >= 3 and all(v["source"] == "stock" for v in got.values())
+              and none_raised == {} and len(rr["photos"]) == len(got)
+              and photos.query_for({"say": "Hens can move around inside a barn"}, {}) == "chickens in barn",
+              f"{len(got)} photo beats")
+    finally:
+        photos._search, photos._download = real_search, real_dl
+        if saved_px:
+            os.environ["PIXABAY_API_KEY"] = saved_px
+
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     check("Dry run left live data untouched", after == live_files_before)
