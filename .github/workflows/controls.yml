@@ -46,5 +46,13 @@ jobs:
         if: inputs.action == 'voice-samples'
         uses: actions/upload-artifact@v4
         with: {name: voice-samples, path: "out/voice-samples/**/*.mp4"}
+      - name: Save voice samples to the voice-samples branch (so Claude can share them in chat)
+        if: inputs.action == 'voice-samples'
+        run: |
+          cd out/voice-samples
+          find . -type f ! -name '*.mp4' -delete
+          git init -q -b voice-samples && git add -A
+          git -c user.name=real-groceries-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "voice samples $(date -u +%FT%TZ)"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" voice-samples
       - if: always()
         run: bash scripts/commit_data.sh "controls ${{ inputs.action }}"
