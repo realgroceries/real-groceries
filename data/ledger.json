@@ -18,14 +18,14 @@
   "updated_at_utc": "2026-12-03T04:05:46+00:00"
  },
  "2026-12-04:A": {
-  "buffer_id": "6b118b5ffae4f09c913bfcbb",
+  "buffer_id": "6b119e0eb9ee8a2976d3bb04",
   "content_hash": "8d2db943191798fc",
   "due_at_utc": "2026-12-04T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-04-A.json",
   "post_id": "d02a-unit-price-tag",
-  "replaces": "6b118b5ffae4f09c913bfcbb",
-  "state": "prepared",
-  "updated_at_utc": "2026-12-03T16:01:20+00:00"
+  "replaces": null,
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T16:51:26+00:00"
  },
  "2026-12-04:B": {
   "buffer_id": "6b10ea9bf0f85dd52c532b71",
@@ -37,14 +37,14 @@
   "updated_at_utc": "2026-12-03T04:05:47+00:00"
  },
  "2026-12-05:A": {
-  "buffer_id": "6b118b601a97fb6045e46777",
+  "buffer_id": "6b119e0f3492fe7ac0c71d9f",
   "content_hash": "8682b85e4b9ce1bb",
   "due_at_utc": "2026-12-05T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-05-A.json",
   "post_id": "d03a-free-range",
-  "replaces": "6b118b601a97fb6045e46777",
-  "state": "prepared",
-  "updated_at_utc": "2026-12-03T16:01:50+00:00"
+  "replaces": null,
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-03T16:51:27+00:00"
  },
  "2026-12-05:B": {
   "buffer_id": "6b115b2c366e19fadbbee9bc",
