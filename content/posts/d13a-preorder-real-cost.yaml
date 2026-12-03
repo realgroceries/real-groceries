@@ -1,0 +1,43 @@
+id: d13a-preorder-real-cost
+day: 13
+slot: A
+format: reel
+series: farm_price
+topic: 'Farm preorder: the real cost including minimums and fees'
+hooks:
+- style: number
+  say: The real price of farm eggs includes the drive.
+  screen: 'Farm eggs: the real cost'
+- style: question
+  say: Do farm preorders have hidden fees?
+  screen: Hidden fees on farm preorders?
+- style: local
+  say: 'Austin farm pickup: minimums, fees and cutoffs.'
+  screen: Minimums, fees, cutoffs
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Pickup minimums and fees
+- visual: fact
+  screen: 'PENDING: confirm fees and minimums for 3 farms'
+  say: Pending.
+- visual: cta
+  screen: Follow for the result
+  say: Follow for the result.
+caption: Draft pending verification.
+cta: Follow for the result.
+verification_gaps:
+- Collect dated minimums, fees and cutoffs from three farm storefronts
+claims:
+- id: fees
+  text: minimums and fees
+  type: price
+  sources: []
+series_label: IS IT CHEAPER FROM THE FARM?
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,293 @@
+"""Daily pipeline: prepare (choose, verify, render) -> schedule (Buffer) -> confirm.
+
+Slot keys are "<YYYY-MM-DD>:<slot>". Every step is safe to re-run.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import shutil
+import urllib.request
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import yaml
+
+from . import alerts, budget, hooks, posts, render, verify
+from .config import DATA, OUT, ROOT
+from .ledger import Ledger
+from .publisher import PublishError, assets_for, ig_metadata
+
+
+def _rel(p: Path) -> str:
+    try:
+        return str(p.resolve().relative_to(ROOT))
+    except ValueError:
+        return str(p)
+
+
+def load_manifest(ref: str) -> dict:
+    p = Path(ref)
+    return json.loads((p if p.is_absolute() else ROOT / p).read_text())
+
+
+def slots_for(cfg) -> list[str]:
+    return ["A", "B"] + (["C"] if cfg.get("third_post_enabled") else [])
+
+
+def due_at_utc(cfg, date: dt.date, slot: str) -> str:
+    hh, mm = map(int, cfg["slots"][slot].split(":"))
+    local = dt.datetime(date.year, date.month, date.day, hh, mm, tzinfo=ZoneInfo(cfg["timezone"]))
+    return local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
+def day_number(cfg, date: dt.date) -> int | None:
+    if not cfg.get("start_date"):
+        return None
+    return (date - dt.date.fromisoformat(str(cfg["start_date"]))).days + 1
+
+
+def caption_text(post: dict, plan: str = "free") -> str:
+    parts = [post["caption"].strip(), "", post["cta"].strip()]
+    if post.get("format") == "reel" and post.get("ai_voice", True):
+        parts += ["", "Narration: AI voice."]
+    if post.get("first_comment"):
+        # Buffer Free can't schedule a first comment, so sources go in the caption.
+        parts += ["", post["first_comment"].strip() if plan == "free" else "Sources in the first comment."]
+    if post.get("hashtags"):
+        parts += ["", " ".join(post["hashtags"][:5])]
+    return "\n".join(parts).strip()
+
+
+def _pending_approvals_path(live):
+    return (DATA if live else DATA / "dryrun") / "pending_approvals.yaml"
+
+
+def _queue_for_approval(post, result, live):
+    p = _pending_approvals_path(live)
+    data = yaml.safe_load(p.read_text()) if p.exists() else {}
+    data = data or {}
+    data[post["id"]] = {"reason": result.needs_approval, "post_file": post.get("_path"),
+                        "queued_at": dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")}
+    p.write_text(yaml.safe_dump(data, sort_keys=True))
+
+
+def _pick_evergreen(cfg, ledger, fmt_pref, today, exclude):
+    pool = [p for p in posts.evergreen_posts() if p["id"] not in ledger.used_post_ids() | exclude]
+    pool.sort(key=lambda p: (p["format"] != fmt_pref, p.get("priority", 5)))
+    for p in pool:
+        if verify.check(p, cfg, today).ok:
+            return p, len(pool) - 1
+    return None, 0
+
+
+def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt.date | None = None) -> list[dict]:
+    """Choose, verify and render the posts for one date. Returns manifests."""
+    ledger = Ledger(live)
+    today = today or date
+    manifests = []
+    if cfg.get("paused"):
+        if not ledger.get(f"pause:{date}"):
+            ledger.put(f"pause:{date}", state="paused")
+            alerts.send("Paused", f"Pipeline is paused; nothing new prepared for {date}.", live, "info")
+        ledger.log(date=str(date), event="paused")
+        return manifests
+    n = day_number(cfg, date)
+    used_today: set[str] = set()
+    for slot in slots_for(cfg):
+        key = f"{date}:{slot}"
+        existing = ledger.get(key)
+        if existing and existing.get("state") in ("prepared", "pending", "scheduled", "published"):
+            ledger.log(date=str(date), slot=slot, post_id=existing.get("post_id"), event="skip_already_handled",
+                       detail=existing["state"])
+            manifests.append(existing)
+            continue
+        post = posts.for_slot(n, slot) if n else None
+        if slot == "C" and post is None:
+            post, _ = _pick_evergreen(cfg, ledger, "carousel", today, used_today)
+        swapped_from, swap_reason = None, None
+        if post is not None:
+            res = verify.check(post, cfg, today)
+            if res.status == "needs_approval":
+                _queue_for_approval(post, res, live)
+                alerts.send("Needs your decision",
+                            f"{post['id']} is held: {'; '.join(res.needs_approval)}. "
+                            f"An evergreen post will fill {key}. Approve in data/approvals.yaml.", live)
+                swapped_from, swap_reason = post["id"], "held for footage approval"
+                post = None
+            elif not res.ok:
+                swapped_from, swap_reason = post["id"], "; ".join(res.errors)
+                alerts.send("Swapped to evergreen", f"{post['id']} failed verification for {key}: {swap_reason}",
+                            live, "info")
+                post = None
+        if post is None:
+            fmt = "reel" if slot == "A" else "carousel"
+            post, left = _pick_evergreen(cfg, ledger, fmt, today, used_today)
+            if post is None:
+                alerts.send("Slot skipped", f"No verified post or evergreen left for {key}. Feed will skip this slot.",
+                            live, "error")
+                ledger.put(key, state="skipped", post_id=None)
+                ledger.log(date=str(date), slot=slot, event="skipped", detail="no verified content")
+                continue
+            if left < cfg["min_evergreen_queue"]:
+                alerts.send("Evergreen queue low", f"Only {left} verified evergreen posts remain (min "
+                            f"{cfg['min_evergreen_queue']}). Add more in content/evergreen/.", live)
+        used_today.add(post["id"])
+        idx, why = hooks.choose(post)
+        post = dict(post, chosen_hook=idx)
+        out_dir = OUT / ("live" if live else "dryrun") / str(date) / slot
+        if out_dir.exists():
+            shutil.rmtree(out_dir)
+        if cfg["voice"].get("paid_engine") and post["format"] == "reel":
+            budget.permission(cfg, "paid_tts_reel", live, today)
+        if post["format"] == "reel":
+            media = render.render_reel(post, out_dir, cfg["voice"], engine)
+            files = [media["video"]]
+        else:
+            media = render.render_carousel(post, out_dir)
+            files = media["images"]
+        manifest = {
+            "key": key, "date": str(date), "slot": slot, "post_id": post["id"], "format": post["format"],
+            "series": post.get("series"), "topic": post.get("topic"), "hook_index": idx, "hook_reason": why,
+            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(post, cfg.get("buffer_plan", "free")),
+            "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": post.get("cta"),
+            "beats": post.get("beats"), "slides": post.get("slides"), "sources": post.get("claims"),
+            "files": files, "due_at_utc": due_at_utc(cfg, date, slot), "content_hash": posts.content_hash(post),
+            "swapped_from": swapped_from, "swap_reason": swap_reason, "media": media,
+        }
+        (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=1, default=str))
+        mdir = (DATA if live else DATA / "dryrun") / "manifests"
+        mdir.mkdir(parents=True, exist_ok=True)
+        mpath = mdir / f"{date}-{slot}.json"
+        mpath.write_text(json.dumps(manifest, indent=1, default=str))
+        ledger.put(key, state="prepared", post_id=post["id"], manifest=_rel(mpath),
+                   content_hash=manifest["content_hash"], due_at_utc=manifest["due_at_utc"])
+        ledger.log(date=str(date), slot=slot, post_id=post["id"], format=post["format"], series=post.get("series"),
+                   event="prepared", due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
+                   content_hash=manifest["content_hash"], detail=f"swapped_from={swapped_from}" if swapped_from else "")
+        manifests.append(manifest)
+    return manifests
+
+
+def media_urls(cfg, manifest, live) -> list[str]:
+    if not live:
+        return [Path(f).resolve().as_uri() for f in manifest["files"]]
+    base = cfg["media_base_url"]
+    if not base:
+        raise PublishError("media_base_url is not set")
+    return [f"{base}/media/{manifest['date']}/{manifest['slot']}/{Path(f).name}" for f in manifest["files"]]
+
+
+def url_reachable(url: str) -> bool:
+    if url.startswith("file://"):
+        return Path(url[7:]).exists()
+    try:
+        req = urllib.request.Request(url, method="HEAD")
+        with urllib.request.urlopen(req, timeout=20) as r:
+            return r.status == 200
+    except Exception:
+        return False
+
+
+def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, retries: int = 2) -> None:
+    """Hand prepared posts to Buffer. Never creates the same slot twice."""
+    ledger = Ledger(live)
+    if cfg.get("paused"):
+        ledger.log(date=str(date), event="paused", detail="schedule skipped")
+        return
+    for slot in slots_for(cfg):
+        key = f"{date}:{slot}"
+        e = ledger.get(key)
+        if not e or e.get("state") in (None, "skipped", "cancelled"):
+            continue
+        if e["state"] in ("scheduled", "published"):
+            ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="skip_duplicate",
+                       buffer_id=e.get("buffer_id"), detail="already in Buffer")
+            continue
+        manifest = load_manifest(e["manifest"])
+        channel = cfg.get("buffer_channel_id") or "dry-channel"
+        if e["state"] == "pending":
+            found = client.find_existing(org_id, channel, manifest["due_at_utc"], manifest["caption"])
+            if found:
+                ledger.put(key, state="scheduled", buffer_id=found["id"])
+                ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="reconciled",
+                           buffer_id=found["id"], detail="found existing Buffer post after interrupted run")
+                continue
+        urls = media_urls(cfg, manifest, live)
+        bad = [u for u in urls if not url_reachable(u)]
+        if bad:
+            alerts.send("Media not reachable", f"{key}: {bad[0]} is not reachable; post not scheduled.", live, "error")
+            ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail="media unreachable")
+            continue
+        post = {"format": manifest["format"], "first_comment": manifest.get("first_comment")}
+        ledger.put(key, state="pending")
+        last_err = None
+        for attempt in range(retries + 1):
+            try:
+                if attempt:
+                    found = client.find_existing(org_id, channel, manifest["due_at_utc"], manifest["caption"])
+                    if found:
+                        res = found
+                        break
+                res = client.create(channel, manifest["caption"], manifest["due_at_utc"],
+                                    assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500)),
+                                    ig_metadata(post, cfg.get("ai_disclosure", True)))
+                break
+            except PublishError as err:
+                last_err = err
+                ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="attempt_failed",
+                           detail=f"attempt {attempt + 1}: {err}")
+        else:
+            ledger.put(key, state="failed", error=str(last_err))
+            alerts.send("Upload failed", f"{key} ({e['post_id']}) failed after {retries + 1} attempts: {last_err}",
+                        live, "error")
+            ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail=str(last_err))
+            continue
+        ledger.put(key, state="scheduled", buffer_id=res["id"])
+        ledger.log(date=str(date), slot=slot, post_id=e["post_id"], format=manifest["format"],
+                   series=manifest.get("series"), event="scheduled", buffer_id=res["id"],
+                   due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
+                   content_hash=manifest["content_hash"])
+
+
+def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: int = 30) -> None:
+    """After posting time: verify publication, record the permalink, alert on problems."""
+    ledger = Ledger(live)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    for key, e in list(ledger.entries.items()):
+        if e.get("state") != "scheduled":
+            continue
+        due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
+        if now < due:
+            continue
+        p = client.get(e["buffer_id"])
+        if p["status"] == "sent" and p.get("externalLink"):
+            ledger.put(key, state="published", permalink=p["externalLink"], sent_at=p.get("sentAt"))
+            ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="published",
+                       buffer_id=e["buffer_id"], permalink=p["externalLink"])
+        elif p["status"] == "error":
+            ledger.put(key, state="failed", error=(p.get("error") or {}).get("message"))
+            alerts.send("Post failed", f"{key} ({e['post_id']}) failed in Buffer: {(p.get('error') or {}).get('message')}",
+                        live, "error")
+            ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="failed", buffer_id=e["buffer_id"])
+        elif now - due > dt.timedelta(minutes=grace_min):
+            alerts.send("Post late", f"{key} ({e['post_id']}) is still '{p['status']}' {grace_min}+ min after due.", live)
+
+
+def cancel(cfg, live: bool, client, date: str | None = None, all_future: bool = False) -> list[str]:
+    """Remove queued posts from Buffer and mark them cancelled."""
+    ledger = Ledger(live)
+    done = []
+    for key, e in list(ledger.entries.items()):
+        if e.get("state") not in ("scheduled", "pending", "prepared"):
+            continue
+        if date and not key.startswith(date):
+            continue
+        if not date and not all_future:
+            continue
+        if e.get("buffer_id"):
+            client.delete(e["buffer_id"])
+        ledger.put(key, state="cancelled")
+        ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="cancelled", buffer_id=e.get("buffer_id"))
+        done.append(key)
+    return done

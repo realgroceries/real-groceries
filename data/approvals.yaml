@@ -1,0 +1,15 @@
+# Footage approvals for How It Was Raised. A post with requires_footage_approval
+# publishes only when its entry has every field below and approved: true.
+# Only John fills this in, after watching the clip and reading the claims.
+#
+# d09b-how-raised-outdoor-access:
+#   approved: true
+#   approved_by: John
+#   approved_at: 2026-12-20
+#   footage_source: "Farm name, who filmed it"
+#   location: "Farm address or county"
+#   recorded_on: 2026-12-18
+#   permission: "Written permission from <name>, saved at <link>"
+#   injury_warning_needed: false
+#   claims_checked: ["outdoor access 8am-6pm daily (farm log photo)"]
+{}

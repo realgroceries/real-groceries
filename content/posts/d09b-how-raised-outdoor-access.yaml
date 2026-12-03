@@ -1,0 +1,42 @@
+id: d09b-how-raised-outdoor-access
+day: 9
+slot: B
+format: reel
+series: how_raised
+topic: 'Outdoor access: what two egg farms actually show (real footage)'
+requires_footage_approval: true
+hooks:
+- style: question
+  say: What does 'outdoor access' look like on a real farm?
+  screen: What outdoor access looks like
+- style: local
+  say: We filmed two Texas egg farms. Here's the difference.
+  screen: Two Texas egg farms, side by side
+- style: number
+  say: Same label. Two very different farms.
+  screen: Same label, two farms
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Real footage, used with permission
+- visual: fact
+  screen: 'PLACEHOLDER: footage clip and verified claims go here'
+  say: Placeholder. This post needs approved footage.
+- visual: cta
+  screen: Follow for How It Was Raised
+  say: Follow for more.
+caption: PLACEHOLDER. Requires approved footage with source, location, date and permission.
+cta: Follow for How It Was Raised.
+claims:
+- id: practice
+  text: Farm-specific outdoor access practice
+  type: practice
+  sources: []
+series_label: HOW IT WAS RAISED
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

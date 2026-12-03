@@ -1,0 +1,60 @@
+id: e02-shell-color
+evergreen: true
+priority: 2
+format: carousel
+series: evergreen
+topic: Shell color and nutrition
+hooks:
+- style: myth
+  say: Brown eggs aren't healthier. Here's why.
+  screen: Brown eggs aren't healthier. Here's why.
+- style: question
+  say: 'Brown or white eggs: which is better?'
+  screen: 'Brown or white eggs: which is better?'
+- style: number
+  say: 1 egg myth, 3 slides
+  screen: 1 egg myth, 3 slides
+slides:
+- type: cover
+  title: ''
+  sub: What shell color tells you
+- type: text
+  title: Breed sets the color
+  body: The hen's breed determines shell color.
+  source: USDA FSIS
+- type: text
+  title: 'Nutrition: no real difference'
+  body: Nutrient levels aren't significantly different in white and brown eggs.
+  source: USDA FSIS
+- type: cta
+  title: Compare price per egg instead
+  body: Follow @realgroceries for Austin grocery prices.
+caption: Shell color comes from the hen's breed. Nutrients aren't significantly different (USDA FSIS).
+cta: Follow for Austin grocery prices.
+claims:
+- id: color
+  text: shell color
+  type: health
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and
+      brown eggs; if dated, sell-by/exp max 30 days after pack date'
+- id: q
+  text: quality
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+series_label: GROCERY BASICS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

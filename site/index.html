@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Real Groceries Austin</title>
+<meta name="description" content="Free Austin local food guide: farmers markets, farm preorders, and dated grocery prices.">
+<meta property="og:title" content="Real Groceries | Austin">
+<meta property="og:description" content="Free Austin local food guide: markets, farm preorders and real prices.">
+<link rel="icon" href="avatar.png">
+<style>
+  :root {
+    --field: #1F5E3B; --cream: #FFF6E5; --tomato: #E2482D; --butter: #F6C94C; --ink: #1B1B1B; --sage: #DCE8D2;
+    --bg: var(--cream); --fg: var(--ink); --card: #ffffff; --muted: #4a4a4a;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) { --bg: #10261a; --fg: #F3EEE3; --card: #18341f; --muted: #c9c3b6; --sage: #24452e; }
+  }
+  :root[data-theme="dark"] { --bg: #10261a; --fg: #F3EEE3; --card: #18341f; --muted: #c9c3b6; --sage: #24452e; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.55 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header { background: var(--field); color: var(--cream); padding: 40px 16px 48px; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 16px; }
+  header .wrap { padding: 0; }
+  .brand { display: flex; align-items: center; gap: 12px; font-weight: 900; letter-spacing: .02em; }
+  .brand img { width: 44px; height: 44px; border-radius: 50%; }
+  h1 { font-size: clamp(30px, 8vw, 46px); line-height: 1.05; margin: 28px 0 12px; font-weight: 900; }
+  h1 em { font-style: normal; color: var(--butter); }
+  header p { margin: 0; font-size: 18px; opacity: .95; }
+  main { padding: 28px 0 48px; }
+  .card { background: var(--card); border-radius: 18px; padding: 22px 20px; margin: 0 0 18px;
+          box-shadow: 0 1px 0 rgba(0,0,0,.06); }
+  h2 { font-size: 21px; margin: 0 0 10px; }
+  ul { margin: 0; padding-left: 20px; }
+  li { margin: 6px 0; }
+  .cta { display: block; text-align: center; background: var(--tomato); color: #fff; text-decoration: none;
+         font-weight: 800; font-size: 19px; padding: 16px; border-radius: 14px; margin: 6px 0 10px; }
+  .cta:focus-visible { outline: 3px solid var(--butter); outline-offset: 3px; }
+  .note { color: var(--muted); font-size: 14px; }
+  iframe { width: 100%; min-height: 860px; border: 0; border-radius: 12px; background: #fff; }
+  .markets { display: grid; gap: 10px; }
+  .market { background: var(--sage); border-radius: 12px; padding: 12px 14px; }
+  .market b { display: block; }
+  footer { padding: 24px 0 40px; font-size: 14px; color: var(--muted); }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand"><img src="avatar.png" alt=""> REAL GROCERIES · AUSTIN</div>
+    <h1>The free <em>Austin local food</em> guide</h1>
+    <p>Farmers markets, farms that take preorders, and grocery prices we actually checked, with dates.</p>
+  </div>
+</header>
+<main class="wrap">
+  <section class="card" id="signup">
+    <h2>Get the first edition free</h2>
+    <p>One email when it's ready. Optional: tell us what you want to find locally.</p>
+    <div id="form-slot">
+      <a class="cta" id="form-link" href="#" rel="noopener">Sign up for the free guide</a>
+    </div>
+    <p class="note">We use your email only to send the guide. Unsubscribe any time.</p>
+  </section>
+
+  <section class="card">
+    <h2>What's in it</h2>
+    <ul>
+      <li>Which Austin-area markets are open this weekend, with hours and addresses</li>
+      <li>Farms selling eggs, meat and produce direct, with preorder cutoffs and pickup spots</li>
+      <li>Grocery store vs market vs farm prices, each with the date we checked</li>
+      <li>What other shoppers saw sold out</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Markets we've checked</h2>
+    <div class="markets">
+      <div class="market"><b>SFC Farmers' Market</b>Saturdays 9am to 1pm, Toney Burger Center, 3200 Jones Rd (combined market from Dec 5, 2026)</div>
+      <div class="market"><b>Texas Farmers' Market at Mueller</b>Sundays 10am to 2pm, 2006 Philomena St</div>
+      <div class="market"><b>Barton Creek Farmers Market</b>Saturdays 9am to 1pm, 2901 S Capital of Texas Hwy</div>
+      <div class="market"><b>Texas Farmers' Market at Bell</b>Saturdays 9am to 1pm, 200 S Bell Blvd, Cedar Park</div>
+    </div>
+    <p class="note">Checked with each organizer on Dec 2, 2026. Confirm on the organizer's site before you go.</p>
+  </section>
+</main>
+<footer class="wrap">
+  Follow <a href="https://www.instagram.com/realgroceries/">@realgroceries</a> on Instagram. Independent; not affiliated with any store or market.
+</footer>
+<script src="config.js"></script>
+<script>
+  // config.js sets window.RG = { formUrl, formEmbedUrl }. Fill it in once the Google Form exists.
+  (function () {
+    var cfg = window.RG || {};
+    var src = new URLSearchParams(location.search).get("src") || "direct";
+    var link = document.getElementById("form-link");
+    if (cfg.formEmbedUrl) {
+      var f = document.createElement("iframe");
+      f.src = cfg.formEmbedUrl; f.title = "Signup form"; f.loading = "lazy";
+      document.getElementById("form-slot").replaceChildren(f);
+    } else if (cfg.formUrl) {
+      link.href = cfg.formUrl;
+    } else {
+      link.textContent = "Signup opens soon";
+      link.removeAttribute("href");
+    }
+    try { sessionStorage.setItem("rg_src", src); } catch (e) {}
+  })();
+</script>
+</body>
+</html>

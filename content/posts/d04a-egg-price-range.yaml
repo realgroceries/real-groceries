@@ -1,0 +1,76 @@
+id: d04a-egg-price-range
+day: 4
+slot: A
+format: reel
+series: smart_tip
+topic: 'Twelve eggs, one Austin store: $1.67 to $9.49'
+hooks:
+- style: number
+  say: 'Twelve eggs at one Austin store: $1.67 to $9.49.'
+  screen: '12 eggs: $1.67 to $9.49'
+- style: question
+  say: Why do a dozen eggs cost $1.67 or $9.49?
+  screen: $1.67 or $9.49?
+- style: local
+  say: We priced the whole egg wall at an Austin H-E-B.
+  screen: We priced the egg wall
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Same store. Same day. Per dozen.
+- visual: bars
+  screen: Per dozen, H-E-B SoCo
+  data:
+  - label: Hill Country Fare large white
+    value: 1.67
+  - label: H-E-B cage-free large white
+    value: 2.86
+  - label: Central Market pasture-raised
+    value: 5.98
+  - label: Vital Farms pasture-raised (reg.)
+    value: 7.46
+  - label: Vital Farms organic pasture-raised
+    value: 9.49
+    hi: true
+  source: heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026
+  say: At one Austin H-E-B, a dozen large eggs ranged from a dollar sixty-seven to nine forty-nine.
+- visual: fact
+  screen: Most of the gap is the label
+  sub: Cage-free, pasture-raised, organic, brand.
+  say: 'Most of that gap is the label: cage-free, pasture-raised, organic, and the brand.'
+- visual: cta
+  screen: Which dozen do you buy?
+  sub: Tell us in the comments
+  say: Which dozen do you buy? Tell us in the comments.
+caption: 'One Austin H-E-B, one day, per dozen (online prices, SoCo store, Dec 2, 2026): $1.67 to $9.49.'
+cta: Comment which dozen you buy.
+claims:
+- id: range
+  text: Per dozen $1.67 to $9.49 at H-E-B SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=H-E-B%20grade%20a%20large%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Hill Country Fare Grade A Large
+      White 12ct $1.67'
+  - url: https://www.heb.com/search?q=cage%20free%20large%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: H-E-B Grade AA Cage Free Large
+      White 12ct $2.86, 18ct $4.29; H-E-B Grade AA Cage Free Large Brown 12ct $2.66'
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

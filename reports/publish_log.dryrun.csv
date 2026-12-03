@@ -1,0 +1,43 @@
+logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,permalink,hook,content_hash,detail
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,A,d01a-egg-labels,reel,label_breakdown,prepared,,2026-12-08T18:00:00.000Z,,Cage-free doesn't mean outside,8dc662edb6eac2fb,
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,B,d01b-carton-size-math,carousel,smart_tip,prepared,,2026-12-09T00:00:00.000Z,,Is the 18-pack of eggs actually cheaper?,f0a91c5946e09b22,
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,A,d01a-egg-labels,reel,label_breakdown,scheduled,dry_443e7f81ca,2026-12-08T18:00:00.000Z,,Cage-free doesn't mean outside,8dc662edb6eac2fb,
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,B,d01b-carton-size-math,carousel,smart_tip,scheduled,dry_098b196363,2026-12-09T00:00:00.000Z,,Is the 18-pack of eggs actually cheaper?,f0a91c5946e09b22,
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,A,d01a-egg-labels,,,skip_already_handled,,,,,,scheduled
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,B,d01b-carton-size-math,,,skip_already_handled,,,,,,scheduled
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,A,d01a-egg-labels,,,skip_duplicate,dry_443e7f81ca,,,,,already in Buffer
+2026-12-03T00:58:20+00:00,dryrun,2026-12-08,B,d01b-carton-size-math,,,skip_duplicate,dry_098b196363,,,,,already in Buffer
+2026-12-03T00:58:27+00:00,dryrun,2026-12-09,A,d02a-unit-price-tag,reel,smart_tip,prepared,,2026-12-09T18:00:00.000Z,,14¢ to 79¢ per egg,8d2db943191798fc,
+2026-12-03T00:58:27+00:00,dryrun,2026-12-09,B,d02b-ask-which-store,carousel,ask_austin,prepared,,2026-12-10T00:00:00.000Z,,Which Austin store should we price-check next?,81fb2bfd788f2104,
+2026-12-03T00:58:27+00:00,dryrun,2026-12-09,A,d02a-unit-price-tag,,,reconciled,dry_7e8069db1c,,,,,found existing Buffer post after interrupted run
+2026-12-03T00:58:27+00:00,dryrun,2026-12-09,B,d02b-ask-which-store,carousel,ask_austin,scheduled,dry_48119b4385,2026-12-10T00:00:00.000Z,,Which Austin store should we price-check next?,81fb2bfd788f2104,
+2026-12-03T00:58:34+00:00,dryrun,2026-12-10,A,d03a-free-range,reel,label_breakdown,prepared,,2026-12-10T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
+2026-12-03T00:58:34+00:00,dryrun,2026-12-10,B,d03b-egg-cheat-sheet,carousel,label_breakdown,prepared,,2026-12-11T00:00:00.000Z,,The egg label cheat sheet (save it),0132356b2a7dd914,
+2026-12-03T00:58:34+00:00,dryrun,2026-12-10,A,d03a-free-range,,,attempt_failed,,,,,,attempt 1: simulated upload failure: media URL returned 502
+2026-12-03T00:58:34+00:00,dryrun,2026-12-10,A,d03a-free-range,reel,label_breakdown,scheduled,dry_d538f45fb5,2026-12-10T18:00:00.000Z,,Free-range has no minimum time outside,8682b85e4b9ce1bb,
+2026-12-03T00:58:34+00:00,dryrun,2026-12-10,B,d03b-egg-cheat-sheet,carousel,label_breakdown,scheduled,dry_8f88a6a834,2026-12-11T00:00:00.000Z,,The egg label cheat sheet (save it),0132356b2a7dd914,
+2026-12-03T00:58:39+00:00,dryrun,2026-12-11,A,e05-pack-date-reel,reel,evergreen,prepared,,2026-12-11T18:00:00.000Z,,That 3-digit number is a date,facbef51028c0dae,swapped_from=d04a-egg-price-range
+2026-12-03T00:58:40+00:00,dryrun,2026-12-11,B,d04b-ask-buy-from-farm,carousel,ask_austin,prepared,,2026-12-12T00:00:00.000Z,,What's one grocery you'd buy straight from a farm?,d70a63ac7e66cb25,
+2026-12-03T00:58:40+00:00,dryrun,2026-12-11,A,e05-pack-date-reel,,,attempt_failed,,,,,,attempt 1: simulated upload failure: media URL returned 502
+2026-12-03T00:58:40+00:00,dryrun,2026-12-11,A,e05-pack-date-reel,,,attempt_failed,,,,,,attempt 2: simulated upload failure: media URL returned 502
+2026-12-03T00:58:40+00:00,dryrun,2026-12-11,A,e05-pack-date-reel,,,attempt_failed,,,,,,attempt 3: simulated upload failure: media URL returned 502
+2026-12-03T00:58:40+00:00,dryrun,2026-12-11,A,e05-pack-date-reel,,,failed,,,,,,simulated upload failure: media URL returned 502
+2026-12-03T00:58:40+00:00,dryrun,2026-12-11,B,d04b-ask-buy-from-farm,carousel,ask_austin,scheduled,dry_eaaaff3da1,2026-12-12T00:00:00.000Z,,What's one grocery you'd buy straight from a farm?,d70a63ac7e66cb25,
+2026-12-03T00:58:45+00:00,dryrun,2026-12-12,A,e05-pack-date-reel,reel,evergreen,prepared,,2026-12-12T18:00:00.000Z,,That 3-digit number is a date,facbef51028c0dae,swapped_from=d05a-organic-eggs
+2026-12-03T00:58:45+00:00,dryrun,2026-12-12,B,d05b-five-checks,carousel,smart_tip,prepared,,2026-12-13T00:00:00.000Z,,5 checks before you pay more for eggs,1e17d566a3544fe8,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-16,A,e06-organic-porch,reel,evergreen,prepared,,2026-12-16T18:00:00.000Z,,A porch isn't outdoors,7528a82f96e4f380,swapped_from=d09a-grass-fed
+2026-12-03T00:58:50+00:00,dryrun,2026-12-16,B,e01-pack-date,carousel,evergreen,prepared,,2026-12-17T00:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,swapped_from=d09b-how-raised-outdoor-access
+2026-12-03T00:58:50+00:00,dryrun,2026-12-17,,,,,paused,,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-17,,,,,paused,,,,,,schedule skipped
+2026-12-03T00:58:50+00:00,dryrun,2026-12-17,,,,,paused,,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-08,A,d01a-egg-labels,,,cancelled,dry_443e7f81ca,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-08,B,d01b-carton-size-math,,,cancelled,dry_098b196363,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-09,A,d02a-unit-price-tag,,,cancelled,dry_7e8069db1c,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-09,B,d02b-ask-which-store,,,cancelled,dry_48119b4385,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-10,A,d03a-free-range,,,cancelled,dry_d538f45fb5,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-10,B,d03b-egg-cheat-sheet,,,cancelled,dry_8f88a6a834,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-11,B,d04b-ask-buy-from-farm,,,cancelled,dry_eaaaff3da1,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-12,A,e05-pack-date-reel,,,cancelled,,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-12,B,d05b-five-checks,,,cancelled,,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-16,A,e06-organic-porch,,,cancelled,,,,,,
+2026-12-03T00:58:50+00:00,dryrun,2026-12-16,B,e01-pack-date,,,cancelled,,,,,,

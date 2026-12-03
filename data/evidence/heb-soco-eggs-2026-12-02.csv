@@ -1,0 +1,21 @@
+retailer,store,product,count,price_usd,regular_price_usd,unit_price_shown,price_per_dozen_usd,source_url,checked_at_ct,method,note
+H-E-B,SoCo H-E-B (Austin),Central Market Pasture Raised Large Brown Eggs,18,8.87,,0.49/ct,5.91,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,heb.com search results logged out with SoCo store selected,online listing price; does not prove shelf stock
+H-E-B,SoCo H-E-B (Austin),Central Market Pasture Raised Large Brown Eggs,12,5.98,,0.50/ct,5.98,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),Vital Farms Pasture Raised Large Brown Eggs,12,6.57,7.46,0.55/ct,6.57,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,same,price cut; temporary
+H-E-B,SoCo H-E-B (Austin),Vital Farms Pasture Raised Large Brown Eggs,18,9.67,11.14,0.54/ct,6.45,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,same,price cut; temporary
+H-E-B,SoCo H-E-B (Austin),Central Market Organic Pasture Raised Large Brown Eggs,12,6.98,,0.58/ct,6.98,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),New Barn Regenerative Organic Pasture Raised Brown Eggs,12,7.68,,0.64/ct,7.68,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),Vital Farms Organic Pasture Raised Large Brown Eggs,12,9.49,,0.79/ct,9.49,https://www.heb.com/search?q=pasture%20raised%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),H-E-B Grade AA Cage Free Large Brown Eggs,12,2.66,,0.22/ct,2.66,https://www.heb.com/search?q=cage%20free%20large%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),H-E-B Grade AA Cage Free Large White Eggs,12,2.86,,0.24/ct,2.86,https://www.heb.com/search?q=cage%20free%20large%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),H-E-B Grade AA Cage Free Large White Eggs,18,4.29,,0.24/ct,2.86,https://www.heb.com/search?q=cage%20free%20large%20eggs,2026-12-02 18:37,same,coupon flag shown
+H-E-B,SoCo H-E-B (Austin),H-E-B Organics Grade A Cage-Free Large Brown Eggs,12,3.97,,0.33/ct,3.97,https://www.heb.com/search?q=organic%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),H-E-B Organics Grade A Cage Free Extra Large Brown Eggs,18,7.53,,0.42/ct,5.02,https://www.heb.com/search?q=organic%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),Happy Egg Grade A Free Range Large Brown Eggs,12,5.98,,0.50/ct,5.98,https://www.heb.com/search?q=free%20range%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),Pete and Gerry's Organic Free Range Large Brown Eggs,12,6.88,,,6.88,https://www.heb.com/search?q=free%20range%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),H-E-B Free Range Omega-3 Grade A Large Brown Eggs,12,4.46,,0.37/ct,4.46,https://www.heb.com/search?q=free%20range%20eggs,2026-12-02 18:37,same,listed Out of stock online
+H-E-B,SoCo H-E-B (Austin),Hill Country Fare Grade A Large White Eggs,12,1.67,,0.14/ct,1.67,https://www.heb.com/search?q=H-E-B%20grade%20a%20large%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),Hill Country Fare Grade A Large White Eggs,18,2.47,,0.14/ct,1.65,https://www.heb.com/search?q=H-E-B%20grade%20a%20large%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),Hill Country Fare Grade A Large White Eggs,36,4.88,,0.14/ct,1.63,https://www.heb.com/search?q=H-E-B%20grade%20a%20large%20eggs,2026-12-02 18:37,same,listed Out of stock online
+H-E-B,SoCo H-E-B (Austin),H-E-B Grade AA Cage Free Extra Large White Eggs,30,7.90,,0.26/ct,3.16,https://www.heb.com/search?q=cage%20free%20large%20eggs,2026-12-02 18:37,same,
+H-E-B,SoCo H-E-B (Austin),H-E-B Grade AA Cage Free Extra Large White Eggs,12,3.16,,0.26/ct,3.16,https://www.heb.com/search?q=cage%20free%20large%20eggs,2026-12-02 18:37,same,

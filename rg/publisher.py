@@ -1,0 +1,142 @@
+"""Publishing clients.
+
+BufferClient talks to Buffer's GraphQL API (https://api.buffer.com) with a
+personal API key from the BUFFER_API_KEY secret. FakeBuffer is used for every
+dry run: it keeps its own queue in memory, never touches the network, and can
+be told to fail on purpose so the failure paths get exercised.
+"""
+from __future__ import annotations
+
+import json
+import os
+import urllib.error
+import urllib.request
+import uuid
+
+API = "https://api.buffer.com"
+
+
+class PublishError(Exception):
+    pass
+
+
+def ig_metadata(post: dict, ai_disclosure: bool) -> dict:
+    is_reel = post["format"] == "reel"
+    return {"instagram": {
+        "type": "reel" if is_reel else "post",
+        "shouldShareToFeed": True,
+        "isAiGenerated": bool(ai_disclosure and is_reel),
+        **({"firstComment": post["first_comment"]} if post.get("first_comment") else {}),
+    }}
+
+
+def assets_for(post: dict, media_urls: list[str], thumb_ms: int = 500) -> list[dict]:
+    if post["format"] == "reel":
+        return [{"video": {"url": media_urls[0], "metadata": {"thumbnailOffset": thumb_ms}}}]
+    return [{"image": {"url": u}} for u in media_urls]
+
+
+class BufferClient:
+    def __init__(self, api_key: str | None = None):
+        self.key = api_key or os.environ.get("BUFFER_API_KEY")
+        if not self.key:
+            raise PublishError("BUFFER_API_KEY secret is not set")
+
+    def _gql(self, query: str, variables: dict | None = None) -> dict:
+        body = json.dumps({"query": query, "variables": variables or {}}).encode()
+        req = urllib.request.Request(API, data=body, method="POST", headers={
+            "Authorization": f"Bearer {self.key}", "Content-Type": "application/json"})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                data = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            raise PublishError(f"Buffer HTTP {e.code}: {e.read()[:300]!r}") from e
+        if data.get("errors"):
+            raise PublishError(f"Buffer error: {data['errors']}")
+        return data["data"]
+
+    def create(self, channel_id: str, text: str, due_at: str, assets: list, metadata: dict) -> dict:
+        q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
+              ... on PostActionSuccess { post { id status dueAt } }
+              ... on MutationError { message } } }"""
+        inp = {"channelId": channel_id, "text": text, "schedulingType": "automatic",
+               "mode": "customScheduled", "dueAt": due_at, "assets": assets,
+               "metadata": metadata, "aiAssisted": True}
+        res = self._gql(q, {"input": inp})["createPost"]
+        if "post" not in res:
+            raise PublishError(res.get("message", "createPost failed"))
+        return res["post"]
+
+    def get(self, post_id: str) -> dict:
+        q = """query($input: PostInput!) { post(input: $input) {
+              id status dueAt sentAt externalLink text error { message } } }"""
+        return self._gql(q, {"input": {"id": post_id}})["post"]
+
+    def find_existing(self, org_id: str, channel_id: str, due_at: str, text: str) -> dict | None:
+        """Look for a post already queued for this slot with the same text."""
+        q = """query($input: PostsInput!) { posts(first: 50, input: $input) {
+              edges { node { id status dueAt text } } } }"""
+        inp = {"organizationId": org_id, "filter": {"channelIds": [channel_id],
+               "status": ["scheduled", "sending", "sent", "draft"]}}
+        for e in self._gql(q, {"input": inp})["posts"]["edges"]:
+            n = e["node"]
+            if n["dueAt"] and n["dueAt"][:16] == due_at[:16] and n["text"].strip() == text.strip():
+                return n
+        return None
+
+    def ids(self) -> list[dict]:
+        """Organization and channel ids, for the RG_BUFFER_ORG_ID / RG_BUFFER_CHANNEL_ID variables."""
+        orgs = self._gql("query { account { organizations { id name } } }")["account"]["organizations"]
+        q = """query($input: ChannelsInput!) { channels(input: $input) { id name service type } }"""
+        return [{"org": o, "channels": self._gql(q, {"input": {"organizationId": o["id"]}})["channels"]} for o in orgs]
+
+    def delete(self, post_id: str) -> None:
+        q = """mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }"""
+        self._gql(q, {"input": {"id": post_id}})
+
+    def metrics(self, post_id: str) -> dict:
+        q = """query($input: PostInput!) { post(input: $input) {
+              id sentAt externalLink metrics { type value unit } metricsUpdatedAt } }"""
+        return self._gql(q, {"input": {"id": post_id}})["post"]
+
+
+class FakeBuffer:
+    """In-memory stand-in for dry runs and tests."""
+
+    def __init__(self, fail_next_create: int = 0):
+        self.queue: dict[str, dict] = {}
+        self.fail_next_create = fail_next_create
+        self.create_calls = 0
+
+    def create(self, channel_id, text, due_at, assets, metadata):
+        self.create_calls += 1
+        if self.fail_next_create > 0:
+            self.fail_next_create -= 1
+            raise PublishError("simulated upload failure: media URL returned 502")
+        pid = "dry_" + uuid.uuid4().hex[:10]
+        self.queue[pid] = {"id": pid, "status": "scheduled", "dueAt": due_at, "text": text,
+                           "assets": assets, "metadata": metadata, "externalLink": None}
+        return self.queue[pid]
+
+    def get(self, post_id):
+        return self.queue[post_id]
+
+    def find_existing(self, org_id, channel_id, due_at, text):
+        for p in self.queue.values():
+            if p["dueAt"][:16] == due_at[:16] and p["text"].strip() == text.strip():
+                return p
+        return None
+
+    def delete(self, post_id):
+        self.queue.pop(post_id, None)
+
+    def mark_sent(self, post_id):
+        p = self.queue[post_id]
+        p["status"] = "sent"
+        p["sentAt"] = p["dueAt"]
+        p["externalLink"] = f"https://www.instagram.com/p/DRYRUN{post_id[-6:]}/"
+
+    def metrics(self, post_id):
+        p = self.queue[post_id]
+        return {"id": post_id, "sentAt": p.get("sentAt"), "externalLink": p.get("externalLink"),
+                "metrics": [], "metricsUpdatedAt": None}

@@ -1,0 +1,43 @@
+id: d14a-two-week-recap
+day: 14
+slot: A
+format: reel
+series: smart_tip
+topic: 'Two weeks of Austin egg prices: what we learned'
+hooks:
+- style: number
+  say: Two weeks of Austin egg prices in 30 seconds.
+  screen: 2 weeks of Austin egg prices
+- style: question
+  say: Where were eggs cheapest in Austin this month?
+  screen: Where were eggs cheapest?
+- style: local
+  say: Austin, here's what we found at the egg wall.
+  screen: What we found
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Recap
+- visual: fact
+  screen: 'PENDING: refreshed prices'
+  say: Pending.
+- visual: cta
+  screen: Follow
+  say: Follow.
+caption: Draft pending refreshed prices.
+cta: Follow for next week's checks.
+verification_gaps:
+- Refresh all prices used in the recap within 7 days of posting
+claims:
+- id: prices
+  text: recap prices
+  type: price
+  sources: []
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

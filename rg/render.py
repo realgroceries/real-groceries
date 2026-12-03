@@ -1,0 +1,317 @@
+"""Render Reels (MP4, 1080x1920, H.264 + AAC) and carousels (1080x1350 JPEGs).
+
+Visuals are original graphics drawn here: text cards, animated price bars,
+checklists and simple illustrations. No stock footage, no real-place imagery,
+so nothing can be mistaken for footage of a real farm or store.
+"""
+from __future__ import annotations
+
+import json
+import subprocess
+import wave
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw
+
+from . import tts
+from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, fit_text, font,
+                    handle_tag, hexrgb, new_canvas, price_card, wordmark, wrap)
+
+FPS = 30
+PAD = 0.28  # seconds of breath after each beat
+
+
+# ---------------------------------------------------------------- Reel frames
+def _series_pill(d, x, y, text, size=40):
+    fp = font("xbold", size)
+    pw = d.textlength(text, font=fp) + 56
+    d.rounded_rectangle((x, y, x + pw, y + size + 32), radius=36, fill=hexrgb(PALETTE["butter"]))
+    d.text((x + 28, y + 14), text, font=fp, fill=PALETTE["ink"])
+
+
+def frame_title(beat, post, t):
+    img = new_canvas(REEL_SIZE, "field")
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, _ = REEL_SAFE
+    _series_pill(d, x0, y0 + 40, post["series_label"])
+    f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 640, start=150)
+    y = draw_lines(d, (x0, 470), lines, f, PALETTE["cream"], size, spacing=1.02)
+    d.rectangle((x0, y + 30, x0 + 160, y + 46), fill=hexrgb(PALETTE["tomato"]))
+    if beat.get("sub"):
+        ff = font("semi", 52)
+        yy = y + 80
+        for ln in wrap(d, beat["sub"], ff, x1 - x0):
+            d.text((x0, yy), ln, font=ff, fill=PALETTE["cream"])
+            yy += 64
+    if beat.get("eggs"):
+        for i, c in enumerate(beat["eggs"]):
+            egg(d, x0 + 90 + i * 170, 1420, 62, fill=PALETTE[c])
+    wordmark(d, x0, 1700, scale=0.9)
+    return img
+
+
+def frame_fact(beat, post, t):
+    """Kicker + big statement + supporting line, centered in the safe area."""
+    img = new_canvas(REEL_SIZE, beat.get("bg", "cream"))
+    d = ImageDraw.Draw(img)
+    on_green = beat.get("bg") == "field"
+    fg = PALETTE["cream"] if on_green else PALETTE["field"]
+    x0, y0, x1, y1 = REEL_SAFE
+    f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 560, start=128)
+    fs = font("medium", 52)
+    sub_lines = wrap(d, beat["sub"], fs, x1 - x0) if beat.get("sub") else []
+    block = (80 if beat.get("kicker") else 0) + len(lines) * size * 1.08 + (40 + 66 * len(sub_lines) if sub_lines else 0)
+    y = y0 + max(40, (y1 - 200 - y0 - block) / 2)
+    if beat.get("kicker"):
+        d.text((x0, y), beat["kicker"].upper(), font=font("xbold", 48), fill=PALETTE["tomato"])
+        y += 80
+    y = draw_lines(d, (x0, y), lines, f, fg, size)
+    if sub_lines:
+        y += 40
+        d.rectangle((x0, y - 18, x0 + 120, y - 8), fill=hexrgb(PALETTE["butter"]))
+        for ln in sub_lines:
+            d.text((x0, y), ln, font=fs, fill=PALETTE["cream"] if on_green else PALETTE["ink"])
+            y += 66
+    return img
+
+
+def frame_bars(beat, post, t):
+    """Animated horizontal price bars; grow over the first 0.9 s."""
+    img = new_canvas(REEL_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, _ = REEL_SAFE
+    f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 300, start=90)
+    y = draw_lines(d, (x0, y0 + 40), lines, f, PALETTE["field"], size) + 40
+    rows = beat["data"]
+    vmax = max(r["value"] for r in rows)
+    grow = min(1.0, t / 0.9)
+    grow = 1 - (1 - grow) ** 3
+    bar_h, gap = 64, 64
+    for i, r in enumerate(rows):
+        yy = y + i * (bar_h + gap + 44)
+        d.text((x0, yy), r["label"], font=font("semi", 38), fill=PALETTE["ink"])
+        w = int((x1 - x0 - 220) * r["value"] / vmax * grow)
+        col = PALETTE["tomato"] if r.get("hi") else PALETTE["field"]
+        d.rounded_rectangle((x0, yy + 50, x0 + max(w, 8), yy + 50 + bar_h), radius=14, fill=hexrgb(col))
+        if grow > 0.6:
+            txt = r.get("display") or f"${r['value']:.2f}"
+            d.text((x0 + w + 18, yy + 52), txt, font=font("black", 56), fill=col)
+    if beat.get("source"):
+        sf = font("regular", 28)
+        yy = 1500
+        for ln in wrap(d, beat["source"], sf, x1 - x0):
+            d.text((x0, yy), ln, font=sf, fill=PALETTE["ink"])
+            yy += 36
+    return img
+
+
+def frame_list(beat, post, t):
+    img = new_canvas(REEL_SIZE, beat.get("bg", "cream"))
+    d = ImageDraw.Draw(img)
+    on_green = beat.get("bg") == "field"
+    fg = PALETTE["cream"] if on_green else PALETTE["field"]
+    x0, y0, x1, _ = REEL_SAFE
+    f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 330, start=96)
+    y = draw_lines(d, (x0, y0 + 40), lines, f, fg, size) + 40
+    items = beat["items"]
+    shown = len(items) if t > 0.25 * len(items) else int(t / 0.25) + 1
+    fi = font("bold", 50)
+    for it in items[:shown]:
+        mark = it.get("mark", "check")
+        col = {"check": PALETTE["field"], "x": PALETTE["tomato"], "q": PALETTE["butter"]}[mark]
+        d.ellipse((x0, y + 6, x0 + 52, y + 58), fill=hexrgb(col))
+        sym = {"check": "✓", "x": "×", "q": "?"}[mark]
+        d.text((x0 + 13, y + 2), sym, font=font("black", 44) if mark != "check" else font("bold", 44),
+               fill=PALETTE["cream"] if mark != "q" else PALETTE["ink"])
+        lines = wrap(d, it["text"], fi, x1 - x0 - 80)
+        for ln in lines:
+            d.text((x0 + 80, y), ln, font=fi, fill=PALETTE["cream"] if on_green else PALETTE["ink"])
+            y += 62
+        y += 34
+    return img
+
+
+def frame_cta(beat, post, t):
+    img = new_canvas(REEL_SIZE, "field")
+    d = ImageDraw.Draw(img)
+    x0, y0, x1, _ = REEL_SAFE
+    f, lines, size = fit_text(d, beat["screen"], "black", x1 - x0, 620, start=120)
+    y = draw_lines(d, (x0, 520), lines, f, PALETTE["cream"], size)
+    if beat.get("sub"):
+        ff = font("semi", 48)
+        y += 40
+        for ln in wrap(d, beat["sub"], ff, x1 - x0):
+            d.text((x0, y), ln, font=ff, fill=PALETTE["butter"])
+            y += 60
+    wordmark(d, x0, 1700, scale=0.9)
+    return img
+
+
+FRAMES = {"title": frame_title, "fact": frame_fact, "bars": frame_bars, "list": frame_list, "cta": frame_cta}
+
+
+def _subtitle(img, text):
+    """Burned-in caption in a dark band inside the safe zone."""
+    d = ImageDraw.Draw(img, "RGBA")
+    x0, _, x1, y1 = REEL_SAFE
+    f = font("bold", 50)
+    lines = wrap(d, text, f, x1 - x0 - 60)[:2]
+    h = len(lines) * 62 + 40
+    top = y1 - h - 10
+    d.rounded_rectangle((x0, top, x1, top + h), radius=22, fill=(27, 27, 27, 225))
+    y = top + 20
+    for ln in lines:
+        w = d.textlength(ln, font=f)
+        d.text((x0 + (x1 - x0 - w) / 2, y), ln, font=f, fill=(255, 255, 255))
+        y += 62
+    return img
+
+
+def _chunks(text: str, n_words=6) -> list[str]:
+    words = text.split()
+    return [" ".join(words[i:i + n_words]) for i in range(0, len(words), n_words)] or [""]
+
+
+def _write_wav(path: Path, audio: np.ndarray):
+    pcm = (np.clip(audio, -1, 1) * 32767).astype("<i2")
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(tts.SR)
+        w.writeframes(pcm.tobytes())
+
+
+def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None = None) -> dict:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    beats = post["beats"]
+    hook = post["hooks"][post["chosen_hook"]]
+    beats = [dict(beats[0], say=hook["say"], screen=hook["screen"])] + beats[1:]
+    audio_parts, timeline = [], []
+    tcur = 0.0
+    for b in beats:
+        a = tts.speak(b["say"], voice_cfg, engine)
+        dur = len(a) / tts.SR + PAD
+        audio_parts.append(np.concatenate([a, np.zeros(int(PAD * tts.SR), dtype=np.float32)]))
+        timeline.append((tcur, dur, b))
+        tcur += dur
+    audio = np.concatenate(audio_parts)
+    total = len(audio) / tts.SR
+    wav = out_dir / "narration.wav"
+    _write_wav(wav, audio)
+    mp4 = out_dir / f"{post['id']}.mp4"
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+           "-s", f"{REEL_SIZE[0]}x{REEL_SIZE[1]}", "-r", str(FPS), "-i", "-", "-i", str(wav),
+           "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-pix_fmt", "yuv420p",
+           "-c:a", "aac", "-b:a", "128k", "-ar", "44100", "-shortest", "-movflags", "+faststart", str(mp4)]
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    n_frames = int(total * FPS)
+    cache_key, cache_bytes = None, None
+    captions = []
+    for i in range(n_frames):
+        t = i / FPS
+        for start, dur, b in timeline:
+            if start <= t < start + dur:
+                break
+        local = t - start
+        animated = b["visual"] in ("bars", "list") and local < 1.6
+        chunks = _chunks(b["say"]) if b["visual"] != "title" else [""]
+        ci = min(int(local / dur * len(chunks)), len(chunks) - 1)
+        key = (id(b), ci, round(local, 2) if animated else None)
+        if key != cache_key:
+            img = FRAMES[b["visual"]](b, post, local)
+            if chunks[ci]:
+                img = _subtitle(img, chunks[ci])
+            cache_key, cache_bytes = key, img.tobytes()
+            if i == 0:
+                img.save(out_dir / "cover.jpg", quality=92)
+        proc.stdin.write(cache_bytes)
+    for start, dur, b in timeline:
+        captions.append({"start": round(start, 2), "end": round(start + dur, 2), "text": b["say"]})
+    proc.stdin.close()
+    if proc.wait() != 0:
+        raise RuntimeError("ffmpeg failed")
+    (out_dir / "captions.json").write_text(json.dumps(captions, indent=1))
+    lo, hi = 20, 40
+    return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
+            "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5}
+
+
+# ------------------------------------------------------------- Carousel slides
+def slide(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
+    kind = spec.get("type", "text")
+    bg = "field" if kind in ("cover", "cta") else "cream"
+    img = new_canvas(SLIDE_SIZE, bg)
+    d = ImageDraw.Draw(img)
+    fg = PALETTE["cream"] if bg == "field" else PALETTE["field"]
+    W = SLIDE_SIZE[0] - 160
+    if kind == "cover":
+        _series_pill(d, 80, 90, post["series_label"], size=36)
+        f, lines, size = fit_text(d, spec["title"], "black", W, 640, start=132)
+        y = draw_lines(d, (80, 230), lines, f, fg, size)
+        if spec.get("sub"):
+            ff = font("semi", 46)
+            y += 30
+            for ln in wrap(d, spec["sub"], ff, W):
+                d.text((80, y), ln, font=ff, fill=PALETTE["butter"])
+                y += 58
+        handle_tag(d, 80, 1250)
+        d.text((830, 1250), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])
+        return img
+    d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=fg)
+    big = kind in ("text", "cta")
+    f, lines, size = fit_text(d, spec["title"], "black", W, 420 if big else 330, start=112 if big else 96)
+    y0 = 150
+    if big:
+        nb = len(wrap(d, spec.get("body") or "", font("medium", 48), W)) if spec.get("body") else 0
+        block = len(lines) * size * 1.08 + 40 + nb * 62
+        y0 = max(150, int((1180 - block) / 2))
+    y = draw_lines(d, (80, y0), lines, f, fg, size) + 40
+    if kind == "compare":
+        cards = spec["cards"]
+        cw = (W - 40 * (len(cards) - 1)) // len(cards)
+        for i, c in enumerate(cards):
+            price_card(img, 80 + i * (cw + 40), y, cw, 430, c["label"], c["price"], c.get("unit", "per dozen"),
+                       sub=c.get("sub", ""), hi=c.get("hi", False))
+        y += 470
+    if kind == "list":
+        fi = font("bold", 50)
+        for it in spec["items"]:
+            mark = it.get("mark", "check")
+            col = {"check": PALETTE["field"], "x": PALETTE["tomato"], "q": PALETTE["butter"]}[mark]
+            d.ellipse((80, y + 6, 126, y + 52), fill=hexrgb(col))
+            for ln in wrap(d, it["text"], fi, W - 70):
+                d.text((150, y), ln, font=fi, fill=PALETTE["ink"])
+                y += 62
+            y += 30
+    body = spec.get("body")
+    if body:
+        fb = font("medium", 48)
+        for ln in wrap(d, body, fb, W):
+            d.text((80, y), ln, font=fb, fill=PALETTE["cream"] if bg == "field" else PALETTE["ink"])
+            y += 62
+    if spec.get("source"):
+        sf = font("regular", 26)
+        lines = wrap(d, spec["source"], sf, W)
+        yy = 1290 - 32 * len(lines)
+        for ln in lines:
+            d.text((80, yy), ln, font=sf, fill=PALETTE["cream"] if bg == "field" else PALETTE["ink"])
+            yy += 32
+    if kind == "cta":
+        wordmark(d, 80, 1130, scale=0.9)
+    return img
+
+
+def render_carousel(post: dict, out_dir: Path) -> dict:
+    out_dir.mkdir(parents=True, exist_ok=True)
+    hook = post["hooks"][post["chosen_hook"]]
+    slides = [dict(post["slides"][0], title=hook["screen"])] + post["slides"][1:]
+    paths = []
+    for i, s in enumerate(slides, start=1):
+        img = slide(s, i, len(slides), post)
+        p = out_dir / f"{post['id']}-{i:02d}.jpg"
+        img.save(p, quality=93)
+        paths.append(str(p))
+    if not 2 <= len(paths) <= 10:
+        raise ValueError("Buffer image carousels take 2 to 10 slides")
+    return {"images": paths}

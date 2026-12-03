@@ -1,0 +1,53 @@
+id: d09a-grass-fed
+day: 9
+slot: A
+format: reel
+series: label_breakdown
+topic: Grass-fed beef label
+hooks:
+- style: myth
+  say: Grass-fed beef has a USDA-approved meaning. Here it is.
+  screen: What grass-fed has to mean
+- style: question
+  say: Is grass-fed beef worth the extra cost?
+  screen: Is grass-fed worth it?
+- style: number
+  say: One word on beef labels, two requirements.
+  screen: 'Grass-fed: 2 requirements'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: What the grass-fed label means on beef
+- visual: fact
+  kicker: Grass-fed
+  screen: Only grass or forage after weaning
+  say: USDA guidance says grass-fed cattle eat only grass or forage after weaning.
+- visual: fact
+  screen: Partly grass? The label has to say how much
+  sub: 'Example: 85% grass, 15% corn'
+  say: If the diet was partly grass, the label has to say how much.
+- visual: cta
+  screen: Follow for Austin beef prices next
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow, because Austin beef prices are next.
+caption: 'Grass-fed on a beef label: only grass or forage after weaning. Partial-grass diets must say the percentage.'
+cta: Follow for Austin beef prices.
+verification_gaps:
+- Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)
+claims:
+- id: gf
+  text: grass-fed definition
+  type: definition
+  sources:
+  - url: https://www.govinfo.gov/content/pkg/FR-2019-12-27/pdf/2019-27845.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS 2019 guideline: grass fed = only grass or forage after weaning'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,52 @@
+id: e03-natural-carousel
+evergreen: true
+priority: 3
+format: carousel
+series: evergreen
+topic: '''Natural'' label'
+hooks:
+- style: question
+  say: What does 'natural' mean on meat?
+  screen: What does 'natural' mean on meat?
+- style: myth
+  say: '''Natural'' says less than you think'
+  screen: '''Natural'' says less than you think'
+- style: number
+  say: 3 things 'natural' means on meat
+  screen: 3 things 'natural' means on meat
+slides:
+- type: cover
+  title: ''
+  sub: USDA FSIS definition
+- type: list
+  title: '''Natural'' means'
+  items:
+  - text: No artificial ingredients
+  - text: No added color
+  - text: Minimally processed
+  source: USDA FSIS meat and poultry labeling terms
+- type: text
+  title: For raising practices
+  body: Look for a separate claim like grass-fed or free-range, ideally with a certifier.
+- type: cta
+  title: Save for your next meat run
+  body: Follow @realgroceries for Austin grocery prices.
+caption: '''Natural'' on meat and poultry: no artificial ingredient or added color, minimally processed (USDA FSIS).'
+cta: Save for your next meat run.
+claims:
+- id: nat
+  text: natural definition
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed'
+series_label: GROCERY BASICS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

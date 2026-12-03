@@ -1,0 +1,71 @@
+id: d06b-unit-tag-anatomy
+day: 6
+slot: B
+format: carousel
+series: smart_tip
+topic: How to read a shelf tag
+hooks:
+- style: number
+  say: 3 numbers on a shelf tag. Only 1 compares.
+  screen: 3 numbers on a shelf tag. Only 1 compares.
+- style: question
+  say: Which number on the shelf tag should you trust?
+  screen: Which number on the shelf tag should you trust?
+- style: warning
+  say: The big price on the tag can mislead you
+  screen: The big price on the tag can mislead you
+slides:
+- type: cover
+  title: ''
+  sub: A 30-second skill that saves money every week
+- type: text
+  title: 'Big number: what you pay'
+  body: Useful at checkout. Useless for comparing a 12-pack to an 18-pack.
+- type: text
+  title: 'Small number: unit price'
+  body: Price per count, ounce or pound. This is the one to compare.
+  source: NIST Handbook 130, unit pricing
+- type: compare
+  title: Example from H-E-B SoCo, Dec 2
+  cards:
+  - label: Vital Farms 12 ct (sale)
+    price: $0.55
+    unit: per egg
+  - label: Vital Farms 18 ct (sale)
+    price: $0.54
+    unit: per egg
+    hi: true
+  source: heb.com listing, H-E-B SoCo, checked Dec 2, 2026
+- type: cta
+  title: Save this and try it on your next trip
+  body: Follow @realgroceries for Austin grocery prices.
+caption: Compare the unit price, not the sticker price.
+cta: Save this and try it on your next trip.
+claims:
+- id: unit
+  text: unit price definition
+  type: definition
+  sources:
+  - url: https://www.nist.gov/document/2026-hb-130-section-iv-c
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands;
+      applies where stores provide unit pricing'
+- id: vital
+  text: Vital Farms sale 12ct $0.55/ct, 18ct $0.54/ct
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

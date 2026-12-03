@@ -1,0 +1,73 @@
+id: d11b-hens-four-questions
+day: 11
+slot: B
+format: carousel
+series: how_raised
+topic: Four questions behind any animal-care claim (no footage)
+hooks:
+- style: number
+  say: 4 questions to ask about how hens were raised
+  screen: 4 questions to ask about how hens were raised
+- style: question
+  say: What does 'humanely raised' actually require?
+  screen: What does 'humanely raised' actually require?
+- style: local
+  say: Ask these at your Austin farmers market
+  screen: Ask these at your Austin farmers market
+slides:
+- type: cover
+  title: ''
+  sub: Outdoor access, shelter, space, handling
+- type: text
+  title: 1. Outdoor access
+  body: How often, and for how long? USDA's free-range claim sets no minimum.
+  source: USDA AMS; FSIS 2024 notice
+- type: text
+  title: 2. Space
+  body: 'Certified Humane pasture-raised: 2.5 acres per 1,000 birds, about 108 sq ft each, rotated.'
+  source: certifiedhumane.org
+- type: text
+  title: 3. Shelter
+  body: Is there cover outside, and where do hens go in bad weather? Ask the farmer.
+- type: text
+  title: 4. Who checks
+  body: A third-party certifier or audit tells you more than a word on the carton.
+- type: cta
+  title: Save this for your next market trip
+  body: Follow @realgroceries for Austin grocery prices.
+caption: Four questions to ask about any animal-care claim. These apply to small local farms and large brands alike.
+cta: Save this for your next market trip.
+claims:
+- id: fr
+  text: no USDA minimum outdoor
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+  - url: https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule'
+- id: ch
+  text: CH pasture standard
+  type: practice
+  sources:
+  - url: https://certifiedhumane.org/?p=151
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated'
+  - url: https://certifiedhumane.org/truth-in-labeling/
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)'
+series_label: HOW IT WAS RAISED
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

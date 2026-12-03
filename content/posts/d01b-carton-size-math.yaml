@@ -1,0 +1,120 @@
+id: d01b-carton-size-math
+day: 1
+slot: B
+format: carousel
+series: smart_tip
+topic: Does a bigger egg carton save money? H-E-B SoCo prices
+hooks:
+- style: number
+  say: Bigger carton saved me 7 cents a dozen
+  screen: Bigger carton saved me 7 cents a dozen
+- style: question
+  say: Is the 18-pack of eggs actually cheaper?
+  screen: Is the 18-pack of eggs actually cheaper?
+- style: local
+  say: 'Austin egg math: 12 vs 18 at H-E-B'
+  screen: 'Austin egg math: 12 vs 18 at H-E-B'
+chosen_hook: 1
+slides:
+- type: cover
+  title: ''
+  sub: We checked egg prices at H-E-B SoCo on Dec 2
+- type: compare
+  title: Central Market pasture-raised
+  cards:
+  - label: 12 ct · $5.98
+    price: $5.98
+  - label: 18 ct · $8.87
+    price: $5.91
+    hi: true
+  body: The 18-pack saves 7 cents per dozen.
+  source: H-E-B SoCo, Austin · heb.com listing · checked Dec 2, 2026
+- type: compare
+  title: Vital Farms pasture-raised, regular price
+  cards:
+  - label: 12 ct · $7.46
+    price: $7.46
+  - label: 18 ct · $11.14
+    price: $7.43
+    hi: true
+  body: 3 cents per dozen. Both were on a price cut that day ($6.57 and $9.67), so check the sale tag too.
+  source: H-E-B SoCo, Austin · heb.com listing · checked Dec 2, 2026
+- type: compare
+  title: H-E-B cage-free large white
+  cards:
+  - label: 12 ct · $2.86
+    price: $2.86
+  - label: 18 ct · $4.29
+    price: $2.86
+  body: Zero savings. Same price per egg.
+  source: H-E-B SoCo, Austin · heb.com listing · checked Dec 2, 2026
+- type: text
+  title: The label changed the price more than the size
+  body: 'Same store, per dozen: $2.86 for H-E-B cage-free white vs $5.98 for Central Market pasture-raised. Carton
+    size moved the price 0 to 7 cents. The label tier moved it about $3.'
+- type: list
+  title: Before you pay more for eggs, check
+  items:
+  - text: The unit price on the shelf tag (per count)
+  - text: Whether the lower price is a temporary price cut
+  - text: 'Egg size: large vs extra large'
+  - text: Which label and certifier you're paying for
+- type: cta
+  title: Which Austin store should we price-check next?
+  body: Comment the store. We'll post what we find.
+caption: 'We compared 12 vs 18 egg cartons at H-E-B SoCo (online prices, checked Dec 2, 2026).
+
+
+  Central Market pasture-raised: 7¢ per dozen cheaper in the 18 ct.
+
+  Vital Farms pasture-raised (regular price): 3¢.
+
+  H-E-B cage-free white: 0¢.
+
+
+  Prices change and vary by store. Online listings don''t confirm shelf stock.'
+cta: Comment the Austin store we should price-check next.
+claims:
+- id: cm
+  text: Central Market pasture-raised 12ct $5.98, 18ct $8.87 ($5.91/doz)
+  type: price
+  sources:
+  - &id001
+    url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+- id: vital
+  text: Vital Farms pasture-raised reg $7.46 (12) and $11.14 (18); price cut $6.57/$9.67
+  type: price
+  sources:
+  - *id001
+- id: hebcf
+  text: H-E-B cage-free large white 12ct $2.86, 18ct $4.29
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=cage%20free%20large%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: H-E-B Grade AA Cage Free Large
+      White 12ct $2.86, 18ct $4.29; H-E-B Grade AA Cage Free Large Brown 12ct $2.66'
+- id: unit
+  text: Unit price lets you compare across package sizes
+  type: definition
+  sources:
+  - url: https://www.nist.gov/document/2026-hb-130-section-iv-c
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands;
+      applies where stores provide unit pricing'
+sample: true
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,54 @@
+id: d10b-ask-find-locally
+day: 10
+slot: B
+format: carousel
+series: ask_austin
+topic: What do you want to find locally? (guide demand test)
+hooks:
+- style: question
+  say: What do you wish you could find locally in Austin?
+  screen: What do you wish you could find locally in Austin?
+- style: local
+  say: Help us build a free Austin local food guide
+  screen: Help us build a free Austin local food guide
+- style: number
+  say: One question. Free Austin guide.
+  screen: One question. Free Austin guide.
+slides:
+- type: cover
+  title: ''
+  sub: We're building a free guide to farms, stands and markets
+- type: list
+  title: Tell us what you'd use
+  items:
+  - text: Which markets are open this weekend
+  - text: Who sells eggs, meat or produce direct
+  - text: Preorder cutoffs and pickup spots
+  - text: What sold out early
+- type: cta
+  title: 'Get the free guide: link in bio'
+  body: 'The signup asks one optional question: what do you want to find locally?'
+caption: We're building a free Austin local food guide. Sign up from the link in bio and tell us what you want to
+  find locally.
+cta: Get the free guide from the link in bio.
+claims:
+- id: markets
+  text: markets exist and have published schedules
+  type: general
+  sources:
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd'
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round'
+series_label: ASK AUSTIN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

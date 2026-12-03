@@ -1,0 +1,56 @@
+id: e06-organic-porch
+evergreen: true
+priority: 3
+format: reel
+series: evergreen
+topic: Organic eggs and outdoor access
+hooks:
+- style: myth
+  say: A porch doesn't count as outdoors for organic hens.
+  screen: A porch isn't outdoors
+- style: question
+  say: Do organic hens actually go outside?
+  screen: Do organic hens go outside?
+- style: number
+  say: 'Organic eggs: one rule that changed.'
+  screen: One organic rule changed
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: USDA organic rule for hens
+- visual: fact
+  screen: Year-round outdoor access
+  say: USDA organic hens must have outdoor access all year.
+- visual: fact
+  screen: Porches don't count
+  sub: 'Farms certified before 2025: space rules by Jan 2029'
+  say: Under the newer rule, a covered porch doesn't count. Older farms have until 2029 for the space rules.
+- visual: cta
+  screen: Follow for more label breakdowns
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for more label breakdowns.
+caption: 'USDA organic hens: year-round outdoor access; porches don''t count as outdoor space (OLPS).'
+cta: Follow for more label breakdowns.
+claims:
+- id: olps
+  text: OLPS
+  type: definition
+  sources:
+  - url: https://www.govinfo.gov/content/pkg/FR-2023-11-02/html/2023-23726.htm
+    checked: '2026-12-02'
+    kind: standard
+    evidence: OLPS final rule published 2023-11-02, effective 2024-01-02; layer operations certified before 2025
+      have until 2029-01-02 for outdoor space rules
+  - url: https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'OLPS fact sheet: poultry must have year-round outdoor access; porches don''t count as outdoors'
+series_label: GROCERY BASICS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

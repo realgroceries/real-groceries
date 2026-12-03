@@ -1,0 +1,68 @@
+id: d07a-store-vs-name-brand
+day: 7
+slot: A
+format: reel
+series: smart_tip
+topic: Store brand vs name brand pasture-raised eggs
+hooks:
+- style: number
+  say: Same label, $1.48 apart per dozen.
+  screen: Same label. $1.48 apart.
+- style: question
+  say: Store-brand pasture-raised eggs or Vital Farms?
+  screen: Store brand or Vital Farms?
+- style: local
+  say: Vital Farms is based in Austin. Here's how its eggs price out.
+  screen: Austin's egg brand vs the store brand
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Pasture-raised, 12 large, H-E-B SoCo
+- visual: bars
+  screen: Per dozen, regular price
+  data:
+  - label: Central Market pasture-raised
+    value: 5.98
+  - label: Vital Farms pasture-raised
+    value: 7.46
+    hi: true
+  source: heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026. Vital Farms was on a price cut to $6.57.
+  say: Both say pasture-raised. At regular price, the store brand was a dollar forty-eight less per dozen.
+- visual: fact
+  screen: Same word. Check whose standard is behind it.
+  say: Same word on both cartons. Check which certifier stands behind it.
+- visual: cta
+  screen: Want us to compare their standards?
+  sub: Comment YES
+  say: Want us to compare their standards side by side? Comment yes.
+caption: 'Pasture-raised, 12 large, H-E-B SoCo (online, Dec 2, 2026): Central Market $5.98; Vital Farms $7.46 regular
+  ($6.57 on a price cut). Vital Farms is headquartered in Austin per its SEC filing.'
+cta: Comment YES for a side-by-side of their standards.
+claims:
+- id: prices
+  text: CM $5.98 vs Vital $7.46 regular
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+- id: hq
+  text: Vital Farms HQ in Austin
+  type: general
+  sources:
+  - url: https://www.sec.gov/Archives/edgar/data/1579733/000095017025028365/0000950170-25-028365-index.htm
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'Vital Farms SEC filing: headquarters 3601 S Congress Ave, Austin TX'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

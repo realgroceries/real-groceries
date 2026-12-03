@@ -1,0 +1,85 @@
+id: d07b-austin-markets
+day: 7
+slot: B
+format: carousel
+series: ask_austin
+topic: Austin farmers markets this winter, and which one people use
+hooks:
+- style: local
+  say: Austin's farmers markets changed this month
+  screen: Austin's farmers markets changed this month
+- style: question
+  say: Which Austin farmers market do you actually shop?
+  screen: Which Austin farmers market do you actually shop?
+- style: number
+  say: 4 Austin-area farmers markets, one swipe
+  screen: 4 Austin-area farmers markets, one swipe
+chosen_hook: 0
+slides:
+- type: cover
+  title: ''
+  sub: Days, hours and addresses, checked Dec 2, 2026
+- type: text
+  title: SFC Farmers' Market
+  body: 'From Dec 5: one combined market. Saturdays 9am to 1pm, Toney Burger Center, 3200 Jones Rd. Republic Square
+    is no longer the spot.'
+  source: sustainablefoodcenter.org/farmers-market
+- type: text
+  title: Texas Farmers' Market at Mueller
+  body: Sundays 10am to 2pm, 2006 Philomena St. Year-round.
+  source: texasfarmersmarket.org/mueller
+- type: text
+  title: Barton Creek Farmers Market
+  body: Saturdays 9am to 1pm, 2901 S Capital of Texas Hwy.
+  source: bartoncreekfarmersmarket.org
+- type: text
+  title: Texas Farmers' Market at Bell (Cedar Park)
+  body: Saturdays 9am to 1pm, 200 S Bell Blvd. This is the market that used to be at Lakeline.
+  source: texasfarmersmarket.org/bell
+- type: cta
+  title: Which one do you actually shop?
+  body: Comment the market and the one thing you always buy there.
+caption: Austin-area farmers markets, checked with each organizer on Dec 2, 2026. Hours can change for holidays
+  and weather, so check the organizer before you go.
+cta: Comment your market and the one thing you always buy.
+claims:
+- id: sfc
+  text: SFC combined market from Dec 5, Sat 9-1 Toney Burger
+  type: general
+  sources:
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd'
+- id: mueller
+  text: Mueller Sun 10-2
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round'
+- id: barton
+  text: Barton Creek Sat 9-1
+  type: general
+  sources:
+  - url: https://bartoncreekfarmersmarket.org
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy'
+- id: bell
+  text: TFM at Bell Sat 9-1, formerly Lakeline
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/bell/
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park'
+series_label: ASK AUSTIN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

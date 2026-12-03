@@ -1,0 +1,67 @@
+# Real Groceries pipeline settings.
+# Switches that matter day to day can also be set as GitHub repository
+# variables (Settings > Secrets and variables > Actions > Variables).
+# A repository variable wins over this file, so John can pause from his phone
+# without editing code.
+
+# ---- Safety switches -------------------------------------------------------
+live_mode: false        # RG_LIVE_MODE. false = dry run: nothing is sent to Buffer.
+paused: false           # RG_PAUSED. true = schedule nothing new and alert once.
+third_post_enabled: false  # RG_THIRD_POST. Experiment, off for launch.
+
+# ---- Schedule --------------------------------------------------------------
+timezone: America/Chicago
+start_date: null        # first day of the 14-day calendar (YYYY-MM-DD), set at go-live
+slots:                  # starting hypotheses; the weekly review may suggest new times
+  A: "12:00"            # discovery Reel
+  B: "18:00"            # save/share Reel or carousel
+  C: "20:30"            # only used when third_post_enabled is true
+schedule_ahead_days: 2  # Buffer Free allows 10 queued posts per channel; 2 days = 4 posts
+
+# ---- Verification ----------------------------------------------------------
+max_price_age_days: 7          # older price evidence forces an evergreen swap
+max_availability_age_days: 3   # market-day availability must be this fresh
+min_evergreen_queue: 4
+authoritative_domains:         # accepted for health and label-definition claims
+  - usda.gov
+  - fda.gov
+  - nih.gov
+  - cdc.gov
+  - nist.gov
+  - ecfr.gov
+  - federalregister.gov
+  - texas.gov
+  - tamu.edu
+  - certifiedhumane.org
+
+# ---- Rendering -------------------------------------------------------------
+voice:
+  engine: kokoro          # free, Apache-2.0 model, runs inside GitHub Actions
+  voice: af_heart
+  speed: 1.05
+  paid_engine: null       # set to "elevenlabs" only after John approves the spend
+reel_seconds: [20, 40]
+ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels
+
+# ---- Publishing ------------------------------------------------------------
+publisher: buffer         # buffer | meta (fallback)
+buffer_plan: free         # free | essentials. First-comment scheduling needs Essentials.
+buffer_channel_id: null   # filled from repository variable RG_BUFFER_CHANNEL_ID
+media_base_url: null      # public URL where rendered media is served (GitHub Pages)
+
+# ---- Budget ----------------------------------------------------------------
+budget:
+  monthly_cap_usd: 25
+  fixed_monthly_usd:      # subscriptions counted at the start of each month
+    buffer: 0             # 6 once Buffer Essentials is approved
+    domain: 0
+  unit_costs_usd:         # charged per call when a paid engine is switched on
+    llm_call: 0.03        # ESTIMATE
+    paid_tts_reel: 0.15   # ESTIMATE
+
+# ---- Alerts ----------------------------------------------------------------
+alerts:
+  github_issue: true      # GitHub emails the repo owner when an issue opens
+  ntfy_topic_secret: RG_NTFY_TOPIC   # phone push via the free ntfy app
+  email_secret: RG_ALERT_SMTP        # optional: smtp URL for a direct email
+  sms_secret: null                   # optional paid SMS (Twilio), off by default

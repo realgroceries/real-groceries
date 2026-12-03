@@ -1,0 +1,54 @@
+id: d04b-ask-buy-from-farm
+day: 4
+slot: B
+format: carousel
+series: ask_austin
+topic: What's the one grocery you'd buy directly from a farm?
+hooks:
+- style: question
+  say: What's one grocery you'd buy straight from a farm?
+  screen: What's one grocery you'd buy straight from a farm?
+- style: local
+  say: 'Austin: which grocery should come from a farm?'
+  screen: 'Austin: which grocery should come from a farm?'
+- style: number
+  say: One item. Straight from a Texas farm. Which?
+  screen: One item. Straight from a Texas farm. Which?
+slides:
+- type: cover
+  title: ''
+  sub: We're mapping local options around Austin
+- type: list
+  title: Some Austin-area markets list vendors selling
+  items:
+  - text: Eggs
+  - text: Beef, pork and lamb
+  - text: Seasonal vegetables
+  - text: Goat milk products
+  source: 'Vendor lists: texasfarmersmarket.org, bartoncreekfarmersmarket.org (checked Dec 2, 2026)'
+- type: cta
+  title: Comment the one item you'd buy direct
+  body: We'll find who sells it and what it costs.
+caption: If you could buy one grocery straight from a farm near Austin, what would it be?
+cta: Comment the one item.
+claims:
+- id: vendors
+  text: Austin-area market organizers list vendors selling eggs, meat, vegetables, goat milk
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round'
+  - url: https://bartoncreekfarmersmarket.org
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy'
+series_label: ASK AUSTIN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

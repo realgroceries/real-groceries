@@ -1,0 +1,38 @@
+name: controls
+# Manual switches. Run from GitHub: Actions > controls > Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "status | buffer-ids | cancel-all-queued | cancel-date | dry-run-today"
+        required: true
+        default: status
+      date:
+        description: "YYYY-MM-DD (for cancel-date)"
+        required: false
+concurrency: {group: rg-pipeline, cancel-in-progress: false}
+permissions: {contents: write, issues: write}
+env:
+  RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
+  RG_PAUSED: ${{ vars.RG_PAUSED }}
+  BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -r requirements.txt
+      - name: Run
+        run: |
+          case "${{ inputs.action }}" in
+            cancel-all-queued) python -m rg cancel --all-future ;;
+            cancel-date) python -m rg cancel --date "${{ inputs.date }}" ;;
+            dry-run-today) python tests/dry_run.py ;;
+            buffer-ids) python -m rg buffer-ids ;;
+            *) python -m rg status ;;
+          esac
+      - if: always()
+        run: bash scripts/commit_data.sh "controls ${{ inputs.action }}"

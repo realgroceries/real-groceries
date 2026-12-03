@@ -1,0 +1,64 @@
+id: e04-vendor-questions
+evergreen: true
+priority: 4
+format: carousel
+series: evergreen
+topic: Questions to ask an egg vendor
+hooks:
+- style: number
+  say: 5 questions to ask an egg vendor
+  screen: 5 questions to ask an egg vendor
+- style: local
+  say: Bring these to your Austin farmers market
+  screen: Bring these to your Austin farmers market
+- style: question
+  say: What should you ask before buying farm eggs?
+  screen: What should you ask before buying farm eggs?
+slides:
+- type: cover
+  title: ''
+  sub: Friendly, specific, quick
+- type: list
+  title: Ask
+  items:
+  - mark: q
+    text: How much time are the hens outside?
+  - mark: q
+    text: How much space do they have?
+  - mark: q
+    text: What do they eat?
+  - mark: q
+    text: Is anyone certifying or auditing it?
+  - mark: q
+    text: Can I preorder for pickup?
+- type: text
+  title: Why ask
+  body: Free-range has no USDA minimum outdoor time, and pasture-raised has no USDA definition.
+  source: USDA AMS; FSIS 2024 notice
+- type: cta
+  title: Save this for Saturday
+  body: Follow @realgroceries for Austin grocery prices.
+caption: Five questions to ask an egg vendor at the market.
+cta: Save this for Saturday.
+claims:
+- id: fr
+  text: no USDA minimum
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+  - url: https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule'
+series_label: GROCERY BASICS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

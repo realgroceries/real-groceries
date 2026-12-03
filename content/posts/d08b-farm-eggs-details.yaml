@@ -1,0 +1,85 @@
+id: d08b-farm-eggs-details
+day: 8
+slot: B
+format: carousel
+series: farm_price
+topic: 'How to buy pasture-raised eggs direct near Austin: who, where, when, cost'
+hooks:
+- style: local
+  say: How to preorder farm eggs in Austin
+  screen: How to preorder farm eggs in Austin
+- style: number
+  say: 2 Austin farm egg preorders, side by side
+  screen: 2 Austin farm egg preorders, side by side
+- style: question
+  say: Where do you pick up farm eggs in Austin?
+  screen: Where do you pick up farm eggs in Austin?
+slides:
+- type: cover
+  title: ''
+  sub: Who sells, where to pick up, what it costs
+- type: compare
+  title: Per dozen, checked Dec 2
+  cards:
+  - label: Richardson Farms
+    price: $8.00
+    sub: 1 to 6 dozen
+  - label: Shirttail Creek Farm
+    price: $9.75
+    sub: pickup only
+  source: richardsonfarms.com/order-form; shirttailcreekfarm.com
+- type: text
+  title: Richardson Farms
+  body: Order by Friday noon. Pick up Saturday at Barton Creek Farmers Market, Wolf Ranch in Georgetown, or the
+    Rockdale farm store. No minimum or fee listed.
+- type: text
+  title: Shirttail Creek Farm
+  body: Preorder by Friday 3pm for Sunday pickup at Texas Farmers' Market at Mueller.
+- type: text
+  title: Grocery store for comparison
+  body: 'Central Market pasture-raised, 12 ct: $5.98 at H-E-B SoCo (online).'
+- type: cta
+  title: Want a weekly list like this for your side of town?
+  body: Tap the link in bio to get the free Austin guide.
+caption: Two farm egg preorders near Austin, with pickup details. Prices and cutoffs checked Dec 2, 2026; confirm
+  on the farm's page before you order.
+cta: Get the free Austin guide from the link in bio.
+verification_gaps:
+- Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting
+- Confirm from each farm's own page how its hens are raised so the comparison is like for like
+claims:
+- id: rich
+  text: Richardson details
+  type: price
+  sources:
+  - url: https://richardsonfarms.com/order-form/
+    checked: '2026-12-02'
+    kind: farm_storefront
+    evidence: Richardson Farms eggs $8.00/dozen, 1-6 dozen, order by Friday noon, Saturday pickup at Barton Creek
+      market, Wolf Ranch Georgetown, or Rockdale farm store; no minimum or fee listed
+- id: shirt
+  text: Shirttail details
+  type: price
+  sources:
+  - url: https://shirttailcreekfarm.com/collections/eggs-new-menu
+    checked: '2026-12-02'
+    kind: farm_storefront
+    evidence: 'Shirttail Creek Farm eggs $9.75/dozen, pickup only; organizer page: preorder by Friday 3pm for Sunday
+      Mueller pickup'
+- id: heb
+  text: CM $5.98
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+series_label: IS IT CHEAPER FROM THE FARM?
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

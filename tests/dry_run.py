@@ -1,0 +1,242 @@
+"""End-to-end dry run. Nothing leaves this machine: FakeBuffer stands in for
+Buffer, alerts go to a log, and every file lands in a throwaway sandbox.
+
+Run:  python tests/dry_run.py            (silent narration, fast)
+      python tests/dry_run.py --voice    (real Kokoro narration)
+Writes reports/dry-run-report.md and exits non-zero if any check fails.
+"""
+from __future__ import annotations
+
+import copy
+import datetime as dt
+import json
+import shutil
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+import yaml  # noqa: E402
+
+from rg import (alerts, budget, config, hooks, ledger, metrics, pipeline, posts, review,  # noqa: E402
+                verify)
+from rg.publisher import FakeBuffer  # noqa: E402
+
+ENGINE = None if "--voice" in sys.argv else "silent"
+RESULTS: list[tuple[str, bool, str]] = []
+
+
+def check(name, ok, detail=""):
+    RESULTS.append((name, bool(ok), detail))
+    print(("PASS " if ok else "FAIL ") + name + (f"  ({detail})" if detail else ""))
+
+
+def sandbox():
+    tmp = Path(tempfile.mkdtemp(prefix="rg-dry-"))
+    data, out = tmp / "data", tmp / "out"
+    data.mkdir()
+    for mod in (config, ledger, pipeline, alerts, budget, verify, metrics, review, hooks):
+        if hasattr(mod, "DATA"):
+            mod.DATA = data
+        if hasattr(mod, "OUT"):
+            mod.OUT = out
+    verify.APPROVALS = data / "approvals.yaml"
+    budget.PATH = data / "budget.json"
+    hooks.SCORES = data / "hook_scores.json"
+    return tmp, data
+
+
+def alerts_logged(data):
+    p = data / "dryrun" / "alerts.log"
+    return [json.loads(x) for x in p.read_text().splitlines()] if p.exists() else []
+
+
+def main():
+    real_data = ROOT / "data"
+    live_files_before = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
+    cfg = config.load()
+    cfg.update(live_mode=False, paused=False, start_date="2026-12-08")
+    d1 = dt.date(2026, 12, 8)
+    tmp, data = sandbox()
+    fb = FakeBuffer()
+
+    # 1. Normal day: two posts prepared and queued, hooks recorded.
+    ms = pipeline.prepare(cfg, d1, live=False, engine=ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg, d1, False, fb)
+    lg = ledger.Ledger(False)
+    states = {k: v["state"] for k, v in lg.entries.items()}
+    check("Day 1 prepares and queues 2 posts", list(states.values()) == ["scheduled", "scheduled"], str(states))
+    m = ms[0]
+    saved = all(k in m for k in ("hook", "hook_options", "format", "topic", "beats", "caption", "cta", "sources",
+                                 "due_at_utc"))
+    check("Manifest saves hook (1 of 3), format, topic, script, caption, CTA, sources, time", saved,
+          f"hook='{m['hook']['screen']}', due {m['due_at_utc']}")
+    check("Noon Central = 18:00 UTC in December", m["due_at_utc"] == "2026-12-08T18:00:00.000Z", m["due_at_utc"])
+    q = list(fb.queue.values())
+    check("Reel goes out as Reel with AI label; carousel without",
+          q[0]["metadata"]["instagram"]["type"] == "reel" and q[0]["metadata"]["instagram"]["isAiGenerated"]
+          and q[1]["metadata"]["instagram"]["type"] == "post" and not q[1]["metadata"]["instagram"]["isAiGenerated"])
+
+    # 2. Duplicate prevention: re-running prepare + schedule creates nothing new.
+    calls = fb.create_calls
+    pipeline.prepare(cfg, d1, False, ENGINE)
+    pipeline.schedule(cfg, d1, False, fb)
+    check("Re-run of the same day creates no duplicate", fb.create_calls == calls and len(fb.queue) == 2,
+          f"create calls {fb.create_calls}, queue {len(fb.queue)}")
+
+    # 3. Crash between 'pending' and Buffer's reply: retry reconciles instead of re-creating.
+    d2 = d1 + dt.timedelta(days=1)
+    pipeline.prepare(cfg, d2, False, ENGINE)
+    lg = ledger.Ledger(False)
+    key = f"{d2}:A"
+    man = json.loads(Path(lg.get(key)["manifest"]).read_text())
+    fb.create("dry-channel", man["caption"], man["due_at_utc"], [], {})  # Buffer got it...
+    lg.put(key, state="pending")                                         # ...but we crashed before recording
+    before = fb.create_calls
+    pipeline.schedule(cfg, d2, False, fb)
+    lg = ledger.Ledger(False)
+    check("Interrupted run is reconciled, not duplicated",
+          lg.get(key)["state"] == "scheduled" and fb.create_calls == before + 1,  # +1 is slot B only
+          f"slot A {lg.get(key)['state']}, new create calls {fb.create_calls - before}")
+
+    # 4. Failed upload: one transient failure retries cleanly; persistent failure alerts.
+    d3 = d1 + dt.timedelta(days=2)
+    pipeline.prepare(cfg, d3, False, ENGINE)
+    fb.fail_next_create = 1
+    pipeline.schedule(cfg, d3, False, fb)
+    lg = ledger.Ledger(False)
+    check("Transient upload failure retries once and schedules one copy",
+          lg.get(f"{d3}:A")["state"] == "scheduled"
+          and sum(1 for p in fb.queue.values() if p["dueAt"].startswith(str(d3))) == 2)
+    d4 = d1 + dt.timedelta(days=3)
+    pipeline.prepare(cfg, d4, False, ENGINE)
+    fb.fail_next_create = 3
+    pipeline.schedule(cfg, d4, False, fb)
+    lg = ledger.Ledger(False)
+    al = alerts_logged(data)
+    check("Persistent upload failure marks failed and alerts",
+          lg.get(f"{d4}:A")["state"] == "failed" and any(a["title"] == "Upload failed" for a in al))
+    fb.fail_next_create = 0
+
+    # 5. Missing source: a post with an unsourced claim is swapped for a sourced evergreen post.
+    broken = copy.deepcopy(posts.for_slot(5, "A"))
+    broken["claims"][0]["sources"] = []
+    orig_for_slot = posts.for_slot
+    posts.for_slot = lambda day, slot: broken if (day, slot) == (5, "A") else orig_for_slot(day, slot)
+    d5 = d1 + dt.timedelta(days=4)
+    ms = pipeline.prepare(cfg, d5, False, ENGINE)
+    posts.for_slot = orig_for_slot
+    a = ms[0]
+    check("Missing source swaps to evergreen and alerts",
+          a["swapped_from"] == broken["id"] and a["post_id"].startswith("e0")
+          and any(x["title"] == "Swapped to evergreen" for x in alerts_logged(data)),
+          f"{broken['id']} -> {a['post_id']}: {a['swap_reason']}")
+
+    # 6. Footage approval: How It Was Raised (day 9 B) is held, never queued, and an evergreen post fills the slot.
+    d9 = d1 + dt.timedelta(days=8)
+    ms = pipeline.prepare(cfg, d9, False, ENGINE)
+    b = [x for x in ms if x["slot"] == "B"][0]
+    pend = yaml.safe_load((data / "dryrun" / "pending_approvals.yaml").read_text())
+    check("Footage post held for approval; evergreen fills the slot",
+          b["swapped_from"] == "d09b-how-raised-outdoor-access" and "d09b-how-raised-outdoor-access" in pend
+          and any(x["title"] == "Needs your decision" for x in alerts_logged(data)), f"B -> {b['post_id']}")
+    p9 = posts.find("d09b-how-raised-outdoor-access")
+    (data / "approvals.yaml").write_text(yaml.safe_dump({p9["id"]: {
+        "approved": True, "approved_by": "John", "approved_at": "2026-12-14", "footage_source": "Farm X (test)",
+        "location": "test", "recorded_on": "2026-12-10", "permission": "written, test"}}))
+    r = verify.check(p9, cfg, d9)
+    check("Approval entry clears the footage hold (claims still need sources)",
+          not r.needs_approval and r.errors, "; ".join(r.errors))
+    (data / "approvals.yaml").unlink()
+
+    # 7. Stale price: d11a uses Dec 2 prices; on Dec 18 the 7-day rule swaps it.
+    r = verify.check(posts.find("d11a-sale-tag"), cfg, dt.date(2026, 12, 18))
+    check("Price older than 7 days blocks the post", r.status == "failed", r.errors[0] if r.errors else "")
+
+    # 8. Pause switch: nothing new is prepared or queued, one alert.
+    cfg_p = dict(cfg, paused=True)
+    d10 = d1 + dt.timedelta(days=9)
+    calls = fb.create_calls
+    ms = pipeline.prepare(cfg_p, d10, False, ENGINE)
+    pipeline.schedule(cfg_p, d10, False, fb)
+    pipeline.prepare(cfg_p, d10, False, ENGINE)
+    check("Pause prepares and queues nothing, alerts once",
+          ms == [] and fb.create_calls == calls and sum(x["title"] == "Paused" for x in alerts_logged(data)) == 1)
+
+    # 9. Cancel: queued posts are removed from Buffer.
+    n_before = len(fb.queue)
+    cancelled = pipeline.cancel(cfg, False, fb, all_future=True)
+    check("Cancel removes every queued post", len(fb.queue) == n_before - len(cancelled) and len(fb.queue) == 0
+          or all(p["status"] != "scheduled" for p in fb.queue.values()), f"cancelled {len(cancelled)}")
+
+    # 10. Confirm + permalink logging after publish time.
+    tmp2, data2 = sandbox()
+    fb2 = FakeBuffer()
+    pipeline.prepare(cfg, d1, False, ENGINE)
+    pipeline.schedule(cfg, d1, False, fb2)
+    for pid in list(fb2.queue):
+        fb2.mark_sent(pid)
+    pipeline.confirm(cfg, False, fb2, now=dt.datetime(2026, 12, 9, 2, 0, tzinfo=dt.timezone.utc))
+    lg = ledger.Ledger(False)
+    check("Publication verified and permalink logged",
+          all(e["state"] == "published" and e.get("permalink") for e in lg.entries.values()))
+
+    # 11. Budget cap: a paid engine is refused once the cap is reached.
+    cfg_b = copy.deepcopy(cfg)
+    cfg_b["budget"]["monthly_cap_usd"] = 0
+    try:
+        budget.permission(cfg_b, "paid_tts_reel", live=False)
+        check("Budget cap blocks paid calls", False)
+    except budget.OverBudget as e:
+        check("Budget cap blocks paid calls", True, str(e))
+
+    # 12. Third post switch: off = 2 slots, on = 3.
+    check("Third post stays off unless enabled",
+          pipeline.slots_for(cfg) == ["A", "B"] and pipeline.slots_for(dict(cfg, third_post_enabled=True)) == ["A", "B", "C"])
+
+    # 13. Metrics + weekly review on synthetic numbers (clearly fake, dry-run only).
+    mp = data2 / "dryrun" / "metrics.csv"
+    rows = [("r1", "reel", "label_breakdown", "myth", 1200, 30, 12, 9, 11.0),
+            ("r2", "reel", "smart_tip", "number", 800, 12, 4, 2, 9.0),
+            ("r3", "reel", "label_breakdown", "myth", 1500, 41, 20, 14, 12.5),
+            ("r4", "reel", "smart_tip", "question", 600, 5, 2, 1, 7.0),
+            ("c1", "carousel", "smart_tip", "number", 500, 40, 6, 3, None),
+            ("c2", "carousel", "ask_austin", "question", 450, 8, 2, 2, None)]
+    with mp.open("w") as f:
+        f.write(",".join(metrics.FIELDS) + "\n")
+        for pid, fmt, ser, sty, reach, saves, shares, follows, w in rows:
+            f.write(f"{pid},2026-12-08,A,{fmt},{ser},{sty},,2026-12-08T18:00:00Z,2026-12-10T18:00:00Z,48.0,"
+                    f"{reach},,,{saves},{shares},{follows},,,{'' if w is None else w}\n")
+    (data2 / "dryrun" / "austin_requests.csv").write_text(
+        "date,asker_id,item,post_id,note\n2026-12-10,a1,farm eggs,x,\n2026-12-11,a2,Farm eggs,x,\n"
+        "2026-12-12,a3,farm eggs,y,\n2026-12-12,a3,farm eggs,y,dup asker\n")
+    rep = tmp2 / "what-works-dryrun.md"
+    text = review.run(live=False, today=dt.date(2026, 12, 14), report=rep)
+    check("Weekly review compares within format at 48 h and needs 2+ wins",
+          "Hook style **myth** beat median reach on 2 of 2" in text and "Not enough data yet" in text)
+    check("3 distinct Austin askers trigger a weekend roundup suggestion", "3 different people asked" in text)
+    shutil.copy(rep, ROOT / "reports" / "what-works.dryrun-example.md")
+
+    # 14. Dry run never touched live records.
+    after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
+    check("Dry run left live data untouched", after == live_files_before)
+
+    # Report
+    passed = sum(ok for _, ok, _ in RESULTS)
+    lines = [f"# Dry-run report ({dt.date.today()})", "",
+             f"{passed} of {len(RESULTS)} checks passed. Narration engine: {ENGINE or 'kokoro'}. "
+             "Buffer was simulated; nothing was published or scheduled.", "",
+             "| Check | Result | Detail |", "|---|---|---|"]
+    lines += [f"| {n} | {'PASS' if ok else 'FAIL'} | {d.replace('|', '/')} |" for n, ok, d in RESULTS]
+    lines += ["", "## Alerts raised during the dry run", ""]
+    lines += [f"- **{a['title']}**: {a['body']}" for a in alerts_logged(data)]
+    shutil.copy(data / "dryrun" / "publish_log.csv", ROOT / "reports" / "publish_log.dryrun.csv")
+    (ROOT / "reports" / "dry-run-report.md").write_text("\n".join(lines) + "\n")
+    print(f"\n{passed}/{len(RESULTS)} passed")
+    return 0 if passed == len(RESULTS) else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

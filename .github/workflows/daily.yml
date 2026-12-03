@@ -1,0 +1,50 @@
+name: daily-posts
+# Prepares, renders and queues the next two days of posts in Buffer.
+# Runs at 10:00 UTC (4 AM CST / 5 AM CDT). Safe to re-run: duplicates are blocked.
+on:
+  schedule: [{cron: "0 10 * * *"}]
+  workflow_dispatch:
+concurrency: {group: rg-pipeline, cancel-in-progress: false}
+permissions: {contents: write, issues: write, pages: write, id-token: write}
+env:
+  RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
+  RG_PAUSED: ${{ vars.RG_PAUSED }}
+  RG_THIRD_POST: ${{ vars.RG_THIRD_POST }}
+  RG_START_DATE: ${{ vars.RG_START_DATE }}
+  RG_BUFFER_CHANNEL_ID: ${{ vars.RG_BUFFER_CHANNEL_ID }}
+  RG_BUFFER_ORG_ID: ${{ vars.RG_BUFFER_ORG_ID }}
+  RG_MEDIA_BASE_URL: ${{ vars.RG_MEDIA_BASE_URL }}
+  BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  RG_NTFY_TOPIC: ${{ secrets.RG_NTFY_TOPIC }}
+  RG_ALERT_SMTP: ${{ secrets.RG_ALERT_SMTP }}
+  RG_ALERT_EMAIL_TO: ${{ secrets.RG_ALERT_EMAIL_TO }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    environment: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/cache@v4
+        with: {path: ~/.cache/rg-kokoro, key: kokoro-v1.0-int8}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - name: Prepare (choose, verify, render)
+        run: |
+          for n in 1 2; do python -m rg prepare --date "$(TZ=America/Chicago date -d "+$n day" +%F)"; done
+      - name: Publish signup page and media
+        run: bash scripts/publish_pages.sh
+      - uses: actions/upload-pages-artifact@v3
+        with: {path: pages}
+      - uses: actions/deploy-pages@v4
+      - name: Wait for media URLs
+        if: env.RG_LIVE_MODE == 'true'
+        run: python scripts/wait_media.py
+      - name: Queue in Buffer
+        run: |
+          for n in 1 2; do python -m rg schedule --date "$(TZ=America/Chicago date -d "+$n day" +%F)"; done
+      - name: Save records
+        if: always()
+        run: bash scripts/commit_data.sh "daily run"

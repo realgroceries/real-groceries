@@ -1,0 +1,57 @@
+id: d06a-natural-label
+day: 6
+slot: A
+format: reel
+series: label_breakdown
+topic: '''Natural'' on meat and poultry'
+hooks:
+- style: myth
+  say: '''Natural'' on meat is about ingredients, not the farm.'
+  screen: '''Natural'' is about ingredients'
+- style: question
+  say: What does 'natural' on a meat label mean?
+  screen: What does 'natural' mean?
+- style: warning
+  say: Don't pay extra for 'natural' until you know this.
+  screen: Before you pay for 'natural'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: USDA's definition for meat and poultry
+- visual: list
+  screen: '''Natural'' means'
+  items:
+  - text: No artificial ingredients
+  - text: No added color
+  - text: Minimally processed
+  say: On meat and poultry, USDA says natural means no artificial ingredients, no added color, and minimal processing.
+- visual: fact
+  screen: The definition covers ingredients and processing
+  sub: For how animals were raised, look for a separate claim or certifier.
+  say: That definition is about ingredients and processing. For how the animals were raised, look for a separate
+    claim.
+- visual: cta
+  screen: Which label should we break down next?
+  sub: Comment it
+  say: Which label should we break down next? Comment it.
+caption: 'USDA FSIS: ''natural'' = no artificial ingredient or added color, minimally processed. The definition
+  is about ingredients and processing. Raising claims (like grass-fed or free-range) are separate.'
+cta: Comment the label we should break down next.
+claims:
+- id: nat
+  text: FSIS definition of natural
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

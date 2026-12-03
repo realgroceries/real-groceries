@@ -1,0 +1,65 @@
+id: d13b-ask-sold-out
+day: 13
+slot: B
+format: carousel
+series: ask_austin
+topic: What sold out at your market? (availability-report test)
+hooks:
+- style: question
+  say: What sold out at your farmers market last weekend?
+  screen: What sold out at your farmers market last weekend?
+- style: local
+  say: 'Austin market regulars: what sold out early?'
+  screen: 'Austin market regulars: what sold out early?'
+- style: number
+  say: Tell us one thing that sold out by 10am
+  screen: Tell us one thing that sold out by 10am
+slides:
+- type: cover
+  title: ''
+  sub: Help other Austin shoppers plan
+- type: list
+  title: Reply with
+  items:
+  - text: The market
+  - text: The item
+  - text: About what time it sold out
+- type: text
+  title: Market days
+  body: 'SFC: Sat 9 to 1 (Toney Burger Center). Mueller: Sun 10 to 2. Barton Creek: Sat 9 to 1. Bell (Cedar Park):
+    Sat 9 to 1.'
+  source: Organizer sites, checked Dec 2, 2026
+- type: cta
+  title: 'Comment: market, item, time'
+  body: We'll share the patterns.
+caption: 'Help other Austin shoppers: what sold out at your market, and when?'
+cta: Comment the market, the item and the time.
+claims:
+- id: days
+  text: market days and hours
+  type: general
+  sources:
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd'
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round'
+  - url: https://bartoncreekfarmersmarket.org
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy'
+  - url: https://texasfarmersmarket.org/bell/
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park'
+series_label: ASK AUSTIN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

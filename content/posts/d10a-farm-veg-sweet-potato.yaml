@@ -1,0 +1,44 @@
+id: d10a-farm-veg-sweet-potato
+day: 10
+slot: A
+format: reel
+series: farm_price
+topic: 'Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)'
+hooks:
+- style: question
+  say: Are farmers market sweet potatoes cheaper than H-E-B?
+  screen: Market sweet potatoes vs H-E-B
+- style: number
+  say: 'Per pound: store vs market vs farm.'
+  screen: 'Per pound: store vs market vs farm'
+- style: local
+  say: 'Austin''s winter vegetables: where they cost less.'
+  screen: Austin winter veg prices
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Per pound, Austin
+- visual: fact
+  screen: PRICES PENDING VERIFICATION
+  say: Prices pending.
+- visual: cta
+  screen: Which vegetable next?
+  say: Which vegetable should we check next?
+caption: 'Draft: sweet potatoes per pound at H-E-B, a market vendor, and a farm selling direct.'
+cta: Comment the vegetable we should check next.
+verification_gaps:
+- Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront
+- Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)
+claims:
+- id: prices
+  text: per-pound prices
+  type: price
+  sources: []
+series_label: IS IT CHEAPER FROM THE FARM?
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

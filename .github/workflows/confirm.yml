@@ -1,0 +1,26 @@
+name: confirm-published
+# After each posting time: confirm the post went live, log the permalink, alert on failure.
+on:
+  schedule: [{cron: "40 * * * *"}]
+  workflow_dispatch:
+concurrency: {group: rg-pipeline, cancel-in-progress: false}
+permissions: {contents: write, issues: write}
+env:
+  RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
+  BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  RG_NTFY_TOPIC: ${{ secrets.RG_NTFY_TOPIC }}
+  RG_ALERT_SMTP: ${{ secrets.RG_ALERT_SMTP }}
+  RG_ALERT_EMAIL_TO: ${{ secrets.RG_ALERT_EMAIL_TO }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  run:
+    if: vars.RG_LIVE_MODE == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install pyyaml==6.0.3
+      - run: python -m rg confirm
+      - if: always()
+        run: bash scripts/commit_data.sh "confirm"

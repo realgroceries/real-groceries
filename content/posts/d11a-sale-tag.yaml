@@ -1,0 +1,56 @@
+id: d11a-sale-tag
+day: 11
+slot: A
+format: reel
+series: smart_tip
+topic: 'Price cuts: compare against the regular price'
+hooks:
+- style: warning
+  say: That price-cut tag can still be the pricier carton.
+  screen: A price cut isn't always the deal
+- style: number
+  say: 'Price cut: 89 cents off. Still check the unit price.'
+  screen: 89¢ off. Still check.
+- style: question
+  say: Is the sale carton the cheapest one?
+  screen: Is the sale carton cheapest?
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Eggs at H-E-B SoCo
+- visual: bars
+  screen: Per dozen, pasture-raised 12 ct
+  data:
+  - label: Central Market (no sale)
+    value: 5.98
+  - label: Vital Farms (price cut)
+    value: 6.57
+    hi: true
+  source: heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026
+  say: The Vital Farms carton had a price cut to six fifty-seven. The store brand with no sale was still lower.
+- visual: cta
+  screen: Follow for more Austin price checks
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Compare the unit price, then look at the sale. Follow for more Austin price checks.
+caption: A price cut makes a carton cheaper than it was, not always cheaper than the one next to it.
+cta: Follow for more Austin price checks.
+claims:
+- id: prices
+  text: Vital sale $6.57 vs CM $5.98
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

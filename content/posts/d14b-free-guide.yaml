@@ -1,0 +1,61 @@
+id: d14b-free-guide
+day: 14
+slot: B
+format: carousel
+series: ask_austin
+topic: Free Austin local food guide (signup test)
+hooks:
+- style: local
+  say: 'Free: the Austin local food guide'
+  screen: 'Free: the Austin local food guide'
+- style: question
+  say: Want one list of Austin markets, farms and pickups?
+  screen: Want one list of Austin markets, farms and pickups?
+- style: number
+  say: 4 markets, 2 farm preorders, 1 free guide
+  screen: 4 markets, 2 farm preorders, 1 free guide
+slides:
+- type: cover
+  title: ''
+  sub: Markets, farm preorders and real prices
+- type: list
+  title: What's in it
+  items:
+  - text: Austin-area market days and addresses
+  - text: Farms with preorder pickup
+  - text: Dated grocery vs farm prices
+  - text: What other shoppers saw sold out
+- type: cta
+  title: 'Get it free: link in bio'
+  body: Tell us what you want to find locally.
+caption: We're putting together a free Austin local food guide. Get it from the link in bio.
+cta: Get the free guide from the link in bio.
+claims:
+- id: markets
+  text: market schedules
+  type: general
+  sources:
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd'
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round'
+  - url: https://bartoncreekfarmersmarket.org
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy'
+  - url: https://texasfarmersmarket.org/bell/
+    checked: '2026-12-02'
+    kind: market_organizer
+    evidence: 'TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park'
+series_label: ASK AUSTIN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,95 @@
+id: d02a-unit-price-tag
+day: 2
+slot: A
+format: reel
+series: smart_tip
+topic: The shelf-tag unit price, shown with H-E-B egg prices
+hooks:
+- style: number
+  say: Same store. Eggs from 14 cents to 79 cents each.
+  screen: 14¢ to 79¢ per egg
+- style: warning
+  say: Stop comparing grocery prices by the sticker.
+  screen: Stop comparing by the sticker
+- style: question
+  say: Which number on the price tag actually matters?
+  screen: Which number on the tag matters?
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Read the small number on the tag
+- visual: fact
+  kicker: Unit price
+  screen: Price per egg, ounce or pound
+  sub: It's how you compare different sizes and brands.
+  say: The small number on the shelf tag is the unit price. It lets you compare different sizes and brands.
+- visual: bars
+  screen: Price per egg, H-E-B SoCo
+  data:
+  - label: Hill Country Fare large white
+    value: 0.14
+    display: 14¢
+  - label: H-E-B cage-free large white
+    value: 0.24
+    display: 24¢
+  - label: Central Market pasture-raised, 18 ct
+    value: 0.49
+    display: 49¢
+  - label: Vital Farms organic pasture-raised
+    value: 0.79
+    display: 79¢
+    hi: true
+  source: heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026
+  say: At one Austin H-E-B, eggs ran from 14 cents to 79 cents each.
+- visual: fact
+  screen: Compare per egg, then decide what the label is worth to you
+  say: Compare per egg first. Then decide what the label is worth to you.
+- visual: cta
+  screen: Follow for weekly Austin price checks
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for weekly Austin price checks.
+caption: 'The unit price on the shelf tag is the fastest way to compare.
+
+
+  At H-E-B SoCo (online, Dec 2, 2026): 14¢ per egg for Hill Country Fare large white up to 79¢ for Vital Farms organic
+  pasture-raised.'
+cta: Follow for weekly Austin price checks.
+claims:
+- id: unit
+  text: Unit price compares sizes and brands
+  type: definition
+  sources:
+  - url: https://www.nist.gov/document/2026-hb-130-section-iv-c
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands;
+      applies where stores provide unit pricing'
+- id: range
+  text: 14¢ (Hill Country Fare 12ct $1.67) to 79¢ (Vital Farms organic pasture 12ct $9.49)
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=H-E-B%20grade%20a%20large%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Hill Country Fare Grade A Large
+      White 12ct $1.67'
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+  - url: https://www.heb.com/search?q=cage%20free%20large%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: H-E-B Grade AA Cage Free Large
+      White 12ct $2.86, 18ct $4.29; H-E-B Grade AA Cage Free Large Brown 12ct $2.66'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

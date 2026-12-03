@@ -1,0 +1,73 @@
+id: d05b-five-checks
+day: 5
+slot: B
+format: carousel
+series: smart_tip
+topic: Five checks before paying more for eggs
+hooks:
+- style: number
+  say: 5 checks before you pay more for eggs
+  screen: 5 checks before you pay more for eggs
+- style: warning
+  say: Don't pay the egg premium until you check this
+  screen: Don't pay the egg premium until you check this
+- style: question
+  say: Is the $9 dozen worth it?
+  screen: Is the $9 dozen worth it?
+slides:
+- type: cover
+  title: ''
+  sub: Save for the egg aisle
+- type: list
+  title: Check these
+  items:
+  - text: Unit price per egg on the tag
+  - text: 'The label: cage-free, free-range, pasture-raised, organic'
+  - text: A certifier name, not just a word
+  - text: Sale end date on a price cut
+  - text: Pack date (3-digit day of the year)
+- type: text
+  title: Brown eggs aren't a better tier
+  body: Shell color comes from the hen's breed. Nutrients aren't significantly different.
+  source: USDA FSIS
+- type: cta
+  title: Save this, then send it to your grocery person
+  body: Follow @realgroceries for Austin grocery prices.
+caption: Five things worth checking before you pay more for a dozen.
+cta: Save this for the egg aisle.
+claims:
+- id: unit
+  text: unit price comparison
+  type: definition
+  sources:
+  - url: https://www.nist.gov/document/2026-hb-130-section-iv-c
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands;
+      applies where stores provide unit pricing'
+- id: pack
+  text: pack date day-of-year
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+- id: color
+  text: shell color
+  type: health
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and
+      brown eggs; if dated, sell-by/exp max 30 days after pack date'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

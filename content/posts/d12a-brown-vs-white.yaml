@@ -1,0 +1,57 @@
+id: d12a-brown-vs-white
+day: 12
+slot: A
+format: reel
+series: label_breakdown
+topic: Brown vs white eggs
+hooks:
+- style: myth
+  say: Brown eggs aren't healthier than white eggs.
+  screen: Brown isn't healthier
+- style: question
+  say: Why do brown eggs cost more?
+  screen: Why do brown eggs cost more?
+- style: number
+  say: One egg myth, settled in 20 seconds.
+  screen: One egg myth, 20 seconds
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: ''
+  eggs:
+  - cream
+  - butter
+  - cream
+- visual: fact
+  kicker: USDA
+  screen: The hen's breed sets the shell color
+  say: Shell color comes from the hen's breed.
+- visual: fact
+  screen: 'Nutrients: not significantly different'
+  say: USDA says nutrient levels aren't significantly different between brown and white eggs.
+- visual: cta
+  screen: Send this to the brown-egg person you know
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to the brown egg person you know.
+caption: 'USDA FSIS: the breed of the hen determines shell color, and nutrient levels are not significantly different
+  between white and brown eggs.'
+cta: Send this to the brown-egg person you know.
+claims:
+- id: color
+  text: color from breed, nutrients same
+  type: health
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and
+      brown eggs; if dated, sell-by/exp max 30 days after pack date'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

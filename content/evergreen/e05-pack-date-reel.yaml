@@ -1,0 +1,65 @@
+id: e05-pack-date-reel
+evergreen: true
+priority: 2
+format: reel
+series: evergreen
+topic: Pack date in 20 seconds
+hooks:
+- style: number
+  say: That 3-digit number on your egg carton is a date.
+  screen: That 3-digit number is a date
+- style: question
+  say: How old are the eggs you just bought?
+  screen: How old are your eggs?
+- style: warning
+  say: Check this before you buy eggs.
+  screen: Check this before you buy eggs
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Read the pack date
+  eggs:
+  - cream
+  - cream
+  - butter
+- visual: fact
+  screen: 001 = January 1. 365 = December 31.
+  say: On USDA-graded cartons, the three-digit code is the day of the year the eggs were packed.
+- visual: fact
+  screen: 'Sell-by: optional, max 30 days after packing'
+  say: Sell-by dates are optional. When there is one, it can't be more than thirty days after packing.
+- visual: cta
+  screen: Check your fridge
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Go check your fridge, and follow for more.
+caption: The pack date is the day of the year the eggs were packed (USDA AMS). Sell-by dates are optional; if present,
+  max 30 days after packing (USDA FSIS).
+cta: Check your fridge and follow for more.
+claims:
+- id: pack
+  text: pack date
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+- id: sell
+  text: sell-by
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and
+      brown eggs; if dated, sell-by/exp max 30 days after pack date'
+series_label: GROCERY BASICS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

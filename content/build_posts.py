@@ -1,0 +1,869 @@
+"""Source of truth for the launch calendar. Writes content/posts/*.yaml,
+content/evergreen/*.yaml and content/calendar.csv.
+
+Every material claim lists its sources (url, checked date, kind, evidence).
+Anything not yet verified goes in verification_gaps, which blocks scheduling
+until someone resolves it; the pipeline then uses an evergreen post instead.
+"""
+from __future__ import annotations
+
+import csv
+from pathlib import Path
+
+import yaml
+
+HERE = Path(__file__).resolve().parent
+C = "2026-12-02"  # date checked
+
+
+def src(url, kind, evidence, checked=C):
+    return {"url": url, "checked": checked, "kind": kind, "evidence": evidence}
+
+
+S = {
+    "ams_qa": src("https://www.ams.usda.gov/publications/qa-shell-eggs", "standard",
+                  "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; "
+                  "free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"),
+    "usda_blog": src("https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
+                     "standard", "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"),
+    "fr_2024": src("https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf", "standard",
+                   "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"),
+    "ch_pasture": src("https://certifiedhumane.org/?p=151", "standard",
+                      "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"),
+    "ch_truth": src("https://certifiedhumane.org/truth-in-labeling/", "standard",
+                    "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"),
+    "org_req": src("https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
+                   "standard", "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"),
+    "olps_fr": src("https://www.govinfo.gov/content/pkg/FR-2023-11-02/html/2023-23726.htm", "standard",
+                   "OLPS final rule published 2023-11-02, effective 2024-01-02; layer operations certified before 2025 "
+                   "have until 2029-01-02 for outdoor space rules"),
+    "olps_fact": src("https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf", "standard",
+                     "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"),
+    "fsis_eggs": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+                     "standard", "FSIS: breed of hen determines shell color; nutrient levels not significantly different "
+                     "in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"),
+    "fsis_terms": src("https://www.fsis.usda.gov/es/node/3311", "standard",
+                      "FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed"),
+    "nist": src("https://www.nist.gov/document/2026-hb-130-section-iv-c", "standard",
+                "NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands; "
+                "applies where stores provide unit pricing"),
+    "fsis_grass": src("https://www.govinfo.gov/content/pkg/FR-2019-12-27/pdf/2019-27845.pdf", "standard",
+                      "FSIS 2019 guideline: grass fed = only grass or forage after weaning"),
+    "sec_vital": src("https://www.sec.gov/Archives/edgar/data/1579733/000095017025028365/0000950170-25-028365-index.htm",
+                     "standard", "Vital Farms SEC filing: headquarters 3601 S Congress Ave, Austin TX"),
+    "sfc": src("https://sustainablefoodcenter.org/farmers-market", "market_organizer",
+               "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"),
+    "tfm_mueller": src("https://texasfarmersmarket.org/mueller", "market_organizer",
+                       "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"),
+    "tfm_bell": src("https://texasfarmersmarket.org/bell/", "market_organizer",
+                    "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"),
+    "barton": src("https://bartoncreekfarmersmarket.org", "market_organizer",
+                  "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"),
+    "richardson": src("https://richardsonfarms.com/order-form/", "farm_storefront",
+                      "Richardson Farms eggs $8.00/dozen, 1-6 dozen, order by Friday noon, Saturday pickup at Barton "
+                      "Creek market, Wolf Ranch Georgetown, or Rockdale farm store; no minimum or fee listed"),
+    "shirttail": src("https://shirttailcreekfarm.com/collections/eggs-new-menu", "farm_storefront",
+                     "Shirttail Creek Farm eggs $9.75/dozen, pickup only; organizer page: preorder by Friday 3pm "
+                     "for Sunday Mueller pickup"),
+}
+
+
+def heb(q, evidence):
+    return src("https://www.heb.com/search?q=" + q, "retailer_listing",
+               "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: " + evidence)
+
+
+HEB_PASTURE = heb("pasture%20raised%20eggs", "Central Market Pasture Raised 12ct $5.98, 18ct $8.87; Vital Farms "
+                  "Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital Farms Organic Pasture "
+                  "Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98")
+HEB_CAGEFREE = heb("cage%20free%20large%20eggs", "H-E-B Grade AA Cage Free Large White 12ct $2.86, 18ct $4.29; "
+                   "H-E-B Grade AA Cage Free Large Brown 12ct $2.66")
+HEB_BASIC = heb("H-E-B%20grade%20a%20large%20eggs", "Hill Country Fare Grade A Large White 12ct $1.67")
+
+FOLLOW = "Follow @realgroceries for Austin grocery prices."
+
+SERIES = {
+    "label_breakdown": "LABEL BREAKDOWN", "smart_tip": "SMART GROCERY TIP", "ask_austin": "ASK AUSTIN",
+    "farm_price": "IS IT CHEAPER FROM THE FARM?", "how_raised": "HOW IT WAS RAISED",
+    "shop_austin": "SHOP AUSTIN THIS WEEKEND", "evergreen": "GROCERY BASICS",
+}
+
+
+def H(style, say, screen=None):
+    return {"style": style, "say": say, "screen": screen or say}
+
+
+def claim(cid, text, ctype, *sources):
+    return {"id": cid, "text": text, "type": ctype, "sources": list(sources)}
+
+
+POSTS: list[dict] = []
+EVERGREEN: list[dict] = []
+
+
+def post(**kw):
+    kw.setdefault("series_label", SERIES[kw["series"]])
+    kw.setdefault("requires_footage_approval", False)
+    kw.setdefault("verification_gaps", [])
+    kw.setdefault("hashtags", ["#austin", "#atx", "#austinfood", "#groceryshopping"])
+    (EVERGREEN if kw.get("evergreen") else POSTS).append(kw)
+
+
+# =========================================================== WEEK 1
+post(id="d01a-egg-labels", day=1, slot="A", format="reel", series="label_breakdown",
+     topic="Cage-free, free-range, pasture-raised and organic eggs",
+     hooks=[H("myth", "Cage-free doesn't mean the hens went outside.", "Cage-free doesn't mean outside"),
+            H("number", "Four egg labels. Four very different promises.", "4 egg labels, 4 different promises"),
+            H("local", "Standing at the egg wall in Austin? Here's what the labels mean.", "Reading the Austin egg wall")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "What each egg label tells you", "eggs": ["cream", "butter", "cream"]},
+         {"visual": "fact", "kicker": "Cage-free", "screen": "Indoors, room to move",
+          "sub": "USDA: hens roam inside the barn. No outdoor access required.",
+          "say": "Cage-free means hens can move around inside a barn. USDA doesn't require any time outdoors."},
+         {"visual": "fact", "kicker": "Free-range", "screen": "Cage-free plus outdoor access",
+          "sub": "USDA sets no minimum time or space outside.",
+          "say": "Free-range adds access to the outdoors. USDA sets no minimum for how much space or time."},
+         {"visual": "fact", "kicker": "Pasture-raised", "screen": "No USDA definition",
+          "sub": "Certified Humane's standard: 108 sq ft of rotated pasture per bird.",
+          "say": "Pasture-raised has no USDA definition, so look for a certifier. Certified Humane requires about 108 square feet of pasture per bird."},
+         {"visual": "fact", "kicker": "Organic", "screen": "Organic feed. No antibiotics. Outdoor access.",
+          "say": "Organic means organic feed, no antibiotics, and outdoor access all year."},
+         {"visual": "list", "screen": "Still worth asking", "items": [
+             {"mark": "q", "text": "Which certifier is on the carton?"},
+             {"mark": "q", "text": "How much time do hens spend outside?"},
+             {"mark": "q", "text": "What does 'outdoors' look like there?"}],
+          "say": "Still worth asking: which certifier, and what outdoors actually looks like."},
+         {"visual": "cta", "screen": "Save this for your next egg run", "sub": FOLLOW,
+          "say": "Save this for your next egg run, and follow for Austin prices."}],
+     caption="Four egg labels, four different promises.\n\nCage-free: hens move freely inside a barn.\n"
+             "Free-range: cage-free plus outdoor access. USDA sets no minimum time or space.\n"
+             "Pasture-raised: no USDA definition. Certified Humane's standard is 108 sq ft of rotated pasture per bird.\n"
+             "Organic: organic feed, no antibiotics, year-round outdoor access.",
+     cta="Save this for your next egg run.",
+     first_comment="Sources: USDA AMS shell egg Q&A (ams.usda.gov/publications/qa-shell-eggs), USDA blog on cage-free "
+                   "and free-range, Certified Humane pasture-raised standard (certifiedhumane.org), USDA organic livestock "
+                   "requirements (ams.usda.gov). Checked Dec 2, 2026.",
+     claims=[claim("cagefree", "Cage-free hens roam indoors; no outdoor access required", "definition", S["ams_qa"]),
+             claim("freerange", "Free-range adds outdoor access; USDA sets no minimum", "definition", S["ams_qa"], S["usda_blog"], S["fr_2024"]),
+             claim("pasture", "Pasture-raised has no USDA definition; Certified Humane requires 108 sq ft per bird, rotated",
+                   "definition", S["fr_2024"], S["ch_pasture"], S["ch_truth"]),
+             claim("organic", "Organic: organic feed, no antibiotics, year-round outdoor access", "definition", S["org_req"], S["olps_fact"])],
+     sample=True)
+
+post(id="d01b-carton-size-math", day=1, slot="B", format="carousel", series="smart_tip",
+     topic="Does a bigger egg carton save money? H-E-B SoCo prices",
+     hooks=[H("number", "Bigger carton saved me 7 cents a dozen"),
+            H("question", "Is the 18-pack of eggs actually cheaper?"),
+            H("local", "Austin egg math: 12 vs 18 at H-E-B")],
+     chosen_hook=1,
+     slides=[
+         {"type": "cover", "title": "", "sub": "We checked egg prices at H-E-B SoCo on Dec 2"},
+         {"type": "compare", "title": "Central Market pasture-raised",
+          "cards": [{"label": "12 ct · $5.98", "price": "$5.98", },
+                    {"label": "18 ct · $8.87", "price": "$5.91", "hi": True}],
+          "body": "The 18-pack saves 7 cents per dozen.",
+          "source": "H-E-B SoCo, Austin · heb.com listing · checked Dec 2, 2026"},
+         {"type": "compare", "title": "Vital Farms pasture-raised, regular price",
+          "cards": [{"label": "12 ct · $7.46", "price": "$7.46", },
+                    {"label": "18 ct · $11.14", "price": "$7.43", "hi": True}],
+          "body": "3 cents per dozen. Both were on a price cut that day ($6.57 and $9.67), so check the sale tag too.",
+          "source": "H-E-B SoCo, Austin · heb.com listing · checked Dec 2, 2026"},
+         {"type": "compare", "title": "H-E-B cage-free large white",
+          "cards": [{"label": "12 ct · $2.86", "price": "$2.86", },
+                    {"label": "18 ct · $4.29", "price": "$2.86", }],
+          "body": "Zero savings. Same price per egg.",
+          "source": "H-E-B SoCo, Austin · heb.com listing · checked Dec 2, 2026"},
+         {"type": "text", "title": "The label changed the price more than the size",
+          "body": "Same store, per dozen: $2.86 for H-E-B cage-free white vs $5.98 for Central Market pasture-raised. "
+                  "Carton size moved the price 0 to 7 cents. The label tier moved it about $3."},
+         {"type": "list", "title": "Before you pay more for eggs, check", "items": [
+             {"text": "The unit price on the shelf tag (per count)"},
+             {"text": "Whether the lower price is a temporary price cut"},
+             {"text": "Egg size: large vs extra large"},
+             {"text": "Which label and certifier you're paying for"}]},
+         {"type": "cta", "title": "Which Austin store should we price-check next?",
+          "body": "Comment the store. We'll post what we find."}],
+     caption="We compared 12 vs 18 egg cartons at H-E-B SoCo (online prices, checked Dec 2, 2026).\n\n"
+             "Central Market pasture-raised: 7¢ per dozen cheaper in the 18 ct.\n"
+             "Vital Farms pasture-raised (regular price): 3¢.\nH-E-B cage-free white: 0¢.\n\n"
+             "Prices change and vary by store. Online listings don't confirm shelf stock.",
+     cta="Comment the Austin store we should price-check next.",
+     claims=[claim("cm", "Central Market pasture-raised 12ct $5.98, 18ct $8.87 ($5.91/doz)", "price", HEB_PASTURE),
+             claim("vital", "Vital Farms pasture-raised reg $7.46 (12) and $11.14 (18); price cut $6.57/$9.67", "price", HEB_PASTURE),
+             claim("hebcf", "H-E-B cage-free large white 12ct $2.86, 18ct $4.29", "price", HEB_CAGEFREE),
+             claim("unit", "Unit price lets you compare across package sizes", "definition", S["nist"])],
+     sample=True)
+
+post(id="d02a-unit-price-tag", day=2, slot="A", format="reel", series="smart_tip",
+     topic="The shelf-tag unit price, shown with H-E-B egg prices",
+     hooks=[H("number", "Same store. Eggs from 14 cents to 79 cents each.", "14¢ to 79¢ per egg"),
+            H("warning", "Stop comparing grocery prices by the sticker.", "Stop comparing by the sticker"),
+            H("question", "Which number on the price tag actually matters?", "Which number on the tag matters?")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Read the small number on the tag"},
+         {"visual": "fact", "kicker": "Unit price", "screen": "Price per egg, ounce or pound",
+          "sub": "It's how you compare different sizes and brands.",
+          "say": "The small number on the shelf tag is the unit price. It lets you compare different sizes and brands."},
+         {"visual": "bars", "screen": "Price per egg, H-E-B SoCo", "data": [
+             {"label": "Hill Country Fare large white", "value": 0.14, "display": "14¢"},
+             {"label": "H-E-B cage-free large white", "value": 0.24, "display": "24¢"},
+             {"label": "Central Market pasture-raised, 18 ct", "value": 0.49, "display": "49¢"},
+             {"label": "Vital Farms organic pasture-raised", "value": 0.79, "display": "79¢", "hi": True}],
+          "source": "heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026",
+          "say": "At one Austin H-E-B, eggs ran from 14 cents to 79 cents each."},
+         {"visual": "fact", "screen": "Compare per egg, then decide what the label is worth to you",
+          "say": "Compare per egg first. Then decide what the label is worth to you."},
+         {"visual": "cta", "screen": "Follow for weekly Austin price checks", "sub": FOLLOW,
+          "say": "Follow for weekly Austin price checks."}],
+     caption="The unit price on the shelf tag is the fastest way to compare.\n\nAt H-E-B SoCo (online, Dec 2, 2026): "
+             "14¢ per egg for Hill Country Fare large white up to 79¢ for Vital Farms organic pasture-raised.",
+     cta="Follow for weekly Austin price checks.",
+     claims=[claim("unit", "Unit price compares sizes and brands", "definition", S["nist"]),
+             claim("range", "14¢ (Hill Country Fare 12ct $1.67) to 79¢ (Vital Farms organic pasture 12ct $9.49)", "price",
+                   HEB_BASIC, HEB_PASTURE, HEB_CAGEFREE)])
+
+post(id="d02b-ask-which-store", day=2, slot="B", format="carousel", series="ask_austin",
+     topic="Which Austin store should we price-check next?",
+     hooks=[H("question", "Which Austin store should we price-check next?"),
+            H("local", "Austin, pick our next grocery price check"),
+            H("number", "1 store down. Where next, Austin?")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "We started with eggs at H-E-B SoCo"},
+         {"type": "text", "title": "What we're tracking",
+          "body": "Price per dozen or per pound, the store and the date we checked. No guesses."},
+         {"type": "list", "title": "Vote in the comments", "items": [
+             {"mark": "q", "text": "Another H-E-B (tell us which one)"},
+             {"mark": "q", "text": "Central Market, Whole Foods, Sprouts or Trader Joe's"},
+             {"mark": "q", "text": "Costco or another warehouse store"},
+             {"mark": "q", "text": "A farmers market or a farm stand"}]},
+         {"type": "cta", "title": "Comment one store and one item", "body": "Most-requested pair gets checked first."}],
+     caption="Austin, where should we check prices next? Tell us the store and the item you buy every week.",
+     cta="Comment one store and one item.",
+     claims=[claim("started", "We checked egg prices at H-E-B SoCo on Dec 2, 2026", "general", HEB_PASTURE)])
+
+post(id="d03a-free-range", day=3, slot="A", format="reel", series="label_breakdown",
+     topic="What free-range means under USDA",
+     hooks=[H("myth", "Free-range eggs have no minimum time outside.", "Free-range has no minimum time outside"),
+            H("question", "How long are free-range hens actually outside?", "How long are free-range hens outside?"),
+            H("warning", "Paying extra for free-range? Read this first.", "Paying extra for free-range?")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "What USDA requires, and what it doesn't"},
+         {"visual": "fact", "kicker": "USDA says", "screen": "Cage-free, plus access to the outdoors",
+          "say": "For USDA-graded eggs, free-range means cage-free hens with access to the outdoors during the laying cycle."},
+         {"visual": "fact", "kicker": "USDA doesn't say", "screen": "How much space. How much time.",
+          "say": "USDA doesn't set how much outdoor space or how much time."},
+         {"visual": "list", "screen": "Ask the seller", "items": [
+             {"mark": "q", "text": "How big is the outdoor area?"},
+             {"mark": "q", "text": "Is there shade and cover outside?"},
+             {"mark": "q", "text": "Is a third party auditing it?"}],
+          "say": "So ask: how big is the outdoor area, is there cover, and who audits it?"},
+         {"visual": "cta", "screen": "Send this to whoever buys the eggs", "sub": FOLLOW,
+          "say": "Send this to whoever buys the eggs at your house."}],
+     caption="Free-range = cage-free + outdoor access during the laying cycle (USDA). USDA sets no minimum outdoor space "
+             "or time, so a third-party certifier tells you more than the word alone.",
+     cta="Send this to whoever buys the eggs.",
+     first_comment="Sources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice, "
+                   "Sept 10, 2024. Checked Dec 2, 2026.",
+     claims=[claim("fr", "Free-range = cage-free + outdoor access during laying cycle", "definition", S["ams_qa"], S["usda_blog"]),
+             claim("nomin", "No USDA minimum outdoor space or time", "definition", S["fr_2024"], S["ams_qa"])])
+
+post(id="d03b-egg-cheat-sheet", day=3, slot="B", format="carousel", series="label_breakdown",
+     topic="Egg label cheat sheet",
+     hooks=[H("number", "The egg label cheat sheet (save it)"),
+            H("question", "Which egg label means what?"),
+            H("local", "Austin egg aisle cheat sheet")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "5 labels in one swipe"},
+         {"type": "text", "title": "Cage-free", "body": "Hens roam vertically and horizontally inside a barn. No outdoor requirement.",
+          "source": "USDA AMS shell egg Q&A"},
+         {"type": "text", "title": "Free-range", "body": "Cage-free plus outdoor access during the laying cycle. No set minimum time or space.",
+          "source": "USDA AMS; USDA blog"},
+         {"type": "text", "title": "Pasture-raised", "body": "No USDA definition. Certified Humane's version: 2.5 acres per 1,000 birds (about 108 sq ft each), rotated.",
+          "source": "FSIS 2024 notice; certifiedhumane.org"},
+         {"type": "text", "title": "USDA Organic", "body": "Organic feed, no antibiotics, year-round outdoor access. Porches don't count as outdoors.",
+          "source": "USDA AMS organic livestock requirements; OLPS fact sheet"},
+         {"type": "text", "title": "Brown vs white", "body": "The hen's breed sets shell color. Nutrients aren't significantly different.",
+          "source": "USDA FSIS shell eggs from farm to table"},
+         {"type": "cta", "title": "Save this for your next grocery run", "body": FOLLOW}],
+     caption="Save this before your next egg run. Sources on each slide; checked Dec 2, 2026.",
+     cta="Save this for your next grocery run.",
+     claims=[claim("cf", "cage-free definition", "definition", S["ams_qa"]),
+             claim("fr", "free-range definition", "definition", S["ams_qa"], S["usda_blog"]),
+             claim("pr", "pasture-raised: no USDA def; CH standard", "definition", S["fr_2024"], S["ch_pasture"], S["ch_truth"]),
+             claim("org", "organic layer rules", "definition", S["org_req"], S["olps_fact"]),
+             claim("color", "shell color from breed; nutrients not significantly different", "health", S["fsis_eggs"])])
+
+post(id="d04a-egg-price-range", day=4, slot="A", format="reel", series="smart_tip",
+     topic="Twelve eggs, one Austin store: $1.67 to $9.49",
+     hooks=[H("number", "Twelve eggs at one Austin store: $1.67 to $9.49.", "12 eggs: $1.67 to $9.49"),
+            H("question", "Why do a dozen eggs cost $1.67 or $9.49?", "$1.67 or $9.49?"),
+            H("local", "We priced the whole egg wall at an Austin H-E-B.", "We priced the egg wall")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Same store. Same day. Per dozen."},
+         {"visual": "bars", "screen": "Per dozen, H-E-B SoCo", "data": [
+             {"label": "Hill Country Fare large white", "value": 1.67},
+             {"label": "H-E-B cage-free large white", "value": 2.86},
+             {"label": "Central Market pasture-raised", "value": 5.98},
+             {"label": "Vital Farms pasture-raised (reg.)", "value": 7.46},
+             {"label": "Vital Farms organic pasture-raised", "value": 9.49, "hi": True}],
+          "source": "heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026",
+          "say": "At one Austin H-E-B, a dozen large eggs ranged from a dollar sixty-seven to nine forty-nine."},
+         {"visual": "fact", "screen": "Most of the gap is the label", "sub": "Cage-free, pasture-raised, organic, brand.",
+          "say": "Most of that gap is the label: cage-free, pasture-raised, organic, and the brand."},
+         {"visual": "cta", "screen": "Which dozen do you buy?", "sub": "Tell us in the comments",
+          "say": "Which dozen do you buy? Tell us in the comments."}],
+     caption="One Austin H-E-B, one day, per dozen (online prices, SoCo store, Dec 2, 2026): $1.67 to $9.49.",
+     cta="Comment which dozen you buy.",
+     claims=[claim("range", "Per dozen $1.67 to $9.49 at H-E-B SoCo", "price", HEB_BASIC, HEB_CAGEFREE, HEB_PASTURE)])
+
+post(id="d04b-ask-buy-from-farm", day=4, slot="B", format="carousel", series="ask_austin",
+     topic="What's the one grocery you'd buy directly from a farm?",
+     hooks=[H("question", "What's one grocery you'd buy straight from a farm?"),
+            H("local", "Austin: which grocery should come from a farm?"),
+            H("number", "One item. Straight from a Texas farm. Which?")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "We're mapping local options around Austin"},
+         {"type": "list", "title": "Some Austin-area markets list vendors selling", "items": [
+             {"text": "Eggs"}, {"text": "Beef, pork and lamb"}, {"text": "Seasonal vegetables"}, {"text": "Goat milk products"}],
+          "source": "Vendor lists: texasfarmersmarket.org, bartoncreekfarmersmarket.org (checked Dec 2, 2026)"},
+         {"type": "cta", "title": "Comment the one item you'd buy direct", "body": "We'll find who sells it and what it costs."}],
+     caption="If you could buy one grocery straight from a farm near Austin, what would it be?",
+     cta="Comment the one item.",
+     claims=[claim("vendors", "Austin-area market organizers list vendors selling eggs, meat, vegetables, goat milk",
+                   "general", S["tfm_mueller"], S["barton"])])
+
+post(id="d05a-organic-eggs", day=5, slot="A", format="reel", series="label_breakdown",
+     topic="What the USDA Organic seal requires for eggs",
+     hooks=[H("number", "Three things the organic seal requires for eggs.", "3 things organic eggs require"),
+            H("myth", "Organic eggs aren't just about the feed.", "Organic isn't just the feed"),
+            H("question", "What are you paying for with organic eggs?", "What does organic buy you?")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA Organic, for laying hens"},
+         {"visual": "list", "screen": "The seal requires", "items": [
+             {"text": "100% organic feed"}, {"text": "No antibiotics"}, {"text": "Year-round outdoor access"}],
+          "say": "The USDA organic seal on eggs means organic feed, no antibiotics, and outdoor access all year."},
+         {"visual": "fact", "kicker": "New rule", "screen": "Porches no longer count as outdoors",
+          "sub": "Farms certified before 2025 have until Jan 2029 for the space rules.",
+          "say": "Under USDA's newer rule, a covered porch no longer counts as outdoors. Older farms have until 2029 to meet the space rules."},
+         {"visual": "cta", "screen": "Follow for the next label", "sub": FOLLOW,
+          "say": "Follow for the next label breakdown."}],
+     caption="USDA Organic eggs: organic feed, no antibiotics, year-round outdoor access. The Organic Livestock and Poultry "
+             "Standards rule says porches don't count as outdoor space; layer farms certified before 2025 have until "
+             "Jan 2, 2029 for the outdoor space requirements.",
+     cta="Follow for the next label breakdown.",
+     claims=[claim("org", "organic layer requirements", "definition", S["org_req"], S["olps_fact"]),
+             claim("olps", "OLPS: porches not outdoors; 2029 compliance for pre-2025 layer farms", "definition",
+                   S["olps_fr"], S["olps_fact"])])
+
+post(id="d05b-five-checks", day=5, slot="B", format="carousel", series="smart_tip",
+     topic="Five checks before paying more for eggs",
+     hooks=[H("number", "5 checks before you pay more for eggs"),
+            H("warning", "Don't pay the egg premium until you check this"),
+            H("question", "Is the $9 dozen worth it?")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Save for the egg aisle"},
+         {"type": "list", "title": "Check these", "items": [
+             {"text": "Unit price per egg on the tag"},
+             {"text": "The label: cage-free, free-range, pasture-raised, organic"},
+             {"text": "A certifier name, not just a word"},
+             {"text": "Sale end date on a price cut"},
+             {"text": "Pack date (3-digit day of the year)"}]},
+         {"type": "text", "title": "Brown eggs aren't a better tier",
+          "body": "Shell color comes from the hen's breed. Nutrients aren't significantly different.",
+          "source": "USDA FSIS"},
+         {"type": "cta", "title": "Save this, then send it to your grocery person", "body": FOLLOW}],
+     caption="Five things worth checking before you pay more for a dozen.",
+     cta="Save this for the egg aisle.",
+     claims=[claim("unit", "unit price comparison", "definition", S["nist"]),
+             claim("pack", "pack date day-of-year", "definition", S["ams_qa"]),
+             claim("color", "shell color", "health", S["fsis_eggs"])])
+
+post(id="d06a-natural-label", day=6, slot="A", format="reel", series="label_breakdown",
+     topic="'Natural' on meat and poultry",
+     hooks=[H("myth", "'Natural' on meat is about ingredients, not the farm.", "'Natural' is about ingredients"),
+            H("question", "What does 'natural' on a meat label mean?", "What does 'natural' mean?"),
+            H("warning", "Don't pay extra for 'natural' until you know this.", "Before you pay for 'natural'")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA's definition for meat and poultry"},
+         {"visual": "list", "screen": "'Natural' means", "items": [
+             {"text": "No artificial ingredients"}, {"text": "No added color"}, {"text": "Minimally processed"}],
+          "say": "On meat and poultry, USDA says natural means no artificial ingredients, no added color, and minimal processing."},
+         {"visual": "fact", "screen": "The definition covers ingredients and processing",
+          "sub": "For how animals were raised, look for a separate claim or certifier.",
+          "say": "That definition is about ingredients and processing. For how the animals were raised, look for a separate claim."},
+         {"visual": "cta", "screen": "Which label should we break down next?", "sub": "Comment it",
+          "say": "Which label should we break down next? Comment it."}],
+     caption="USDA FSIS: 'natural' = no artificial ingredient or added color, minimally processed. The definition is about "
+             "ingredients and processing. Raising claims (like grass-fed or free-range) are separate.",
+     cta="Comment the label we should break down next.",
+     claims=[claim("nat", "FSIS definition of natural", "definition", S["fsis_terms"])])
+
+post(id="d06b-unit-tag-anatomy", day=6, slot="B", format="carousel", series="smart_tip",
+     topic="How to read a shelf tag",
+     hooks=[H("number", "3 numbers on a shelf tag. Only 1 compares."),
+            H("question", "Which number on the shelf tag should you trust?"),
+            H("warning", "The big price on the tag can mislead you")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "A 30-second skill that saves money every week"},
+         {"type": "text", "title": "Big number: what you pay",
+          "body": "Useful at checkout. Useless for comparing a 12-pack to an 18-pack."},
+         {"type": "text", "title": "Small number: unit price",
+          "body": "Price per count, ounce or pound. This is the one to compare.", "source": "NIST Handbook 130, unit pricing"},
+         {"type": "compare", "title": "Example from H-E-B SoCo, Dec 2",
+          "cards": [{"label": "Vital Farms 12 ct (sale)", "price": "$0.55", "unit": "per egg"},
+                    {"label": "Vital Farms 18 ct (sale)", "price": "$0.54", "unit": "per egg", "hi": True}],
+          "source": "heb.com listing, H-E-B SoCo, checked Dec 2, 2026"},
+         {"type": "cta", "title": "Save this and try it on your next trip", "body": FOLLOW}],
+     caption="Compare the unit price, not the sticker price.",
+     cta="Save this and try it on your next trip.",
+     claims=[claim("unit", "unit price definition", "definition", S["nist"]),
+             claim("vital", "Vital Farms sale 12ct $0.55/ct, 18ct $0.54/ct", "price", HEB_PASTURE)])
+
+post(id="d07a-store-vs-name-brand", day=7, slot="A", format="reel", series="smart_tip",
+     topic="Store brand vs name brand pasture-raised eggs",
+     hooks=[H("number", "Same label, $1.48 apart per dozen.", "Same label. $1.48 apart."),
+            H("question", "Store-brand pasture-raised eggs or Vital Farms?", "Store brand or Vital Farms?"),
+            H("local", "Vital Farms is based in Austin. Here's how its eggs price out.", "Austin's egg brand vs the store brand")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Pasture-raised, 12 large, H-E-B SoCo"},
+         {"visual": "bars", "screen": "Per dozen, regular price", "data": [
+             {"label": "Central Market pasture-raised", "value": 5.98},
+             {"label": "Vital Farms pasture-raised", "value": 7.46, "hi": True}],
+          "source": "heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026. Vital Farms was on a price cut to $6.57.",
+          "say": "Both say pasture-raised. At regular price, the store brand was a dollar forty-eight less per dozen."},
+         {"visual": "fact", "screen": "Same word. Check whose standard is behind it.",
+          "say": "Same word on both cartons. Check which certifier stands behind it."},
+         {"visual": "cta", "screen": "Want us to compare their standards?", "sub": "Comment YES",
+          "say": "Want us to compare their standards side by side? Comment yes."}],
+     caption="Pasture-raised, 12 large, H-E-B SoCo (online, Dec 2, 2026): Central Market $5.98; Vital Farms $7.46 regular "
+             "($6.57 on a price cut). Vital Farms is headquartered in Austin per its SEC filing.",
+     cta="Comment YES for a side-by-side of their standards.",
+     claims=[claim("prices", "CM $5.98 vs Vital $7.46 regular", "price", HEB_PASTURE),
+             claim("hq", "Vital Farms HQ in Austin", "general", S["sec_vital"])])
+
+post(id="d07b-austin-markets", day=7, slot="B", format="carousel", series="ask_austin",
+     topic="Austin farmers markets this winter, and which one people use",
+     hooks=[H("local", "Austin's farmers markets changed this month"),
+            H("question", "Which Austin farmers market do you actually shop?"),
+            H("number", "4 Austin-area farmers markets, one swipe")],
+     chosen_hook=0,
+     slides=[
+         {"type": "cover", "title": "", "sub": "Days, hours and addresses, checked Dec 2, 2026"},
+         {"type": "text", "title": "SFC Farmers' Market",
+          "body": "From Dec 5: one combined market. Saturdays 9am to 1pm, Toney Burger Center, 3200 Jones Rd. Republic Square is no longer the spot.",
+          "source": "sustainablefoodcenter.org/farmers-market"},
+         {"type": "text", "title": "Texas Farmers' Market at Mueller",
+          "body": "Sundays 10am to 2pm, 2006 Philomena St. Year-round.", "source": "texasfarmersmarket.org/mueller"},
+         {"type": "text", "title": "Barton Creek Farmers Market",
+          "body": "Saturdays 9am to 1pm, 2901 S Capital of Texas Hwy.", "source": "bartoncreekfarmersmarket.org"},
+         {"type": "text", "title": "Texas Farmers' Market at Bell (Cedar Park)",
+          "body": "Saturdays 9am to 1pm, 200 S Bell Blvd. This is the market that used to be at Lakeline.",
+          "source": "texasfarmersmarket.org/bell"},
+         {"type": "cta", "title": "Which one do you actually shop?", "body": "Comment the market and the one thing you always buy there."}],
+     caption="Austin-area farmers markets, checked with each organizer on Dec 2, 2026. Hours can change for holidays and "
+             "weather, so check the organizer before you go.",
+     cta="Comment your market and the one thing you always buy.",
+     claims=[claim("sfc", "SFC combined market from Dec 5, Sat 9-1 Toney Burger", "general", S["sfc"]),
+             claim("mueller", "Mueller Sun 10-2", "general", S["tfm_mueller"]),
+             claim("barton", "Barton Creek Sat 9-1", "general", S["barton"]),
+             claim("bell", "TFM at Bell Sat 9-1, formerly Lakeline", "general", S["tfm_bell"])])
+
+# =========================================================== WEEK 2
+FARM_GAPS = ["Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting",
+             "Confirm from each farm's own page how its hens are raised so the comparison is like for like"]
+
+post(id="d08a-farm-eggs-cheaper", day=8, slot="A", format="reel", series="farm_price",
+     topic="Pasture-raised eggs: grocery store vs market vendor vs farm direct",
+     hooks=[H("question", "Are farm eggs cheaper than H-E-B? We checked.", "Are farm eggs cheaper?"),
+            H("number", "$5.98, $8.00 or $9.75 for a dozen eggs?", "$5.98, $8.00 or $9.75?"),
+            H("local", "Austin egg prices: store vs market vs farm.", "Store vs market vs farm")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Pasture-raised, per dozen, Austin"},
+         {"visual": "bars", "screen": "Per dozen", "data": [
+             {"label": "Central Market pasture-raised · H-E-B SoCo", "value": 5.98},
+             {"label": "Richardson Farms · preorder, Sat pickup Barton Creek", "value": 8.00},
+             {"label": "Shirttail Creek Farm · preorder, Sun pickup Mueller", "value": 9.75, "hi": True}],
+          "source": "heb.com (H-E-B SoCo), richardsonfarms.com, shirttailcreekfarm.com, checked Dec 2, 2026",
+          "say": "For a dozen eggs, the grocery store came in lowest at five ninety-eight. The farm preorders were eight dollars and nine seventy-five."},
+         {"visual": "list", "screen": "What the farm price includes", "items": [
+             {"text": "You know exactly which farm"}, {"text": "Order by the cutoff for weekend pickup"},
+             {"mark": "q", "text": "Ask how the hens are raised"}],
+          "say": "With the farm, you know exactly who raised them. You order by the cutoff and pick up on the weekend."},
+         {"visual": "cta", "screen": "Would you pay more to buy direct?", "sub": "Comment yes or no, and why",
+          "say": "Would you pay more to buy direct? Comment yes or no, and why."}],
+     caption="Is it cheaper from the farm? Pasture-raised eggs, per dozen, checked Dec 2, 2026:\n"
+             "H-E-B SoCo, Central Market pasture-raised: $5.98\nRichardson Farms preorder (Sat pickup at Barton Creek "
+             "Farmers Market): $8.00\nShirttail Creek Farm preorder (Sun pickup at Mueller): $9.75\n\nThis time the store "
+             "was cheapest.",
+     cta="Comment yes or no: would you pay more to buy direct?",
+     verification_gaps=FARM_GAPS,
+     claims=[claim("heb", "CM pasture 12ct $5.98", "price", HEB_PASTURE),
+             claim("rich", "Richardson $8.00/doz, pickup details", "price", S["richardson"]),
+             claim("shirt", "Shirttail $9.75/doz, Mueller pickup", "price", S["shirttail"])])
+
+post(id="d08b-farm-eggs-details", day=8, slot="B", format="carousel", series="farm_price",
+     topic="How to buy pasture-raised eggs direct near Austin: who, where, when, cost",
+     hooks=[H("local", "How to preorder farm eggs in Austin"),
+            H("number", "2 Austin farm egg preorders, side by side"),
+            H("question", "Where do you pick up farm eggs in Austin?")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Who sells, where to pick up, what it costs"},
+         {"type": "compare", "title": "Per dozen, checked Dec 2",
+          "cards": [{"label": "Richardson Farms", "price": "$8.00", "sub": "1 to 6 dozen"},
+                    {"label": "Shirttail Creek Farm", "price": "$9.75", "sub": "pickup only"}],
+          "source": "richardsonfarms.com/order-form; shirttailcreekfarm.com"},
+         {"type": "text", "title": "Richardson Farms",
+          "body": "Order by Friday noon. Pick up Saturday at Barton Creek Farmers Market, Wolf Ranch in Georgetown, or the Rockdale farm store. No minimum or fee listed."},
+         {"type": "text", "title": "Shirttail Creek Farm",
+          "body": "Preorder by Friday 3pm for Sunday pickup at Texas Farmers' Market at Mueller."},
+         {"type": "text", "title": "Grocery store for comparison",
+          "body": "Central Market pasture-raised, 12 ct: $5.98 at H-E-B SoCo (online)."},
+         {"type": "cta", "title": "Want a weekly list like this for your side of town?", "body": "Tap the link in bio to get the free Austin guide."}],
+     caption="Two farm egg preorders near Austin, with pickup details. Prices and cutoffs checked Dec 2, 2026; confirm "
+             "on the farm's page before you order.",
+     cta="Get the free Austin guide from the link in bio.",
+     verification_gaps=FARM_GAPS,
+     claims=[claim("rich", "Richardson details", "price", S["richardson"]),
+             claim("shirt", "Shirttail details", "price", S["shirttail"]),
+             claim("heb", "CM $5.98", "price", HEB_PASTURE)])
+
+post(id="d09a-grass-fed", day=9, slot="A", format="reel", series="label_breakdown",
+     topic="Grass-fed beef label",
+     hooks=[H("myth", "Grass-fed beef has a USDA-approved meaning. Here it is.", "What grass-fed has to mean"),
+            H("question", "Is grass-fed beef worth the extra cost?", "Is grass-fed worth it?"),
+            H("number", "One word on beef labels, two requirements.", "Grass-fed: 2 requirements")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "What the grass-fed label means on beef"},
+         {"visual": "fact", "kicker": "Grass-fed", "screen": "Only grass or forage after weaning",
+          "say": "USDA guidance says grass-fed cattle eat only grass or forage after weaning."},
+         {"visual": "fact", "screen": "Partly grass? The label has to say how much",
+          "sub": "Example: 85% grass, 15% corn",
+          "say": "If the diet was partly grass, the label has to say how much."},
+         {"visual": "cta", "screen": "Follow for Austin beef prices next", "sub": FOLLOW,
+          "say": "Follow, because Austin beef prices are next."}],
+     caption="Grass-fed on a beef label: only grass or forage after weaning. Partial-grass diets must say the percentage.",
+     cta="Follow for Austin beef prices.",
+     verification_gaps=["Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)"],
+     claims=[claim("gf", "grass-fed definition", "definition", S["fsis_grass"])])
+
+post(id="d09b-how-raised-outdoor-access", day=9, slot="B", format="reel", series="how_raised",
+     topic="Outdoor access: what two egg farms actually show (real footage)",
+     requires_footage_approval=True,
+     hooks=[H("question", "What does 'outdoor access' look like on a real farm?", "What outdoor access looks like"),
+            H("local", "We filmed two Texas egg farms. Here's the difference.", "Two Texas egg farms, side by side"),
+            H("number", "Same label. Two very different farms.", "Same label, two farms")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Real footage, used with permission"},
+         {"visual": "fact", "screen": "PLACEHOLDER: footage clip and verified claims go here",
+          "say": "Placeholder. This post needs approved footage."},
+         {"visual": "cta", "screen": "Follow for How It Was Raised", "say": "Follow for more."}],
+     caption="PLACEHOLDER. Requires approved footage with source, location, date and permission.",
+     cta="Follow for How It Was Raised.",
+     claims=[claim("practice", "Farm-specific outdoor access practice", "practice")])
+
+post(id="d10a-farm-veg-sweet-potato", day=10, slot="A", format="reel", series="farm_price",
+     topic="Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",
+     hooks=[H("question", "Are farmers market sweet potatoes cheaper than H-E-B?", "Market sweet potatoes vs H-E-B"),
+            H("number", "Per pound: store vs market vs farm.", "Per pound: store vs market vs farm"),
+            H("local", "Austin's winter vegetables: where they cost less.", "Austin winter veg prices")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Per pound, Austin"},
+         {"visual": "fact", "screen": "PRICES PENDING VERIFICATION", "say": "Prices pending."},
+         {"visual": "cta", "screen": "Which vegetable next?", "say": "Which vegetable should we check next?"}],
+     caption="Draft: sweet potatoes per pound at H-E-B, a market vendor, and a farm selling direct.",
+     cta="Comment the vegetable we should check next.",
+     verification_gaps=["Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront",
+                        "Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"],
+     claims=[claim("prices", "per-pound prices", "price")])
+
+post(id="d10b-ask-find-locally", day=10, slot="B", format="carousel", series="ask_austin",
+     topic="What do you want to find locally? (guide demand test)",
+     hooks=[H("question", "What do you wish you could find locally in Austin?"),
+            H("local", "Help us build a free Austin local food guide"),
+            H("number", "One question. Free Austin guide.")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "We're building a free guide to farms, stands and markets"},
+         {"type": "list", "title": "Tell us what you'd use", "items": [
+             {"text": "Which markets are open this weekend"},
+             {"text": "Who sells eggs, meat or produce direct"},
+             {"text": "Preorder cutoffs and pickup spots"},
+             {"text": "What sold out early"}]},
+         {"type": "cta", "title": "Get the free guide: link in bio",
+          "body": "The signup asks one optional question: what do you want to find locally?"}],
+     caption="We're building a free Austin local food guide. Sign up from the link in bio and tell us what you want to "
+             "find locally.",
+     cta="Get the free guide from the link in bio.",
+     claims=[claim("markets", "markets exist and have published schedules", "general", S["sfc"], S["tfm_mueller"])])
+
+post(id="d11a-sale-tag", day=11, slot="A", format="reel", series="smart_tip",
+     topic="Price cuts: compare against the regular price",
+     hooks=[H("warning", "That price-cut tag can still be the pricier carton.", "A price cut isn't always the deal"),
+            H("number", "Price cut: 89 cents off. Still check the unit price.", "89¢ off. Still check."),
+            H("question", "Is the sale carton the cheapest one?", "Is the sale carton cheapest?")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Eggs at H-E-B SoCo"},
+         {"visual": "bars", "screen": "Per dozen, pasture-raised 12 ct", "data": [
+             {"label": "Central Market (no sale)", "value": 5.98},
+             {"label": "Vital Farms (price cut)", "value": 6.57, "hi": True}],
+          "source": "heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026",
+          "say": "The Vital Farms carton had a price cut to six fifty-seven. The store brand with no sale was still lower."},
+         {"visual": "cta", "screen": "Follow for more Austin price checks", "sub": FOLLOW,
+          "say": "Compare the unit price, then look at the sale. Follow for more Austin price checks."}],
+     caption="A price cut makes a carton cheaper than it was, not always cheaper than the one next to it.",
+     cta="Follow for more Austin price checks.",
+     claims=[claim("prices", "Vital sale $6.57 vs CM $5.98", "price", HEB_PASTURE)])
+
+post(id="d11b-hens-four-questions", day=11, slot="B", format="carousel", series="how_raised",
+     topic="Four questions behind any animal-care claim (no footage)",
+     hooks=[H("number", "4 questions to ask about how hens were raised"),
+            H("question", "What does 'humanely raised' actually require?"),
+            H("local", "Ask these at your Austin farmers market")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Outdoor access, shelter, space, handling"},
+         {"type": "text", "title": "1. Outdoor access",
+          "body": "How often, and for how long? USDA's free-range claim sets no minimum.", "source": "USDA AMS; FSIS 2024 notice"},
+         {"type": "text", "title": "2. Space",
+          "body": "Certified Humane pasture-raised: 2.5 acres per 1,000 birds, about 108 sq ft each, rotated.",
+          "source": "certifiedhumane.org"},
+         {"type": "text", "title": "3. Shelter",
+          "body": "Is there cover outside, and where do hens go in bad weather? Ask the farmer."},
+         {"type": "text", "title": "4. Who checks",
+          "body": "A third-party certifier or audit tells you more than a word on the carton."},
+         {"type": "cta", "title": "Save this for your next market trip", "body": FOLLOW}],
+     caption="Four questions to ask about any animal-care claim. These apply to small local farms and large brands alike.",
+     cta="Save this for your next market trip.",
+     claims=[claim("fr", "no USDA minimum outdoor", "definition", S["ams_qa"], S["fr_2024"]),
+             claim("ch", "CH pasture standard", "practice", S["ch_pasture"], S["ch_truth"])])
+
+post(id="d12a-brown-vs-white", day=12, slot="A", format="reel", series="label_breakdown",
+     topic="Brown vs white eggs",
+     hooks=[H("myth", "Brown eggs aren't healthier than white eggs.", "Brown isn't healthier"),
+            H("question", "Why do brown eggs cost more?", "Why do brown eggs cost more?"),
+            H("number", "One egg myth, settled in 20 seconds.", "One egg myth, 20 seconds")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "", "eggs": ["cream", "butter", "cream"]},
+         {"visual": "fact", "kicker": "USDA", "screen": "The hen's breed sets the shell color",
+          "say": "Shell color comes from the hen's breed."},
+         {"visual": "fact", "screen": "Nutrients: not significantly different",
+          "say": "USDA says nutrient levels aren't significantly different between brown and white eggs."},
+         {"visual": "cta", "screen": "Send this to the brown-egg person you know", "sub": FOLLOW,
+          "say": "Send this to the brown egg person you know."}],
+     caption="USDA FSIS: the breed of the hen determines shell color, and nutrient levels are not significantly different "
+             "between white and brown eggs.",
+     cta="Send this to the brown-egg person you know.",
+     claims=[claim("color", "color from breed, nutrients same", "health", S["fsis_eggs"])])
+
+post(id="d12b-preorder-how-it-works", day=12, slot="B", format="carousel", series="farm_price",
+     topic="How farm preorders work near Austin: cutoffs, pickup, fees",
+     hooks=[H("question", "How do farm preorders work in Austin?"),
+            H("number", "Order by Friday. Pick up Saturday. Here's how."),
+            H("warning", "Miss the cutoff, miss the eggs")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Cutoffs, pickup spots and fees"},
+         {"type": "list", "title": "What to check before you order", "items": [
+             {"text": "Order cutoff day and time"}, {"text": "Pickup location and window"},
+             {"text": "Minimum order or delivery fee"}, {"text": "Price per dozen or per pound"}]},
+         {"type": "text", "title": "Example: Richardson Farms",
+          "body": "Order by Friday noon; Saturday pickup at Barton Creek Farmers Market. No minimum or fee listed. $8.00/dozen.",
+          "source": "richardsonfarms.com/order-form, checked Dec 2, 2026"},
+         {"type": "cta", "title": "Want weekly pickup details?", "body": "Free Austin guide: link in bio."}],
+     caption="How farm preorders work around Austin. Always confirm the cutoff on the farm's own page.",
+     cta="Get the free Austin guide from the link in bio.",
+     verification_gaps=["Re-check Richardson Farms price, cutoff and pickup within 7 days of posting"],
+     claims=[claim("rich", "Richardson details", "price", S["richardson"])])
+
+post(id="d13a-preorder-real-cost", day=13, slot="A", format="reel", series="farm_price",
+     topic="Farm preorder: the real cost including minimums and fees",
+     hooks=[H("number", "The real price of farm eggs includes the drive.", "Farm eggs: the real cost"),
+            H("question", "Do farm preorders have hidden fees?", "Hidden fees on farm preorders?"),
+            H("local", "Austin farm pickup: minimums, fees and cutoffs.", "Minimums, fees, cutoffs")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Pickup minimums and fees"},
+         {"visual": "fact", "screen": "PENDING: confirm fees and minimums for 3 farms", "say": "Pending."},
+         {"visual": "cta", "screen": "Follow for the result", "say": "Follow for the result."}],
+     caption="Draft pending verification.",
+     cta="Follow for the result.",
+     verification_gaps=["Collect dated minimums, fees and cutoffs from three farm storefronts"],
+     claims=[claim("fees", "minimums and fees", "price")])
+
+post(id="d13b-ask-sold-out", day=13, slot="B", format="carousel", series="ask_austin",
+     topic="What sold out at your market? (availability-report test)",
+     hooks=[H("question", "What sold out at your farmers market last weekend?"),
+            H("local", "Austin market regulars: what sold out early?"),
+            H("number", "Tell us one thing that sold out by 10am")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Help other Austin shoppers plan"},
+         {"type": "list", "title": "Reply with", "items": [
+             {"text": "The market"}, {"text": "The item"}, {"text": "About what time it sold out"}]},
+         {"type": "text", "title": "Market days",
+          "body": "SFC: Sat 9 to 1 (Toney Burger Center). Mueller: Sun 10 to 2. Barton Creek: Sat 9 to 1. Bell (Cedar Park): Sat 9 to 1.",
+          "source": "Organizer sites, checked Dec 2, 2026"},
+         {"type": "cta", "title": "Comment: market, item, time", "body": "We'll share the patterns."}],
+     caption="Help other Austin shoppers: what sold out at your market, and when?",
+     cta="Comment the market, the item and the time.",
+     claims=[claim("days", "market days and hours", "general", S["sfc"], S["tfm_mueller"], S["barton"], S["tfm_bell"])])
+
+post(id="d14a-two-week-recap", day=14, slot="A", format="reel", series="smart_tip",
+     topic="Two weeks of Austin egg prices: what we learned",
+     hooks=[H("number", "Two weeks of Austin egg prices in 30 seconds.", "2 weeks of Austin egg prices"),
+            H("question", "Where were eggs cheapest in Austin this month?", "Where were eggs cheapest?"),
+            H("local", "Austin, here's what we found at the egg wall.", "What we found")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Recap"},
+         {"visual": "fact", "screen": "PENDING: refreshed prices", "say": "Pending."},
+         {"visual": "cta", "screen": "Follow", "say": "Follow."}],
+     caption="Draft pending refreshed prices.",
+     cta="Follow for next week's checks.",
+     verification_gaps=["Refresh all prices used in the recap within 7 days of posting"],
+     claims=[claim("prices", "recap prices", "price")])
+
+post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_austin",
+     topic="Free Austin local food guide (signup test)",
+     hooks=[H("local", "Free: the Austin local food guide"),
+            H("question", "Want one list of Austin markets, farms and pickups?"),
+            H("number", "4 markets, 2 farm preorders, 1 free guide")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Markets, farm preorders and real prices"},
+         {"type": "list", "title": "What's in it", "items": [
+             {"text": "Austin-area market days and addresses"}, {"text": "Farms with preorder pickup"},
+             {"text": "Dated grocery vs farm prices"}, {"text": "What other shoppers saw sold out"}]},
+         {"type": "cta", "title": "Get it free: link in bio", "body": "Tell us what you want to find locally."}],
+     caption="We're putting together a free Austin local food guide. Get it from the link in bio.",
+     cta="Get the free guide from the link in bio.",
+     claims=[claim("markets", "market schedules", "general", S["sfc"], S["tfm_mueller"], S["barton"], S["tfm_bell"])])
+
+# =========================================================== EVERGREEN QUEUE
+post(id="e01-pack-date", evergreen=True, priority=1, format="carousel", series="evergreen",
+     topic="Read the pack date on an egg carton",
+     hooks=[H("number", "The 3-digit code on your egg carton is a date"),
+            H("question", "How old are the eggs in your fridge?"),
+            H("warning", "Check this number before you buy eggs")],
+     chosen_hook=0,
+     slides=[
+         {"type": "cover", "title": "", "sub": "How to read the pack date"},
+         {"type": "text", "title": "Find the 3-digit number",
+          "body": "On USDA-graded cartons, it's the day of the year the eggs were packed. 001 is January 1. 365 is December 31.",
+          "source": "USDA AMS shell egg Q&A"},
+         {"type": "compare", "title": "Examples",
+          "cards": [{"label": "Code 032", "price": "Feb 1", "unit": "packed"},
+                    {"label": "Code 336", "price": "Dec 2", "unit": "packed (2026)", "hi": True}]},
+         {"type": "text", "title": "Sell-by and exp dates",
+          "body": "They're optional. When a carton has one, it can be no more than 30 days after the pack date.",
+          "source": "USDA FSIS, shell eggs from farm to table"},
+         {"type": "cta", "title": "Save this and check your fridge", "body": FOLLOW}],
+     caption="The 3-digit number on a USDA-graded egg carton is the pack date: the day of the year the eggs were packed "
+             "(001 = Jan 1). Sell-by/exp dates are optional; if present, they can't be more than 30 days after packing.",
+     cta="Save this and check your fridge.",
+     claims=[claim("pack", "pack date day-of-year", "definition", S["ams_qa"]),
+             claim("sellby", "sell-by max 30 days after pack", "definition", S["fsis_eggs"])],
+     sample=True)
+
+post(id="e02-shell-color", evergreen=True, priority=2, format="carousel", series="evergreen",
+     topic="Shell color and nutrition",
+     hooks=[H("myth", "Brown eggs aren't healthier. Here's why."),
+            H("question", "Brown or white eggs: which is better?"),
+            H("number", "1 egg myth, 3 slides")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "What shell color tells you"},
+         {"type": "text", "title": "Breed sets the color", "body": "The hen's breed determines shell color.", "source": "USDA FSIS"},
+         {"type": "text", "title": "Nutrition: no real difference",
+          "body": "Nutrient levels aren't significantly different in white and brown eggs.", "source": "USDA FSIS"},
+         {"type": "cta", "title": "Compare price per egg instead", "body": FOLLOW}],
+     caption="Shell color comes from the hen's breed. Nutrients aren't significantly different (USDA FSIS).",
+     cta="Follow for Austin grocery prices.",
+     claims=[claim("color", "shell color", "health", S["fsis_eggs"]), claim("q", "quality", "definition", S["ams_qa"])])
+
+post(id="e03-natural-carousel", evergreen=True, priority=3, format="carousel", series="evergreen",
+     topic="'Natural' label",
+     hooks=[H("question", "What does 'natural' mean on meat?"),
+            H("myth", "'Natural' says less than you think"),
+            H("number", "3 things 'natural' means on meat")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "USDA FSIS definition"},
+         {"type": "list", "title": "'Natural' means", "items": [
+             {"text": "No artificial ingredients"}, {"text": "No added color"}, {"text": "Minimally processed"}],
+          "source": "USDA FSIS meat and poultry labeling terms"},
+         {"type": "text", "title": "For raising practices",
+          "body": "Look for a separate claim like grass-fed or free-range, ideally with a certifier."},
+         {"type": "cta", "title": "Save for your next meat run", "body": FOLLOW}],
+     caption="'Natural' on meat and poultry: no artificial ingredient or added color, minimally processed (USDA FSIS).",
+     cta="Save for your next meat run.",
+     claims=[claim("nat", "natural definition", "definition", S["fsis_terms"])])
+
+post(id="e04-vendor-questions", evergreen=True, priority=4, format="carousel", series="evergreen",
+     topic="Questions to ask an egg vendor",
+     hooks=[H("number", "5 questions to ask an egg vendor"),
+            H("local", "Bring these to your Austin farmers market"),
+            H("question", "What should you ask before buying farm eggs?")],
+     slides=[
+         {"type": "cover", "title": "", "sub": "Friendly, specific, quick"},
+         {"type": "list", "title": "Ask", "items": [
+             {"mark": "q", "text": "How much time are the hens outside?"},
+             {"mark": "q", "text": "How much space do they have?"},
+             {"mark": "q", "text": "What do they eat?"},
+             {"mark": "q", "text": "Is anyone certifying or auditing it?"},
+             {"mark": "q", "text": "Can I preorder for pickup?"}]},
+         {"type": "text", "title": "Why ask",
+          "body": "Free-range has no USDA minimum outdoor time, and pasture-raised has no USDA definition.",
+          "source": "USDA AMS; FSIS 2024 notice"},
+         {"type": "cta", "title": "Save this for Saturday", "body": FOLLOW}],
+     caption="Five questions to ask an egg vendor at the market.",
+     cta="Save this for Saturday.",
+     claims=[claim("fr", "no USDA minimum", "definition", S["ams_qa"], S["fr_2024"])])
+
+post(id="e05-pack-date-reel", evergreen=True, priority=2, format="reel", series="evergreen",
+     topic="Pack date in 20 seconds",
+     hooks=[H("number", "That 3-digit number on your egg carton is a date.", "That 3-digit number is a date"),
+            H("question", "How old are the eggs you just bought?", "How old are your eggs?"),
+            H("warning", "Check this before you buy eggs.", "Check this before you buy eggs")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Read the pack date", "eggs": ["cream", "cream", "butter"]},
+         {"visual": "fact", "screen": "001 = January 1. 365 = December 31.",
+          "say": "On USDA-graded cartons, the three-digit code is the day of the year the eggs were packed."},
+         {"visual": "fact", "screen": "Sell-by: optional, max 30 days after packing",
+          "say": "Sell-by dates are optional. When there is one, it can't be more than thirty days after packing."},
+         {"visual": "cta", "screen": "Check your fridge", "sub": FOLLOW,
+          "say": "Go check your fridge, and follow for more."}],
+     caption="The pack date is the day of the year the eggs were packed (USDA AMS). Sell-by dates are optional; if "
+             "present, max 30 days after packing (USDA FSIS).",
+     cta="Check your fridge and follow for more.",
+     claims=[claim("pack", "pack date", "definition", S["ams_qa"]), claim("sell", "sell-by", "definition", S["fsis_eggs"])])
+
+post(id="e06-organic-porch", evergreen=True, priority=3, format="reel", series="evergreen",
+     topic="Organic eggs and outdoor access",
+     hooks=[H("myth", "A porch doesn't count as outdoors for organic hens.", "A porch isn't outdoors"),
+            H("question", "Do organic hens actually go outside?", "Do organic hens go outside?"),
+            H("number", "Organic eggs: one rule that changed.", "One organic rule changed")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA organic rule for hens"},
+         {"visual": "fact", "screen": "Year-round outdoor access", "say": "USDA organic hens must have outdoor access all year."},
+         {"visual": "fact", "screen": "Porches don't count", "sub": "Farms certified before 2025: space rules by Jan 2029",
+          "say": "Under the newer rule, a covered porch doesn't count. Older farms have until 2029 for the space rules."},
+         {"visual": "cta", "screen": "Follow for more label breakdowns", "sub": FOLLOW, "say": "Follow for more label breakdowns."}],
+     caption="USDA organic hens: year-round outdoor access; porches don't count as outdoor space (OLPS).",
+     cta="Follow for more label breakdowns.",
+     claims=[claim("olps", "OLPS", "definition", S["olps_fr"], S["olps_fact"])])
+
+
+def write():
+    for d in ("posts", "evergreen"):
+        for p in (HERE / d).glob("*.yaml"):
+            p.unlink()
+    for p in POSTS:
+        (HERE / "posts" / f"{p['id']}.yaml").write_text(yaml.safe_dump(p, sort_keys=False, allow_unicode=True, width=110))
+    for p in EVERGREEN:
+        (HERE / "evergreen" / f"{p['id']}.yaml").write_text(yaml.safe_dump(p, sort_keys=False, allow_unicode=True, width=110))
+    with (HERE / "calendar.csv").open("w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["day", "slot", "time_ct", "format", "series", "post_id", "topic", "status", "gaps"])
+        for p in sorted(POSTS, key=lambda p: (p["day"], p["slot"])):
+            status = "needs footage approval" if p["requires_footage_approval"] else (
+                "verification gap" if p["verification_gaps"] else "sourced")
+            w.writerow([p["day"], p["slot"], {"A": "12:00", "B": "18:00"}[p["slot"]], p["format"], p["series"],
+                        p["id"], p["topic"], status, " | ".join(p["verification_gaps"])])
+    print(len(POSTS), "calendar posts,", len(EVERGREEN), "evergreen")
+
+
+if __name__ == "__main__":
+    write()

@@ -1,0 +1,58 @@
+id: d02b-ask-which-store
+day: 2
+slot: B
+format: carousel
+series: ask_austin
+topic: Which Austin store should we price-check next?
+hooks:
+- style: question
+  say: Which Austin store should we price-check next?
+  screen: Which Austin store should we price-check next?
+- style: local
+  say: Austin, pick our next grocery price check
+  screen: Austin, pick our next grocery price check
+- style: number
+  say: 1 store down. Where next, Austin?
+  screen: 1 store down. Where next, Austin?
+slides:
+- type: cover
+  title: ''
+  sub: We started with eggs at H-E-B SoCo
+- type: text
+  title: What we're tracking
+  body: Price per dozen or per pound, the store and the date we checked. No guesses.
+- type: list
+  title: Vote in the comments
+  items:
+  - mark: q
+    text: Another H-E-B (tell us which one)
+  - mark: q
+    text: Central Market, Whole Foods, Sprouts or Trader Joe's
+  - mark: q
+    text: Costco or another warehouse store
+  - mark: q
+    text: A farmers market or a farm stand
+- type: cta
+  title: Comment one store and one item
+  body: Most-requested pair gets checked first.
+caption: Austin, where should we check prices next? Tell us the store and the item you buy every week.
+cta: Comment one store and one item.
+claims:
+- id: started
+  text: We checked egg prices at H-E-B SoCo on Dec 2, 2026
+  type: general
+  sources:
+  - url: https://www.heb.com/search?q=pasture%20raised%20eggs
+    checked: '2026-12-02'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised
+      12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital
+      Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
+series_label: ASK AUSTIN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
