@@ -27,7 +27,8 @@
   "post_id": "d02a-unit-price-tag",
   "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-03T16:51:26+00:00"
+  "tiktok_id": "6b11c2466a0df8c962b29abd",
+  "updated_at_utc": "2026-12-03T19:25:58+00:00"
  },
  "2026-12-04:B": {
   "buffer_id": "6b10ea9bf0f85dd52c532b71",
@@ -46,7 +47,8 @@
   "post_id": "d03a-free-range",
   "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-03T16:51:27+00:00"
+  "tiktok_id": "6b11c247ebe07c47ff18061f",
+  "updated_at_utc": "2026-12-03T19:25:59+00:00"
  },
  "2026-12-05:B": {
   "buffer_id": "6b115b2c366e19fadbbee9bc",

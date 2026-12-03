@@ -54,3 +54,13 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-03T19:00:32+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_duplicate,6b10ea9bf0f85dd52c532b71,,,,,already in Buffer
 2026-12-03T19:00:33+00:00,live,2026-12-05,A,d03a-free-range,,,skip_duplicate,6b119e0f3492fe7ac0c71d9f,,,,,already in Buffer
 2026-12-03T19:00:33+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
+2026-12-03T19:25:40+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,skip_already_handled,,,,,,scheduled
+2026-12-03T19:25:40+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_already_handled,,,,,,scheduled
+2026-12-03T19:25:40+00:00,live,2026-12-05,A,d03a-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-03T19:25:40+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_already_handled,,,,,,scheduled
+2026-12-03T19:25:57+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,skip_duplicate,6b119e0eb9ee8a2976d3bb04,,,,,already in Buffer
+2026-12-03T19:25:58+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,tiktok_scheduled,6b11c2466a0df8c962b29abd,2026-12-04T18:00:00.000Z,,,,
+2026-12-03T19:25:58+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_duplicate,6b10ea9bf0f85dd52c532b71,,,,,already in Buffer
+2026-12-03T19:25:58+00:00,live,2026-12-05,A,d03a-free-range,,,skip_duplicate,6b119e0f3492fe7ac0c71d9f,,,,,already in Buffer
+2026-12-03T19:25:59+00:00,live,2026-12-05,A,d03a-free-range,,,tiktok_scheduled,6b11c247ebe07c47ff18061f,2026-12-05T18:00:00.000Z,,,,
+2026-12-03T19:25:59+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
