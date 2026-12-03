@@ -40,8 +40,10 @@ voice:
   voice: af_heart         # Kokoro voice
   speed: 1.05
   elevenlabs_voice_id: null    # RG_ELEVENLABS_VOICE_ID; list choices with controls > voices
-  elevenlabs_model: eleven_multilingual_v2
-  elevenlabs_speed: 1.05
+  elevenlabs_model: eleven_v4  # falls back to eleven_multilingual_v2 if the API rejects it
+  elevenlabs_speed: 1.0
+  elevenlabs_stability: 0.35   # lower = more expressive
+  elevenlabs_style: 0.35
 music:                    # licensed instrumental beds live in brand/music (see LICENSE.md there)
   enabled: true           # no tracks in brand/music = no music, nothing breaks
   under_voice: true       # quiet bed under narrated Reels, ducked while the voice talks

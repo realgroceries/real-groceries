@@ -223,14 +223,22 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     audio_parts, timeline = [], []
     tcur = 0.0
     says = [b["say"] for b in beats]
-    for i, b in enumerate(beats):
-        a = tts.speak(b["say"], voice_cfg, engine,
-                      prev=" ".join(says[:i])[-500:] or None, nxt=" ".join(says[i + 1:])[:500] or None)
-        dur = len(a) / tts.SR + PAD
-        audio_parts.append(np.concatenate([a, np.zeros(int(PAD * tts.SR), dtype=np.float32)]))
-        timeline.append((tcur, dur, b))
-        tcur += dur
-    audio = np.concatenate(audio_parts)
+    voice_model = None
+    if tts.resolve_engine(voice_cfg, engine) in tts.PAID_ENGINES:
+        # One continuous take sounds far more natural than stitching lines together.
+        audio, starts, voice_model = tts.speak_script(says, voice_cfg)
+        audio = np.concatenate([audio, np.zeros(int(PAD * 2 * tts.SR), dtype=np.float32)])
+        ends = starts[1:] + [len(audio) / tts.SR]
+        timeline = [(st, max(en - st, 0.3), b) for st, en, b in zip(starts, ends, beats)]
+    else:
+        for i, b in enumerate(beats):
+            a = tts.speak(b["say"], voice_cfg, engine,
+                          prev=" ".join(says[:i])[-500:] or None, nxt=" ".join(says[i + 1:])[:500] or None)
+            dur = len(a) / tts.SR + PAD
+            audio_parts.append(np.concatenate([a, np.zeros(int(PAD * tts.SR), dtype=np.float32)]))
+            timeline.append((tcur, dur, b))
+            tcur += dur
+        audio = np.concatenate(audio_parts)
     total = len(audio) / tts.SR
     wav = out_dir / "narration.wav"
     _write_wav(wav, audio)
@@ -271,7 +279,7 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
     lo, hi = 20, 40
     return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
             "thumbnail_offset_ms": 500, "length_ok": lo <= total <= hi + 5,
-            "voice_engine": engine_used, "voice_id": voice_id, "music": music.name if music else None}
+            "voice_engine": engine_used, "voice_id": voice_id, "voice_model": voice_model, "music": music.name if music else None}
 
 
 def _ffmpeg(mp4: Path, audio_inputs: list, maps: list) -> subprocess.Popen:

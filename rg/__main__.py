@@ -13,7 +13,7 @@
   buffer-ids                     print Buffer organization and channel ids (needs BUFFER_API_KEY)
   revoice                        mark queued Reels with an old voice for re-render (prints dates)
   voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
-  voice-samples [--post ID]      render one Reel in 4 ElevenLabs voices into out/voice-samples/
+  voice-samples [--post ID] [--all]  render one Reel in 4 library voices (--all: premade) into out/voice-samples/
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
 """
 from __future__ import annotations
@@ -107,20 +107,22 @@ def main(argv=None):
         from . import hooks
         p = posts.find(a.post or "d01a-egg-labels")
         p = dict(p, chosen_hook=hooks.choose(p)[0])
-        voices = [v for v in tts.list_eleven_voices() if v.get("category") == "premade"]
-        us = [v for v in voices if "american" in json.dumps(v.get("labels") or {}).lower()] or voices
-        picks, seen = [], set()
-        for v in us:  # up to 4, mixing genders when labels say so
-            g = (v.get("labels") or {}).get("gender")
-            if len(picks) < 4 and (g not in seen or len(seen) >= 2):
-                picks.append(v)
-                seen.add(g)
+        if a.all:  # premade voices (the first round)
+            picks = [v for v in tts.list_eleven_voices() if v.get("category") == "premade"][:4]
+        else:  # conversational voices from the ElevenLabs library, added to the account
+            picks = []
+            for v in tts.shared_voices(4):
+                try:
+                    picks.append({"voice_id": tts.add_shared_voice(v), "name": v.get("name"),
+                                  "labels": {k: v.get(k) for k in ("gender", "age", "accent", "use_case")}})
+                except tts.TTSError as err:
+                    print("skip", v.get("name"), err)
         for v in picks:
             os.environ["RG_ELEVENLABS_VOICE_ID"] = v["voice_id"]
-            name = f"{v['name']}-{v['voice_id']}".replace(" ", "_")
+            name = f"{v['name']}-{v['voice_id']}".replace(" ", "_").replace("/", "_")
             res = render.render_reel(p, OUT / "voice-samples" / name, cfg["voice"], "elevenlabs",
                                      render.pick_track(p["id"]), cfg["music"]["under_voice_db"])
-            print(f"{v['name']:<20} {v['voice_id']}  {res['seconds']}s  {v.get('labels')}")
+            print(f"{v['name']:<30} {v['voice_id']}  {res['seconds']}s  {res.get('voice_model')}  {v.get('labels')}")
     elif a.cmd == "make-music":
         prompts = [
             "Warm upbeat acoustic guitar and soft hand percussion, friendly farmers-market morning, light and"

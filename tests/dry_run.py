@@ -50,6 +50,26 @@ def sandbox():
     return tmp, data
 
 
+def _fake_eleven(path, body=None, method="POST"):
+    """Offline stand-in for ElevenLabs: silence sized to the text, with even character timestamps."""
+    import base64
+    import io as _io
+    import soundfile as sf
+    import numpy as np
+    text = (body or {}).get("text", "")
+    secs = max(0.5, len(text) / 15)
+    buf = _io.BytesIO()
+    sf.write(buf, np.zeros(int(24000 * secs), dtype="float32"), 24000, format="WAV")
+    if "with-timestamps" in path:
+        step = secs / max(len(text), 1)
+        return json.dumps({"audio_base64": base64.b64encode(buf.getvalue()).decode(),
+                           "alignment": {"characters": list(text),
+                                         "character_start_times_seconds": [i * step for i in range(len(text))],
+                                         "character_end_times_seconds": [(i + 1) * step for i in range(len(text))]}
+                           }).encode()
+    return buf.getvalue()
+
+
 def alerts_logged(data):
     p = data / "dryrun" / "alerts.log"
     return [json.loads(x) for x in p.read_text().splitlines()] if p.exists() else []
@@ -274,8 +294,8 @@ def main():
     old_id = lg.get(reel_key)["buffer_id"]
     env_before = {k: os.environ.get(k) for k in ("RG_VOICE_ENGINE", "RG_ELEVENLABS_VOICE_ID")}
     os.environ.update(RG_VOICE_ENGINE="elevenlabs", RG_ELEVENLABS_VOICE_ID="testvoice123")
-    real_eleven = tts._elevenlabs
-    tts._elevenlabs = lambda text, vc, prev, nxt: tts.speak(text, vc, "silent")  # stand-in, no network
+    real_req = tts._eleven_request
+    tts._eleven_request = _fake_eleven  # stand-in for the ElevenLabs API, no network
     try:
         dates = pipeline.revoice(cfg, False, fb2, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
         still_queued = old_id in fb2.queue  # old post stays until the new render is ready
@@ -291,9 +311,35 @@ def main():
               and m_new["files"][0].endswith("-eltestvo.mp4") and again == [],
               f"{reel_key}: {old_id} -> {e_new['buffer_id']}")
     finally:
-        tts._elevenlabs = real_eleven
+        tts._eleven_request = real_req
         for k, v in env_before.items():
             os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
+
+    # 18. One-take narration: line timings come from ElevenLabs' character timestamps,
+    #     and a rejected model falls back to multilingual v2.
+    calls = []
+    tts._eleven_request = lambda path, body=None, method="POST": (calls.append(body.get("model_id")),
+                                                                  _fake_eleven(path, body, method))[1]
+    tts._model_ok.clear()
+    try:
+        audio, starts, model = tts.speak_script(["First line here.", "Second line.", "Third."], cfg["voice"])
+        ok_one = starts[0] == 0 and starts[1] > 0.4 and starts[2] > starts[1] and len(audio) > 0
+        reject = {"n": 0}
+
+        def picky(path, body=None, method="POST"):
+            if body and body.get("model_id") == "eleven_v4":
+                reject["n"] += 1
+                raise tts.TTSError("ElevenLabs HTTP 400: unsupported model", 400)
+            return _fake_eleven(path, body, method)
+        tts._eleven_request = picky
+        tts._model_ok.clear()
+        _, _, model2 = tts.speak_script(["Hello there."], cfg["voice"])
+        check("One-take narration uses timestamps and falls back to a supported model",
+              ok_one and model == "eleven_v4" and model2 == "eleven_multilingual_v2" and reject["n"] == 1,
+              f"starts {[round(x, 2) for x in starts]}, models {model} then {model2}")
+    finally:
+        tts._eleven_request = real_req
+        tts._model_ok.clear()
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}

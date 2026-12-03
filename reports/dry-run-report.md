@@ -1,6 +1,6 @@
 # Dry-run report (2026-12-03)
 
-25 of 25 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
+26 of 26 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -27,7 +27,8 @@
 | Slideshow Reel renders 1080x1920 with music and no AI-voice label | PASS | 39.2s |
 | Narrated Reel mixes a music bed under the voice | PASS | 36.4s |
 | Carousels that say 'swipe' stay carousels | PASS |  |
-| Voice switch re-renders queued Reels and swaps them in Buffer | PASS | 2026-12-21:A: dry_5769b6c256 -> dry_0f520a5763 |
+| Voice switch re-renders queued Reels and swaps them in Buffer | PASS | 2026-12-21:A: dry_f0b8e1321e -> dry_0a1116066e |
+| One-take narration uses timestamps and falls back to a supported model | PASS | starts [0.0, 1.13, 2.0], models eleven_v4 then eleven_multilingual_v2 |
 | Dry run left live data untouched | PASS |  |
 
 ## Alerts raised during the dry run

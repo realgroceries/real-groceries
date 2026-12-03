@@ -7,6 +7,7 @@
 """
 from __future__ import annotations
 
+import base64
 import io
 import json
 import os
@@ -31,6 +32,10 @@ _engine = None
 class TTSError(RuntimeError):
     """The chosen engine could not produce audio (missing key, quota, outage)."""
 
+    def __init__(self, msg: str, status: int | None = None):
+        super().__init__(msg)
+        self.status = status
+
 
 def resolve_engine(voice_cfg: dict, override: str | None = None) -> str:
     return override or os.environ.get("RG_VOICE_ENGINE") or voice_cfg.get("engine", "kokoro")
@@ -47,7 +52,7 @@ def _eleven_request(path: str, body: dict | None = None, method: str = "POST") -
         with urllib.request.urlopen(req, timeout=180) as r:
             return r.read()
     except urllib.error.HTTPError as e:
-        raise TTSError(f"ElevenLabs HTTP {e.code}: {e.read()[:300]!r}") from e
+        raise TTSError(f"ElevenLabs HTTP {e.code}: {e.read()[:300]!r}", e.code) from e
     except urllib.error.URLError as e:
         raise TTSError(f"ElevenLabs unreachable: {e}") from e
 
@@ -56,20 +61,39 @@ def current_voice_id(voice_cfg: dict) -> str:
     return os.environ.get("RG_ELEVENLABS_VOICE_ID") or voice_cfg.get("elevenlabs_voice_id") or DEFAULT_ELEVEN_VOICE
 
 
-def _elevenlabs(text: str, voice_cfg: dict, prev: str | None, nxt: str | None) -> np.ndarray:
+_model_ok: dict[str, bool] = {}
+
+
+def _settings(vc: dict) -> dict:
+    # Lower stability and some style = more expressive, less "announcer" delivery.
+    return {"stability": float(vc.get("elevenlabs_stability", 0.35)), "similarity_boost": 0.8,
+            "style": float(vc.get("elevenlabs_style", 0.35)), "speed": float(vc.get("elevenlabs_speed", 1.0)),
+            "use_speaker_boost": True}
+
+
+def _models(vc: dict) -> list[str]:
+    first = os.environ.get("RG_ELEVENLABS_MODEL") or vc.get("elevenlabs_model") or "eleven_v4"
+    return [first] + [m for m in ("eleven_multilingual_v2",) if m != first]
+
+
+def _eleven_tts(path: str, body: dict, vc: dict) -> tuple[bytes, str]:
+    """Try the preferred model, then fall back to multilingual v2 if the API rejects it."""
+    models = [m for m in _models(vc) if _model_ok.get(m) is not False]
+    for i, m in enumerate(models):
+        try:
+            out = _eleven_request(path, dict(body, model_id=m))
+            _model_ok[m] = True
+            return out, m
+        except TTSError as e:
+            if e.status in (400, 404, 422) and i < len(models) - 1 and "api_key" not in str(e):
+                _model_ok[m] = False
+                continue
+            raise
+    raise TTSError("no ElevenLabs model available")
+
+
+def _read_wav(raw: bytes) -> np.ndarray:
     import soundfile as sf
-    vid = current_voice_id(voice_cfg)
-    body = {
-        "text": text,
-        "model_id": voice_cfg.get("elevenlabs_model", "eleven_multilingual_v2"),
-        "voice_settings": {"stability": 0.45, "similarity_boost": 0.75, "style": 0.2,
-                           "speed": float(voice_cfg.get("elevenlabs_speed", 1.05)), "use_speaker_boost": True},
-    }
-    if prev:
-        body["previous_text"] = prev
-    if nxt:
-        body["next_text"] = nxt
-    raw = _eleven_request(f"/v1/text-to-speech/{vid}?output_format=wav_24000", body)
     try:
         audio, sr = sf.read(io.BytesIO(raw), dtype="float32", always_2d=False)
     except Exception as e:  # noqa: BLE001
@@ -79,6 +103,70 @@ def _elevenlabs(text: str, voice_cfg: dict, prev: str | None, nxt: str | None) -
     if sr != SR:
         raise TTSError(f"ElevenLabs returned {sr} Hz, expected {SR}")
     return audio.astype(np.float32)
+
+
+def _elevenlabs(text: str, voice_cfg: dict, prev: str | None, nxt: str | None) -> np.ndarray:
+    body = {"text": text, "voice_settings": _settings(voice_cfg)}
+    if prev:
+        body["previous_text"] = prev
+    if nxt:
+        body["next_text"] = nxt
+    raw, _ = _eleven_tts(f"/v1/text-to-speech/{current_voice_id(voice_cfg)}?output_format=wav_24000", body, voice_cfg)
+    return _read_wav(raw)
+
+
+def speak_script(says: list[str], voice_cfg: dict) -> tuple[np.ndarray, list[float], str]:
+    """Read the whole script in one take (natural flow between lines) and return
+    the audio, each line's start time from ElevenLabs' character timestamps, and the model used."""
+    parts = [s.strip() for s in says]
+    text, offsets = "", []
+    for p in parts:
+        offsets.append(len(text))
+        text += p + " "
+    text = text.rstrip()
+    raw, model = _eleven_tts(f"/v1/text-to-speech/{current_voice_id(voice_cfg)}/with-timestamps"
+                             "?output_format=wav_24000", {"text": text, "voice_settings": _settings(voice_cfg)},
+                             voice_cfg)
+    data = json.loads(raw)
+    audio = _read_wav(base64.b64decode(data["audio_base64"]))
+    total = len(audio) / SR
+    al = data.get("alignment") or {}
+    starts_c = al.get("character_start_times_seconds") or []
+    if len(starts_c) == len(text):
+        starts = [float(starts_c[min(o, len(text) - 1)]) for o in offsets]
+    else:  # no usable alignment: split by text length
+        starts = [total * o / max(len(text), 1) for o in offsets]
+    starts[0] = 0.0
+    return audio, starts, model
+
+
+def shared_voices(limit: int = 4) -> list[dict]:
+    """Conversational American voices from the ElevenLabs voice library, 2 female + 2 male when possible."""
+    base = "/v1/shared-voices?page_size=60&language=en&accent=american"
+    found: list[dict] = []
+    for q in ("&use_cases=social_media&sort=trending", "&use_cases=social_media", "&descriptives=casual", ""):
+        try:
+            found = json.loads(_eleven_request(base + q, method="GET")).get("voices", [])
+        except TTSError:
+            continue
+        if len(found) >= limit:
+            break
+    picks, by_gender = [], {}
+    for v in found:
+        g = (v.get("gender") or "?").lower()
+        if by_gender.get(g, 0) < (limit + 1) // 2 and v.get("public_owner_id") and v.get("voice_id"):
+            picks.append(v)
+            by_gender[g] = by_gender.get(g, 0) + 1
+        if len(picks) == limit:
+            break
+    return picks
+
+
+def add_shared_voice(v: dict) -> str:
+    """Add a library voice to the account (needed before using it) and return its id."""
+    name = (v.get("name") or "library voice")[:40]
+    data = json.loads(_eleven_request(f"/v1/voices/add/{v['public_owner_id']}/{v['voice_id']}", {"new_name": name}))
+    return data.get("voice_id") or v["voice_id"]
 
 
 def list_eleven_voices() -> list[dict]:
