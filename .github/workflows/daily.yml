@@ -21,6 +21,8 @@ env:
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 jobs:
   run:
+    # Before go-live the schedule does nothing; manual runs still work as dry runs.
+    if: vars.RG_LIVE_MODE == 'true' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-24.04
     environment: github-pages
     steps:
