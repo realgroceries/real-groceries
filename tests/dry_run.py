@@ -368,25 +368,26 @@ def main():
         if saved_px:
             os.environ["PIXABAY_API_KEY"] = saved_px
 
-    # 20. TikTok: Reels mirror to the TikTok channel in the same slot; carousels stay Instagram-only;
-    #     captions keep 5 hashtags and disclose the AI voice; cancelling removes both.
+    # 20. TikTok: every post mirrors to TikTok in the same slot (videos as videos, carousels as
+    #     photo posts); captions keep 5 hashtags; the TikTok-only slot C never burns evergreen posts;
+    #     cancelling removes both.
     from rg.publisher import tiktok_caption
     fb3, d_tt = FakeBuffer(), dt.date(2026, 12, 23)
-    cfg_tt = dict(cfg, buffer_tiktok_channel_id="tt-channel")
+    cfg_tt = dict(cfg, buffer_tiktok_channel_id="tt-channel", tiktok_extra_slot=True)
+    ever_before = len(ledger.Ledger(False).used_post_ids())
     pipeline.prepare(cfg_tt, d_tt, False, ENGINE, today=dt.date(2026, 12, 8))
     pipeline.schedule(cfg_tt, d_tt, False, fb3)
     lg = ledger.Ledger(False)
     day = {k: e for k, e in lg.entries.items() if k.startswith(str(d_tt)) and e.get("state") == "scheduled"}
-    vids = [e for e in day.values() if pipeline.load_manifest(e["manifest"])["format"] == "reel"]
-    stills = [e for e in day.values() if pipeline.load_manifest(e["manifest"])["format"] != "reel"]
-    tt_posts = [fb3.queue[e["tiktok_id"]] for e in vids if e.get("tiktok_id") in fb3.queue]
+    tt_posts = [fb3.queue[e["tiktok_id"]] for e in day.values() if e.get("tiktok_id") in fb3.queue]
+    photo = [p for p in tt_posts if p["assets"] and "image" in p["assets"][0]]
     cap = tiktok_caption("Hi #a #b #c #d #e #f #g", True)
+    no_c = f"{d_tt}:C" not in day and len(lg.used_post_ids()) - ever_before == len(day)
     pipeline.cancel(cfg_tt, False, fb3, str(d_tt))
-    check("TikTok mirrors video posts, 5 hashtags max, AI voice disclosed in captions, cancel removes both",
-          vids and len(tt_posts) == len(vids) and all(not e.get("tiktok_id") for e in stills)
-          and all(p["text"].count("#") <= 5 for p in tt_posts)
-          and cap.count("#") == 5 and not fb3.queue,
-          f"{len(vids)} videos mirrored")
+    check("TikTok mirrors every post (carousels as photos), 5 hashtags max, slot C skips without a written post, cancel removes both",
+          len(day) == 2 and len(tt_posts) == 2 and all(p["text"].count("#") <= 5 for p in tt_posts)
+          and cap.count("#") == 5 and no_c and not fb3.queue,
+          f"{len(tt_posts)} mirrored, {len(photo)} as photos")
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}

@@ -7,7 +7,8 @@
 # ---- Safety switches -------------------------------------------------------
 live_mode: false        # RG_LIVE_MODE. false = dry run: nothing is sent to Buffer.
 paused: false           # RG_PAUSED. true = schedule nothing new and alert once.
-third_post_enabled: false  # RG_THIRD_POST. Experiment, off for launch.
+third_post_enabled: false  # RG_THIRD_POST. true = slot C posts to Instagram too.
+tiktok_extra_slot: true    # slot C (8:30 PM) posts a TikTok-only Reel when the calendar has one
 
 # ---- Schedule --------------------------------------------------------------
 timezone: America/Chicago
@@ -15,7 +16,7 @@ start_date: null        # first day of the 14-day calendar (YYYY-MM-DD), set at 
 slots:                  # starting hypotheses; the weekly review may suggest new times
   A: "12:00"            # discovery Reel
   B: "18:00"            # save/share Reel or carousel
-  C: "20:30"            # only used when third_post_enabled is true
+  C: "20:30"            # TikTok-only unless third_post_enabled is true
 schedule_ahead_days: 2  # Buffer Free allows 10 queued posts per channel; 2 days = 4 posts
 
 # ---- Verification ----------------------------------------------------------
