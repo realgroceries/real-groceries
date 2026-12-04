@@ -4,16 +4,16 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 2,A,12:00,reel,smart_tip,d02a-unit-price-tag,"The shelf-tag unit price, shown with H-E-B egg prices",sourced,
 2,B,18:00,carousel,ask_austin,d02b-ask-which-store,Which Austin store should we price-check next?,sourced,
 3,A,12:00,reel,label_breakdown,d03a-free-range,What free-range means under USDA,sourced,
-3,B,18:00,carousel,label_breakdown,d03b-egg-cheat-sheet,Egg label cheat sheet,sourced,
+3,B,18:00,carousel,label_breakdown,d17b-label-myths,"Five grocery label myths, corrected with USDA sources",sourced,
 3,C,20:30,reel,smart_tip,c03-best-if-used-by,Best if Used By is not a safety date,sourced,
 4,A,12:00,reel,smart_tip,d04a-egg-price-range,"Twelve eggs, one Austin store: $1.67 to $9.49",sourced,
-4,B,18:00,carousel,ask_austin,d04b-ask-buy-from-farm,What's the one grocery you'd buy directly from a farm?,sourced,
+4,B,18:00,carousel,label_breakdown,d16b-butter-vs-spread,H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients,sourced,
 4,C,20:30,reel,smart_tip,c04-sell-by,Sell-By dates are for the store,sourced,
 5,A,12:00,reel,label_breakdown,d05a-organic-eggs,What the USDA Organic seal requires for eggs,sourced,
-5,B,18:00,carousel,smart_tip,d05b-five-checks,Five checks before paying more for eggs,sourced,
+5,B,18:00,carousel,label_breakdown,d18b-wtf-pasture-raised,What pasture-raised means on an egg carton,sourced,
 5,C,20:30,reel,label_breakdown,c05-no-hormones-chicken,No hormones added on chicken,sourced,
 6,A,12:00,reel,label_breakdown,d06a-natural-label,'Natural' on meat and poultry,sourced,
-6,B,18:00,carousel,smart_tip,d06b-unit-tag-anatomy,How to read a shelf tag,sourced,
+6,B,18:00,carousel,label_breakdown,d15b-peanut-butter-labels,H-E-B Natural vs Jif creamy peanut butter: price and ingredients,sourced,
 6,C,20:30,reel,smart_tip,c06-eggs-fridge-door,Where to keep eggs in the fridge,sourced,
 7,A,12:00,reel,smart_tip,d07a-store-vs-name-brand,Store brand vs name brand pasture-raised eggs,sourced,
 7,B,18:00,carousel,ask_austin,d07b-austin-markets,"Austin farmers markets this winter, and which one people use",sourced,
@@ -34,8 +34,8 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 13,B,18:00,carousel,ask_austin,d13b-ask-sold-out,What sold out at your market? (availability-report test),sourced,
 14,A,12:00,reel,smart_tip,d14a-two-week-recap,Two weeks of Austin egg prices: what we learned,verification gap,Refresh all prices used in the recap within 7 days of posting
 14,B,18:00,carousel,ask_austin,d14b-free-guide,Free Austin local food guide (signup test),sourced,
-15,B,18:00,carousel,label_breakdown,d15b-peanut-butter-labels,H-E-B Natural vs Jif creamy peanut butter: price and ingredients,verification gap,Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria store
-16,B,18:00,carousel,label_breakdown,d16b-butter-vs-spread,H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients,verification gap,Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria store
-17,B,18:00,carousel,label_breakdown,d17b-label-myths,"Five grocery label myths, corrected with USDA sources",sourced,
-18,B,18:00,carousel,label_breakdown,d18b-wtf-pasture-raised,What pasture-raised means on an egg carton,sourced,
-19,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026
+15,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026
+16,B,18:00,carousel,label_breakdown,d03b-egg-cheat-sheet,Egg label cheat sheet,sourced,
+17,B,18:00,carousel,ask_austin,d04b-ask-buy-from-farm,What's the one grocery you'd buy directly from a farm?,sourced,
+18,B,18:00,carousel,smart_tip,d05b-five-checks,Five checks before paying more for eggs,sourced,
+19,B,18:00,carousel,smart_tip,d06b-unit-tag-anatomy,How to read a shelf tag,sourced,

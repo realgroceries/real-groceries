@@ -268,7 +268,7 @@ post(id="d03a-free-range", day=3, slot="A", format="reel", series="label_breakdo
      claims=[claim("fr", "Free-range = cage-free + outdoor access during laying cycle", "definition", S["ams_qa"], S["usda_blog"]),
              claim("nomin", "No USDA minimum outdoor space or time", "definition", S["fr_2024"], S["ams_qa"])])
 
-post(id="d03b-egg-cheat-sheet", day=3, slot="B", format="carousel", series="label_breakdown",
+post(id="d03b-egg-cheat-sheet", day=16, slot="B", format="carousel", series="label_breakdown",
      topic="Egg label cheat sheet",
      hooks=[H("number", "The egg label cheat sheet (save it)"),
             H("question", "Which egg label means what?"),
@@ -317,7 +317,7 @@ post(id="d04a-egg-price-range", day=4, slot="A", format="reel", series="smart_ti
      cta="Comment which dozen you buy.",
      claims=[claim("range", "Per dozen $1.67 to $9.49 at H-E-B SoCo", "price", HEB_BASIC, HEB_CAGEFREE, HEB_PASTURE)])
 
-post(id="d04b-ask-buy-from-farm", day=4, slot="B", format="carousel", series="ask_austin",
+post(id="d04b-ask-buy-from-farm", day=17, slot="B", format="carousel", series="ask_austin",
      topic="What's the one grocery you'd buy directly from a farm?",
      hooks=[H("question", "What's one grocery you'd buy straight from a farm?"),
             H("local", "Austin: which grocery should come from a farm?"),
@@ -356,7 +356,7 @@ post(id="d05a-organic-eggs", day=5, slot="A", format="reel", series="label_break
              claim("olps", "OLPS: porches not outdoors; 2029 compliance for pre-2025 layer farms", "definition",
                    S["olps_fr"], S["olps_fact"])])
 
-post(id="d05b-five-checks", day=5, slot="B", format="carousel", series="smart_tip",
+post(id="d05b-five-checks", day=18, slot="B", format="carousel", series="smart_tip",
      topic="Five checks before paying more for eggs",
      hooks=[H("number", "5 checks before you pay more for eggs"),
             H("warning", "Don't pay the egg premium until you check this"),
@@ -399,7 +399,7 @@ post(id="d06a-natural-label", day=6, slot="A", format="reel", series="label_brea
      cta="Comment the label we should break down next.",
      claims=[claim("nat", "FSIS definition of natural", "definition", S["fsis_terms"])])
 
-post(id="d06b-unit-tag-anatomy", day=6, slot="B", format="carousel", series="smart_tip",
+post(id="d06b-unit-tag-anatomy", day=19, slot="B", format="carousel", series="smart_tip",
      topic="How to read a shelf tag",
      hooks=[H("number", "3 numbers on a shelf tag. Only 1 compares."),
             H("question", "Which number on the shelf tag should you trust?"),
@@ -736,36 +736,34 @@ post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_aust
 # =========================================================== WEEK 3: LABEL COMPARISONS (viral carousel formats)
 # Formats: big outlined headline over a food photo, side-by-side ingredient labels with prices,
 # labelled photo grid. Ingredients copied in label order from the retailer listing. No scores,
-# no health verdicts. Prices came from heb.com's default store (Victoria), so each post carries a
-# gap until someone re-checks the price at an Austin H-E-B within 7 days of posting.
+# no health verdicts. Prices are H-E-B SoCo online prices (store set in the browser), Dec 4, 2026.
 C4 = "2026-12-04"
 S4 = {
     "heb_pb": src("https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546",
-                  "retailer_listing", "H-E-B Natural 7g Protein Creamy Peanut Butter 16 oz: 'Price cut', $1.47 each "
-                  "($0.09/oz), $1.98 also shown; ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses. "
-                  "Store shown: Victoria H-E-B plus!", C4),
+                  "retailer_listing", "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Natural 7g Protein Creamy "
+                  "Peanut Butter 16 oz $1.95 each ($0.12/oz); ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses", C4),
     "jif": src("https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561", "retailer_listing",
-               "Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz); ingredients: Roasted Peanuts, Sugar, Contains 2% or "
+               "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz); ingredients: Roasted Peanuts, Sugar, Contains 2% or "
                "less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean), Mono and Diglycerides, "
-               "Salt. Store shown: Victoria H-E-B plus!", C4),
+               "Salt", C4),
     "heb_butter": src("https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467",
-                      "retailer_listing", "H-E-B Sweet Cream Salted Butter Sticks, 4 ct, $3.98 ($0.25/oz); ingredients: "
-                      "Pasteurized Cream, Salt. Store shown: Victoria H-E-B plus!", C4),
+                      "retailer_listing", "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Sweet Cream Salted Butter "
+                      "Sticks 4 ct (pack shows net wt 16 oz), 'Price cut' $3.58 each, was $3.98 ($0.22/oz); "
+                      "ingredients: Pasteurized Cream, Salt", C4),
     "icbinb": src("https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114",
-                  "retailer_listing", "I Can't Believe It's Not Butter! Original Spread 15 oz $3.97 ($0.26/oz); "
+                  "retailer_listing", "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: I Can't Believe It's Not Butter! "
+                  "Original Spread 15 oz $3.97 ($0.26/oz); "
                   "ingredients: Water, Good Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy), Natural Flavors, "
-                  "Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color). Store shown: Victoria H-E-B plus!", C4),
+                  "Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color)", C4),
     "cfr_order": src("https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
                      "standard", "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; "
                      "(a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement", C4),
 }
-AUSTIN_PRICE_GAP = ("Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; "
-                    "the Dec 4 listing showed the Victoria store")
 NEXT_UP = "Comment one. The most votes gets compared next."
 
-post(id="d15b-peanut-butter-labels", day=15, slot="B", format="carousel", series="label_breakdown",
+post(id="d15b-peanut-butter-labels", day=6, slot="B", format="carousel", series="label_breakdown",
      topic="H-E-B Natural vs Jif creamy peanut butter: price and ingredients",
-     hooks=[H("number", "Same size jar. Half the price."),
+     hooks=[H("number", "Same size jar. $1.03 cheaper."),
             H("question", "Store brand or Jif? Read the back first."),
             H("local", "Austin H-E-B peanut butter, label vs label")],
      chosen_hook=0,
@@ -775,55 +773,54 @@ post(id="d15b-peanut-butter-labels", day=15, slot="B", format="carousel", series
           "photo_query": "peanut butter"},
          {"type": "labels", "title": "Same 16 oz. Read the back.",
           "products": [
-              {"name": "H-E-B Natural 7g Protein Creamy", "size": "16 oz jar", "price": "$1.47",
-               "unit": "$0.09 / oz · price cut", "count": 5, "hi": True,
+              {"name": "H-E-B Natural 7g Protein Creamy", "size": "16 oz jar", "price": "$1.95",
+               "unit": "$0.12 / oz", "count": 5, "hi": True,
                "ingredients": ["Peanuts", "Cane Sugar", "Palm Oil", "Salt", "Molasses"]},
               {"name": "Jif Creamy", "size": "16 oz jar", "price": "$2.98", "unit": "$0.19 / oz", "count": 6,
                "ingredients": ["Roasted Peanuts", "Sugar", "Contains 2% or less of:", "  Molasses",
                                "  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)",
                                "  Mono and Diglycerides", "  Salt"]}],
-          "source": "heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store."},
+          "source": "H-E-B SoCo online prices, Dec 4, 2026. Ingredients in label order. Prices change."},
          {"type": "text", "title": "Spot the difference",
           "body": "Both start with peanuts and add sugar, molasses and salt. H-E-B Natural adds palm oil. "
                   "Jif adds fully hydrogenated rapeseed and soybean oils plus mono and diglycerides.",
           "source": "Labels list ingredients by weight, most first (21 CFR 101.4)"},
-         {"type": "text", "title": "9¢ vs 19¢ an ounce",
-          "body": "$1.47 vs $2.98 for the same 16 oz. The H-E-B jar was marked \"Price cut\" when we checked."},
+         {"type": "text", "title": "12¢ vs 19¢ an ounce",
+          "body": "$1.95 vs $2.98 for the same 16 oz jar. That's $1.03 back every time you buy one."},
          {"type": "grid", "title": "Which aisle next?",
           "tiles": [{"label": "Mayo", "photo_query": "mayonnaise"}, {"label": "Bread", "photo_query": "bread loaf"},
                     {"label": "Ketchup", "photo_query": "ketchup"}, {"label": "Yogurt", "photo_query": "yogurt"}],
           "body": NEXT_UP}],
-     caption="Same 16 oz jar at H-E-B: $1.47 for H-E-B Natural Creamy (marked price cut) vs $2.98 for Jif Creamy. "
-             "Both ingredient lists are on slide 2, in label order.\n\nPrices from heb.com, checked Dec 4, 2026. "
+     caption="Same 16 oz jar at H-E-B SoCo: $1.95 for H-E-B Natural Creamy vs $2.98 for Jif Creamy. "
+             "Both ingredient lists are on slide 2, in label order.\n\nOnline prices for H-E-B SoCo, checked Dec 4, 2026. "
              "They change and vary by store.",
      cta="Comment the aisle we should compare next.",
-     first_comment="Sources: heb.com product listings for H-E-B Natural 7g Protein Creamy Peanut Butter and Jif Creamy "
+     first_comment="Sources: heb.com product listings for the SoCo store: H-E-B Natural 7g Protein Creamy Peanut Butter and Jif Creamy "
                    "Peanut Butter, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.",
-     verification_gaps=[AUSTIN_PRICE_GAP],
-     claims=[claim("pb_price", "H-E-B Natural $1.47 ($0.09/oz, price cut) vs Jif $2.98 ($0.19/oz), 16 oz each",
+     claims=[claim("pb_price", "H-E-B Natural $1.95 ($0.12/oz) vs Jif $2.98 ($0.19/oz), 16 oz each",
                    "price", S4["heb_pb"], S4["jif"]),
              claim("pb_ingr", "Ingredient lists in label order", "general", S4["heb_pb"], S4["jif"]),
              claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
 
-post(id="d16b-butter-vs-spread", day=16, slot="B", format="carousel", series="label_breakdown",
+post(id="d16b-butter-vs-spread", day=4, slot="B", format="carousel", series="label_breakdown",
      topic="H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients",
-     hooks=[H("number", "Same price per ounce. 2 ingredients vs 8."),
-            H("question", "Butter or spread? Check the label."),
+     hooks=[H("myth", "Real butter is cheaper than the spread right now."),
+            H("number", "2 ingredients vs 8. The butter costs less."),
             H("myth", "Butter vs spread: same price, different label")],
      chosen_hook=0,
      slideshow=False,
      slides=[
          {"type": "photo_title", "title": "", "sub": "H-E-B salted butter vs I Can't Believe It's Not Butter! Original",
           "photo_query": "butter"},
-         {"type": "labels", "title": "About 25¢ an ounce either way",
+         {"type": "labels", "title": "22¢ vs 26¢ an ounce",
           "products": [
-              {"name": "H-E-B Sweet Cream Salted Butter", "size": "4 sticks", "price": "$3.98", "unit": "$0.25 / oz",
-               "count": 2, "ingredients": ["Pasteurized Cream", "Salt"]},
+              {"name": "H-E-B Sweet Cream Salted Butter", "size": "4 sticks, 1 lb", "price": "$3.58",
+               "unit": "$0.22 / oz · price cut", "count": 2, "hi": True, "ingredients": ["Pasteurized Cream", "Salt"]},
               {"name": "I Can't Believe It's Not Butter! Original", "size": "15 oz tub", "price": "$3.97",
                "unit": "$0.26 / oz", "count": 8,
                "ingredients": ["Water", "Good Oils (Soybean, Palm Kernel, Palm)", "Salt", "Lecithin (Soy)",
                                "Natural Flavors", "Lactic Acid", "Vitamins (E, D2, A, B12)", "Beta Carotene (Color)"]}],
-          "source": "heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store."},
+          "source": "H-E-B SoCo online prices, Dec 4, 2026; butter was $3.98 before the price cut. Ingredients in label order."},
          {"type": "text", "title": "Read the first ingredient",
           "body": "Labels list ingredients by weight, most first. The butter starts with cream. "
                   "The spread starts with water, then oils.",
@@ -834,14 +831,13 @@ post(id="d16b-butter-vs-spread", day=16, slot="B", format="carousel", series="la
                     {"label": "Salad dressing", "photo_query": "salad dressing"},
                     {"label": "Pasta sauce", "photo_query": "tomato sauce"}],
           "body": NEXT_UP}],
-     caption="H-E-B Sweet Cream Salted Butter: $3.98, 25¢ an ounce, 2 ingredients. I Can't Believe It's Not Butter! "
-             "Original: $3.97, 26¢ an ounce, 8 ingredients. Full lists on slide 2.\n\nPrices from heb.com, checked "
-             "Dec 4, 2026. They change and vary by store.",
+     caption="H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22¢ an ounce, 2 ingredients. "
+             "I Can't Believe It's Not Butter! Original: $3.97, 26¢ an ounce, 8 ingredients. Full lists on slide 2.\n\n"
+             "Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.",
      cta="Comment what we should compare next.",
-     first_comment="Sources: heb.com product listings for H-E-B Sweet Cream Salted Butter Sticks and I Can't Believe "
+     first_comment="Sources: heb.com product listings for the SoCo store: H-E-B Sweet Cream Salted Butter Sticks and I Can't Believe "
                    "It's Not Butter! Original Spread, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.",
-     verification_gaps=[AUSTIN_PRICE_GAP],
-     claims=[claim("bu_price", "Butter $3.98 ($0.25/oz) vs spread $3.97 ($0.26/oz)", "price", S4["heb_butter"], S4["icbinb"]),
+     claims=[claim("bu_price", "Butter $3.58 price cut, was $3.98 ($0.22/oz) vs spread $3.97 ($0.26/oz)", "price", S4["heb_butter"], S4["icbinb"]),
              claim("bu_ingr", "Ingredient lists in label order", "general", S4["heb_butter"], S4["icbinb"]),
              claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
 
@@ -1021,7 +1017,7 @@ post(id="c09-no-antibiotics", day=9, slot="C", format="reel", series="label_brea
 
 # =========================================================== WEEK 3: MYTH/FACT, "WTF IS", NEWS CARD (formats John shared Dec 4)
 # Myth/fact and "wtf is" reuse federal sources already checked above, so they carry no prices and don't go stale.
-post(id="d17b-label-myths", day=17, slot="B", format="carousel", series="label_breakdown",
+post(id="d17b-label-myths", day=3, slot="B", format="carousel", series="label_breakdown",
      topic="Five grocery label myths, corrected with USDA sources",
      hooks=[H("number", "5 grocery label myths you probably believe"),
             H("myth", "Brown eggs aren't better. Here's what else isn't true."),
@@ -1059,7 +1055,7 @@ post(id="d17b-label-myths", day=17, slot="B", format="carousel", series="label_b
              claim("natural", "FSIS natural definition", "definition", S["fsis_terms"]),
              claim("door", "Store eggs in the coldest part, not the door", "practice", S3["dating"])])
 
-post(id="d18b-wtf-pasture-raised", day=18, slot="B", format="carousel", series="label_breakdown",
+post(id="d18b-wtf-pasture-raised", day=5, slot="B", format="carousel", series="label_breakdown",
      topic="What pasture-raised means on an egg carton",
      hooks=[H("question", "wtf is pasture-raised"),
             H("myth", "Pasture-raised has no USDA definition"),
@@ -1097,7 +1093,7 @@ SB25 = {
     "cov": src("https://www.cov.com/en/news-and-insights/insights/2026/02/court-enjoins-texas-sb-25-food-label-warning-requirement",
                "news", "Covington, Feb 12, 2026: injunction covers only the four plaintiff trade associations and members", C4),
 }
-post(id="d19b-texas-warning-labels", day=19, slot="B", format="carousel", series="smart_tip",
+post(id="d19b-texas-warning-labels", day=15, slot="B", format="carousel", series="smart_tip",
      topic="Texas food warning labels (SB 25): where things stand",
      hooks=[H("local", "Texas wants warning labels on some foods. A court hit pause."),
             H("question", "Will Texas groceries get warning labels in 2027?"),

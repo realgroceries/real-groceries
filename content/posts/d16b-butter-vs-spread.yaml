@@ -1,16 +1,16 @@
 id: d16b-butter-vs-spread
-day: 16
+day: 4
 slot: B
 format: carousel
 series: label_breakdown
 topic: 'H-E-B salted butter vs I Can''t Believe It''s Not Butter: price and ingredients'
 hooks:
+- style: myth
+  say: Real butter is cheaper than the spread right now.
+  screen: Real butter is cheaper than the spread right now.
 - style: number
-  say: Same price per ounce. 2 ingredients vs 8.
-  screen: Same price per ounce. 2 ingredients vs 8.
-- style: question
-  say: Butter or spread? Check the label.
-  screen: Butter or spread? Check the label.
+  say: 2 ingredients vs 8. The butter costs less.
+  screen: 2 ingredients vs 8. The butter costs less.
 - style: myth
   say: 'Butter vs spread: same price, different label'
   screen: 'Butter vs spread: same price, different label'
@@ -22,13 +22,14 @@ slides:
   sub: H-E-B salted butter vs I Can't Believe It's Not Butter! Original
   photo_query: butter
 - type: labels
-  title: About 25¢ an ounce either way
+  title: 22¢ vs 26¢ an ounce
   products:
   - name: H-E-B Sweet Cream Salted Butter
-    size: 4 sticks
-    price: $3.98
-    unit: $0.25 / oz
+    size: 4 sticks, 1 lb
+    price: $3.58
+    unit: $0.22 / oz · price cut
     count: 2
+    hi: true
     ingredients:
     - Pasteurized Cream
     - Salt
@@ -46,7 +47,7 @@ slides:
     - Lactic Acid
     - Vitamins (E, D2, A, B12)
     - Beta Carotene (Color)
-  source: heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store.
+  source: H-E-B SoCo online prices, Dec 4, 2026; butter was $3.98 before the price cut. Ingredients in label order.
 - type: text
   title: Read the first ingredient
   body: Labels list ingredients by weight, most first. The butter starts with cream. The spread starts with water,
@@ -64,35 +65,32 @@ slides:
   - label: Pasta sauce
     photo_query: tomato sauce
   body: Comment one. The most votes gets compared next.
-caption: 'H-E-B Sweet Cream Salted Butter: $3.98, 25¢ an ounce, 2 ingredients. I Can''t Believe It''s Not Butter!
-  Original: $3.97, 26¢ an ounce, 8 ingredients. Full lists on slide 2.
+caption: 'H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22¢ an ounce, 2 ingredients. I Can''t
+  Believe It''s Not Butter! Original: $3.97, 26¢ an ounce, 8 ingredients. Full lists on slide 2.
 
 
-  Prices from heb.com, checked Dec 4, 2026. They change and vary by store.'
+  Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.'
 cta: Comment what we should compare next.
-first_comment: 'Sources: heb.com product listings for H-E-B Sweet Cream Salted Butter Sticks and I Can''t Believe
-  It''s Not Butter! Original Spread, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.'
-verification_gaps:
-- Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria
-  store
+first_comment: 'Sources: heb.com product listings for the SoCo store: H-E-B Sweet Cream Salted Butter Sticks and
+  I Can''t Believe It''s Not Butter! Original Spread, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.'
 claims:
 - id: bu_price
-  text: Butter $3.98 ($0.25/oz) vs spread $3.97 ($0.26/oz)
+  text: Butter $3.58 price cut, was $3.98 ($0.22/oz) vs spread $3.97 ($0.26/oz)
   type: price
   sources:
   - &id001
     url: https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467
     checked: '2026-12-04'
     kind: retailer_listing
-    evidence: 'H-E-B Sweet Cream Salted Butter Sticks, 4 ct, $3.98 ($0.25/oz); ingredients: Pasteurized Cream, Salt.
-      Store shown: Victoria H-E-B plus!'
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Sweet Cream Salted Butter Sticks 4 ct (pack
+      shows net wt 16 oz), ''Price cut'' $3.58 each, was $3.98 ($0.22/oz); ingredients: Pasteurized Cream, Salt'
   - &id002
     url: https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114
     checked: '2026-12-04'
     kind: retailer_listing
-    evidence: 'I Can''t Believe It''s Not Butter! Original Spread 15 oz $3.97 ($0.26/oz); ingredients: Water, Good
-      Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy), Natural Flavors, Lactic Acid, Vitamins (E, D2, A,
-      B12), Beta Carotene (Color). Store shown: Victoria H-E-B plus!'
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: I Can''t Believe It''s Not Butter! Original Spread
+      15 oz $3.97 ($0.26/oz); ingredients: Water, Good Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy),
+      Natural Flavors, Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color)'
 - id: bu_ingr
   text: Ingredient lists in label order
   type: general
@@ -110,6 +108,7 @@ claims:
       at 2% or less may follow a ''Contains 2 percent or less of'' statement'
 series_label: LABEL BREAKDOWN
 requires_footage_approval: false
+verification_gaps: []
 hashtags:
 - '#austin'
 - '#atx'

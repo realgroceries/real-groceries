@@ -389,6 +389,30 @@ def main():
           and cap.count("#") == 5 and no_c and not fb3.queue,
           f"{len(tt_posts)} mirrored, {len(photo)} as photos")
 
+    # 21. A reshuffled calendar replaces a post already queued in Buffer, in the same slot.
+    fb3, d_mv = FakeBuffer(), dt.date(2026, 12, 22)
+    pipeline.prepare(cfg, d_mv, False, ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg, d_mv, False, fb3)
+    key_mv = f"{d_mv}:B"
+    e_old = ledger.Ledger(False).get(key_mv)
+    real_for_slot = posts.for_slot
+    newcomer = posts.find("d17b-label-myths")
+    posts.for_slot = lambda day, slot: newcomer if slot == "B" else real_for_slot(day, slot)
+    try:
+        mv_dates = pipeline.revoice(cfg, False, fb3, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
+        for d in mv_dates:
+            pipeline.prepare(cfg, dt.date.fromisoformat(d), False, ENGINE, today=dt.date(2026, 12, 8))
+            pipeline.schedule(cfg, dt.date.fromisoformat(d), False, fb3)
+        e_mv = ledger.Ledger(False).get(key_mv)
+        pipeline.revoice(cfg, False, fb3, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
+        again_mv = ledger.Ledger(False).get(key_mv)["state"]  # the swapped-in post is not flagged again
+    finally:
+        posts.for_slot = real_for_slot
+    check("Calendar reshuffle swaps an already-queued post for the new one",
+          str(d_mv) in mv_dates and e_mv["post_id"] == "d17b-label-myths" and e_mv["state"] == "scheduled"
+          and e_old["buffer_id"] not in fb3.queue and e_mv["buffer_id"] in fb3.queue and again_mv == "scheduled",
+          f"{e_old.get('post_id')} -> {e_mv.get('post_id')}")
+
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     check("Dry run left live data untouched", after == live_files_before)

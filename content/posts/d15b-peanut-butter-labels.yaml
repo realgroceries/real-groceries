@@ -1,13 +1,13 @@
 id: d15b-peanut-butter-labels
-day: 15
+day: 6
 slot: B
 format: carousel
 series: label_breakdown
 topic: 'H-E-B Natural vs Jif creamy peanut butter: price and ingredients'
 hooks:
 - style: number
-  say: Same size jar. Half the price.
-  screen: Same size jar. Half the price.
+  say: Same size jar. $1.03 cheaper.
+  screen: Same size jar. $1.03 cheaper.
 - style: question
   say: Store brand or Jif? Read the back first.
   screen: Store brand or Jif? Read the back first.
@@ -26,8 +26,8 @@ slides:
   products:
   - name: H-E-B Natural 7g Protein Creamy
     size: 16 oz jar
-    price: $1.47
-    unit: $0.09 / oz · price cut
+    price: $1.95
+    unit: $0.12 / oz
     count: 5
     hi: true
     ingredients:
@@ -49,15 +49,15 @@ slides:
     - '  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)'
     - '  Mono and Diglycerides'
     - '  Salt'
-  source: heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store.
+  source: H-E-B SoCo online prices, Dec 4, 2026. Ingredients in label order. Prices change.
 - type: text
   title: Spot the difference
   body: Both start with peanuts and add sugar, molasses and salt. H-E-B Natural adds palm oil. Jif adds fully hydrogenated
     rapeseed and soybean oils plus mono and diglycerides.
   source: Labels list ingredients by weight, most first (21 CFR 101.4)
 - type: text
-  title: 9¢ vs 19¢ an ounce
-  body: $1.47 vs $2.98 for the same 16 oz. The H-E-B jar was marked "Price cut" when we checked.
+  title: 12¢ vs 19¢ an ounce
+  body: $1.95 vs $2.98 for the same 16 oz jar. That's $1.03 back every time you buy one.
 - type: grid
   title: Which aisle next?
   tiles:
@@ -70,35 +70,32 @@ slides:
   - label: Yogurt
     photo_query: yogurt
   body: Comment one. The most votes gets compared next.
-caption: 'Same 16 oz jar at H-E-B: $1.47 for H-E-B Natural Creamy (marked price cut) vs $2.98 for Jif Creamy. Both
-  ingredient lists are on slide 2, in label order.
+caption: 'Same 16 oz jar at H-E-B SoCo: $1.95 for H-E-B Natural Creamy vs $2.98 for Jif Creamy. Both ingredient
+  lists are on slide 2, in label order.
 
 
-  Prices from heb.com, checked Dec 4, 2026. They change and vary by store.'
+  Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.'
 cta: Comment the aisle we should compare next.
-first_comment: 'Sources: heb.com product listings for H-E-B Natural 7g Protein Creamy Peanut Butter and Jif Creamy
-  Peanut Butter, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.'
-verification_gaps:
-- Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria
-  store
+first_comment: 'Sources: heb.com product listings for the SoCo store: H-E-B Natural 7g Protein Creamy Peanut Butter
+  and Jif Creamy Peanut Butter, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.'
 claims:
 - id: pb_price
-  text: H-E-B Natural $1.47 ($0.09/oz, price cut) vs Jif $2.98 ($0.19/oz), 16 oz each
+  text: H-E-B Natural $1.95 ($0.12/oz) vs Jif $2.98 ($0.19/oz), 16 oz each
   type: price
   sources:
   - &id001
     url: https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546
     checked: '2026-12-04'
     kind: retailer_listing
-    evidence: 'H-E-B Natural 7g Protein Creamy Peanut Butter 16 oz: ''Price cut'', $1.47 each ($0.09/oz), $1.98
-      also shown; ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses. Store shown: Victoria H-E-B plus!'
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Natural 7g Protein Creamy Peanut Butter 16
+      oz $1.95 each ($0.12/oz); ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses'
   - &id002
     url: https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561
     checked: '2026-12-04'
     kind: retailer_listing
-    evidence: 'Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz); ingredients: Roasted Peanuts, Sugar, Contains 2%
-      or less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean), Mono and Diglycerides, Salt.
-      Store shown: Victoria H-E-B plus!'
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz);
+      ingredients: Roasted Peanuts, Sugar, Contains 2% or less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed
+      and Soybean), Mono and Diglycerides, Salt'
 - id: pb_ingr
   text: Ingredient lists in label order
   type: general
@@ -116,6 +113,7 @@ claims:
       at 2% or less may follow a ''Contains 2 percent or less of'' statement'
 series_label: LABEL BREAKDOWN
 requires_footage_approval: false
+verification_gaps: []
 hashtags:
 - '#austin'
 - '#atx'

@@ -405,14 +405,16 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         if e["state"] == "prepared" and not e.get("replaces"):
             continue
         manifest = load_manifest(e["manifest"])
-        if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
-            continue
-        media = manifest.get("media", {})
-        same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid
-        wants_photos = bool(os.environ.get("PIXABAY_API_KEY")) and not media.get("photo_search")
-        old_style = media.get("style") != render.STYLE
-        if same_voice and not wants_photos and not old_style:
-            continue
+        moved = _calendar_moved(cfg, key, e, manifest)
+        if not moved:
+            if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
+                continue
+            media = manifest.get("media", {})
+            same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid
+            wants_photos = bool(os.environ.get("PIXABAY_API_KEY")) and not media.get("photo_search")
+            old_style = media.get("style") != render.STYLE
+            if same_voice and not wants_photos and not old_style:
+                continue
         due = dt.datetime.fromisoformat(manifest["due_at_utc"].replace("Z", "+00:00"))
         if due - now < dt.timedelta(minutes=lead_min):
             continue  # too close to posting time; leave it alone
@@ -424,9 +426,29 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
             continue
         ledger.put(key, state="revoice", replaces=e.get("replaces") or e["buffer_id"])
         ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="revoice_marked",
-                   buffer_id=e["buffer_id"], detail=("new look" if same_voice and old_style else "add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
+                   buffer_id=e["buffer_id"],
+                   detail=(f"calendar now has {moved}" if moved else "new look" if same_voice and old_style
+                           else "add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
         dates.add(key[:10])
     return sorted(dates)
+
+
+def _calendar_moved(cfg, key, e, manifest) -> str | None:
+    """Post id the calendar now puts in this queued slot, if it differs from what is queued.
+
+    Lets a reshuffled calendar replace already-queued posts. Slots that fell back to an
+    evergreen post because the calendar post failed checks are left alone.
+    """
+    try:
+        n = day_number(cfg, dt.date.fromisoformat(key[:10]))
+    except (ValueError, KeyError):
+        return None
+    if not n:
+        return None
+    cal = posts.for_slot(n, key[11:])
+    if cal is None or cal["id"] == e.get("post_id") or manifest.get("swapped_from") == cal["id"]:
+        return None
+    return cal["id"]
 
 
 def _retire_old_post(ledger, client, key, e, date, slot) -> bool:
