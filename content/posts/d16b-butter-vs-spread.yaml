@@ -1,0 +1,117 @@
+id: d16b-butter-vs-spread
+day: 16
+slot: B
+format: carousel
+series: label_breakdown
+topic: 'H-E-B salted butter vs I Can''t Believe It''s Not Butter: price and ingredients'
+hooks:
+- style: number
+  say: Same price per ounce. 2 ingredients vs 8.
+  screen: Same price per ounce. 2 ingredients vs 8.
+- style: question
+  say: Butter or spread? Check the label.
+  screen: Butter or spread? Check the label.
+- style: myth
+  say: 'Butter vs spread: same price, different label'
+  screen: 'Butter vs spread: same price, different label'
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: H-E-B salted butter vs I Can't Believe It's Not Butter! Original
+  photo_query: butter
+- type: labels
+  title: About 25¢ an ounce either way
+  products:
+  - name: H-E-B Sweet Cream Salted Butter
+    size: 4 sticks
+    price: $3.98
+    unit: $0.25 / oz
+    count: 2
+    ingredients:
+    - Pasteurized Cream
+    - Salt
+  - name: I Can't Believe It's Not Butter! Original
+    size: 15 oz tub
+    price: $3.97
+    unit: $0.26 / oz
+    count: 8
+    ingredients:
+    - Water
+    - Good Oils (Soybean, Palm Kernel, Palm)
+    - Salt
+    - Lecithin (Soy)
+    - Natural Flavors
+    - Lactic Acid
+    - Vitamins (E, D2, A, B12)
+    - Beta Carotene (Color)
+  source: heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store.
+- type: text
+  title: Read the first ingredient
+  body: Labels list ingredients by weight, most first. The butter starts with cream. The spread starts with water,
+    then oils.
+  source: 21 CFR 101.4(a)(1)
+- type: grid
+  title: What should we compare next?
+  tiles:
+  - label: Creamer
+    photo_query: coffee creamer
+  - label: Shredded cheese
+    photo_query: grated cheese
+  - label: Salad dressing
+    photo_query: salad dressing
+  - label: Pasta sauce
+    photo_query: tomato sauce
+  body: Comment one. The most votes gets compared next.
+caption: 'H-E-B Sweet Cream Salted Butter: $3.98, 25¢ an ounce, 2 ingredients. I Can''t Believe It''s Not Butter!
+  Original: $3.97, 26¢ an ounce, 8 ingredients. Full lists on slide 2.
+
+
+  Prices from heb.com, checked Dec 4, 2026. They change and vary by store.'
+cta: Comment what we should compare next.
+first_comment: 'Sources: heb.com product listings for H-E-B Sweet Cream Salted Butter Sticks and I Can''t Believe
+  It''s Not Butter! Original Spread, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.'
+verification_gaps:
+- Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria
+  store
+claims:
+- id: bu_price
+  text: Butter $3.98 ($0.25/oz) vs spread $3.97 ($0.26/oz)
+  type: price
+  sources:
+  - &id001
+    url: https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B Sweet Cream Salted Butter Sticks, 4 ct, $3.98 ($0.25/oz); ingredients: Pasteurized Cream, Salt.
+      Store shown: Victoria H-E-B plus!'
+  - &id002
+    url: https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'I Can''t Believe It''s Not Butter! Original Spread 15 oz $3.97 ($0.26/oz); ingredients: Water, Good
+      Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy), Natural Flavors, Lactic Acid, Vitamins (E, D2, A,
+      B12), Beta Carotene (Color). Store shown: Victoria H-E-B plus!'
+- id: bu_ingr
+  text: Ingredient lists in label order
+  type: general
+  sources:
+  - *id001
+  - *id002
+- id: order
+  text: Ingredients listed by weight, most first
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

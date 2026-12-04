@@ -1,6 +1,6 @@
-# Dry-run report (2026-12-03)
+# Dry-run report (2026-12-04)
 
-26 of 26 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
+28 of 28 checks passed. Narration engine: silent. Buffer was simulated; nothing was published or scheduled.
 
 | Check | Result | Detail |
 |---|---|---|
@@ -27,8 +27,10 @@
 | Slideshow Reel renders 1080x1920 with music and no AI-voice label | PASS | 39.2s |
 | Narrated Reel mixes a music bed under the voice | PASS | 36.4s |
 | Carousels that say 'swipe' stay carousels | PASS |  |
-| Voice switch re-renders queued Reels and swaps them in Buffer | PASS | 2026-12-21:A: dry_f0b8e1321e -> dry_0a1116066e |
+| Voice switch re-renders queued Reels and swaps them in Buffer | PASS | 2026-12-21:A: dry_0217512f9f -> dry_a690672552 |
 | One-take narration uses timestamps and falls back to a supported model | PASS | starts [0.0, 1.13, 2.0], models eleven_v4 then eleven_multilingual_v2 |
+| Reels get labelled stock photos; How It Was Raised never does; no key = graphics | PASS | 5 photo beats |
+| TikTok mirrors every post (carousels as photos), 5 hashtags max, slot C skips without a written post, cancel removes both | PASS | 2 mirrored, 0 as photos |
 | Dry run left live data untouched | PASS |  |
 
 ## Alerts raised during the dry run

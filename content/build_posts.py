@@ -733,6 +733,118 @@ post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_aust
      cta="Get the free guide from the link in bio.",
      claims=[claim("markets", "market schedules", "general", S["sfc"], S["tfm_mueller"], S["barton"], S["tfm_bell"])])
 
+# =========================================================== WEEK 3: LABEL COMPARISONS (viral carousel formats)
+# Formats: big outlined headline over a food photo, side-by-side ingredient labels with prices,
+# labelled photo grid. Ingredients copied in label order from the retailer listing. No scores,
+# no health verdicts. Prices came from heb.com's default store (Victoria), so each post carries a
+# gap until someone re-checks the price at an Austin H-E-B within 7 days of posting.
+C4 = "2026-12-04"
+S4 = {
+    "heb_pb": src("https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546",
+                  "retailer_listing", "H-E-B Natural 7g Protein Creamy Peanut Butter 16 oz: 'Price cut', $1.47 each "
+                  "($0.09/oz), $1.98 also shown; ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses. "
+                  "Store shown: Victoria H-E-B plus!", C4),
+    "jif": src("https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561", "retailer_listing",
+               "Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz); ingredients: Roasted Peanuts, Sugar, Contains 2% or "
+               "less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean), Mono and Diglycerides, "
+               "Salt. Store shown: Victoria H-E-B plus!", C4),
+    "heb_butter": src("https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467",
+                      "retailer_listing", "H-E-B Sweet Cream Salted Butter Sticks, 4 ct, $3.98 ($0.25/oz); ingredients: "
+                      "Pasteurized Cream, Salt. Store shown: Victoria H-E-B plus!", C4),
+    "icbinb": src("https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114",
+                  "retailer_listing", "I Can't Believe It's Not Butter! Original Spread 15 oz $3.97 ($0.26/oz); "
+                  "ingredients: Water, Good Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy), Natural Flavors, "
+                  "Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color). Store shown: Victoria H-E-B plus!", C4),
+    "cfr_order": src("https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
+                     "standard", "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; "
+                     "(a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement", C4),
+}
+AUSTIN_PRICE_GAP = ("Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; "
+                    "the Dec 4 listing showed the Victoria store")
+NEXT_UP = "Comment one. The most votes gets compared next."
+
+post(id="d15b-peanut-butter-labels", day=15, slot="B", format="carousel", series="label_breakdown",
+     topic="H-E-B Natural vs Jif creamy peanut butter: price and ingredients",
+     hooks=[H("number", "Same size jar. Half the price."),
+            H("question", "Store brand or Jif? Read the back first."),
+            H("local", "Austin H-E-B peanut butter, label vs label")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "H-E-B Natural vs Jif Creamy, 16 oz each",
+          "photo_query": "peanut butter"},
+         {"type": "labels", "title": "Same 16 oz. Read the back.",
+          "products": [
+              {"name": "H-E-B Natural 7g Protein Creamy", "size": "16 oz jar", "price": "$1.47",
+               "unit": "$0.09 / oz · price cut", "count": 5, "hi": True,
+               "ingredients": ["Peanuts", "Cane Sugar", "Palm Oil", "Salt", "Molasses"]},
+              {"name": "Jif Creamy", "size": "16 oz jar", "price": "$2.98", "unit": "$0.19 / oz", "count": 6,
+               "ingredients": ["Roasted Peanuts", "Sugar", "Contains 2% or less of:", "  Molasses",
+                               "  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)",
+                               "  Mono and Diglycerides", "  Salt"]}],
+          "source": "heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store."},
+         {"type": "text", "title": "Spot the difference",
+          "body": "Both start with peanuts and add sugar, molasses and salt. H-E-B Natural adds palm oil. "
+                  "Jif adds fully hydrogenated rapeseed and soybean oils plus mono and diglycerides.",
+          "source": "Labels list ingredients by weight, most first (21 CFR 101.4)"},
+         {"type": "text", "title": "9¢ vs 19¢ an ounce",
+          "body": "$1.47 vs $2.98 for the same 16 oz. The H-E-B jar was marked \"Price cut\" when we checked."},
+         {"type": "grid", "title": "Which aisle next?",
+          "tiles": [{"label": "Mayo", "photo_query": "mayonnaise"}, {"label": "Bread", "photo_query": "bread loaf"},
+                    {"label": "Ketchup", "photo_query": "ketchup"}, {"label": "Yogurt", "photo_query": "yogurt"}],
+          "body": NEXT_UP}],
+     caption="Same 16 oz jar at H-E-B: $1.47 for H-E-B Natural Creamy (marked price cut) vs $2.98 for Jif Creamy. "
+             "Both ingredient lists are on slide 2, in label order.\n\nPrices from heb.com, checked Dec 4, 2026. "
+             "They change and vary by store.",
+     cta="Comment the aisle we should compare next.",
+     first_comment="Sources: heb.com product listings for H-E-B Natural 7g Protein Creamy Peanut Butter and Jif Creamy "
+                   "Peanut Butter, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.",
+     verification_gaps=[AUSTIN_PRICE_GAP],
+     claims=[claim("pb_price", "H-E-B Natural $1.47 ($0.09/oz, price cut) vs Jif $2.98 ($0.19/oz), 16 oz each",
+                   "price", S4["heb_pb"], S4["jif"]),
+             claim("pb_ingr", "Ingredient lists in label order", "general", S4["heb_pb"], S4["jif"]),
+             claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
+
+post(id="d16b-butter-vs-spread", day=16, slot="B", format="carousel", series="label_breakdown",
+     topic="H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients",
+     hooks=[H("number", "Same price per ounce. 2 ingredients vs 8."),
+            H("question", "Butter or spread? Check the label."),
+            H("myth", "Butter vs spread: same price, different label")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "H-E-B salted butter vs I Can't Believe It's Not Butter! Original",
+          "photo_query": "butter"},
+         {"type": "labels", "title": "About 25¢ an ounce either way",
+          "products": [
+              {"name": "H-E-B Sweet Cream Salted Butter", "size": "4 sticks", "price": "$3.98", "unit": "$0.25 / oz",
+               "count": 2, "ingredients": ["Pasteurized Cream", "Salt"]},
+              {"name": "I Can't Believe It's Not Butter! Original", "size": "15 oz tub", "price": "$3.97",
+               "unit": "$0.26 / oz", "count": 8,
+               "ingredients": ["Water", "Good Oils (Soybean, Palm Kernel, Palm)", "Salt", "Lecithin (Soy)",
+                               "Natural Flavors", "Lactic Acid", "Vitamins (E, D2, A, B12)", "Beta Carotene (Color)"]}],
+          "source": "heb.com listings, checked Dec 4, 2026. Ingredients in label order. Prices vary by store."},
+         {"type": "text", "title": "Read the first ingredient",
+          "body": "Labels list ingredients by weight, most first. The butter starts with cream. "
+                  "The spread starts with water, then oils.",
+          "source": "21 CFR 101.4(a)(1)"},
+         {"type": "grid", "title": "What should we compare next?",
+          "tiles": [{"label": "Creamer", "photo_query": "coffee creamer"},
+                    {"label": "Shredded cheese", "photo_query": "grated cheese"},
+                    {"label": "Salad dressing", "photo_query": "salad dressing"},
+                    {"label": "Pasta sauce", "photo_query": "tomato sauce"}],
+          "body": NEXT_UP}],
+     caption="H-E-B Sweet Cream Salted Butter: $3.98, 25¢ an ounce, 2 ingredients. I Can't Believe It's Not Butter! "
+             "Original: $3.97, 26¢ an ounce, 8 ingredients. Full lists on slide 2.\n\nPrices from heb.com, checked "
+             "Dec 4, 2026. They change and vary by store.",
+     cta="Comment what we should compare next.",
+     first_comment="Sources: heb.com product listings for H-E-B Sweet Cream Salted Butter Sticks and I Can't Believe "
+                   "It's Not Butter! Original Spread, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.",
+     verification_gaps=[AUSTIN_PRICE_GAP],
+     claims=[claim("bu_price", "Butter $3.98 ($0.25/oz) vs spread $3.97 ($0.26/oz)", "price", S4["heb_butter"], S4["icbinb"]),
+             claim("bu_ingr", "Ingredient lists in label order", "general", S4["heb_butter"], S4["icbinb"]),
+             claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
+
 # =========================================================== TIKTOK-ONLY EVENING REELS (slot C, 8:30 PM)
 # Label and food-safety facts from federal sources. No prices, so they never go stale.
 C3 = "2026-12-03"
