@@ -73,3 +73,18 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-03T19:29:08+00:00,live,2026-12-05,A,d03a-free-range,,,skip_duplicate,6b119e0f3492fe7ac0c71d9f,,,,,already in Buffer
 2026-12-03T19:29:08+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
 2026-12-04T01:42:12+00:00,live,2026-12-03,B,d01b-carton-size-math,,,published,6b10ea9af0f85dd52c532b14,,https://www.instagram.com/p/Dgf04PilEaG/,,,
+2026-12-04T10:45:23+00:00,live,2026-12-05,A,d03a-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-04T10:45:23+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_already_handled,,,,,,scheduled
+2026-12-04T10:46:02+00:00,live,2026-12-05,C,c03-best-if-used-by,reel,smart_tip,prepared,,2026-12-06T02:30:00.000Z,,That date isn't a safety deadline,2ec948e485b60477,
+2026-12-04T10:46:32+00:00,live,2026-12-06,A,d04a-egg-price-range,reel,smart_tip,prepared,,2026-12-06T18:00:00.000Z,,12 eggs: $1.67 to $9.49,5c13d73a1e91e242,
+2026-12-04T10:46:37+00:00,live,2026-12-06,B,d04b-ask-buy-from-farm,slideshow,ask_austin,prepared,,2026-12-07T00:00:00.000Z,,What's one grocery you'd buy straight from a farm?,d70a63ac7e66cb25,
+2026-12-04T10:47:16+00:00,live,2026-12-06,C,c04-sell-by,reel,smart_tip,prepared,,2026-12-07T02:30:00.000Z,,Sell-By is for the store,7561612db118285d,
+2026-12-04T10:47:31+00:00,live,2026-12-05,A,d03a-free-range,,,skip_duplicate,6b119e0f3492fe7ac0c71d9f,,,,,already in Buffer
+2026-12-04T10:47:31+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
+2026-12-04T10:47:32+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,tiktok_scheduled,6b129a44dfbb1593cdcf1e15,2026-12-06T00:00:00.000Z,,,,
+2026-12-04T10:47:33+00:00,live,2026-12-05,C,c03-best-if-used-by,reel,smart_tip,scheduled,6b129a45ab1784d881614f58,2026-12-06T02:30:00.000Z,,That date isn't a safety deadline,2ec948e485b60477,
+2026-12-04T10:47:33+00:00,live,2026-12-06,A,d04a-egg-price-range,reel,smart_tip,scheduled,6b129a4512ffb28ae13cf527,2026-12-06T18:00:00.000Z,,12 eggs: $1.67 to $9.49,5c13d73a1e91e242,
+2026-12-04T10:47:34+00:00,live,2026-12-06,A,d04a-egg-price-range,,,tiktok_scheduled,6b129a4612ffb28ae13cf57b,2026-12-06T18:00:00.000Z,,,,
+2026-12-04T10:47:34+00:00,live,2026-12-06,B,d04b-ask-buy-from-farm,reel,ask_austin,scheduled,6b129a46ab1784d881614fb9,2026-12-07T00:00:00.000Z,,What's one grocery you'd buy straight from a farm?,d70a63ac7e66cb25,
+2026-12-04T10:47:34+00:00,live,2026-12-06,B,d04b-ask-buy-from-farm,,,tiktok_scheduled,6b129a466e4a4454e3afe618,2026-12-07T00:00:00.000Z,,,,
+2026-12-04T10:47:35+00:00,live,2026-12-06,C,c04-sell-by,reel,smart_tip,scheduled,6b129a4712ffb28ae13cf5b0,2026-12-07T02:30:00.000Z,,Sell-By is for the store,7561612db118285d,

@@ -1,0 +1,106 @@
+{
+ "key": "2026-12-06:B",
+ "date": "2026-12-06",
+ "slot": "B",
+ "post_id": "d04b-ask-buy-from-farm",
+ "format": "reel",
+ "series": "ask_austin",
+ "topic": "What's the one grocery you'd buy directly from a farm?",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "question",
+  "say": "What's one grocery you'd buy straight from a farm?",
+  "screen": "What's one grocery you'd buy straight from a farm?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "What's one grocery you'd buy straight from a farm?",
+   "screen": "What's one grocery you'd buy straight from a farm?"
+  },
+  {
+   "style": "local",
+   "say": "Austin: which grocery should come from a farm?",
+   "screen": "Austin: which grocery should come from a farm?"
+  },
+  {
+   "style": "number",
+   "say": "One item. Straight from a Texas farm. Which?",
+   "screen": "One item. Straight from a Texas farm. Which?"
+  }
+ ],
+ "caption": "If you could buy one grocery straight from a farm near Austin, what would it be?\n\nComment the one item.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "slideshow",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Comment the one item.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "We're mapping local options around Austin"
+  },
+  {
+   "type": "list",
+   "title": "Some Austin-area markets list vendors selling",
+   "items": [
+    {
+     "text": "Eggs"
+    },
+    {
+     "text": "Beef, pork and lamb"
+    },
+    {
+     "text": "Seasonal vegetables"
+    },
+    {
+     "text": "Goat milk products"
+    }
+   ],
+   "source": "Vendor lists: texasfarmersmarket.org, bartoncreekfarmersmarket.org (checked Dec 2, 2026)"
+  },
+  {
+   "type": "cta",
+   "title": "Comment the one item you'd buy direct",
+   "body": "We'll find who sells it and what it costs."
+  }
+ ],
+ "sources": [
+  {
+   "id": "vendors",
+   "text": "Austin-area market organizers list vendors selling eggs, meat, vegetables, goat milk",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://texasfarmersmarket.org/mueller",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+    },
+    {
+     "url": "https://bartoncreekfarmersmarket.org",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d04b-ask-buy-from-farm.mp4"
+ ],
+ "due_at_utc": "2026-12-07T00:00:00.000Z",
+ "content_hash": "d70a63ac7e66cb25",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d04b-ask-buy-from-farm.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/cover.jpg",
+  "seconds": 16.8,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "music": "bed-03.mp3"
+ }
+}

@@ -1,0 +1,125 @@
+{
+ "key": "2026-12-06:C",
+ "date": "2026-12-06",
+ "slot": "C",
+ "post_id": "c04-sell-by",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Sell-By dates are for the store",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "The Sell-By date isn't for you. It's for the store.",
+  "screen": "Sell-By is for the store"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "The Sell-By date isn't for you. It's for the store.",
+   "screen": "Sell-By is for the store"
+  },
+  {
+   "style": "question",
+   "say": "Who is the Sell-By date actually for?",
+   "screen": "Who is Sell-By for?"
+  },
+  {
+   "style": "number",
+   "say": "3 food dates. Only 1 rule matters for safety.",
+   "screen": "3 food dates, decoded"
+  }
+ ],
+ "caption": "Sell-By = how long the store displays it. Use-By = last date for peak quality. Best if Used By = best flavor or quality. None is a safety date, except Use-By on infant formula (USDA FSIS).\n\nSend this to whoever cleans out your fridge.\n\nNarration: AI voice.\n\nSource: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": null,
+ "cta": "Send this to whoever cleans out your fridge.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "Sell-By, Use-By, Best if Used By"
+  },
+  {
+   "visual": "fact",
+   "kicker": "Sell-By",
+   "screen": "Tells the store how long to display it",
+   "say": "USDA says Sell-By tells the store how long to keep a product on display. It is not a safety date."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Use-By",
+   "screen": "Last date for peak quality",
+   "say": "Use-By is the last date recommended for peak quality. It's not a safety date either, except on infant formula."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Best if used by",
+   "screen": "Best flavor or quality",
+   "say": "And Best if Used By is about flavor and quality."
+  },
+  {
+   "visual": "cta",
+   "screen": "Send this to the person who cleans out the fridge",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Send this to whoever cleans out your fridge."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "sell",
+   "text": "Sell-By is for store inventory, not safety",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
+  },
+  {
+   "id": "use",
+   "text": "Use-By is peak quality, not safety except infant formula",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/c04-sell-by-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-07T02:30:00.000Z",
+ "content_hash": "7561612db118285d",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/c04-sell-by-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/cover.jpg",
+  "seconds": 25.6,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:932135",
+   "1": "pixabay:1350474",
+   "2": "pixabay:2923697",
+   "3": "pixabay:6594694"
+  },
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m2"
+ }
+}

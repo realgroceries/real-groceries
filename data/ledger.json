@@ -59,6 +59,49 @@
   "manifest": "data/manifests/2026-12-05-B.json",
   "post_id": "d03b-egg-cheat-sheet",
   "state": "scheduled",
-  "updated_at_utc": "2026-12-03T12:06:05+00:00"
+  "tiktok_id": "6b129a44dfbb1593cdcf1e15",
+  "updated_at_utc": "2026-12-04T10:47:32+00:00"
+ },
+ "2026-12-05:C": {
+  "buffer_id": "6b129a45ab1784d881614f58",
+  "channel": "tiktok",
+  "content_hash": "2ec948e485b60477",
+  "due_at_utc": "2026-12-06T02:30:00.000Z",
+  "manifest": "data/manifests/2026-12-05-C.json",
+  "post_id": "c03-best-if-used-by",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-04T10:47:33+00:00"
+ },
+ "2026-12-06:A": {
+  "buffer_id": "6b129a4512ffb28ae13cf527",
+  "channel": "instagram",
+  "content_hash": "5c13d73a1e91e242",
+  "due_at_utc": "2026-12-06T18:00:00.000Z",
+  "manifest": "data/manifests/2026-12-06-A.json",
+  "post_id": "d04a-egg-price-range",
+  "state": "scheduled",
+  "tiktok_id": "6b129a4612ffb28ae13cf57b",
+  "updated_at_utc": "2026-12-04T10:47:34+00:00"
+ },
+ "2026-12-06:B": {
+  "buffer_id": "6b129a46ab1784d881614fb9",
+  "channel": "instagram",
+  "content_hash": "d70a63ac7e66cb25",
+  "due_at_utc": "2026-12-07T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-06-B.json",
+  "post_id": "d04b-ask-buy-from-farm",
+  "state": "scheduled",
+  "tiktok_id": "6b129a466e4a4454e3afe618",
+  "updated_at_utc": "2026-12-04T10:47:34+00:00"
+ },
+ "2026-12-06:C": {
+  "buffer_id": "6b129a4712ffb28ae13cf5b0",
+  "channel": "tiktok",
+  "content_hash": "7561612db118285d",
+  "due_at_utc": "2026-12-07T02:30:00.000Z",
+  "manifest": "data/manifests/2026-12-06-C.json",
+  "post_id": "c04-sell-by",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-04T10:47:35+00:00"
  }
 }
