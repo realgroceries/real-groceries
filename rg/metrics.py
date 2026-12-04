@@ -40,7 +40,7 @@ def pull(live: bool, client, now: dt.datetime | None = None, path: Path | None =
         if new:
             w.writeheader()
         for key, e in ledger.entries.items():
-            if e.get("state") != "published":
+            if e.get("state") != "published" or not e.get("manifest"):
                 continue
             sent = e.get("sent_at") or e.get("due_at_utc")
             if not sent:

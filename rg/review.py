@@ -81,6 +81,55 @@ def roundup_candidates(path: Path, days=14, min_askers=3, today=None):
     return sorted(((item, len(a)) for item, a in askers.items() if len(a) >= min_askers), key=lambda x: -x[1])
 
 
+def tune_times(rows: list[dict], cfg: dict, current: dict) -> tuple[dict, list[str]]:
+    """Move one weak weekday time per slot to the slot's best hour, from our own 48 h reach.
+
+    Reach is compared as a ratio to the median of the same format, so Reels and carousels
+    don't mix. An hour counts only with min_posts_per_hour snapshots; a move needs the best
+    hour at min_lift x median and the weekday's current hour at or below max_drop x median.
+    Returns (new tuned times, report lines).
+    """
+    from zoneinfo import ZoneInfo
+    tz = ZoneInfo(cfg.get("timezone", "America/Chicago"))
+    tcfg = cfg.get("time_tuning") or {}
+    need, lift, drop = int(tcfg.get("min_posts_per_hour", 2)), float(tcfg.get("min_lift", 1.2)), float(tcfg.get("max_drop", 0.8))
+    meds = {}
+    for fmt in {r["format"] for r in rows}:
+        meds[fmt] = _med([_f(r["reach"]) for r in rows if r["format"] == fmt])
+    tuned = {wd: dict(v) for wd, v in current.items()}
+    lines = []
+    wds = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+    for slot in ("A", "B"):
+        by_hour, by_wd_hour = defaultdict(list), defaultdict(list)
+        for r in rows:
+            reach, med = _f(r.get("reach")), meds.get(r["format"])
+            if r.get("slot") != slot or not reach or not med or not r.get("published_at"):
+                continue
+            t = dt.datetime.fromisoformat(r["published_at"].replace("Z", "+00:00")).astimezone(tz)
+            by_hour[t.hour].append(reach / med)
+            by_wd_hour[(wds[t.weekday()], t.hour)].append(reach / med)
+        scored = {h: _med(v) for h, v in by_hour.items() if len(v) >= need}
+        if len(scored) < 2:
+            lines.append(f"- Slot {slot}: not enough posts per hour yet to move times.")
+            continue
+        best_h = max(scored, key=scored.get)
+        if scored[best_h] < lift:
+            lines.append(f"- Slot {slot}: no hour beats median reach by {lift:.1f}x yet (best {best_h}:00 at "
+                         f"{scored[best_h]:.2f}x). Times stay.")
+            continue
+        weak = sorted(((wd, h, _med(v)) for (wd, h), v in by_wd_hour.items()
+                       if h != best_h and scored.get(h) is not None and scored[h] <= drop), key=lambda x: x[2])
+        if not weak:
+            lines.append(f"- Slot {slot}: best hour {best_h}:00 ({scored[best_h]:.2f}x); no weekday time is weak "
+                         "enough to move.")
+            continue
+        wd, h, r = weak[0]
+        tuned.setdefault(wd, {})[slot] = f"{best_h:02d}:00"
+        lines.append(f"- Slot {slot}: moved {wd} from {h}:00 ({scored[h]:.2f}x median reach) to {best_h}:00 "
+                     f"({scored[best_h]:.2f}x).")
+    return tuned, lines
+
+
 def run(live: bool = True, today: dt.date | None = None, report: Path | None = None) -> str:
     today = today or dt.date.today()
     base = DATA if live else DATA / "dryrun"
@@ -138,6 +187,17 @@ def run(live: bool = True, today: dt.date | None = None, report: Path | None = N
                          "returns and availability reports.")
     else:
         lines.append("- No item has 3+ distinct askers yet.")
+    from .config import load as load_cfg
+    cfg = load_cfg()
+    tpath = base / "slot_times.json"
+    try:
+        current = json.loads(tpath.read_text())
+    except (OSError, ValueError):
+        current = {}
+    tuned, tlines = tune_times(rows, cfg, current)
+    lines += ["", "## Posting times", *tlines]
+    if tuned != current:
+        tpath.write_text(json.dumps(tuned, indent=1, sort_keys=True))
     lines += ["", "## Next week",
               "- Reuse hook styles and series with 2+ wins above.",
               "- Keep at least 2 slots for new experiments (new hook style, new series or new format).",

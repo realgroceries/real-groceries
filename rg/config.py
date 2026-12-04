@@ -26,6 +26,11 @@ def load(path: Path | None = None) -> dict:
         val = os.environ.get(env)
         if val is not None and val.strip().lower() in _BOOL:
             cfg[key] = _BOOL[val.strip().lower()]
+    try:  # posting times the weekly review moved, based on our own reach data
+        import json
+        cfg["_tuned_times"] = json.loads((DATA / "slot_times.json").read_text())
+    except (OSError, ValueError):
+        cfg["_tuned_times"] = {}
     if os.environ.get("RG_START_DATE"):
         cfg["start_date"] = os.environ["RG_START_DATE"]
     if os.environ.get("RG_BUFFER_CHANNEL_ID"):

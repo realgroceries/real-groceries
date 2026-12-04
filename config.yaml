@@ -13,10 +13,31 @@ tiktok_extra_slot: true    # slot C (8:30 PM) posts a TikTok-only Reel when the 
 # ---- Schedule --------------------------------------------------------------
 timezone: America/Chicago
 start_date: null        # first day of the 14-day calendar (YYYY-MM-DD), set at go-live
-slots:                  # starting hypotheses; the weekly review may suggest new times
-  A: "12:00"            # discovery Reel
-  B: "18:00"            # save/share Reel or carousel
-  C: "20:30"            # TikTok-only unless third_post_enabled is true
+slots:                  # fallback times; slots_by_weekday wins, and data/slot_times.json (written by the
+  A: "12:00"            # weekly review from our own reach data) wins over both
+  B: "18:00"
+  C: "20:30"
+# Dec 4, 2026 starting schedule (Central time). A = Reel, B = carousel, C = TikTok-only Reel.
+# IG: Buffer's 2026 study of 9.6M posts (audience local time), top times per weekday.
+# TikTok C: Buffer's 2026 study of 7.1M TikTok posts, primary time per weekday (Thu uses the
+# secondary 10 PM so it doesn't collide with the 1 PM carousel). Studies disagree, so the
+# weekly review moves times once our own data shows a better hour.
+slots_by_weekday:
+  mon: {A: "18:00", B: "20:00", C: "13:00"}
+  tue: {A: "15:00", B: "19:00", C: "06:00"}
+  wed: {A: "12:00", B: "18:00", C: "22:00"}
+  thu: {A: "09:00", B: "13:00", C: "22:00"}
+  fri: {A: "06:00", B: "21:00", C: "18:00"}
+  sat: {A: "20:00", B: "21:30", C: "17:00"}
+  sun: {A: "20:00", B: "21:30", C: "09:00"}
+time_tuning:
+  min_posts_per_hour: 2   # an hour needs this many 48 h snapshots before it counts
+  min_lift: 1.2           # best hour must beat the slot's median reach by 20%...
+  max_drop: 0.8           # ...and the weakest weekday time must sit 20% below it
+stories:                # daily Instagram Stories made from that day's posts (rg/stories.py)
+  enabled: true
+  quiz_time: "07:30"    # quiz Story; the Reel nudge goes 20 min after slot A, the answer 10 min after slot B
+  lead_hours: 36        # queue about a day ahead; Buffer Free caps the queue at 10 per channel
 schedule_ahead_days: 2  # Buffer Free allows 10 queued posts per channel; 2 days = 4 posts
 
 # ---- Verification ----------------------------------------------------------

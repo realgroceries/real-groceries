@@ -14,10 +14,10 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, budget, hooks, posts, render, tts, verify
+from . import alerts, budget, hooks, posts, render, stories, tts, verify
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
-from .publisher import PublishError, assets_for, ig_metadata, tiktok_caption
+from .publisher import PublishError, assets_for, ig_metadata, slide_alts, tiktok_caption, tiktok_text
 
 
 def _rel(p: Path) -> str:
@@ -42,8 +42,27 @@ def tiktok_only(cfg, slot: str) -> bool:
     return slot == "C" and not cfg.get("third_post_enabled") and bool(cfg.get("buffer_tiktok_channel_id"))
 
 
+WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
+
+
+def tuned_times(live: bool = True) -> dict:
+    p = (DATA if live else DATA / "dryrun") / "slot_times.json"
+    try:
+        return json.loads(p.read_text())
+    except (OSError, ValueError):
+        return {}
+
+
+def slot_time(cfg, date: dt.date, slot: str) -> str:
+    """HH:MM for a slot on a date: tuned time > weekday schedule > fallback."""
+    wd = WEEKDAYS[date.weekday()]
+    t = cfg["slots"][slot]
+    t = (cfg.get("slots_by_weekday") or {}).get(wd, {}).get(slot, t)
+    return (cfg.get("_tuned_times") or {}).get(wd, {}).get(slot, t)
+
+
 def due_at_utc(cfg, date: dt.date, slot: str) -> str:
-    hh, mm = map(int, cfg["slots"][slot].split(":"))
+    hh, mm = map(int, slot_time(cfg, date, slot).split(":"))
     local = dt.datetime(date.year, date.month, date.day, hh, mm, tzinfo=ZoneInfo(cfg["timezone"]))
     return local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
@@ -215,6 +234,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
                    event="prepared", due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
                    content_hash=manifest["content_hash"], detail=f"swapped_from={swapped_from}" if swapped_from else "")
         manifests.append(manifest)
+    stories.prepare(cfg, date, live, OUT / ("live" if live else "dryrun"))
     return manifests
 
 
@@ -242,11 +262,12 @@ def _tiktok_payload(manifest, urls) -> tuple[str, list, dict]:
     """Caption, assets and settings for TikTok: videos as videos, carousels as photo posts (max 10)."""
     video = manifest["format"] == "reel"
     ai = bool(manifest.get("ai_voice", video))
-    text = tiktok_caption(manifest["caption"], ai)
+    text = tiktok_text(manifest)
+    title = manifest["hook"]["screen"][:90]
     if video:
         assets = assets_for({"format": "reel"}, urls, manifest["media"].get("thumbnail_offset_ms", 500))
-        return text, assets, {"tiktok": {"isAiGenerated": ai}}
-    return text, assets_for({"format": "carousel"}, urls[:10]), {}
+        return text, assets, {"tiktok": {"isAiGenerated": ai, "title": title}}
+    return text, assets_for({"format": "carousel"}, urls[:10], alts=slide_alts(manifest)[:10]), {"tiktok": {"title": title}}
 
 
 def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
@@ -290,7 +311,7 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
         manifest = load_manifest(e["manifest"])
         tt_only = tiktok_only(cfg, slot)
         channel = cfg["buffer_tiktok_channel_id"] if tt_only else (cfg.get("buffer_channel_id") or "dry-channel")
-        text = tiktok_caption(manifest["caption"], bool(manifest.get("ai_voice"))) if tt_only else manifest["caption"]
+        text = tiktok_text(manifest) if tt_only else manifest["caption"]
         if e["state"] == "pending":
             found = client.find_existing(org_id, channel, manifest["due_at_utc"], text)
             if found:
@@ -323,7 +344,8 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                     res = client.create(channel, text, manifest["due_at_utc"], tt_assets, tt_meta)
                 else:
                     res = client.create(channel, manifest["caption"], manifest["due_at_utc"],
-                                        assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500)),
+                                        assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500),
+                                                   alts=slide_alts(manifest)),
                                         ig_metadata(post, cfg.get("ai_disclosure", True)))
                 break
             except PublishError as err:
@@ -342,6 +364,7 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                    due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
                    content_hash=manifest["content_hash"])
         _tiktok(cfg, ledger, client, key, ledger.get(key), manifest, urls, live)
+    stories.schedule(cfg, date, live, client)
 
 
 def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: int = 30) -> None:
@@ -369,10 +392,10 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
         if now < due:
             continue
         p = client.get(e["buffer_id"])
-        if p["status"] == "sent" and p.get("externalLink"):
-            ledger.put(key, state="published", permalink=p["externalLink"], sent_at=p.get("sentAt"))
+        if p["status"] == "sent" and (p.get("externalLink") or e.get("kind") == "story"):
+            ledger.put(key, state="published", permalink=p.get("externalLink"), sent_at=p.get("sentAt"))
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="published",
-                       buffer_id=e["buffer_id"], permalink=p["externalLink"])
+                       buffer_id=e["buffer_id"], permalink=p.get("externalLink"))
         elif p["status"] == "error":
             ledger.put(key, state="failed", error=(p.get("error") or {}).get("message"))
             alerts.send("Post failed", f"{key} ({e['post_id']}) failed in Buffer: {(p.get('error') or {}).get('message')}",

@@ -46,10 +46,67 @@ def tiktok_caption(caption: str, ai_voice: bool, max_tags: int = 5) -> str:
     return text[:2200]
 
 
-def assets_for(post: dict, media_urls: list[str], thumb_ms: int = 500) -> list[dict]:
+def assets_for(post: dict, media_urls: list[str], thumb_ms: int = 500, alts: list[str] | None = None) -> list[dict]:
     if post["format"] == "reel":
         return [{"video": {"url": media_urls[0], "metadata": {"thumbnailOffset": thumb_ms}}}]
-    return [{"image": {"url": u}} for u in media_urls]
+    out = []
+    for i, u in enumerate(media_urls):
+        alt = (alts or [])[i] if alts and i < len(alts) else ""
+        out.append({"image": {"url": u, **({"metadata": {"altText": alt}} if alt else {})}})
+    return out
+
+
+def slide_alts(manifest: dict) -> list[str]:
+    """Alt text per carousel slide (screen readers, and Instagram uses it to understand the image)."""
+    alts = []
+    for i, s in enumerate(manifest.get("slides") or []):
+        title = manifest["hook"]["screen"] if i == 0 else s.get("title") or s.get("myth") or ""
+        bits = [title]
+        if s.get("type") == "myth_fact":
+            bits = [f"Myth: {s['myth']}", f"Fact: {s['fact']}"]
+        for p in s.get("products") or []:
+            bits.append(f"{p['name']}, {p.get('size', '')}, {p['price']} ({p.get('unit', '')}). Ingredients: "
+                        + ", ".join(x.strip() for x in p.get("ingredients", [])))
+        for t in s.get("tiles") or []:
+            bits.append(t["label"])
+        for c in s.get("cards") or []:
+            bits.append(f"{c['label']}: {c['price']} {c.get('unit', '')}")
+        for it in s.get("items") or []:
+            bits.append(it["text"])
+        if s.get("sub"):
+            bits.append(s["sub"])
+        if s.get("body"):
+            bits.append(s["body"])
+        alts.append(re.sub(r"\s+", " ", " ".join(b if b[-1] in ".?!:" else b + "." for b in bits if b)).strip()[:1000])
+    return alts
+
+
+TT_BASE_TAGS = ["#austin", "#atx", "#groceryshopping"]
+
+
+def tiktok_text(manifest: dict) -> str:
+    """TikTok's own caption: hook first, a plain keyword line for TikTok search, short body,
+    the CTA, sources, AI-voice note and up to 5 hashtags. Not a copy of the Instagram caption."""
+    ai = bool(manifest.get("ai_voice", manifest.get("format") == "reel"))
+    cap = manifest.get("caption", "")
+    tags = [w for w in re.findall(r"#\w+", cap)]
+    body = re.sub(r"#\w+", "", cap.split("\n\n")[0]).strip()
+    topic = (manifest.get("topic") or "").strip()
+    text_all = f"{topic} {cap}".lower()
+    extra = ["#heb"] if "h-e-b" in text_all or "heb" in text_all else []
+    seen, final = set(), []
+    for t in extra + tags + TT_BASE_TAGS:
+        if t.lower() not in seen:
+            seen.add(t.lower())
+            final.append(t)
+    sources = ""
+    m = re.search(r"(Sources?:[^\n]+)", cap)
+    if m:
+        sources = m.group(1)[:300]
+    parts = [manifest["hook"]["screen"], f"{topic} | Austin grocery prices and labels" if topic else "",
+             body if body != manifest["hook"]["screen"] else "", (manifest.get("cta") or "").strip(), sources,
+             "Narrated with an AI voice." if ai else "", " ".join(final[:5])]
+    return "\n\n".join(p for p in parts if p).strip()[:2200]
 
 
 class BufferClient:

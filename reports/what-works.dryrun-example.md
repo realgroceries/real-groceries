@@ -25,6 +25,10 @@ Not enough data yet (need 3+).
 ## Austin demand signals
 - 3 different people asked where to buy **farm eggs** in the last 14 days. Suggest a free *Shop Austin This Weekend* roundup and track clicks, signups, returns and availability reports.
 
+## Posting times
+- Slot A: not enough posts per hour yet to move times.
+- Slot B: not enough posts per hour yet to move times.
+
 ## Next week
 - Reuse hook styles and series with 2+ wins above.
 - Keep at least 2 slots for new experiments (new hook style, new series or new format).

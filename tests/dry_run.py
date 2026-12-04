@@ -81,6 +81,9 @@ def main():
     cfg = config.load()
     cfg["buffer_tiktok_channel_id"] = None  # Instagram-only by default; test 20 covers TikTok
     cfg.update(live_mode=False, paused=False, start_date="2026-12-08")
+    # Fixed noon/6 PM times and no Stories by default; test 22 covers weekday times and Stories.
+    weekday_times, cfg["slots_by_weekday"], cfg["_tuned_times"] = cfg.get("slots_by_weekday"), {}, {}
+    cfg["stories"] = dict(cfg.get("stories") or {}, enabled=False)
     d1 = dt.date(2026, 12, 8)
     tmp, data = sandbox()
     fb = FakeBuffer()
@@ -412,6 +415,23 @@ def main():
           str(d_mv) in mv_dates and e_mv["post_id"] == "d17b-label-myths" and e_mv["state"] == "scheduled"
           and e_old["buffer_id"] not in fb3.queue and e_mv["buffer_id"] in fb3.queue and again_mv == "scheduled",
           f"{e_old.get('post_id')} -> {e_mv.get('post_id')}")
+
+    # 22. Weekday posting times, and Stories made from the day's posts and queued a day ahead.
+    from rg import stories
+    cfg = dict(cfg, slots_by_weekday=weekday_times, stories=dict(cfg["stories"], enabled=True))
+    d_st = dt.date(2026, 12, 30)  # a Wednesday
+    fb4 = FakeBuffer()
+    pipeline.prepare(cfg, d_st, False, ENGINE, today=dt.date(2026, 12, 8))
+    eA = ledger.Ledger(False).get(f"{d_st}:A")
+    st_far = stories.schedule(cfg, d_st, False, fb4, now=dt.datetime(2026, 12, 27, tzinfo=dt.timezone.utc))
+    st_done = stories.schedule(cfg, d_st, False, fb4, now=dt.datetime(2026, 12, 29, 20, tzinfo=dt.timezone.utc))
+    lg4 = ledger.Ledger(False)
+    st_entries = [lg4.get(f"{d_st}:{s_}") for s_ in ("S1", "S2", "S3")]
+    metas = [fb4.queue[e_["buffer_id"]]["metadata"]["instagram"]["type"] for e_ in st_entries if e_ and e_.get("buffer_id")]
+    check("Weekday times apply and Stories queue about a day ahead as Instagram stories",
+          eA["due_at_utc"].startswith("2026-12-30T18:00") and st_far == [] and len(st_done) >= 2
+          and set(metas) == {"story"} and all(Path(e_["story_file"]).exists() for e_ in st_entries if e_),
+          f"{len(st_done)} stories, A due {eA['due_at_utc']}")
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
