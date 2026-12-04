@@ -15,6 +15,8 @@
   voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
   voice-samples [--post ID] [--all]  render one Reel in 4 library voices (--all: premade) into out/voice-samples/
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
+  comments fetch|sync|send       Instagram comments: fetch + auto-thank, update the drafts issue, send ticked replies
+  send-summary                   send reports/weekly-summary.md to John (ntfy push + email + GitHub issue)
 """
 from __future__ import annotations
 
@@ -23,6 +25,7 @@ import datetime as dt
 import json
 import os
 import sys
+import urllib.error
 from pathlib import Path
 
 from . import budget, metrics, pipeline, posts, render, review, tts, verify
@@ -39,6 +42,7 @@ def client_for(cfg):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="rg")
     ap.add_argument("cmd")
+    ap.add_argument("sub", nargs="?")
     ap.add_argument("--date")
     ap.add_argument("--post")
     ap.add_argument("--engine")
@@ -145,6 +149,37 @@ def main(argv=None):
                 continue
             path.write_bytes(tts.compose_music(prompt, 60))
             print("wrote", path.name)
+    elif a.cmd == "comments":
+        from . import alerts, comments
+        try:
+            if a.sub == "fetch":
+                print(json.dumps(comments.fetch(live, auto_reply=cfg.get("comments", {}).get("auto_thank", True))))
+            elif a.sub == "sync":
+                print(comments.sync(live))
+            elif a.sub == "send":
+                body = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())["issue"]["body"] or ""
+                sender = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())["sender"]["login"]
+                print("sent", comments.send_ticked(live, body, sender))
+                print(comments.sync(live))
+            else:
+                ap.error("comments needs fetch, sync or send")
+        except RuntimeError as err:  # no token yet: say so once in the log, don't fail the run
+            print("comments skipped:", err)
+        except urllib.error.HTTPError as err:
+            detail = err.read().decode(errors="replace")[:400]
+            if "190" in detail or (err.code in (400, 401) and "token" in detail.lower()):
+                alerts.send("Instagram comment token expired",
+                            "Comment fetching stopped because the Instagram token expired. Make a new one in the Meta "
+                            "app dashboard (Instagram > API setup > Generate token) and paste it into the repo secret "
+                            "IG_ACCESS_TOKEN. Steps: docs/agents.md.", live, "error")
+            raise
+    elif a.cmd == "send-summary":
+        from . import alerts
+        path = Path(__file__).resolve().parent.parent / "reports" / "weekly-summary.md"
+        text = path.read_text()
+        title = text.splitlines()[0].lstrip("# ").strip() or "Weekly review"
+        alerts.send(title, text, live, level="info")
+        print("sent", title)
     else:
         ap.print_help()
         return 2

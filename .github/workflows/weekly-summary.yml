@@ -1,0 +1,25 @@
+name: weekly-summary
+# The Sunday performance review (a Claude scheduled task) commits
+# reports/weekly-summary.md; this sends it to John by phone push and email.
+on:
+  push:
+    branches: [main]
+    paths: [reports/weekly-summary.md]
+  workflow_dispatch:
+permissions: {contents: read, issues: write}
+env:
+  RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
+  RG_NTFY_TOPIC: ${{ secrets.RG_NTFY_TOPIC }}
+  RG_ALERT_SMTP: ${{ secrets.RG_ALERT_SMTP }}
+  RG_ALERT_EMAIL_TO: ${{ secrets.RG_ALERT_EMAIL_TO }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  run:
+    if: vars.RG_LIVE_MODE == 'true'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - run: python -m rg send-summary

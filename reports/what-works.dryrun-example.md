@@ -22,6 +22,9 @@ Not enough data yet (need 3+).
 ## Carousels (2 posts with a 48 h snapshot)
 Not enough data yet (need 3+).
 
+## TikTok (0 posts with a 48 h snapshot)
+Not enough data yet (need 3+).
+
 ## Austin demand signals
 - 3 different people asked where to buy **farm eggs** in the last 14 days. Suggest a free *Shop Austin This Weekend* roundup and track clicks, signups, returns and availability reports.
 

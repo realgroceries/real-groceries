@@ -1,0 +1,45 @@
+name: comments
+# Instagram comments every 3 hours: fetch new ones, auto-thank plain praise,
+# refresh the "Reply drafts" issue. A push of new drafts (from the Claude
+# drafting task) refreshes the issue and pings John's phone. Ticking a box in
+# that issue sends the reply. Needs secret IG_ACCESS_TOKEN (docs/agents.md);
+# without it every step is a no-op.
+on:
+  schedule: [{cron: "17 */3 * * *"}]
+  push:
+    branches: [main]
+    paths: [data/inbox/drafts.json]
+  issues:
+    types: [edited]
+  workflow_dispatch:
+concurrency: {group: rg-comments, cancel-in-progress: false}
+permissions: {contents: write, issues: write}
+env:
+  RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
+  IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+  RG_NTFY_TOPIC: ${{ secrets.RG_NTFY_TOPIC }}
+  RG_ALERT_SMTP: ${{ secrets.RG_ALERT_SMTP }}
+  RG_ALERT_EMAIL_TO: ${{ secrets.RG_ALERT_EMAIL_TO }}
+  GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+jobs:
+  run:
+    if: >-
+      vars.RG_LIVE_MODE == 'true' &&
+      (github.event_name != 'issues' || contains(github.event.issue.labels.*.name, 'reply-drafts'))
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - run: pip install -r requirements.txt
+      - name: Send ticked replies
+        if: github.event_name == 'issues'
+        run: python -m rg comments send
+      - name: Fetch new comments
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python -m rg comments fetch
+      - name: Refresh drafts issue
+        if: github.event_name != 'issues'
+        run: python -m rg comments sync
+      - if: always()
+        run: bash scripts/commit_data.sh "comments"

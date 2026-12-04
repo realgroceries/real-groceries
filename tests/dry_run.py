@@ -234,7 +234,7 @@ def main():
     with mp.open("w") as f:
         f.write(",".join(metrics.FIELDS) + "\n")
         for pid, fmt, ser, sty, reach, saves, shares, follows, w in rows:
-            f.write(f"{pid},2026-12-08,A,{fmt},{ser},{sty},,2026-12-08T18:00:00Z,2026-12-10T18:00:00Z,48.0,"
+            f.write(f"{pid},instagram,2026-12-08,A,{fmt},{ser},{sty},,2026-12-08T18:00:00Z,2026-12-10T18:00:00Z,48.0,"
                     f"{reach},,,{saves},{shares},{follows},,,{'' if w is None else w}\n")
     (data2 / "dryrun" / "austin_requests.csv").write_text(
         "date,asker_id,item,post_id,note\n2026-12-10,a1,farm eggs,x,\n2026-12-11,a2,Farm eggs,x,\n"
