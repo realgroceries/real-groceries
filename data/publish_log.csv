@@ -72,3 +72,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-03T19:29:08+00:00,live,2026-12-04,B,d02b-ask-which-store,,,skip_duplicate,6b10ea9bf0f85dd52c532b71,,,,,already in Buffer
 2026-12-03T19:29:08+00:00,live,2026-12-05,A,d03a-free-range,,,skip_duplicate,6b119e0f3492fe7ac0c71d9f,,,,,already in Buffer
 2026-12-03T19:29:08+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b115b2c366e19fadbbee9bc,,,,,already in Buffer
+2026-12-04T01:42:12+00:00,live,2026-12-03,B,d01b-carton-size-math,,,published,6b10ea9af0f85dd52c532b14,,https://www.instagram.com/p/Dgf04PilEaG/,,,

@@ -15,9 +15,11 @@
   "content_hash": "f0a91c5946e09b22",
   "due_at_utc": "2026-12-04T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-03-B.json",
+  "permalink": "https://www.instagram.com/p/Dgf04PilEaG/",
   "post_id": "d01b-carton-size-math",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-03T04:05:46+00:00"
+  "sent_at": "2026-12-03T18:58:05.429Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-04T01:42:12+00:00"
  },
  "2026-12-04:A": {
   "buffer_id": "6b119e0eb9ee8a2976d3bb04",
