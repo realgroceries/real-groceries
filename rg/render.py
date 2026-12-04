@@ -539,7 +539,7 @@ def render_slideshow(post: dict, out_dir: Path, music: Path, music_db: float = -
         canvas.paste(slide(s, i, len(specs), post, swipe=False), (0, (REEL_SIZE[1] - SLIDE_SIZE[1]) // 2))
         d = ImageDraw.Draw(canvas)
         wordmark(d, 80, 120, scale=0.8)
-        if s.get("type", "text") not in ("cover", "cta", "photo_title"):  # those slides carry their own handle
+        if s.get("type", "text") not in ("cover", "cta", "photo_title", "headline"):  # those slides carry their own handle
             handle_tag(d, 80, REEL_SIZE[1] - 190)
         frames.append((canvas, _slide_secs(s)))
     xf = 0.35
@@ -611,14 +611,19 @@ def slide_photo_title(spec, idx, n, post, swipe=True):
         _series_pill(d, 80, 80, post["series_label"], size=32)
     else:
         d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=PALETTE["cream"])
-    f, lines, size = fit_text(d, spec["title"].upper(), "black", W - 160, 620, start=150, spacing=1.0)
+    wtf = spec.get("style") == "wtf"
+    text = spec["title"].lower() if wtf else spec["title"].upper()
+    f, lines, size = fit_text(d, text, "serif" if wtf else "black", W - 160, 620, start=130 if wtf else 150,
+                              spacing=1.0)
+    while size > 40 and max(d.textlength(ln, font=f) for ln in lines) > W - 160:  # one long word can't wrap
+        f, lines, size = fit_text(d, text, "serif" if wtf else "black", W - 160, 620, start=size - 6, spacing=1.0)
     sub_lines = wrap(d, spec.get("sub", ""), font("bold", 48), W - 200) if spec.get("sub") else []
     block = len(lines) * size * 1.0 + (40 + len(sub_lines) * 60 if sub_lines else 0)
     y = int((H - block) / 2) - 20
     for ln in lines:
         lw = d.textlength(ln, font=f)
-        d.text(((W - lw) / 2, y), ln, font=f, fill=PALETTE["cream"], stroke_width=max(6, size // 14),
-               stroke_fill=PALETTE["ink"])
+        d.text(((W - lw) / 2, y), ln, font=f, fill="#FFFFFF" if wtf else PALETTE["cream"],
+               stroke_width=max(4, size // (22 if wtf else 14)), stroke_fill=PALETTE["ink"])
         y += size
     y += 40
     fs = font("bold", 48)
@@ -631,6 +636,101 @@ def slide_photo_title(spec, idx, n, post, swipe=True):
         d.text((W - 250, H - 100), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])
     if ph:
         _stock_tag(d, W - 80, 92, right=True)
+    return img
+
+
+def _centered(d, text, fnt, size, W, y, fill, stroke=0, strike=False, max_w=None):
+    lines = wrap(d, text, fnt, max_w or W - 160)
+    for ln in lines:
+        lw = d.textlength(ln, font=fnt)
+        x = (W - lw) / 2
+        d.text((x, y), ln, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=PALETTE["ink"])
+        if strike:
+            ym = y + size * 0.58
+            d.line((x - 8, ym, x + lw + 8, ym), fill=fill, width=max(5, size // 9))
+        y += int(size * 1.12)
+    return y
+
+
+def _pill(d, cx, y, text, bg, fg, size=30):
+    f = font("xbold", size)
+    w = d.textlength(text, font=f) + 44
+    d.rounded_rectangle((cx - w / 2, y, cx + w / 2, y + size + 22), radius=(size + 22) // 2, fill=hexrgb(bg))
+    d.text((cx - w / 2 + 22, y + 9), text, font=f, fill=fg)
+
+
+def slide_myth_fact(spec, idx, n, post):
+    """Myth crossed out over the top photo, the correction over the bottom photo."""
+    W, H = SLIDE_SIZE
+    half = H // 2
+    img = Image.new("RGB", SLIDE_SIZE, hexrgb(PALETTE["ink"]))
+    stock = False
+    for k, (q, fallback) in enumerate(((spec.get("myth_query"), "#4A4A4A"), (spec.get("fact_query"), PALETTE["field"]))):
+        ph = None if post.get("series") in photos.NO_STOCK_SERIES else \
+            _slide_photo(q, (W, half), f"{post['id']}-{idx}-{k}")
+        stock = stock or ph is not None
+        img.paste(_shade(ph, 0.35, 0.55) if ph else Image.new("RGB", (W, half), hexrgb(fallback)), (0, k * half))
+    d = ImageDraw.Draw(img)
+    d.line((0, half, W, half), fill=hexrgb(PALETTE["cream"]), width=4)
+    d.text((80, 60), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
+    fm = font("bold", 64)
+    myth_lines = wrap(d, spec["myth"], fm, W - 200)
+    y = int((half - (len(myth_lines) * 72 + 70)) / 2) + 30
+    _pill(d, W // 2, y, "MYTH", "#FFFFFF", PALETTE["ink"])
+    _centered(d, spec["myth"], fm, 64, W, y + 74, "#FFFFFF", stroke=3, strike=True, max_w=W - 200)
+    ff = font("xbold", 56)
+    fact_lines = wrap(d, spec["fact"], ff, W - 180)
+    y = half + int((half - (len(fact_lines) * 63 + 70)) / 2) - 10
+    _pill(d, W // 2, y, "FACT", PALETTE["butter"], PALETTE["ink"])
+    _centered(d, spec["fact"], ff, 56, W, y + 74, "#FFFFFF", stroke=3, max_w=W - 180)
+    if spec.get("source"):
+        sf = font("medium", 24)
+        _centered(d, spec["source"], sf, 24, W, H - 56, PALETTE["cream"], stroke=2)
+    if stock:
+        _stock_tag(d, W - 80, 66, right=True)
+    return img
+
+
+def slide_headline(spec, idx, n, post):
+    """News card: photo on top, bold all-caps headline on a black band, round place badge."""
+    W, H = SLIDE_SIZE
+    ph = None if post.get("series") in photos.NO_STOCK_SERIES else \
+        _slide_photo(spec.get("photo_query"), SLIDE_SIZE, f"{post['id']}-{idx}")
+    img = _shade(ph, 0.1, 0.3) if ph else new_canvas(SLIDE_SIZE, "field")
+    d = ImageDraw.Draw(img)
+    f, lines, size = fit_text(d, spec["title"].upper(), "black", W - 120, 520, start=92, spacing=1.04)
+    band_h = int(len(lines) * size * 1.04) + 150 + (80 if spec.get("sub") else 0)
+    top = H - band_h
+    d.rectangle((0, top, W, H), fill=(0, 0, 0))
+    label = spec.get("kicker", "AUSTIN GROCERY NEWS")
+    fk = font("xbold", 34)
+    kw = d.textlength(label, font=fk)
+    d.line((60, top + 42, (W - kw) / 2 - 24, top + 42), fill="#FFFFFF", width=4)
+    d.line(((W + kw) / 2 + 24, top + 42, W - 60, top + 42), fill="#FFFFFF", width=4)
+    d.text(((W - kw) / 2, top + 22), label, font=fk, fill=PALETTE["butter"])
+    y = top + 90
+    for ln in lines:
+        lw = d.textlength(ln, font=f)
+        d.text(((W - lw) / 2, y), ln, font=f, fill="#FFFFFF")
+        y += int(size * 1.04)
+    if spec.get("sub"):
+        _centered(d, spec["sub"], font("semi", 32), 32, W, y + 14, PALETTE["cream"])
+    if spec.get("badge"):
+        r = 150
+        cx, cy = W - 80 - r, 90 + r
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=hexrgb(PALETTE["butter"]), outline="#FFFFFF", width=8)
+        fb, bl, bs = fit_text(d, spec["badge"].upper(), "black", 2 * r - 60, 2 * r - 90, start=64)
+        by = cy - len(bl) * bs * 1.08 / 2
+        for ln in bl:
+            lw = d.textlength(ln, font=fb)
+            d.text((cx - lw / 2, by), ln, font=fb, fill=PALETTE["ink"])
+            by += bs * 1.08
+    if idx == 1:
+        _series_pill(d, 60, 60, post["series_label"], size=30)
+    else:
+        d.text((60, 60), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
+    if ph:
+        _stock_tag(d, 60, top - 44)
     return img
 
 
@@ -744,6 +844,10 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_labels(spec, idx, n, post)
     if kind == "grid":
         return slide_grid(spec, idx, n, post)
+    if kind == "myth_fact":
+        return slide_myth_fact(spec, idx, n, post)
+    if kind == "headline":
+        return slide_headline(spec, idx, n, post)
     bg = "field" if kind in ("cover", "cta") else "cream"
     img = new_canvas(SLIDE_SIZE, bg)
     d = ImageDraw.Draw(img)

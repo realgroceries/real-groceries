@@ -1,0 +1,124 @@
+id: d17b-label-myths
+day: 17
+slot: B
+format: carousel
+series: label_breakdown
+topic: Five grocery label myths, corrected with USDA sources
+hooks:
+- style: number
+  say: 5 grocery label myths you probably believe
+  screen: 5 grocery label myths you probably believe
+- style: myth
+  say: Brown eggs aren't better. Here's what else isn't true.
+  screen: Brown eggs aren't better. Here's what else isn't true.
+- style: question
+  say: Which of these label myths did you believe?
+  screen: Which of these label myths did you believe?
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: Corrected with USDA and FSIS sources
+  photo_query: grocery store aisle
+- type: myth_fact
+  myth: Brown eggs are healthier
+  fact: Shell color comes from the hen's breed. Nutrients don't differ much.
+  myth_query: brown eggs
+  fact_query: hens farm
+  source: USDA FSIS, Shell Eggs from Farm to Table
+- type: myth_fact
+  myth: Past the sell-by date means toss it
+  fact: Sell-by tells the store how long to display it. It isn't a safety date.
+  myth_query: grocery store aisle
+  fact_query: refrigerator food
+  source: USDA FSIS, Food Product Dating
+- type: myth_fact
+  myth: '"No hormones" chicken is special'
+  fact: Federal rules ban added hormones in all chicken and pork.
+  myth_query: raw chicken
+  fact_query: chickens in barn
+  source: USDA FSIS, Meat and Poultry Labeling Terms
+- type: myth_fact
+  myth: '"Natural" means organic'
+  fact: Natural means no artificial ingredients or added color, minimally processed. Organic is a separate rule.
+  myth_query: vegetables market
+  fact_query: organic vegetables
+  source: USDA FSIS, Meat and Poultry Labeling Terms
+- type: myth_fact
+  myth: The fridge door is fine for eggs
+  fact: Store eggs in the coldest part of the fridge, not the door.
+  myth_query: refrigerator food
+  fact_query: egg carton
+  source: USDA FSIS, Food Product Dating
+- type: cta
+  title: Which one surprised you?
+  body: Comment the number. Save this for your next grocery run.
+caption: 'Five label myths, corrected:
+
+  1. Shell color comes from the hen''s breed. Brown and white eggs don''t differ much in nutrients.
+
+  2. Sell-by tells the store how long to display a product. It isn''t a safety date.
+
+  3. Federal rules ban added hormones in all poultry and pork.
+
+  4. "Natural" means no artificial ingredients or added color, minimally processed. It isn''t organic.
+
+  5. Keep eggs in the coldest part of the fridge, not the door.'
+cta: Comment the number that surprised you.
+first_comment: 'Sources: USDA FSIS Shell Eggs from Farm to Table; FSIS Food Product Dating; FSIS Meat and Poultry
+  Labeling Terms (fsis.usda.gov). Checked Dec 2 to 3, 2026.'
+claims:
+- id: shell
+  text: Shell color from breed; nutrients not significantly different
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and
+      brown eggs; if dated, sell-by/exp max 30 days after pack date'
+- id: sellby
+  text: Sell-by is a display date, not a safety date
+  type: definition
+  sources:
+  - &id001
+    url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used
+      By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for
+      inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula;
+      product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the
+      refrigerator, not in the door'
+- id: hormones
+  text: Hormones not allowed in poultry or pork
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so ''no hormones added''
+      on pork or poultry must say federal regulations prohibit hormones; ''no antibiotics added'' allowed with producer
+      documentation; ''fresh'' poultry has never been below 26 F'
+- id: natural
+  text: FSIS natural definition
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed'
+- id: door
+  text: Store eggs in the coldest part, not the door
+  type: practice
+  sources:
+  - *id001
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

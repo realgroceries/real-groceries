@@ -30,6 +30,7 @@ FONT_FILES = {
     "semi": "Inter-SemiBold.otf",
     "medium": "Inter-Medium.otf",
     "regular": "Inter-Regular.otf",
+    "serif": "DejaVuSerif-Bold.ttf",  # Bitstream Vera/DejaVu license, see DejaVu-LICENSE.txt
 }
 
 REEL_SIZE = (1080, 1920)

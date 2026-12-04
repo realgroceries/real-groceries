@@ -36,3 +36,6 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 14,B,18:00,carousel,ask_austin,d14b-free-guide,Free Austin local food guide (signup test),sourced,
 15,B,18:00,carousel,label_breakdown,d15b-peanut-butter-labels,H-E-B Natural vs Jif creamy peanut butter: price and ingredients,verification gap,Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria store
 16,B,18:00,carousel,label_breakdown,d16b-butter-vs-spread,H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients,verification gap,Re-check both prices at an Austin H-E-B (SoCo) within 7 days of posting; the Dec 4 listing showed the Victoria store
+17,B,18:00,carousel,label_breakdown,d17b-label-myths,"Five grocery label myths, corrected with USDA sources",sourced,
+18,B,18:00,carousel,label_breakdown,d18b-wtf-pasture-raised,What pasture-raised means on an egg carton,sourced,
+19,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026

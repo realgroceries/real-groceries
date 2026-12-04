@@ -1019,6 +1019,114 @@ post(id="c09-no-antibiotics", day=9, slot="C", format="reel", series="label_brea
      claims=[claim("abx", "'No antibiotics added' allowed with producer documentation", "definition", S3["terms"]),
              claim("ban", "Hormones not allowed in raising poultry", "definition", S3["terms"])])
 
+# =========================================================== WEEK 3: MYTH/FACT, "WTF IS", NEWS CARD (formats John shared Dec 4)
+# Myth/fact and "wtf is" reuse federal sources already checked above, so they carry no prices and don't go stale.
+post(id="d17b-label-myths", day=17, slot="B", format="carousel", series="label_breakdown",
+     topic="Five grocery label myths, corrected with USDA sources",
+     hooks=[H("number", "5 grocery label myths you probably believe"),
+            H("myth", "Brown eggs aren't better. Here's what else isn't true."),
+            H("question", "Which of these label myths did you believe?")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Corrected with USDA and FSIS sources", "photo_query": "grocery store aisle"},
+         {"type": "myth_fact", "myth": "Brown eggs are healthier",
+          "fact": "Shell color comes from the hen's breed. Nutrients don't differ much.",
+          "myth_query": "brown eggs", "fact_query": "hens farm", "source": "USDA FSIS, Shell Eggs from Farm to Table"},
+         {"type": "myth_fact", "myth": "Past the sell-by date means toss it",
+          "fact": "Sell-by tells the store how long to display it. It isn't a safety date.",
+          "myth_query": "grocery store aisle", "fact_query": "refrigerator food", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "myth_fact", "myth": "\"No hormones\" chicken is special",
+          "fact": "Federal rules ban added hormones in all chicken and pork.",
+          "myth_query": "raw chicken", "fact_query": "chickens in barn", "source": "USDA FSIS, Meat and Poultry Labeling Terms"},
+         {"type": "myth_fact", "myth": "\"Natural\" means organic",
+          "fact": "Natural means no artificial ingredients or added color, minimally processed. Organic is a separate rule.",
+          "myth_query": "vegetables market", "fact_query": "organic vegetables", "source": "USDA FSIS, Meat and Poultry Labeling Terms"},
+         {"type": "myth_fact", "myth": "The fridge door is fine for eggs",
+          "fact": "Store eggs in the coldest part of the fridge, not the door.",
+          "myth_query": "refrigerator food", "fact_query": "egg carton", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "cta", "title": "Which one surprised you?", "body": "Comment the number. Save this for your next grocery run."}],
+     caption="Five label myths, corrected:\n1. Shell color comes from the hen's breed. Brown and white eggs don't differ "
+             "much in nutrients.\n2. Sell-by tells the store how long to display a product. It isn't a safety date.\n"
+             "3. Federal rules ban added hormones in all poultry and pork.\n4. \"Natural\" means no artificial ingredients "
+             "or added color, minimally processed. It isn't organic.\n5. Keep eggs in the coldest part of the fridge, not the door.",
+     cta="Comment the number that surprised you.",
+     first_comment="Sources: USDA FSIS Shell Eggs from Farm to Table; FSIS Food Product Dating; FSIS Meat and Poultry "
+                   "Labeling Terms (fsis.usda.gov). Checked Dec 2 to 3, 2026.",
+     claims=[claim("shell", "Shell color from breed; nutrients not significantly different", "definition", S["fsis_eggs"]),
+             claim("sellby", "Sell-by is a display date, not a safety date", "definition", S3["dating"]),
+             claim("hormones", "Hormones not allowed in poultry or pork", "definition", S3["terms"]),
+             claim("natural", "FSIS natural definition", "definition", S["fsis_terms"]),
+             claim("door", "Store eggs in the coldest part, not the door", "practice", S3["dating"])])
+
+post(id="d18b-wtf-pasture-raised", day=18, slot="B", format="carousel", series="label_breakdown",
+     topic="What pasture-raised means on an egg carton",
+     hooks=[H("question", "wtf is pasture-raised"),
+            H("myth", "Pasture-raised has no USDA definition"),
+            H("number", "108 square feet per hen, if the carton is certified")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "chickens on grass"},
+         {"type": "text", "title": "USDA doesn't define it",
+          "body": "No federal rule sets how much pasture a \"pasture-raised\" hen gets. In 2024, FSIS chose not to "
+                  "write definitions for raising claims.", "source": "FSIS notice, Federal Register, Sept 10, 2024"},
+         {"type": "text", "title": "A certifier sets the bar",
+          "body": "Certified Humane's pasture-raised standard: 2.5 acres per 1,000 birds, about 108 sq ft per hen, "
+                  "with the pasture rotated.", "source": "Certified Humane pasture-raised standard"},
+         {"type": "text", "title": "Free-range is a different promise",
+          "body": "Free-range means cage-free hens with access to the outdoors. USDA sets no minimum time or space.",
+          "source": "USDA AMS shell egg Q&A"},
+         {"type": "cta", "title": "Check the carton for a certifier", "body": "Then compare the unit price. " + FOLLOW}],
+     caption="Pasture-raised has no USDA definition. A certifier's logo on the carton tells you whose rules apply. "
+             "Certified Humane's pasture-raised standard is 2.5 acres per 1,000 birds (about 108 sq ft each), rotated. "
+             "Free-range means outdoor access, with no USDA minimum.",
+     cta="Save this for your next egg run.",
+     first_comment="Sources: FSIS notice, Federal Register Sept 10, 2024 (govinfo.gov); Certified Humane pasture-raised "
+                   "standard (certifiedhumane.org); USDA AMS shell egg Q&A. Checked Dec 2, 2026.",
+     claims=[claim("nodef", "No USDA definition for pasture-raised", "definition", S["fr_2024"]),
+             claim("ch", "Certified Humane 2.5 acres per 1,000 birds, 108 sq ft, rotated", "definition", S["ch_pasture"], S["ch_truth"]),
+             claim("fr", "Free-range = outdoor access, no USDA minimum", "definition", S["ams_qa"], S["usda_blog"])])
+
+SB25 = {
+    "hb": src("https://www.haynesboone.com/news/alerts/an-update-on-warnings-on-texas-food-labels-administrative",
+              "news", "Haynes Boone, Mar 7, 2026: SB 25 warning for 44 listed ingredients on labels developed or "
+              "copyrighted on or after Jan 1, 2027; W.D. Tex. preliminary injunction Feb 11, 2026 bars AG enforcement "
+              "against the four plaintiff associations and their members; AG appealed to the Fifth Circuit Mar 5, 2026; "
+              "DSHS final rule adopted Feb 20, 2026", C4),
+    "cov": src("https://www.cov.com/en/news-and-insights/insights/2026/02/court-enjoins-texas-sb-25-food-label-warning-requirement",
+               "news", "Covington, Feb 12, 2026: injunction covers only the four plaintiff trade associations and members", C4),
+}
+post(id="d19b-texas-warning-labels", day=19, slot="B", format="carousel", series="smart_tip",
+     topic="Texas food warning labels (SB 25): where things stand",
+     hooks=[H("local", "Texas wants warning labels on some foods. A court hit pause."),
+            H("question", "Will Texas groceries get warning labels in 2027?"),
+            H("number", "44 ingredients. 1 Texas warning label. On hold.")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "headline", "title": "", "badge": "Texas", "kicker": "TEXAS GROCERY NEWS",
+          "sub": "SB 25 food warning labels", "photo_query": "grocery store aisle"},
+         {"type": "text", "title": "What the law says",
+          "body": "Foods with any of 44 listed ingredients would carry a warning that the ingredient isn't recommended "
+                  "in Australia, Canada, the EU or the UK. It applies to labels made on or after Jan 1, 2027.",
+          "source": "Haynes Boone summary of SB 25 and the DSHS rule, Mar 2026"},
+         {"type": "text", "title": "Why it's on hold",
+          "body": "Four food and grocery trade groups sued. On Feb 11, 2026 a federal court blocked enforcement against "
+                  "those groups and their members. Texas appealed.",
+          "source": "Covington, Feb 2026; Haynes Boone, Mar 2026"},
+         {"type": "cta", "title": "We'll post when the court rules", "body": FOLLOW}],
+     caption="Texas SB 25 would put a warning on foods with any of 44 listed ingredients, for labels made on or after "
+             "Jan 1, 2027. A federal court blocked enforcement against the four trade groups that sued and their "
+             "members on Feb 11, 2026, and Texas appealed.",
+     cta="Follow for updates.",
+     first_comment="Sources: Haynes Boone (Mar 7, 2026) and Covington (Feb 12, 2026) client alerts on SB 25.",
+     verification_gaps=["Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) "
+                        "within 3 days of posting; the newest source read is from March 2026"],
+     claims=[claim("law", "SB 25 warning requirement, 44 ingredients, labels from Jan 1, 2027", "general", SB25["hb"]),
+             claim("block", "Feb 11, 2026 injunction limited to plaintiffs and members; appeal Mar 5, 2026", "general",
+                   SB25["hb"], SB25["cov"])])
+
 # =========================================================== EVERGREEN QUEUE
 post(id="e01-pack-date", evergreen=True, priority=1, format="carousel", series="evergreen",
      topic="Read the pack date on an egg carton",

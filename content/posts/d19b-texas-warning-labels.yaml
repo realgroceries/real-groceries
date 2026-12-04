@@ -1,0 +1,75 @@
+id: d19b-texas-warning-labels
+day: 19
+slot: B
+format: carousel
+series: smart_tip
+topic: 'Texas food warning labels (SB 25): where things stand'
+hooks:
+- style: local
+  say: Texas wants warning labels on some foods. A court hit pause.
+  screen: Texas wants warning labels on some foods. A court hit pause.
+- style: question
+  say: Will Texas groceries get warning labels in 2027?
+  screen: Will Texas groceries get warning labels in 2027?
+- style: number
+  say: 44 ingredients. 1 Texas warning label. On hold.
+  screen: 44 ingredients. 1 Texas warning label. On hold.
+chosen_hook: 0
+slideshow: false
+slides:
+- type: headline
+  title: ''
+  badge: Texas
+  kicker: TEXAS GROCERY NEWS
+  sub: SB 25 food warning labels
+  photo_query: grocery store aisle
+- type: text
+  title: What the law says
+  body: Foods with any of 44 listed ingredients would carry a warning that the ingredient isn't recommended in Australia,
+    Canada, the EU or the UK. It applies to labels made on or after Jan 1, 2027.
+  source: Haynes Boone summary of SB 25 and the DSHS rule, Mar 2026
+- type: text
+  title: Why it's on hold
+  body: Four food and grocery trade groups sued. On Feb 11, 2026 a federal court blocked enforcement against those
+    groups and their members. Texas appealed.
+  source: Covington, Feb 2026; Haynes Boone, Mar 2026
+- type: cta
+  title: We'll post when the court rules
+  body: Follow @realgroceries for Austin grocery prices.
+caption: Texas SB 25 would put a warning on foods with any of 44 listed ingredients, for labels made on or after
+  Jan 1, 2027. A federal court blocked enforcement against the four trade groups that sued and their members on
+  Feb 11, 2026, and Texas appealed.
+cta: Follow for updates.
+first_comment: 'Sources: Haynes Boone (Mar 7, 2026) and Covington (Feb 12, 2026) client alerts on SB 25.'
+verification_gaps:
+- Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting;
+  the newest source read is from March 2026
+claims:
+- id: law
+  text: SB 25 warning requirement, 44 ingredients, labels from Jan 1, 2027
+  type: general
+  sources:
+  - &id001
+    url: https://www.haynesboone.com/news/alerts/an-update-on-warnings-on-texas-food-labels-administrative
+    checked: '2026-12-04'
+    kind: news
+    evidence: 'Haynes Boone, Mar 7, 2026: SB 25 warning for 44 listed ingredients on labels developed or copyrighted
+      on or after Jan 1, 2027; W.D. Tex. preliminary injunction Feb 11, 2026 bars AG enforcement against the four
+      plaintiff associations and their members; AG appealed to the Fifth Circuit Mar 5, 2026; DSHS final rule adopted
+      Feb 20, 2026'
+- id: block
+  text: Feb 11, 2026 injunction limited to plaintiffs and members; appeal Mar 5, 2026
+  type: general
+  sources:
+  - *id001
+  - url: https://www.cov.com/en/news-and-insights/insights/2026/02/court-enjoins-texas-sb-25-food-label-warning-requirement
+    checked: '2026-12-04'
+    kind: news
+    evidence: 'Covington, Feb 12, 2026: injunction covers only the four plaintiff trade associations and members'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
