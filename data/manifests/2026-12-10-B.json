@@ -2,7 +2,7 @@
  "key": "2026-12-10:B",
  "date": "2026-12-10",
  "slot": "B",
- "post_id": "v11-chicken-cuts-guide",
+ "post_id": "v11-chicken-cuts-prices",
  "format": "carousel",
  "series": "smart_tip",
  "topic": "Complete chicken cuts guide with the average advertised price per lb in Texas-region grocery ads",
@@ -200,23 +200,23 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-05.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-05.jpg"
  ],
  "due_at_utc": "2026-12-10T19:00:00.000Z",
- "content_hash": "eca77b0576fabbc4",
+ "content_hash": "1ca6cba71c6070d7",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-guide-05.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-05.jpg"
   ]
  }
 }
