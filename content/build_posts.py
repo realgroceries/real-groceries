@@ -562,7 +562,7 @@ post(id="d09b-how-raised-outdoor-access", day=23, slot="B", format="reel", serie
      cta="Follow for How It Was Raised.",
      claims=[claim("practice", "Farm-specific outdoor access practice", "practice")])
 
-post(id="d10a-farm-veg-sweet-potato", day=10, slot="A", format="reel", series="farm_price",
+post(id="d10a-farm-veg-sweet-potato", day=26, slot="A", format="reel", series="farm_price",
      topic="Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",
      hooks=[H("question", "Are farmers market sweet potatoes cheaper than H-E-B?", "Market sweet potatoes vs H-E-B"),
             H("number", "Per pound: store vs market vs farm.", "Per pound: store vs market vs farm"),
