@@ -2,163 +2,98 @@
  "key": "2026-12-05:B",
  "date": "2026-12-05",
  "slot": "B",
- "post_id": "d03b-egg-cheat-sheet",
+ "post_id": "d17b-label-myths",
  "format": "carousel",
  "series": "label_breakdown",
- "topic": "Egg label cheat sheet",
+ "topic": "Five grocery label myths, corrected with USDA sources",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "The egg label cheat sheet (save it)",
-  "screen": "The egg label cheat sheet (save it)"
+  "say": "5 grocery label myths you probably believe",
+  "screen": "5 grocery label myths you probably believe"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "The egg label cheat sheet (save it)",
-   "screen": "The egg label cheat sheet (save it)"
+   "say": "5 grocery label myths you probably believe",
+   "screen": "5 grocery label myths you probably believe"
+  },
+  {
+   "style": "myth",
+   "say": "Brown eggs aren't better. Here's what else isn't true.",
+   "screen": "Brown eggs aren't better. Here's what else isn't true."
   },
   {
    "style": "question",
-   "say": "Which egg label means what?",
-   "screen": "Which egg label means what?"
-  },
-  {
-   "style": "local",
-   "say": "Austin egg aisle cheat sheet",
-   "screen": "Austin egg aisle cheat sheet"
+   "say": "Which of these label myths did you believe?",
+   "screen": "Which of these label myths did you believe?"
   }
  ],
- "caption": "Save this before your next egg run. Sources on each slide; checked Dec 2, 2026.\n\nSave this for your next grocery run.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Five label myths, corrected:\n1. Shell color comes from the hen's breed. Brown and white eggs don't differ much in nutrients.\n2. Sell-by tells the store how long to display a product. It isn't a safety date.\n3. Federal rules ban added hormones in all poultry and pork.\n4. \"Natural\" means no artificial ingredients or added color, minimally processed. It isn't organic.\n5. Keep eggs in the coldest part of the fridge, not the door.\n\nComment the number that surprised you.\n\nSources: USDA FSIS Shell Eggs from Farm to Table; FSIS Food Product Dating; FSIS Meat and Poultry Labeling Terms (fsis.usda.gov). Checked Dec 2 to 3, 2026.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
  "first_comment": null,
- "cta": "Save this for your next grocery run.",
+ "cta": "Comment the number that surprised you.",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
+   "type": "photo_title",
    "title": "",
-   "sub": "5 labels in one swipe"
+   "sub": "Corrected with USDA and FSIS sources",
+   "photo_query": "grocery store aisle"
   },
   {
-   "type": "text",
-   "title": "Cage-free",
-   "body": "Hens roam vertically and horizontally inside a barn. No outdoor requirement.",
-   "source": "USDA AMS shell egg Q&A"
+   "type": "myth_fact",
+   "myth": "Brown eggs are healthier",
+   "fact": "Shell color comes from the hen's breed. Nutrients don't differ much.",
+   "myth_query": "brown eggs",
+   "fact_query": "hens farm",
+   "source": "USDA FSIS, Shell Eggs from Farm to Table"
   },
   {
-   "type": "text",
-   "title": "Free-range",
-   "body": "Cage-free plus outdoor access during the laying cycle. No set minimum time or space.",
-   "source": "USDA AMS; USDA blog"
+   "type": "myth_fact",
+   "myth": "Past the sell-by date means toss it",
+   "fact": "Sell-by tells the store how long to display it. It isn't a safety date.",
+   "myth_query": "grocery store aisle",
+   "fact_query": "refrigerator food",
+   "source": "USDA FSIS, Food Product Dating"
   },
   {
-   "type": "text",
-   "title": "Pasture-raised",
-   "body": "No USDA definition. Certified Humane's version: 2.5 acres per 1,000 birds (about 108 sq ft each), rotated.",
-   "source": "FSIS 2024 notice; certifiedhumane.org"
+   "type": "myth_fact",
+   "myth": "\"No hormones\" chicken is special",
+   "fact": "Federal rules ban added hormones in all chicken and pork.",
+   "myth_query": "raw chicken",
+   "fact_query": "chickens in barn",
+   "source": "USDA FSIS, Meat and Poultry Labeling Terms"
   },
   {
-   "type": "text",
-   "title": "USDA Organic",
-   "body": "Organic feed, no antibiotics, year-round outdoor access. Porches don't count as outdoors.",
-   "source": "USDA AMS organic livestock requirements; OLPS fact sheet"
+   "type": "myth_fact",
+   "myth": "\"Natural\" means organic",
+   "fact": "Natural means no artificial ingredients or added color, minimally processed. Organic is a separate rule.",
+   "myth_query": "vegetables market",
+   "fact_query": "organic vegetables",
+   "source": "USDA FSIS, Meat and Poultry Labeling Terms"
   },
   {
-   "type": "text",
-   "title": "Brown vs white",
-   "body": "The hen's breed sets shell color. Nutrients aren't significantly different.",
-   "source": "USDA FSIS shell eggs from farm to table"
+   "type": "myth_fact",
+   "myth": "The fridge door is fine for eggs",
+   "fact": "Store eggs in the coldest part of the fridge, not the door.",
+   "myth_query": "refrigerator food",
+   "fact_query": "egg carton",
+   "source": "USDA FSIS, Food Product Dating"
   },
   {
    "type": "cta",
-   "title": "Save this for your next grocery run",
-   "body": "Follow @realgroceries for Austin grocery prices."
+   "title": "Which one surprised you?",
+   "body": "Comment the number. Save this for your next grocery run."
   }
  ],
  "sources": [
   {
-   "id": "cf",
-   "text": "cage-free definition",
+   "id": "shell",
+   "text": "Shell color from breed; nutrients not significantly different",
    "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
-    }
-   ]
-  },
-  {
-   "id": "fr",
-   "text": "free-range definition",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
-    },
-    {
-     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
-    }
-   ]
-  },
-  {
-   "id": "pr",
-   "text": "pasture-raised: no USDA def; CH standard",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
-    },
-    {
-     "url": "https://certifiedhumane.org/?p=151",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"
-    },
-    {
-     "url": "https://certifiedhumane.org/truth-in-labeling/",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"
-    }
-   ]
-  },
-  {
-   "id": "org",
-   "text": "organic layer rules",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"
-    },
-    {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
-    }
-   ]
-  },
-  {
-   "id": "color",
-   "text": "shell color from breed; nutrients not significantly different",
-   "type": "health",
    "sources": [
     {
      "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
@@ -167,30 +102,82 @@
      "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
     }
    ]
+  },
+  {
+   "id": "sellby",
+   "text": "Sell-by is a display date, not a safety date",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
+  },
+  {
+   "id": "hormones",
+   "text": "Hormones not allowed in poultry or pork",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  },
+  {
+   "id": "natural",
+   "text": "FSIS natural definition",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed"
+    }
+   ]
+  },
+  {
+   "id": "door",
+   "text": "Store eggs in the coldest part, not the door",
+   "type": "practice",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-05.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-06.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-07.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-06.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-07.jpg"
  ],
- "due_at_utc": "2026-12-06T00:00:00.000Z",
- "content_hash": "0132356b2a7dd914",
+ "due_at_utc": "2026-12-06T03:30:00.000Z",
+ "content_hash": "831aa16ea21d4378",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-05.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-06.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d03b-egg-cheat-sheet-07.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-06.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/B/d17b-label-myths-07.jpg"
   ]
  }
 }

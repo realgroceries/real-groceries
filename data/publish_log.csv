@@ -90,3 +90,37 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-04T10:47:35+00:00,live,2026-12-06,C,c04-sell-by,reel,smart_tip,scheduled,6b129a4712ffb28ae13cf5b0,2026-12-07T02:30:00.000Z,,Sell-By is for the store,7561612db118285d,
 2026-12-04T18:35:03+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,tiktok_published,6b11c2466a0df8c962b29abd,,https://tiktok.com/@realgroceries/video/7715239713866534158,,,
 2026-12-04T18:35:03+00:00,live,2026-12-04,A,d02a-unit-price-tag,,,published,6b119e0eb9ee8a2976d3bb04,,https://www.instagram.com/reel/DghxIbMTgEx/,,,
+2026-12-05T03:10:30+00:00,live,2026-12-05,A,d03a-free-range,,,revoice_marked,6b119e0f3492fe7ac0c71d9f,,,,,calendar now has v01-guess-peanut-butter
+2026-12-05T03:10:30+00:00,live,2026-12-05,B,d03b-egg-cheat-sheet,,,revoice_marked,6b115b2c366e19fadbbee9bc,,,,,calendar now has d17b-label-myths
+2026-12-05T03:10:31+00:00,live,2026-12-06,A,d04a-egg-price-range,,,revoice_marked,6b129a4512ffb28ae13cf527,,,,,calendar now has v02-wtf-free-range
+2026-12-05T03:10:31+00:00,live,2026-12-06,B,d04b-ask-buy-from-farm,,,revoice_marked,6b129a46ab1784d881614fb9,,,,,calendar now has d16b-butter-vs-spread
+2026-12-05T03:10:54+00:00,live,2026-12-05,A,v01-guess-peanut-butter,reel,smart_tip,prepared,,2026-12-06T02:00:00.000Z,,Guess which jar costs $1 more,91612cf9c3b6e72c,
+2026-12-05T03:11:01+00:00,live,2026-12-05,B,d17b-label-myths,carousel,label_breakdown,prepared,,2026-12-06T03:30:00.000Z,,5 grocery label myths you probably believe,831aa16ea21d4378,
+2026-12-05T03:11:01+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T03:11:02+00:00,live,2026-12-05,S1,story-reel:v01-guess-peanut-butter,story,,prepared,,2026-12-06T02:20:00.000Z,,,,
+2026-12-05T03:11:02+00:00,live,2026-12-05,S2,story-myth:d17b-label-myths,story,,prepared,,2026-12-05T13:30:00.000Z,,,,
+2026-12-05T03:11:02+00:00,live,2026-12-05,S3,story-reveal:d17b-label-myths,story,,prepared,,2026-12-06T03:40:00.000Z,,,,
+2026-12-05T03:11:19+00:00,live,2026-12-06,A,v02-wtf-free-range,reel,label_breakdown,prepared,,2026-12-07T02:00:00.000Z,,wtf is free-range,e8e2dcb07046aa4d,
+2026-12-05T03:11:23+00:00,live,2026-12-06,B,d16b-butter-vs-spread,carousel,label_breakdown,prepared,,2026-12-07T03:30:00.000Z,,Real butter is cheaper than the spread right now.,0dae7d6b4ca2c32d,
+2026-12-05T03:11:23+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T03:11:23+00:00,live,2026-12-06,S1,story-reel:v02-wtf-free-range,story,,prepared,,2026-12-07T02:20:00.000Z,,,,
+2026-12-05T03:11:23+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,story,,prepared,,2026-12-06T13:30:00.000Z,,,,
+2026-12-05T03:11:23+00:00,live,2026-12-06,S3,story-reveal:d16b-butter-vs-spread,story,,prepared,,2026-12-07T03:40:00.000Z,,,,
+2026-12-05T03:11:46+00:00,live,2026-12-05,A,v01-guess-peanut-butter,,,revoice_replaced,6b119e0f3492fe7ac0c71d9f,,,,,old-voice post removed; new render queued next
+2026-12-05T03:11:47+00:00,live,2026-12-05,A,v01-guess-peanut-butter,reel,smart_tip,scheduled,6b1380f2440ea31429571f3f,2026-12-06T02:00:00.000Z,,Guess which jar costs $1 more,91612cf9c3b6e72c,
+2026-12-05T03:11:47+00:00,live,2026-12-05,A,v01-guess-peanut-butter,,,tiktok_scheduled,6b1380f3eaa13026b6349ec8,2026-12-06T02:00:00.000Z,,,,
+2026-12-05T03:11:48+00:00,live,2026-12-05,B,d17b-label-myths,,,revoice_replaced,6b115b2c366e19fadbbee9bc,,,,,old-voice post removed; new render queued next
+2026-12-05T03:11:48+00:00,live,2026-12-05,B,d17b-label-myths,carousel,label_breakdown,scheduled,6b1380f47dfe7571aa235c67,2026-12-06T03:30:00.000Z,,5 grocery label myths you probably believe,831aa16ea21d4378,
+2026-12-05T03:11:49+00:00,live,2026-12-05,B,d17b-label-myths,,,tiktok_scheduled,6b1380f5440ea31429571ff0,2026-12-06T03:30:00.000Z,,,,
+2026-12-05T03:11:49+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_duplicate,6b129a45ab1784d881614f58,,,,,already in Buffer
+2026-12-05T03:11:50+00:00,live,2026-12-05,S1,story-reel:v01-guess-peanut-butter,story,,scheduled,6b1380f6791eaf0af2484b6d,,,,,
+2026-12-05T03:11:50+00:00,live,2026-12-05,S2,story-myth:d17b-label-myths,story,,scheduled,6b1380f6553e4aa09ce2cde1,,,,,
+2026-12-05T03:11:51+00:00,live,2026-12-05,S3,story-reveal:d17b-label-myths,story,,scheduled,6b1380f77dfe7571aa235d16,,,,,
+2026-12-05T03:11:52+00:00,live,2026-12-06,A,v02-wtf-free-range,,,revoice_replaced,6b129a4512ffb28ae13cf527,,,,,old-voice post removed; new render queued next
+2026-12-05T03:11:52+00:00,live,2026-12-06,A,v02-wtf-free-range,reel,label_breakdown,scheduled,6b1380f8440ea31429572220,2026-12-07T02:00:00.000Z,,wtf is free-range,e8e2dcb07046aa4d,
+2026-12-05T03:11:53+00:00,live,2026-12-06,A,v02-wtf-free-range,,,tiktok_scheduled,6b1380f9791eaf0af2484c49,2026-12-07T02:00:00.000Z,,,,
+2026-12-05T03:11:54+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,revoice_replaced,6b129a46ab1784d881614fb9,,,,,old-voice post removed; new render queued next
+2026-12-05T03:11:54+00:00,live,2026-12-06,B,d16b-butter-vs-spread,carousel,label_breakdown,scheduled,6b1380fa553e4aa09ce2cf3f,2026-12-07T03:30:00.000Z,,Real butter is cheaper than the spread right now.,0dae7d6b4ca2c32d,
+2026-12-05T03:11:55+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,tiktok_scheduled,6b1380fb440ea314295723d3,2026-12-07T03:30:00.000Z,,,,
+2026-12-05T03:11:55+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T03:11:55+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,story,,scheduled,6b1380fb440ea31429572403,,,,,

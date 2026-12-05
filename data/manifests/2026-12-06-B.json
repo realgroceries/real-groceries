@@ -2,105 +2,182 @@
  "key": "2026-12-06:B",
  "date": "2026-12-06",
  "slot": "B",
- "post_id": "d04b-ask-buy-from-farm",
- "format": "reel",
- "series": "ask_austin",
- "topic": "What's the one grocery you'd buy directly from a farm?",
+ "post_id": "d16b-butter-vs-spread",
+ "format": "carousel",
+ "series": "label_breakdown",
+ "topic": "H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "question",
-  "say": "What's one grocery you'd buy straight from a farm?",
-  "screen": "What's one grocery you'd buy straight from a farm?"
+  "style": "myth",
+  "say": "Real butter is cheaper than the spread right now.",
+  "screen": "Real butter is cheaper than the spread right now."
  },
  "hook_options": [
   {
-   "style": "question",
-   "say": "What's one grocery you'd buy straight from a farm?",
-   "screen": "What's one grocery you'd buy straight from a farm?"
-  },
-  {
-   "style": "local",
-   "say": "Austin: which grocery should come from a farm?",
-   "screen": "Austin: which grocery should come from a farm?"
+   "style": "myth",
+   "say": "Real butter is cheaper than the spread right now.",
+   "screen": "Real butter is cheaper than the spread right now."
   },
   {
    "style": "number",
-   "say": "One item. Straight from a Texas farm. Which?",
-   "screen": "One item. Straight from a Texas farm. Which?"
+   "say": "2 ingredients vs 8. The butter costs less.",
+   "screen": "2 ingredients vs 8. The butter costs less."
+  },
+  {
+   "style": "myth",
+   "say": "Butter vs spread: same price, different label",
+   "screen": "Butter vs spread: same price, different label"
   }
  ],
- "caption": "If you could buy one grocery straight from a farm near Austin, what would it be?\n\nComment the one item.\n\n#austin #atx #austinfood #groceryshopping",
- "kind": "slideshow",
+ "caption": "H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22\u00a2 an ounce, 2 ingredients. I Can't Believe It's Not Butter! Original: $3.97, 26\u00a2 an ounce, 8 ingredients. Full lists on slide 2.\n\nOnline prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.\n\nComment what we should compare next.\n\nSources: heb.com product listings for the SoCo store: H-E-B Sweet Cream Salted Butter Sticks and I Can't Believe It's Not Butter! Original Spread, checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
  "ai_voice": false,
  "first_comment": null,
- "cta": "Comment the one item.",
+ "cta": "Comment what we should compare next.",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
+   "type": "photo_title",
    "title": "",
-   "sub": "We're mapping local options around Austin"
+   "sub": "H-E-B salted butter vs I Can't Believe It's Not Butter! Original",
+   "photo_query": "butter"
   },
   {
-   "type": "list",
-   "title": "Some Austin-area markets list vendors selling",
-   "items": [
+   "type": "labels",
+   "title": "22\u00a2 vs 26\u00a2 an ounce",
+   "products": [
     {
-     "text": "Eggs"
+     "name": "H-E-B Sweet Cream Salted Butter",
+     "size": "4 sticks, 1 lb",
+     "price": "$3.58",
+     "unit": "$0.22 / oz \u00b7 price cut",
+     "count": 2,
+     "hi": true,
+     "ingredients": [
+      "Pasteurized Cream",
+      "Salt"
+     ]
     },
     {
-     "text": "Beef, pork and lamb"
-    },
-    {
-     "text": "Seasonal vegetables"
-    },
-    {
-     "text": "Goat milk products"
+     "name": "I Can't Believe It's Not Butter! Original",
+     "size": "15 oz tub",
+     "price": "$3.97",
+     "unit": "$0.26 / oz",
+     "count": 8,
+     "ingredients": [
+      "Water",
+      "Good Oils (Soybean, Palm Kernel, Palm)",
+      "Salt",
+      "Lecithin (Soy)",
+      "Natural Flavors",
+      "Lactic Acid",
+      "Vitamins (E, D2, A, B12)",
+      "Beta Carotene (Color)"
+     ]
     }
    ],
-   "source": "Vendor lists: texasfarmersmarket.org, bartoncreekfarmersmarket.org (checked Dec 2, 2026)"
+   "source": "H-E-B SoCo online prices, Dec 4, 2026; butter was $3.98 before the price cut. Ingredients in label order."
   },
   {
-   "type": "cta",
-   "title": "Comment the one item you'd buy direct",
-   "body": "We'll find who sells it and what it costs."
+   "type": "text",
+   "title": "Read the first ingredient",
+   "body": "Labels list ingredients by weight, most first. The butter starts with cream. The spread starts with water, then oils.",
+   "source": "21 CFR 101.4(a)(1)"
+  },
+  {
+   "type": "grid",
+   "title": "What should we compare next?",
+   "tiles": [
+    {
+     "label": "Creamer",
+     "photo_query": "coffee creamer"
+    },
+    {
+     "label": "Shredded cheese",
+     "photo_query": "grated cheese"
+    },
+    {
+     "label": "Salad dressing",
+     "photo_query": "salad dressing"
+    },
+    {
+     "label": "Pasta sauce",
+     "photo_query": "tomato sauce"
+    }
+   ],
+   "body": "Comment one. The most votes gets compared next."
   }
  ],
  "sources": [
   {
-   "id": "vendors",
-   "text": "Austin-area market organizers list vendors selling eggs, meat, vegetables, goat milk",
+   "id": "bu_price",
+   "text": "Butter $3.58 price cut, was $3.98 ($0.22/oz) vs spread $3.97 ($0.26/oz)",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Sweet Cream Salted Butter Sticks 4 ct (pack shows net wt 16 oz), 'Price cut' $3.58 each, was $3.98 ($0.22/oz); ingredients: Pasteurized Cream, Salt"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: I Can't Believe It's Not Butter! Original Spread 15 oz $3.97 ($0.26/oz); ingredients: Water, Good Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy), Natural Flavors, Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color)"
+    }
+   ]
+  },
+  {
+   "id": "bu_ingr",
+   "text": "Ingredient lists in label order",
    "type": "general",
    "sources": [
     {
-     "url": "https://texasfarmersmarket.org/mueller",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+     "url": "https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Sweet Cream Salted Butter Sticks 4 ct (pack shows net wt 16 oz), 'Price cut' $3.58 each, was $3.98 ($0.22/oz); ingredients: Pasteurized Cream, Salt"
     },
     {
-     "url": "https://bartoncreekfarmersmarket.org",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
+     "url": "https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: I Can't Believe It's Not Butter! Original Spread 15 oz $3.97 ($0.26/oz); ingredients: Water, Good Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy), Natural Flavors, Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color)"
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "text": "Ingredients listed by weight, most first",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
+     "checked": "2026-12-04",
+     "kind": "standard",
+     "evidence": "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d04b-ask-buy-from-farm.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-04.jpg"
  ],
- "due_at_utc": "2026-12-07T00:00:00.000Z",
- "content_hash": "d70a63ac7e66cb25",
+ "due_at_utc": "2026-12-07T03:30:00.000Z",
+ "content_hash": "0dae7d6b4ca2c32d",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d04b-ask-buy-from-farm.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/cover.jpg",
-  "seconds": 16.8,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
-  "music": "bed-03.mp3"
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/B/d16b-butter-vs-spread-04.jpg"
+  ]
  }
 }

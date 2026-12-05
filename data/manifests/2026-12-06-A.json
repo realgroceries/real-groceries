@@ -2,136 +2,147 @@
  "key": "2026-12-06:A",
  "date": "2026-12-06",
  "slot": "A",
- "post_id": "d04a-egg-price-range",
+ "post_id": "v02-wtf-free-range",
  "format": "reel",
- "series": "smart_tip",
- "topic": "Twelve eggs, one Austin store: $1.67 to $9.49",
+ "series": "label_breakdown",
+ "topic": "wtf is free-range (USDA definition)",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "Twelve eggs at one Austin store: $1.67 to $9.49.",
-  "screen": "12 eggs: $1.67 to $9.49"
+  "style": "question",
+  "say": "wtf is free-range, actually?",
+  "screen": "wtf is free-range"
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "Twelve eggs at one Austin store: $1.67 to $9.49.",
-   "screen": "12 eggs: $1.67 to $9.49"
-  },
-  {
    "style": "question",
-   "say": "Why do a dozen eggs cost $1.67 or $9.49?",
-   "screen": "$1.67 or $9.49?"
+   "say": "wtf is free-range, actually?",
+   "screen": "wtf is free-range"
   },
   {
-   "style": "local",
-   "say": "We priced the whole egg wall at an Austin H-E-B.",
-   "screen": "We priced the egg wall"
+   "style": "myth",
+   "say": "Free-range hens don't have to spend any set time outside.",
+   "screen": "No set time outside"
+  },
+  {
+   "style": "warning",
+   "say": "Paying extra for free-range? Watch this first.",
+   "screen": "Paying extra for free-range?"
   }
  ],
- "caption": "One Austin H-E-B, one day, per dozen (online prices, SoCo store, Dec 2, 2026): $1.67 to $9.49.\n\nComment which dozen you buy.\n\nNarration: AI voice.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Free-range = cage-free + access to the outdoors during the laying cycle (USDA). USDA sets no minimum outdoor space or time, so a third-party certifier tells you more than the word alone.\n\nSend this to whoever buys the eggs.\n\nNarration: AI voice.\n\nSources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice, Sept 10, 2024. Checked Dec 2, 2026.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
  "first_comment": null,
- "cta": "Comment which dozen you buy.",
+ "cta": "Send this to whoever buys the eggs.",
  "beats": [
   {
-   "visual": "title",
+   "visual": "slide",
    "say": "",
    "screen": "",
-   "sub": "Same store. Same day. Per dozen."
+   "slide": {
+    "type": "photo_title",
+    "style": "wtf",
+    "title": "",
+    "photo_query": "chickens farm"
+   }
   },
   {
-   "visual": "bars",
-   "screen": "Per dozen, H-E-B SoCo",
-   "data": [
-    {
-     "label": "Hill Country Fare large white",
-     "value": 1.67
-    },
-    {
-     "label": "H-E-B cage-free large white",
-     "value": 2.86
-    },
-    {
-     "label": "Central Market pasture-raised",
-     "value": 5.98
-    },
-    {
-     "label": "Vital Farms pasture-raised (reg.)",
-     "value": 7.46
-    },
-    {
-     "label": "Vital Farms organic pasture-raised",
-     "value": 9.49,
-     "hi": true
-    }
-   ],
-   "source": "heb.com listings, H-E-B SoCo, Austin, checked Dec 2, 2026",
-   "say": "At one Austin H-E-B, a dozen large eggs ranged from a dollar sixty-seven to nine forty-nine."
+   "visual": "slide",
+   "slide": {
+    "type": "myth_fact",
+    "myth": "Free-range hens live outside",
+    "fact": "USDA: cage-free hens with access to the outdoors",
+    "myth_query": "chickens on grass",
+    "fact_query": "chicken barn",
+    "source": "USDA AMS shell egg Q&A"
+   },
+   "say": "For USDA-graded eggs, free-range means cage-free hens with access to the outdoors."
   },
   {
-   "visual": "fact",
-   "screen": "Most of the gap is the label",
-   "sub": "Cage-free, pasture-raised, organic, brand.",
-   "say": "Most of that gap is the label: cage-free, pasture-raised, organic, and the brand."
+   "visual": "slide",
+   "slide": {
+    "type": "text",
+    "title": "USDA doesn't say",
+    "body": "How big the outdoor area is. How long the hens spend out there.",
+    "source": "USDA AMS; FSIS notice, Sept 10, 2024"
+   },
+   "say": "USDA doesn't set how much outdoor space, or how much time."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "text",
+    "title": "Look for a certifier",
+    "body": "A third-party seal on the carton tells you whose rules apply."
+   },
+   "say": "So look for a third-party certifier on the carton."
   },
   {
    "visual": "cta",
-   "screen": "Which dozen do you buy?",
-   "sub": "Tell us in the comments",
-   "say": "Which dozen do you buy? Tell us in the comments."
+   "screen": "Send this to whoever buys the eggs",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Send this to whoever buys the eggs at your house."
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "range",
-   "text": "Per dozen $1.67 to $9.49 at H-E-B SoCo",
-   "type": "price",
+   "id": "fr",
+   "text": "Free-range = cage-free + outdoor access during laying cycle",
+   "type": "definition",
    "sources": [
     {
-     "url": "https://www.heb.com/search?q=H-E-B%20grade%20a%20large%20eggs",
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
      "checked": "2026-12-02",
-     "kind": "retailer_listing",
-     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Hill Country Fare Grade A Large White 12ct $1.67"
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
     },
     {
-     "url": "https://www.heb.com/search?q=cage%20free%20large%20eggs",
+     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
      "checked": "2026-12-02",
-     "kind": "retailer_listing",
-     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: H-E-B Grade AA Cage Free Large White 12ct $2.86, 18ct $4.29; H-E-B Grade AA Cage Free Large Brown 12ct $2.66"
+     "kind": "standard",
+     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
+    }
+   ]
+  },
+  {
+   "id": "nomin",
+   "text": "No USDA minimum outdoor space or time",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
     },
     {
-     "url": "https://www.heb.com/search?q=pasture%20raised%20eggs",
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
      "checked": "2026-12-02",
-     "kind": "retailer_listing",
-     "evidence": "H-E-B SoCo (Austin) online listing, logged out, 2026-12-02 18:37 CT: Central Market Pasture Raised 12ct $5.98, 18ct $8.87; Vital Farms Pasture Raised 12ct $6.57 (reg $7.46), 18ct $9.67 (reg $11.14); Vital Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98"
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/d04a-egg-price-range-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-free-range-el8DzKSP-m2.mp4"
  ],
- "due_at_utc": "2026-12-06T18:00:00.000Z",
- "content_hash": "5c13d73a1e91e242",
+ "due_at_utc": "2026-12-07T02:00:00.000Z",
+ "content_hash": "e8e2dcb07046aa4d",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/d04a-egg-price-range-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-free-range-el8DzKSP-m2.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/cover.jpg",
-  "seconds": 23.9,
+  "seconds": 20.9,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
   "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:1836411",
-   "2": "pixabay:6059452"
-  },
+  "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
   "style": "m2"

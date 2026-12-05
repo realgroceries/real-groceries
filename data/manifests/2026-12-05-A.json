@@ -2,145 +2,223 @@
  "key": "2026-12-05:A",
  "date": "2026-12-05",
  "slot": "A",
- "post_id": "d03a-free-range",
+ "post_id": "v01-guess-peanut-butter",
  "format": "reel",
- "series": "label_breakdown",
- "topic": "What free-range means under USDA",
+ "series": "smart_tip",
+ "topic": "Guess the price: H-E-B Natural vs Jif creamy peanut butter",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "say": "Free-range eggs have no minimum time outside.",
-  "screen": "Free-range has no minimum time outside"
+  "style": "question",
+  "say": "Same size jar. One costs a dollar more. Guess which.",
+  "screen": "Guess which jar costs $1 more"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "say": "Free-range eggs have no minimum time outside.",
-   "screen": "Free-range has no minimum time outside"
-  },
-  {
    "style": "question",
-   "say": "How long are free-range hens actually outside?",
-   "screen": "How long are free-range hens outside?"
+   "say": "Same size jar. One costs a dollar more. Guess which.",
+   "screen": "Guess which jar costs $1 more"
   },
   {
-   "style": "warning",
-   "say": "Paying extra for free-range? Read this first.",
-   "screen": "Paying extra for free-range?"
+   "style": "number",
+   "say": "Two 16 ounce jars. A $1.03 difference.",
+   "screen": "16 oz vs 16 oz: $1.03 apart"
+  },
+  {
+   "style": "local",
+   "say": "Austin H-E-B peanut butter price check.",
+   "screen": "Austin H-E-B price check"
   }
  ],
- "caption": "Free-range = cage-free + outdoor access during the laying cycle (USDA). USDA sets no minimum outdoor space or time, so a third-party certifier tells you more than the word alone.\n\nSend this to whoever buys the eggs.\n\nNarration: AI voice.\n\nSources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice, Sept 10, 2024. Checked Dec 2, 2026.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Guess first, then check: H-E-B Natural Creamy $1.95 vs Jif Creamy $2.98, both 16 oz (12\u00a2 vs 19\u00a2 an ounce).\n\nOnline prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.\n\nComment the next aisle we should compare.\n\nNarration: AI voice.\n\nSources: heb.com listings for the SoCo store, checked Dec 4, 2026. Ingredient order: 21 CFR 101.4.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
  "first_comment": null,
- "cta": "Send this to whoever buys the eggs.",
+ "cta": "Comment the next aisle we should compare.",
  "beats": [
   {
-   "visual": "title",
+   "visual": "slide",
    "say": "",
    "screen": "",
-   "sub": "What USDA requires, and what it doesn't"
+   "slide": {
+    "type": "photo_title",
+    "title": "",
+    "sub": "H-E-B Natural vs Jif Creamy",
+    "photo_query": "peanut butter"
+   }
   },
   {
-   "visual": "fact",
-   "kicker": "USDA says",
-   "screen": "Cage-free, plus access to the outdoors",
-   "say": "For USDA-graded eggs, free-range means cage-free hens with access to the outdoors during the laying cycle."
+   "visual": "slide",
+   "slide": {
+    "type": "labels",
+    "title": "Guess the price",
+    "products": [
+     {
+      "name": "H-E-B Natural 7g Protein Creamy",
+      "size": "16 oz jar",
+      "price": "$?.??",
+      "unit": "Guess first",
+      "count": 5,
+      "ingredients": [
+       "Peanuts",
+       "Cane Sugar",
+       "Palm Oil",
+       "Salt",
+       "Molasses"
+      ]
+     },
+     {
+      "name": "Jif Creamy",
+      "size": "16 oz jar",
+      "price": "$?.??",
+      "unit": "Guess first",
+      "count": 6,
+      "ingredients": [
+       "Roasted Peanuts",
+       "Sugar",
+       "Contains 2% or less of:",
+       "  Molasses",
+       "  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)",
+       "  Mono and Diglycerides",
+       "  Salt"
+      ]
+     }
+    ],
+    "source": "H-E-B SoCo online prices, Dec 4, 2026"
+   },
+   "say": "H-E-B Natural or Jif. Both sixteen ounces at the South Congress H-E-B. Pause and guess."
   },
   {
-   "visual": "fact",
-   "kicker": "USDA doesn't say",
-   "screen": "How much space. How much time.",
-   "say": "USDA doesn't set how much outdoor space or how much time."
+   "visual": "slide",
+   "slide": {
+    "type": "labels",
+    "title": "12\u00a2 vs 19\u00a2 an ounce",
+    "products": [
+     {
+      "name": "H-E-B Natural 7g Protein Creamy",
+      "size": "16 oz jar",
+      "price": "$1.95",
+      "unit": "$0.12 / oz",
+      "count": 5,
+      "ingredients": [
+       "Peanuts",
+       "Cane Sugar",
+       "Palm Oil",
+       "Salt",
+       "Molasses"
+      ],
+      "hi": true
+     },
+     {
+      "name": "Jif Creamy",
+      "size": "16 oz jar",
+      "price": "$2.98",
+      "unit": "$0.19 / oz",
+      "count": 6,
+      "ingredients": [
+       "Roasted Peanuts",
+       "Sugar",
+       "Contains 2% or less of:",
+       "  Molasses",
+       "  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)",
+       "  Mono and Diglycerides",
+       "  Salt"
+      ],
+      "hi": false
+     }
+    ],
+    "source": "H-E-B SoCo online prices, Dec 4, 2026. Prices change."
+   },
+   "say": "Jif is $2.98. H-E-B Natural is $1.95. That's $1.03 back on every jar."
   },
   {
-   "visual": "list",
-   "screen": "Ask the seller",
-   "items": [
-    {
-     "mark": "q",
-     "text": "How big is the outdoor area?"
-    },
-    {
-     "mark": "q",
-     "text": "Is there shade and cover outside?"
-    },
-    {
-     "mark": "q",
-     "text": "Is a third party auditing it?"
-    }
-   ],
-   "say": "So ask: how big is the outdoor area, is there cover, and who audits it?"
+   "visual": "slide",
+   "slide": {
+    "type": "text",
+    "title": "Now read the back",
+    "body": "Both start with peanuts and sugar. Jif adds fully hydrogenated oils and mono and diglycerides. H-E-B Natural adds palm oil.",
+    "source": "Ingredients in label order, by weight (21 CFR 101.4)"
+   },
+   "say": "Both start with peanuts and sugar. Jif adds hydrogenated oils. The H-E-B jar adds palm oil."
   },
   {
    "visual": "cta",
-   "screen": "Send this to whoever buys the eggs",
+   "screen": "Comment the next aisle to compare",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Send this to whoever buys the eggs at your house."
+   "say": "Did you guess right? Comment the next aisle we should compare."
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "fr",
-   "text": "Free-range = cage-free + outdoor access during laying cycle",
-   "type": "definition",
+   "id": "pb_price",
+   "text": "H-E-B Natural $1.95 ($0.12/oz) vs Jif $2.98 ($0.19/oz), 16 oz each",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "url": "https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Natural 7g Protein Creamy Peanut Butter 16 oz $1.95 each ($0.12/oz); ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses"
     },
     {
-     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
+     "url": "https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz); ingredients: Roasted Peanuts, Sugar, Contains 2% or less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean), Mono and Diglycerides, Salt"
     }
    ]
   },
   {
-   "id": "nomin",
-   "text": "No USDA minimum outdoor space or time",
+   "id": "pb_ingr",
+   "text": "Ingredient lists in label order",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Natural 7g Protein Creamy Peanut Butter 16 oz $1.95 each ($0.12/oz); ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz); ingredients: Roasted Peanuts, Sugar, Contains 2% or less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean), Mono and Diglycerides, Salt"
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "text": "Ingredients listed by weight, most first",
    "type": "definition",
    "sources": [
     {
-     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
-     "checked": "2026-12-02",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
+     "checked": "2026-12-04",
      "kind": "standard",
-     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
-    },
-    {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "evidence": "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/v01-guess-peanut-butter-el8DzKSP-m2.mp4"
  ],
- "due_at_utc": "2026-12-05T18:00:00.000Z",
- "content_hash": "8682b85e4b9ce1bb",
+ "due_at_utc": "2026-12-06T02:00:00.000Z",
+ "content_hash": "91612cf9c3b6e72c",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/d03a-free-range-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/v01-guess-peanut-butter-el8DzKSP-m2.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/A/cover.jpg",
-  "seconds": 24.4,
+  "seconds": 33.2,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
   "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:10478889",
-   "1": "pixabay:6059452"
-  },
+  "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
   "style": "m2"
