@@ -514,3 +514,52 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T20:16:20+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_duplicate,6b138dad553e4aa09ce7bc48,,,,,already in Buffer
 2026-12-05T20:16:20+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_duplicate,6b138dafa9e9f3efc0fcf90c,,,,,already in Buffer
 2026-12-05T20:16:21+00:00,live,2026-12-09,B,v18-plates-under-2,,,revoice_replaced,6b138db0791eaf0af24d21d8,,,,,old-voice post removed; new render queued next
+2026-12-05T20:22:41+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-09,B,v18-plates-under-2,,,skip_already_handled,,,,,,pending
+2026-12-05T20:22:41+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:41+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:42+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:42+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_already_handled,,,,,,prepared
+2026-12-05T20:22:42+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:42+00:00,live,2026-12-12,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:42+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_already_handled,,,,,,scheduled
+2026-12-05T20:22:42+00:00,live,2026-12-12,C,,,,no_post,,,,,,no calendar post for TikTok slot C
+2026-12-05T20:23:14+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_duplicate,6b1381d5eaa13026b634f79b,,,,,already in Buffer
+2026-12-05T20:23:14+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-05T20:23:14+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_duplicate,6b138da77dfe7571aa285778,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_duplicate,6b139892440ea3142960028a,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_duplicate,6b138da9791eaf0af24d1eea,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_duplicate,6b138dab440ea314295c327c,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_duplicate,6b139895440ea314296003dc,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_duplicate,6b138dad553e4aa09ce7bc48,,,,,already in Buffer
+2026-12-05T20:23:15+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_duplicate,6b138dafa9e9f3efc0fcf90c,,,,,already in Buffer
+2026-12-05T20:23:16+00:00,live,2026-12-09,B,v18-plates-under-2,carousel,smart_tip,scheduled,6b1472b46f7991d6c5dd3bae,2026-12-10T00:00:00.000Z,,3 plates under $2 at H-E-B,ceada0c3f993d406,
+2026-12-05T20:23:17+00:00,live,2026-12-09,B,v18-plates-under-2,,,tiktok_scheduled,6b1472b5b4760ec00e12472a,2026-12-10T00:00:00.000Z,,,,
+2026-12-05T20:23:17+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_duplicate,6b138db1553e4aa09ce7bdb1,,,,,already in Buffer
+2026-12-05T20:23:18+00:00,live,2026-12-09,S2,story-teaser:v18-plates-under-2,story,,scheduled,6b1472b61c202fc1dc1e9853,,,,,
+2026-12-05T20:23:18+00:00,live,2026-12-09,S3,story-new:v18-plates-under-2,story,,scheduled,6b1472b68f3fff7d728686bd,,,,,
+2026-12-05T20:23:19+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_duplicate,6b138db3440ea314295c35f2,,,,,already in Buffer
+2026-12-05T20:23:19+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_duplicate,6b13a5d9791eaf0af256444d,,,,,already in Buffer
+2026-12-05T20:23:19+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_duplicate,6b138db5a9e9f3efc0fcfb7f,,,,,already in Buffer
+2026-12-05T20:23:19+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b138db6440ea314295c36f3,,,,,already in Buffer
+2026-12-05T20:23:20+00:00,live,2026-12-11,B,v17-swaps-heb,,,revoice_replaced,6b13a2b2791eaf0af25541e8,,,,,old-voice post removed; new render queued next
+2026-12-05T20:23:20+00:00,live,2026-12-11,B,v17-swaps-heb,carousel,better_swaps,scheduled,6b1472b81c202fc1dc1e995d,2026-12-12T03:00:00.000Z,,"If you buy these, try these",7dc23c91e92b8302,
+2026-12-05T20:23:21+00:00,live,2026-12-11,B,v17-swaps-heb,,,tiktok_scheduled,6b1472b81835e1e9e9e27015,2026-12-12T03:00:00.000Z,,,,
+2026-12-05T20:23:21+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b138db8791eaf0af24d23f1,,,,,already in Buffer
+2026-12-05T20:23:21+00:00,live,2026-12-11,S2,story-teaser:v17-swaps-heb,story,,scheduled,6b1472b91835e1e9e9e27078,,,,,
+2026-12-05T20:23:22+00:00,live,2026-12-11,S3,story-new:v17-swaps-heb,story,,scheduled,6b1472ba1c202fc1dc1e99bd,,,,,
+2026-12-05T20:23:22+00:00,live,2026-12-12,A,e05-pack-date-reel,,,skip_duplicate,6b13eb2c87057e4ad9c8d27c,,,,,already in Buffer
+2026-12-05T20:23:22+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_duplicate,6b13eb2eef6176db34eb7ed4,,,,,already in Buffer
+2026-12-05T20:23:22+00:00,live,2026-12-12,S2,story-teaser:v13-bowls-kraft-singles,story,,scheduled,6b1472bab4760ec00e12492a,,,,,

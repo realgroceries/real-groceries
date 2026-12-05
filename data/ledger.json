@@ -333,17 +333,17 @@
   "updated_at_utc": "2026-12-05T04:06:08+00:00"
  },
  "2026-12-09:B": {
-  "buffer_id": null,
+  "buffer_id": "6b1472b46f7991d6c5dd3bae",
   "channel": "instagram",
   "content_hash": "ceada0c3f993d406",
   "due_at_utc": "2026-12-10T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-09-B.json",
   "post_id": "v18-plates-under-2",
   "replaces": null,
-  "state": "pending",
+  "state": "scheduled",
   "tiktok_due_utc": "2026-12-10T00:00:00.000Z",
-  "tiktok_id": null,
-  "updated_at_utc": "2026-12-05T20:16:21+00:00"
+  "tiktok_id": "6b1472b5b4760ec00e12472a",
+  "updated_at_utc": "2026-12-05T20:23:17+00:00"
  },
  "2026-12-09:C": {
   "buffer_id": "6b138db1553e4aa09ce7bdb1",
@@ -368,29 +368,31 @@
  },
  "2026-12-09:S2": {
   "alt": "Tonight at 6 PM: 3 plates under $2 at H-E-B",
-  "buffer_id": null,
+  "buffer_id": "6b1472b61c202fc1dc1e9853",
   "due_at_utc": "2026-12-09T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v18-plates-under-2",
-  "replaces": "6b138db2a9e9f3efc0fcfa23",
-  "state": "prepared",
+  "replaces": null,
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/S2/story-teaser-v18-plates-under-2.jpg",
-  "updated_at_utc": "2026-12-05T20:15:43+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-09/S2/story-teaser-v18-plates-under-2.jpg",
+  "updated_at_utc": "2026-12-05T20:23:18+00:00"
  },
  "2026-12-09:S3": {
   "alt": "New post: 3 plates under $2 at H-E-B",
-  "buffer_id": null,
+  "buffer_id": "6b1472b68f3fff7d728686bd",
   "due_at_utc": "2026-12-10T00:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:v18-plates-under-2",
-  "replaces": "6b138db3eaa13026b63994d7",
-  "state": "prepared",
+  "replaces": null,
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/S3/story-new-v18-plates-under-2.jpg",
-  "updated_at_utc": "2026-12-05T20:15:43+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-09/S3/story-new-v18-plates-under-2.jpg",
+  "updated_at_utc": "2026-12-05T20:23:18+00:00"
  },
  "2026-12-10:A": {
   "buffer_id": "6b138db3440ea314295c35f2",
@@ -473,17 +475,17 @@
   "updated_at_utc": "2026-12-05T04:06:15+00:00"
  },
  "2026-12-11:B": {
-  "buffer_id": "6b13a2b2791eaf0af25541e8",
+  "buffer_id": "6b1472b81c202fc1dc1e995d",
   "channel": "instagram",
   "content_hash": "7dc23c91e92b8302",
   "due_at_utc": "2026-12-12T03:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-B.json",
   "post_id": "v17-swaps-heb",
-  "replaces": "6b13a2b2791eaf0af25541e8",
-  "state": "prepared",
+  "replaces": null,
+  "state": "scheduled",
   "tiktok_due_utc": "2026-12-12T03:00:00.000Z",
-  "tiktok_id": "6b13a2b37dfe7571aa303b3f",
-  "updated_at_utc": "2026-12-05T20:15:44+00:00"
+  "tiktok_id": "6b1472b81835e1e9e9e27015",
+  "updated_at_utc": "2026-12-05T20:23:21+00:00"
  },
  "2026-12-11:C": {
   "buffer_id": "6b138db8791eaf0af24d23f1",
@@ -508,29 +510,31 @@
  },
  "2026-12-11:S2": {
   "alt": "Tonight at 9 PM: If you buy these, try these",
-  "buffer_id": null,
+  "buffer_id": "6b1472b91835e1e9e9e27078",
   "due_at_utc": "2026-12-11T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v17-swaps-heb",
-  "replaces": "6b13a2b3791eaf0af255423a",
-  "state": "prepared",
+  "replaces": null,
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
-  "updated_at_utc": "2026-12-05T20:15:44+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
+  "updated_at_utc": "2026-12-05T20:23:21+00:00"
  },
  "2026-12-11:S3": {
   "alt": "New post: If you buy these, try these",
-  "buffer_id": null,
+  "buffer_id": "6b1472ba1c202fc1dc1e99bd",
   "due_at_utc": "2026-12-12T03:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:v17-swaps-heb",
-  "replaces": "6b13a2b47dfe7571aa303b85",
-  "state": "prepared",
+  "replaces": null,
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-v17-swaps-heb.jpg",
-  "updated_at_utc": "2026-12-05T20:15:44+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S3/story-new-v17-swaps-heb.jpg",
+  "updated_at_utc": "2026-12-05T20:23:22+00:00"
  },
  "2026-12-12:A": {
   "buffer_id": "6b13eb2c87057e4ad9c8d27c",
@@ -569,14 +573,15 @@
  },
  "2026-12-12:S2": {
   "alt": "Tonight at 9:30 PM: Kraft Singles: 15 ingredients",
-  "buffer_id": null,
+  "buffer_id": "6b1472bab4760ec00e12492a",
   "due_at_utc": "2026-12-12T13:30:00.000Z",
   "kind": "story",
   "post_id": "story-teaser:v13-bowls-kraft-singles",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S2/story-teaser-v13-bowls-kraft-singles.jpg",
-  "updated_at_utc": "2026-12-05T10:44:34+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S2/story-teaser-v13-bowls-kraft-singles.jpg",
+  "updated_at_utc": "2026-12-05T20:23:22+00:00"
  },
  "2026-12-12:S3": {
   "alt": "New post: Kraft Singles: 15 ingredients",
