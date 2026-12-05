@@ -2,7 +2,7 @@ id: v14-bowls-white-bread
 day: 11
 slot: B
 format: carousel
-series: label_breakdown
+series: better_swaps
 topic: Wonder Classic White vs a basic homemade loaf, every ingredient in its own bowl
 hooks:
 - style: number
@@ -95,7 +95,7 @@ claims:
     kind: standard
     evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
       at 2% or less may follow a ''Contains 2 percent or less of'' statement'
-series_label: LABEL BREAKDOWN
+series_label: BETTER SWAPS
 requires_footage_approval: false
 verification_gaps: []
 hashtags:

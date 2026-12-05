@@ -1,0 +1,111 @@
+id: v15-swap-coffee-creamer
+day: 17
+slot: B
+format: carousel
+series: better_swaps
+topic: 'Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo'
+hooks:
+- style: number
+  say: 8 ingredients vs 2. The 2-ingredient one is cheaper.
+  screen: 8 ingredients vs 2, and cheaper
+- style: question
+  say: What's actually in coffee creamer?
+  screen: What's actually in coffee creamer?
+- style: local
+  say: Austin H-E-B creamer swap, label vs label
+  screen: Austin H-E-B creamer swap, label vs label
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: Coffee creamer vs half & half
+  photo_query: coffee cream
+- type: bowls
+  title: Creamer vs half & half
+  sides:
+  - tag: $3.98
+    name: Coffee-mate Original, 32 oz
+    items:
+    - Water
+    - Corn syrup solids
+    - Soybean oil
+    - Micellar casein (milk derivative)
+    - Mono- and diglycerides
+    - Dipotassium phosphate
+    - Natural flavor
+    - Carrageenan
+  - tag: $2.54
+    name: H-E-B Half & Half, 32 oz
+    items:
+    - Grade A milk
+    - Grade A cream
+  source: Ingredients in label order and prices from heb.com (H-E-B SoCo), Dec 5, 2026. Prices change.
+- type: text
+  title: 12¢ vs 8¢ an ounce
+  body: Same 32 oz size. Half & half is $1.44 less per carton at H-E-B SoCo this week.
+  source: heb.com SoCo online prices, Dec 5, 2026
+- type: text
+  title: '"Non-dairy" with a milk ingredient'
+  body: The listing calls Coffee-mate non-dairy. Its ingredient list includes micellar casein, which the label itself
+    calls "a milk derivative."
+  source: Product listing, heb.com, Dec 5, 2026
+- type: cta
+  title: What should we swap next?
+  body: Comment a product. Follow @realgroceries for Austin grocery prices.
+caption: 'Better swaps: coffee creamer.
+
+  Coffee-mate Original 32 oz, $3.98 at H-E-B SoCo, lists 8 ingredients: water, corn syrup solids, soybean oil, then
+  under 2%: micellar casein (a milk derivative), mono- and diglycerides, dipotassium phosphate, natural flavor,
+  carrageenan.
+
+  H-E-B Half & Half 32 oz, $2.54, lists 2: Grade A milk, Grade A cream.
+
+
+  Online prices for H-E-B SoCo, checked Dec 5, 2026. They change. Bowls are drawn illustrations, one per ingredient,
+  in label order.'
+cta: Comment what we should swap next.
+first_comment: 'Sources: heb.com listings for the SoCo store (Coffee-mate Original Liquid 32 oz, H-E-B Half & Half
+  32 oz), checked Dec 5, 2026. Order rule: 21 CFR 101.4.'
+claims:
+- id: cm_ingr
+  text: Ingredient lists in label order
+  type: general
+  sources:
+  - &id001
+    url: https://www.heb.com/product-detail/nestle-coffee-mate-liquid-coffee-creamer-original-flavor-32-oz/314187
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~10:45 AM CT: Nestle Coffee Mate Liquid Coffee Creamer Original
+      32 oz $3.98 ($0.12/oz), 1 Tbsp serving, about 63 servings; ingredients: water, corn syrup solids, soybean
+      oil, and less than 2% of micellar casein (a milk derivative), mono- and diglycerides, dipotassium phosphate,
+      natural flavor, carrageenan; description says non-dairy'
+  - &id002
+    url: https://www.heb.com/product-detail/h-e-b-half-half-32-oz/583960
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~10:45 AM CT: H-E-B Half & Half 32 oz $2.54 ($0.08/oz); ingredients:
+      Grade A Milk, Grade A Cream'
+- id: cm_price
+  text: Coffee-mate $3.98 vs half & half $2.54, 32 oz
+  type: price
+  sources:
+  - *id001
+  - *id002
+- id: order
+  text: Ingredients listed by weight; 2% or less statement
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: BETTER SWAPS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

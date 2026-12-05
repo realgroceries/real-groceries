@@ -85,7 +85,7 @@ FOLLOW = "Follow @realgroceries for Austin grocery prices."
 SERIES = {
     "label_breakdown": "LABEL BREAKDOWN", "smart_tip": "SMART GROCERY TIP", "ask_austin": "ASK AUSTIN",
     "farm_price": "IS IT CHEAPER FROM THE FARM?", "how_raised": "HOW IT WAS RAISED",
-    "shop_austin": "SHOP AUSTIN THIS WEEKEND", "evergreen": "GROCERY BASICS",
+    "shop_austin": "SHOP AUSTIN THIS WEEKEND", "evergreen": "GROCERY BASICS", "better_swaps": "BETTER SWAPS",
 }
 
 
@@ -317,7 +317,7 @@ post(id="d04a-egg-price-range", day=17, slot="A", format="reel", series="smart_t
      cta="Comment which dozen you buy.",
      claims=[claim("range", "Per dozen $1.67 to $9.49 at H-E-B SoCo", "price", HEB_BASIC, HEB_CAGEFREE, HEB_PASTURE)])
 
-post(id="d04b-ask-buy-from-farm", day=17, slot="B", format="carousel", series="ask_austin",
+post(id="d04b-ask-buy-from-farm", day=26, slot="B", format="carousel", series="ask_austin",
      topic="What's the one grocery you'd buy directly from a farm?",
      hooks=[H("question", "What's one grocery you'd buy straight from a farm?"),
             H("local", "Austin: which grocery should come from a farm?"),
@@ -1781,7 +1781,7 @@ post(id="v12-bowls-roast-beef", day=9, slot="B", format="carousel", series="labe
 KS = ["Cheddar cheese", "Whey", "Milk", "Milk protein concentrate", "Milkfat", "Whey protein concentrate", "Sodium citrate",
       "Calcium phosphate", "Salt", "Lactic acid", "Annatto and paprika extract", "Natamycin",
       "Enzymes", "Cheese culture", "Vitamin D3"]
-post(id="v13-bowls-kraft-singles", day=10, slot="B", format="carousel", series="label_breakdown",
+post(id="v13-bowls-kraft-singles", day=10, slot="B", format="carousel", series="better_swaps",
      topic="Kraft Singles vs the cheddar inside them, every ingredient in its own bowl",
      hooks=[H("number", "Kraft Singles: 15 ingredients. The cheddar inside: 4.", "Kraft Singles: 15 ingredients"),
             H("question", "Is a Kraft Single cheese?"),
@@ -1816,7 +1816,7 @@ post(id="v13-bowls-kraft-singles", day=10, slot="B", format="carousel", series="
 WB = ["Enriched flour", "Water", "Sugar", "Yeast", "Calcium carbonate", "Wheat gluten", "Soybean oil", "Salt",
       "Dough conditioners", "Vinegar", "Monocalcium phosphate", "Citric acid", "Vitamin D3", "Soy lecithin",
       "Calcium propionate"]
-post(id="v14-bowls-white-bread", day=11, slot="B", format="carousel", series="label_breakdown",
+post(id="v14-bowls-white-bread", day=11, slot="B", format="carousel", series="better_swaps",
      topic="Wonder Classic White vs a basic homemade loaf, every ingredient in its own bowl",
      hooks=[H("number", "Wonder bread: 15 ingredients. Homemade bread: 4.", "Wonder: 15 ingredients. Homemade: 4."),
             H("question", "What's in a loaf of Wonder bread?"),
@@ -1846,6 +1846,55 @@ post(id="v14-bowls-white-bread", day=11, slot="B", format="carousel", series="la
      first_comment="Source: Wonder Classic White 20 oz ingredient list as shown on a grocery listing (Wegmans), checked Dec 5, "
                    "2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
      claims=[claim("wb_ingr", "Ingredient list in label order", "general", S7["wonder"]),
+             claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
+
+
+# =========================================================== BETTER SWAPS (weekly, Saturday B; John approved Dec 5)
+# Ingredient bowls, label decoding, or a swap with its Austin price. Label facts only: no health verdicts,
+# no fear claims. Cookware posts only with a primary source (FDA, manufacturer). Prices from heb.com SoCo.
+S8 = {
+    "cmate": src("https://www.heb.com/product-detail/nestle-coffee-mate-liquid-coffee-creamer-original-flavor-32-oz/314187",
+                 "retailer_listing", "heb.com, store SoCo H-E-B, Dec 5 2026 ~10:45 AM CT: Nestle Coffee Mate Liquid Coffee "
+                 "Creamer Original 32 oz $3.98 ($0.12/oz), 1 Tbsp serving, about 63 servings; ingredients: water, corn syrup "
+                 "solids, soybean oil, and less than 2% of micellar casein (a milk derivative), mono- and diglycerides, "
+                 "dipotassium phosphate, natural flavor, carrageenan; description says non-dairy", C6),
+    "hh": src("https://www.heb.com/product-detail/h-e-b-half-half-32-oz/583960", "retailer_listing",
+              "heb.com, store SoCo H-E-B, Dec 5 2026 ~10:45 AM CT: H-E-B Half & Half 32 oz $2.54 ($0.08/oz); "
+              "ingredients: Grade A Milk, Grade A Cream", C6),
+}
+CM = ["Water", "Corn syrup solids", "Soybean oil", "Micellar casein (milk derivative)", "Mono- and diglycerides",
+      "Dipotassium phosphate", "Natural flavor", "Carrageenan"]
+post(id="v15-swap-coffee-creamer", day=17, slot="B", format="carousel", series="better_swaps",
+     topic="Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo",
+     hooks=[H("number", "8 ingredients vs 2. The 2-ingredient one is cheaper.", "8 ingredients vs 2, and cheaper"),
+            H("question", "What's actually in coffee creamer?"),
+            H("local", "Austin H-E-B creamer swap, label vs label")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Coffee creamer vs half & half", "photo_query": "coffee cream"},
+         {"type": "bowls", "title": "Creamer vs half & half",
+          "sides": [{"tag": "$3.98", "name": "Coffee-mate Original, 32 oz", "items": CM},
+                    {"tag": "$2.54", "name": "H-E-B Half & Half, 32 oz", "items": ["Grade A milk", "Grade A cream"]}],
+          "source": "Ingredients in label order and prices from heb.com (H-E-B SoCo), Dec 5, 2026. Prices change."},
+         {"type": "text", "title": "12¢ vs 8¢ an ounce",
+          "body": "Same 32 oz size. Half & half is $1.44 less per carton at H-E-B SoCo this week.",
+          "source": "heb.com SoCo online prices, Dec 5, 2026"},
+         {"type": "text", "title": "\"Non-dairy\" with a milk ingredient",
+          "body": "The listing calls Coffee-mate non-dairy. Its ingredient list includes micellar casein, which the "
+                  "label itself calls \"a milk derivative.\"",
+          "source": "Product listing, heb.com, Dec 5, 2026"},
+         {"type": "cta", "title": "What should we swap next?", "body": "Comment a product. " + FOLLOW}],
+     caption="Better swaps: coffee creamer.\nCoffee-mate Original 32 oz, $3.98 at H-E-B SoCo, lists 8 ingredients: water, corn "
+             "syrup solids, soybean oil, then under 2%: micellar casein (a milk derivative), mono- and diglycerides, "
+             "dipotassium phosphate, natural flavor, carrageenan.\nH-E-B Half & Half 32 oz, $2.54, lists 2: Grade A milk, "
+             "Grade A cream.\n\nOnline prices for H-E-B SoCo, checked Dec 5, 2026. They change. Bowls are drawn "
+             "illustrations, one per ingredient, in label order.",
+     cta="Comment what we should swap next.",
+     first_comment="Sources: heb.com listings for the SoCo store (Coffee-mate Original Liquid 32 oz, H-E-B Half & Half 32 oz), "
+                   "checked Dec 5, 2026. Order rule: 21 CFR 101.4.",
+     claims=[claim("cm_ingr", "Ingredient lists in label order", "general", S8["cmate"], S8["hh"]),
+             claim("cm_price", "Coffee-mate $3.98 vs half & half $2.54, 32 oz", "price", S8["cmate"], S8["hh"]),
              claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
 
 
