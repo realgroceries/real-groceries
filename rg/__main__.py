@@ -158,7 +158,10 @@ def main(argv=None):
                 print("token kind:", "Facebook/unified login (EAA...)" if ig.facebook else "Instagram Login (IG...)",
                       "| length", len(t), "| starts", t[:3], "| has spaces/quotes", any(c in t for c in " \"'\n"))
                 print("account:", ig.me())
-                print("recent media:", len(ig.media(dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=30))))
+                recent = ig.media(dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=30))
+                print("recent media:", len(recent))
+                if recent:  # proves the comment permission without printing anyone's comment
+                    print("comments readable on newest post:", len(ig.comments(recent[0]["id"])))
                 return 0
             if a.sub == "fetch":
                 print(json.dumps(comments.fetch(live, auto_reply=cfg.get("comments", {}).get("auto_thank", True))))
