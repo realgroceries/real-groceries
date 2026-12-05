@@ -1,2 +1,5 @@
-post_id,date,slot,format,series,hook_style,permalink,published_at,snapshot_at,age_hours,reach,views,impressions,saves,shares,follows,comments,reactions,avg_watch_s
-d01b-carton-size-math,2026-12-03,B,carousel,smart_tip,question,https://www.instagram.com/p/Dgf04PilEaG/,2026-12-03T18:58:05.429Z,2026-12-04T14:00:36+00:00,19.0,1,2,,0,0,0,0,1,
+post_id,platform,date,slot,format,series,hook_style,permalink,published_at,snapshot_at,age_hours,reach,views,impressions,saves,shares,follows,comments,reactions,avg_watch_s
+d01b-carton-size-math,instagram,2026-12-03,B,carousel,smart_tip,question,https://www.instagram.com/p/Dgf04PilEaG/,2026-12-03T18:58:05.429Z,2026-12-04T14:00:36+00:00,19.0,1,2,,0,0,0,0,1,
+d01b-carton-size-math,instagram,2026-12-03,B,carousel,smart_tip,question,https://www.instagram.com/p/Dgf04PilEaG/,2026-12-03T18:58:05.429Z,2026-12-05T13:56:53+00:00,43.0,8,16,,0,0,0,0,1,
+d02a-unit-price-tag,instagram,2026-12-04,A,reel,smart_tip,number,https://www.instagram.com/reel/DghxIbMTgEx/,2026-12-04T13:04:38.074Z,2026-12-05T13:56:53+00:00,24.9,17,13,,0,0,,0,0,5.21
+d02a-unit-price-tag,tiktok,2026-12-04,A,reel,smart_tip,number,https://tiktok.com/@realgroceries/video/7715239713866534158,2026-12-04T13:04:38.074Z,2026-12-05T13:56:53+00:00,24.9,0,108,,,0,,0,2,3.57
