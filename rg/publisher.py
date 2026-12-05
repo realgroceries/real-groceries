@@ -71,13 +71,24 @@ def slide_alts(manifest: dict) -> list[str]:
             bits.append(t["label"])
         for c in s.get("cards") or []:
             bits.append(f"{c['label']}: {c['price']} {c.get('unit', '')}")
+        if s.get("type") == "swap":
+            for k, lab in (("buy", "If you buy"), ("try", "Try")):
+                x = s.get(k) or {}
+                bits.append(f"{lab}: {x.get('name', '')}, {x.get('size', '')}, {x.get('price', '')} ({x.get('unit', '')})")
+        if s.get("type") == "store":
+            bits += [f"Fridge: {s.get('fridge', '')}", f"Freezer: {s.get('freezer', '')}", s.get("tip", "")]
+        if s.get("note"):
+            bits.append(s["note"])
         if s.get("type") == "inside":
             pr = s.get("product") or {}
             bits = [f"Drawn illustration: {pr.get('name', '')} {pr.get('size', '')} next to a clear bottle with one "
                     "layer per ingredient, in label order", "Ingredients: " + ", ".join(s.get("items") or [])]
         for it in s.get("items") or []:
             if isinstance(it, dict):
-                bits.append(it["text"])
+                txt = it.get("text") or ", ".join(str(it[k]) for k in ("name", "short", "cost", "price", "unit")
+                                                  if it.get(k) and not (k == "short" and it.get("name")))
+                if txt:
+                    bits.append(txt)
         if s.get("sub"):
             bits.append(s["sub"])
         if s.get("body"):
