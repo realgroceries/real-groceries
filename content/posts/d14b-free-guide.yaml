@@ -3,7 +3,7 @@ day: 14
 slot: B
 format: carousel
 series: ask_austin
-topic: Free Austin local food guide (signup test)
+topic: 'Free Austin local food guide (demand test: link taps and DMs)'
 hooks:
 - style: local
   say: 'Free: the Austin local food guide'
@@ -26,9 +26,10 @@ slides:
   - text: Dated grocery vs farm prices
   - text: What other shoppers saw sold out
 - type: cta
-  title: 'Get it free: link in bio'
-  body: Tell us what you want to find locally.
-caption: We're putting together a free Austin local food guide. Get it from the link in bio.
+  title: 'Free, no signup: link in bio'
+  body: DM us GUIDE with what you want added.
+caption: The free Austin local food guide is live on the link in bio. No signup, no email. DM us GUIDE with what
+  you want added next.
 cta: Get the free guide from the link in bio.
 claims:
 - id: markets

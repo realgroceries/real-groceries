@@ -590,9 +590,9 @@ post(id="d10b-ask-find-locally", day=10, slot="B", format="carousel", series="as
              {"text": "Preorder cutoffs and pickup spots"},
              {"text": "What sold out early"}]},
          {"type": "cta", "title": "Get the free guide: link in bio",
-          "body": "The signup asks one optional question: what do you want to find locally?"}],
-     caption="We're building a free Austin local food guide. Sign up from the link in bio and tell us what you want to "
-             "find locally.",
+          "body": "No signup. Then DM us what you want to find locally."}],
+     caption="We're building a free Austin local food guide, free on the link in bio with no signup. Comment or DM us what "
+             "you want to find locally and we'll add it.",
      cta="Get the free guide from the link in bio.",
      claims=[claim("markets", "markets exist and have published schedules", "general", S["sfc"], S["tfm_mueller"])])
 
@@ -719,7 +719,7 @@ post(id="d14a-two-week-recap", day=14, slot="A", format="reel", series="smart_ti
      claims=[claim("prices", "recap prices", "price")])
 
 post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_austin",
-     topic="Free Austin local food guide (signup test)",
+     topic="Free Austin local food guide (demand test: link taps and DMs)",
      hooks=[H("local", "Free: the Austin local food guide"),
             H("question", "Want one list of Austin markets, farms and pickups?"),
             H("number", "4 markets, 2 farm preorders, 1 free guide")],
@@ -728,8 +728,9 @@ post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_aust
          {"type": "list", "title": "What's in it", "items": [
              {"text": "Austin-area market days and addresses"}, {"text": "Farms with preorder pickup"},
              {"text": "Dated grocery vs farm prices"}, {"text": "What other shoppers saw sold out"}]},
-         {"type": "cta", "title": "Get it free: link in bio", "body": "Tell us what you want to find locally."}],
-     caption="We're putting together a free Austin local food guide. Get it from the link in bio.",
+         {"type": "cta", "title": "Free, no signup: link in bio", "body": "DM us GUIDE with what you want added."}],
+     caption="The free Austin local food guide is live on the link in bio. No signup, no email. DM us GUIDE with what "
+             "you want added next.",
      cta="Get the free guide from the link in bio.",
      claims=[claim("markets", "market schedules", "general", S["sfc"], S["tfm_mueller"], S["barton"], S["tfm_bell"])])
 

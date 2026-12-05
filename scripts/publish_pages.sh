@@ -20,6 +20,22 @@ if [ -d out/live ]; then
   done
 fi
 cp -r site/. pages/
+# Latest published posts for the home page (from our own records: topic, hook and permalink only).
+python3 - <<'PY'
+import json
+l = json.load(open("data/ledger.json"))
+rows = []
+for k, e in l.items():
+    if isinstance(e, dict) and e.get("state") == "published" and (e.get("permalink") or "").startswith("https://"):
+        try:
+            m = json.load(open(e["manifest"]))
+        except Exception:
+            continue
+        rows.append({"at": e.get("sent_at") or e.get("due_at_utc"), "title": m["hook"]["screen"],
+                     "kind": "Reel" if m.get("format") == "reel" else "Carousel", "url": e["permalink"]})
+rows.sort(key=lambda r: r["at"] or "", reverse=True)
+json.dump(rows[:6], open("pages/latest.json", "w"))
+PY
 touch pages/.nojekyll
 cd pages && git init -q -b media-store && git add -A
 git -c user.name=real-groceries-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "pages $(date -u +%FT%TZ)"

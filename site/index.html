@@ -34,16 +34,14 @@
   h2 { font-size: 21px; margin: 0 0 10px; }
   ul { margin: 0; padding-left: 20px; }
   li { margin: 6px 0; }
-  .cta { display: block; text-align: center; background: var(--tomato); color: #fff; text-decoration: none;
-         font-weight: 800; font-size: 19px; padding: 16px; border-radius: 14px; margin: 6px 0 10px; }
-  .cta:focus-visible { outline: 3px solid var(--butter); outline-offset: 3px; }
+  a { color: inherit; }
   .note { color: var(--muted); font-size: 14px; }
-  iframe { width: 100%; min-height: 860px; border: 0; border-radius: 12px; background: #fff; }
   .markets { display: grid; gap: 10px; }
   .market { background: var(--sage); border-radius: 12px; padding: 12px 14px; }
   .market b { display: block; }
   footer { padding: 24px 0 40px; font-size: 14px; color: var(--muted); }
   footer a { color: inherit; }
+  a.market { text-decoration: none; display: block; }
 </style>
 </head>
 <body>
@@ -51,27 +49,57 @@
   <div class="wrap">
     <div class="brand"><img src="avatar.png" alt=""> REAL GROCERIES · AUSTIN</div>
     <h1>The free <em>Austin local food</em> guide</h1>
-    <p>Farmers markets, farms that take preorders, and grocery prices we actually checked, with dates.</p>
+    <p>Farmers markets, real Austin grocery prices with dates, and the labels worth reading. Free, no signup.</p>
   </div>
 </header>
 <main class="wrap">
-  <section class="card" id="signup">
-    <h2>Get the first edition free</h2>
-    <p>One email when it's ready. Optional: tell us what you want to find locally.</p>
-    <div id="form-slot">
-      <a class="cta" id="form-link" href="#" rel="noopener">Sign up for the free guide</a>
-    </div>
-    <p class="note">We use your email only to send the guide. Unsubscribe any time.</p>
+  <section class="card">
+    <h2>Free, no signup</h2>
+    <p>This page is the guide. We add to it every week. Want something added? DM
+      <a href="https://www.instagram.com/realgroceries/">@realgroceries</a> the word GUIDE and what you want to find locally.</p>
   </section>
 
   <section class="card">
-    <h2>What's in it</h2>
+    <h2>Latest posts</h2>
+    <div class="markets" id="latest"><div class="market">See them on <a href="https://www.instagram.com/realgroceries/">Instagram</a> or <a href="https://www.tiktok.com/@realgroceries">TikTok</a>.</div></div>
+  </section>
+
+  <section class="card">
+    <h2>Same cart, 3 Austin stores</h2>
+    <div class="markets">
+      <div class="market"><b>Walmart, E Ben White Blvd: $19.75</b>5 items: Jif Creamy 16 oz, Vital Farms pasture-raised eggs (12), Horizon Organic whole milk 1/2 gal, store-brand whole milk 1 gal, 1 lb bananas</div>
+      <div class="market"><b>H-E-B SoCo: $20.02</b>Vital Farms eggs were on a price cut ($6.57, regular $7.46)</div>
+      <div class="market"><b>Central Market, North Lamar: $20.86</b>Its H-E-B gallon of milk was $3.89, 10&cent; less than at H-E-B SoCo</div>
+    </div>
+    <p class="note">Online prices with each Austin store selected on its website, Dec 4, 2026. Walmart shows its online price. Prices change.</p>
+  </section>
+
+  <section class="card">
+    <h2>Cheapest protein at H-E-B SoCo</h2>
+    <p>Cost per 20 g of protein, from each item's price and Nutrition Facts label:</p>
     <ul>
-      <li>Which Austin-area markets are open this weekend, with hours and addresses</li>
-      <li>Farms selling eggs, meat and produce direct, with preorder cutoffs and pickup spots</li>
-      <li>Grocery store vs market vs farm prices, each with the date we checked</li>
-      <li>What other shoppers saw sold out</li>
+      <li><b>25&cent;</b> dry pinto beans</li>
+      <li><b>37&cent;</b> dry lentils &middot; <b>40&cent;</b> peanut butter</li>
+      <li><b>62&cent;</b> whole milk &middot; <b>79&cent;</b> eggs &middot; <b>87&cent;</b> canned tuna</li>
+      <li><b>$1.04</b> chicken breast &middot; <b>$1.49</b> plain Greek yogurt</li>
     </ul>
+    <p class="note">heb.com, SoCo store, Dec 4, 2026. Price only, not a health ranking.</p>
+  </section>
+
+  <section class="card">
+    <h2>Egg labels in one look</h2>
+    <ul>
+      <li><b>Cage-free:</b> hens roam inside a barn. No outdoor access required (USDA AMS).</li>
+      <li><b>Free-range:</b> cage-free plus access to the outdoors. USDA sets no minimum time or space.</li>
+      <li><b>Pasture-raised:</b> no USDA definition. Look for a certifier; Certified Humane's standard is 108 sq ft per hen, rotated.</li>
+      <li><b>USDA Organic:</b> organic feed, no antibiotics, year-round outdoor access. Porches don't count.</li>
+      <li><b>Brown vs white:</b> the hen's breed sets shell color. Nutrients aren't significantly different (USDA FSIS).</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Read the unit price</h2>
+    <p>The small number on the shelf tag (per oz, per lb, per count) is the fair way to compare sizes and brands. A bigger pack isn't always cheaper per unit.</p>
   </section>
 
   <section class="card">
@@ -86,27 +114,18 @@
   </section>
 </main>
 <footer class="wrap">
-  Follow <a href="https://www.instagram.com/realgroceries/">@realgroceries</a> on Instagram. Independent; not affiliated with any store or market.
+  Follow @realgroceries on <a href="https://www.instagram.com/realgroceries/">Instagram</a> and <a href="https://www.tiktok.com/@realgroceries">TikTok</a>. Independent; not affiliated with any store or market.
 </footer>
-<script src="config.js"></script>
 <script>
-  // config.js sets window.RG = { formUrl, formEmbedUrl }. Fill it in once the Google Form exists.
-  (function () {
-    var cfg = window.RG || {};
-    var src = new URLSearchParams(location.search).get("src") || "direct";
-    var link = document.getElementById("form-link");
-    if (cfg.formEmbedUrl) {
-      var f = document.createElement("iframe");
-      f.src = cfg.formEmbedUrl; f.title = "Signup form"; f.loading = "lazy";
-      document.getElementById("form-slot").replaceChildren(f);
-    } else if (cfg.formUrl) {
-      link.href = cfg.formUrl;
-    } else {
-      link.textContent = "Signup opens soon";
-      link.removeAttribute("href");
-    }
-    try { sessionStorage.setItem("rg_src", src); } catch (e) {}
-  })();
+  fetch("latest.json").then(function (r) { return r.ok ? r.json() : []; }).then(function (rows) {
+    if (!rows.length) return;
+    var box = document.getElementById("latest"); box.textContent = "";
+    rows.forEach(function (p) {
+      var a = document.createElement("a"); a.className = "market"; a.href = p.url; a.rel = "noopener";
+      var b = document.createElement("b"); b.textContent = p.title; a.appendChild(b);
+      a.appendChild(document.createTextNode(p.kind + " on Instagram")); box.appendChild(a);
+    });
+  }).catch(function () {});
 </script>
 </body>
 </html>

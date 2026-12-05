@@ -33,9 +33,7 @@ Each step names the screen and the action. Never paste a password or key into ch
      *Variables*: `RG_BUFFER_ORG_ID`, `RG_BUFFER_CHANNEL_ID`.
    - *Settings* > *Pages* > Source: **GitHub Actions**. Add variable `RG_MEDIA_BASE_URL` =
      `https://<your-github-name>.github.io/<repo-name>`.
-7. **Signup form** (5 min, optional for the first two posts). Google Forms > *Blank form*: a required *Email* field
-   and an optional paragraph field *What do you want to find locally?* Send me the form's share link and I'll wire it
-   into the page. Then put the Pages URL in your Instagram bio link.
+7. **Signup form**: dropped Dec 4, 2026 (John). The guide is the free page itself (site/index.html, no signup); demand is measured by link-in-bio taps in Instagram Insights and GUIDE DMs.
 8. **Approve the samples** in the thread (Reel `d01a-egg-labels`, carousel `d01b-carton-size-math`).
 9. **Go live.** Variables: `RG_START_DATE` = tomorrow's date (YYYY-MM-DD) and `RG_LIVE_MODE` = `true`.
    Then *Actions* > *daily-posts* > *Run workflow*. It renders tomorrow's two posts, hosts the media and queues them
