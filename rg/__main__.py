@@ -152,6 +152,14 @@ def main(argv=None):
     elif a.cmd == "comments":
         from . import alerts, comments
         try:
+            if a.sub == "check":  # token type, account and one media call; never prints the token
+                ig = comments.IG()
+                t = ig.token
+                print("token kind:", "Facebook/unified login (EAA...)" if ig.facebook else "Instagram Login (IG...)",
+                      "| length", len(t), "| starts", t[:3], "| has spaces/quotes", any(c in t for c in " \"'\n"))
+                print("account:", ig.me())
+                print("recent media:", len(ig.media(dt.datetime.now(dt.timezone.utc) - dt.timedelta(days=30))))
+                return 0
             if a.sub == "fetch":
                 print(json.dumps(comments.fetch(live, auto_reply=cfg.get("comments", {}).get("auto_thank", True))))
             elif a.sub == "sync":
@@ -165,14 +173,20 @@ def main(argv=None):
                 ap.error("comments needs fetch, sync or send")
         except RuntimeError as err:  # no token yet: say so once in the log, don't fail the run
             print("comments skipped:", err)
-        except urllib.error.HTTPError as err:
-            detail = err.read().decode(errors="replace")[:400]
-            if "190" in detail or (err.code in (400, 401) and "token" in detail.lower()):
-                alerts.send("Instagram comment token expired",
-                            "Comment fetching stopped because the Instagram token expired. Make a new one in the Meta "
-                            "app dashboard (Instagram > API setup > Generate token) and paste it into the repo secret "
-                            "IG_ACCESS_TOKEN. Steps: docs/agents.md.", live, "error")
-            raise
+        except comments.IGError as err:
+            print("Instagram API error:", err)
+            fix = {
+                "expired": ("Instagram comment token expired",
+                            "The Instagram token expired. Generate a new one in the Meta app and replace the repo "
+                            "secret IG_ACCESS_TOKEN. Steps: docs/agents.md."),
+                "bad_token": ("Instagram comment token not accepted",
+                              f"Instagram rejected the token in IG_ACCESS_TOKEN: {err.msg}. It is usually the wrong "
+                              "kind of token or a copy/paste error. Steps: docs/agents.md."),
+                "permission": ("Instagram comment permission missing",
+                               f"Instagram says: {err.msg}. The token needs comment permissions. Steps: docs/agents.md."),
+            }.get(err.kind, ("Instagram comments failed", f"Instagram says: {err.msg}"))
+            alerts.send(*fix, live, "error")
+            raise SystemExit(1)
     elif a.cmd == "send-summary":
         from . import alerts
         path = Path(__file__).resolve().parent.parent / "reports" / "weekly-summary.md"
