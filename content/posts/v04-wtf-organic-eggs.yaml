@@ -29,8 +29,8 @@ beats:
     type: myth_fact
     myth: Organic just means organic feed
     fact: Organic feed, no antibiotics, and outdoor access all year
-    myth_query: chicken feed
-    fact_query: chickens on grass
+    myth_query: chicken barn
+    fact_query: hens farm
     source: USDA AMS organic livestock requirements
   say: The organic seal on eggs means organic feed, no antibiotics, and outdoor access all year.
 - visual: slide

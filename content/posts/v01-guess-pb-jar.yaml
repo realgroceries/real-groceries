@@ -1,4 +1,4 @@
-id: v01-guess-peanut-butter
+id: v01-guess-pb-jar
 day: 3
 slot: A
 format: reel
@@ -23,7 +23,7 @@ beats:
     type: photo_title
     title: ''
     sub: H-E-B Natural vs Jif Creamy
-    photo_query: peanut butter
+    photo_query: null
 - visual: slide
   slide:
     type: labels

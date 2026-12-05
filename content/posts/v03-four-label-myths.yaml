@@ -29,7 +29,7 @@ beats:
     type: myth_fact
     myth: Cage-free hens go outside
     fact: Cage-free hens roam inside the barn. Outdoor access isn't required.
-    myth_query: chickens on grass
+    myth_query: hens farm
     fact_query: chicken barn
     source: USDA AMS shell egg Q&A
   say: One. Cage-free hens roam inside a barn. Going outside isn't required.

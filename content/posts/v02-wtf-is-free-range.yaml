@@ -1,4 +1,4 @@
-id: v02-wtf-free-range
+id: v02-wtf-is-free-range
 day: 4
 slot: A
 format: reel
@@ -29,7 +29,7 @@ beats:
     type: myth_fact
     myth: Free-range hens live outside
     fact: 'USDA: cage-free hens with access to the outdoors'
-    myth_query: chickens on grass
+    myth_query: hens farm
     fact_query: chicken barn
     source: USDA AMS shell egg Q&A
   say: For USDA-graded eggs, free-range means cage-free hens with access to the outdoors.

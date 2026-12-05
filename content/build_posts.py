@@ -1063,7 +1063,7 @@ post(id="d18b-wtf-pasture-raised", day=5, slot="B", format="carousel", series="l
      chosen_hook=0,
      slideshow=False,
      slides=[
-         {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "chickens on grass"},
+         {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "hens farm"},
          {"type": "text", "title": "USDA doesn't define it",
           "body": "No federal rule sets how much pasture a \"pasture-raised\" hen gets. In 2024, FSIS chose not to "
                   "write definitions for raising claims.", "source": "FSIS notice, Federal Register, Sept 10, 2024"},
@@ -1261,7 +1261,7 @@ def winner(cols, i):
     return [dict(c, hi=(k == i)) for k, c in enumerate(cols)]
 
 
-post(id="v01-guess-peanut-butter", day=3, slot="A", format="reel", series="smart_tip",
+post(id="v01-guess-pb-jar", day=3, slot="A", format="reel", series="smart_tip",
      topic="Guess the price: H-E-B Natural vs Jif creamy peanut butter",
      hooks=[H("question", "Same size jar. One costs a dollar more. Guess which.", "Guess which jar costs $1 more"),
             H("number", "Two 16 ounce jars. A $1.03 difference.", "16 oz vs 16 oz: $1.03 apart"),
@@ -1269,7 +1269,7 @@ post(id="v01-guess-peanut-butter", day=3, slot="A", format="reel", series="smart
      chosen_hook=0,
      beats=[
          {"visual": "slide", "say": "", "screen": "",
-          "slide": {"type": "photo_title", "title": "", "sub": "H-E-B Natural vs Jif Creamy", "photo_query": "peanut butter"}},
+          "slide": {"type": "photo_title", "title": "", "sub": "H-E-B Natural vs Jif Creamy", "photo_query": None}},
          {"visual": "slide", "slide": {"type": "labels", "title": "Guess the price", "products": hidden(PB_COLS),
                                        "source": "H-E-B SoCo online prices, Dec 4, 2026"},
           "say": "H-E-B Natural or Jif. Both sixteen ounces at the South Congress H-E-B. Pause and guess."},
@@ -1292,7 +1292,7 @@ post(id="v01-guess-peanut-butter", day=3, slot="A", format="reel", series="smart
              claim("pb_ingr", "Ingredient lists in label order", "general", S4["heb_pb"], S4["jif"]),
              claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
 
-post(id="v02-wtf-free-range", day=4, slot="A", format="reel", series="label_breakdown",
+post(id="v02-wtf-is-free-range", day=4, slot="A", format="reel", series="label_breakdown",
      topic="wtf is free-range (USDA definition)",
      hooks=[H("question", "wtf is free-range, actually?", "wtf is free-range"),
             H("myth", "Free-range hens don't have to spend any set time outside.", "No set time outside"),
@@ -1303,7 +1303,7 @@ post(id="v02-wtf-free-range", day=4, slot="A", format="reel", series="label_brea
           "slide": {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "chickens farm"}},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Free-range hens live outside",
                                        "fact": "USDA: cage-free hens with access to the outdoors",
-                                       "myth_query": "chickens on grass", "fact_query": "chicken barn",
+                                       "myth_query": "hens farm", "fact_query": "chicken barn",
                                        "source": "USDA AMS shell egg Q&A"},
           "say": "For USDA-graded eggs, free-range means cage-free hens with access to the outdoors."},
          {"visual": "slide", "slide": {"type": "text", "title": "USDA doesn't say",
@@ -1334,7 +1334,7 @@ post(id="v03-four-label-myths", day=5, slot="A", format="reel", series="label_br
           "slide": {"type": "photo_title", "title": "", "sub": "Corrected with USDA sources", "photo_query": "supermarket"}},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Cage-free hens go outside",
                                        "fact": "Cage-free hens roam inside the barn. Outdoor access isn't required.",
-                                       "myth_query": "chickens on grass", "fact_query": "chicken barn",
+                                       "myth_query": "hens farm", "fact_query": "chicken barn",
                                        "source": "USDA AMS shell egg Q&A"},
           "say": "One. Cage-free hens roam inside a barn. Going outside isn't required."},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "\"Fresh\" chicken was packed today",
@@ -1377,7 +1377,7 @@ post(id="v04-wtf-organic-eggs", day=6, slot="A", format="reel", series="label_br
           "slide": {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "eggs carton"}},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Organic just means organic feed",
                                        "fact": "Organic feed, no antibiotics, and outdoor access all year",
-                                       "myth_query": "chicken feed", "fact_query": "chickens on grass",
+                                       "myth_query": "chicken barn", "fact_query": "hens farm",
                                        "source": "USDA AMS organic livestock requirements"},
           "say": "The organic seal on eggs means organic feed, no antibiotics, and outdoor access all year."},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "A covered porch counts as outdoors",
