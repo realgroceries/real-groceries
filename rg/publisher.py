@@ -128,11 +128,12 @@ class BufferClient:
             raise PublishError(f"Buffer error: {data['errors']}")
         return data["data"]
 
-    def create(self, channel_id: str, text: str, due_at: str, assets: list, metadata: dict) -> dict:
+    def create(self, channel_id: str, text: str, due_at: str, assets: list, metadata: dict,
+               scheduling: str = "automatic") -> dict:
         q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
               ... on PostActionSuccess { post { id status dueAt } }
               ... on MutationError { message } } }"""
-        inp = {"channelId": channel_id, "text": text, "schedulingType": "automatic",
+        inp = {"channelId": channel_id, "text": text, "schedulingType": scheduling,
                "mode": "customScheduled", "dueAt": due_at, "assets": assets,
                "metadata": metadata, "aiAssisted": True}
         res = self._gql(q, {"input": inp})["createPost"]
@@ -181,14 +182,15 @@ class FakeBuffer:
         self.fail_next_create = fail_next_create
         self.create_calls = 0
 
-    def create(self, channel_id, text, due_at, assets, metadata):
+    def create(self, channel_id, text, due_at, assets, metadata, scheduling="automatic"):
         self.create_calls += 1
         if self.fail_next_create > 0:
             self.fail_next_create -= 1
             raise PublishError("simulated upload failure: media URL returned 502")
         pid = "dry_" + uuid.uuid4().hex[:10]
         self.queue[pid] = {"id": pid, "status": "scheduled", "dueAt": due_at, "text": text,
-                           "assets": assets, "metadata": metadata, "externalLink": None}
+                           "assets": assets, "metadata": metadata, "externalLink": None,
+                           "schedulingType": scheduling}
         return self.queue[pid]
 
     def get(self, post_id):

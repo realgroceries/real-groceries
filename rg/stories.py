@@ -7,8 +7,10 @@ Three frames a day (times in config.yaml, stories.times):
   S3  reveal: the quiz answer plus the new carousel's cover.
 
 Every number and claim comes from the day's posts, which already passed verify.check.
-Buffer's API can't add interactive stickers (polls, quizzes, sliders), so the quiz asks for
-replies instead. Stories are queued about a day ahead to stay inside Buffer Free's 10-post queue.
+Buffer's API can't add interactive stickers (polls, quizzes, sliders). With stories.poll: sticker
+(the default), the TRUE/FALSE Story goes to Buffer as a reminder post: Buffer's app pings John at
+stories.poll_time, he adds a Poll sticker in Instagram and shares it. confirm() also sends an ntfy
+push about 20 minutes before. With stories.poll: reply, it posts automatically and asks for replies.
 """
 from __future__ import annotations
 
@@ -137,17 +139,22 @@ def frame_guess(products: list[dict], answer_at: str = "6 PM") -> Image.Image:
     return img
 
 
-def frame_myth(statement: str, answer_at: str = "6 PM") -> Image.Image:
+def frame_myth(statement: str, answer_at: str = "6 PM", poll: bool = True, answer_line: str = "") -> Image.Image:
+    """TRUE or FALSE question. With poll=True the middle third stays empty for a Poll sticker."""
     img = new_canvas(REEL_SIZE, "field")
     d = ImageDraw.Draw(img)
-    _top(d, "MYTH OR FACT?")
-    f, lines, size = fit_text(d, f"“{statement}”", "black", W - 180, 700, start=120)
-    y = 520
+    _top(d, "TRUE OR FALSE?")
+    f, lines, size = fit_text(d, f"“{statement}”", "black", W - 180, 520 if poll else 700, start=120)
+    y = 330 if poll else 520
     for ln in lines:
         lw = d.textlength(ln, font=f)
         d.text(((W - lw) / 2, y), ln, font=f, fill=PALETTE["cream"])
         y += int(size * 1.08)
-    render._centered(d, f"Reply M or F. Answer at {answer_at}.", font("bold", 56), 56, W, y + 80, PALETTE["butter"])
+    if poll:
+        render._centered(d, answer_line or f"Vote below. Answer at {answer_at}.", font("bold", 56), 56, W, H - 520, PALETTE["butter"])
+    else:
+        render._centered(d, f"Reply T or F. Answer at {answer_at}.", font("bold", 56), 56, W, y + 80,
+                         PALETTE["butter"])
     _foot(d)
     return img
 
@@ -165,7 +172,7 @@ def frame_teaser(hook: str, slide1: Path, at: str = "6 PM") -> Image.Image:
 def frame_reveal(answer_kicker: str, answer: str, detail: str, slide1: Path) -> Image.Image:
     img = new_canvas(REEL_SIZE, "field")
     d = ImageDraw.Draw(img)
-    _top(d, answer_kicker, PALETTE["tomato"] if answer_kicker == "MYTH" else None)
+    _top(d, answer_kicker, PALETTE["tomato"] if answer_kicker in ("MYTH", "FALSE") else None)
     y = render._centered(d, answer, font("black", 76), 76, W, 270, "#FFFFFF")
     if detail:
         y = render._centered(d, detail, font("semi", 44), 44, W, y + 20, PALETTE["cream"])
@@ -187,7 +194,24 @@ def frame_new_post(slide1: Path) -> Image.Image:
 
 
 # ------------------------------------------------------------------ plan + prepare
-def build(ledger, date, answer_at: str = "6 PM", post_at: str = "6 PM") -> list[tuple[str, str, Image.Image, str]]:
+def _myth(manifest: dict) -> dict | None:
+    """First myth_fact slide of a Reel's beats."""
+    return next((b["slide"] for b in manifest.get("beats") or []
+                 if (b.get("slide") or {}).get("type") == "myth_fact"), None)
+
+
+def _reel_time(manifest: dict) -> str:
+    from .config import load
+    due = dt.datetime.fromisoformat(manifest["due_at_utc"].replace("Z", "+00:00"))
+    return due.astimezone(ZoneInfo(load()["timezone"])).strftime("%H:%M")
+
+
+def poll_mode(cfg) -> str:
+    return (cfg.get("stories") or {}).get("poll", "sticker")
+
+
+def build(ledger, date, answer_at: str = "6 PM", post_at: str = "6 PM",
+          poll: bool = True) -> list[tuple[str, str, Image.Image, str]]:
     """[(slot, story_id, image, alt_text)] for the date, from its prepared A and B posts."""
     out = []
     ma, mb = _manifest(ledger, date, "A"), _manifest(ledger, date, "B")
@@ -214,9 +238,17 @@ def build(ledger, date, answer_at: str = "6 PM", post_at: str = "6 PM") -> list[
                     frame_reveal("ANSWER", f"{letter}: {win['name']}", detail, slide1),
                     f"Answer: {win['name']} costs less per ounce. {detail}"))
     elif myth:
-        out.append(("S2", f"story-myth:{mb['post_id']}", frame_myth(myth["myth"], answer_at), f"Myth or fact: {myth['myth']}"))
-        out.append(("S3", f"story-reveal:{mb['post_id']}", frame_reveal("MYTH", myth["fact"], "", slide1),
-                    f"Myth. {myth['fact']}"))
+        out.append(("S2", f"story-myth:{mb['post_id']}", frame_myth(myth["myth"], answer_at, poll),
+                    f"True or false: {myth['myth']}"))
+        out.append(("S3", f"story-reveal:{mb['post_id']}", frame_reveal("FALSE", myth["fact"], "", slide1),
+                    f"False. {myth['fact']}"))
+    elif ma and _myth(ma) and poll:
+        m = _myth(ma)
+        reel_at = _clock(_reel_time(ma))
+        out.append(("S2", f"story-myth:{ma['post_id']}",
+                    frame_myth(m["myth"], answer_at, poll, f"Vote below. Answer at {reel_at}."),
+                    f"True or false: {m['myth']}"))
+        out.append(("S3", f"story-new:{mb['post_id']}", frame_new_post(slide1), f"New post: {hook}"))
     else:
         out.append(("S2", f"story-teaser:{mb['post_id']}", frame_teaser(hook, slide1, post_at), f"Tonight at {post_at}: {hook}"))
         out.append(("S3", f"story-new:{mb['post_id']}", frame_new_post(slide1), f"New post: {hook}"))
@@ -229,11 +261,15 @@ def prepare(cfg, date: dt.date, live: bool, out_root: Path) -> list[str]:
     from .pipeline import slot_time
     ledger = Ledger(live)
     tm = times(cfg, date)
+    sticker = poll_mode(cfg) == "sticker"
     made = []
-    for slot, sid, img, alt in build(ledger, date, _clock(tm["S3"]), _clock(slot_time(cfg, date, "B"))):
+    for slot, sid, img, alt in build(ledger, date, _clock(tm["S3"]), _clock(slot_time(cfg, date, "B")), sticker):
         key = f"{date}:{slot}"
         e = ledger.get(key) or {}
-        if e.get("post_id") == sid and e.get("state") in ("prepared", "scheduled", "published"):
+        poll = sticker and sid.startswith("story-myth:")
+        hhmm = (cfg.get("stories") or {}).get("poll_time", "09:00") if poll else tm[slot]
+        if e.get("post_id") == sid and e.get("state") in ("prepared", "scheduled", "published") \
+                and (bool(e.get("poll")) == poll or e.get("state") == "published"):
             continue
         if e.get("state") == "published":
             continue
@@ -245,9 +281,11 @@ def prepare(cfg, date: dt.date, live: bool, out_root: Path) -> list[str]:
         img.save(path, quality=92)
         replaces = e.get("buffer_id") if e.get("state") == "scheduled" else e.get("replaces")
         ledger.put(key, state="prepared", kind="story", post_id=sid, story_file=str(path), alt=alt,
-                   due_at_utc=_due(cfg, date, tm[slot]), buffer_id=None, replaces=replaces)
+                   due_at_utc=_due(cfg, date, hhmm), buffer_id=None, replaces=replaces, poll=poll,
+                   poll_pinged=False)
         ledger.log(date=str(date), slot=slot, post_id=sid, format="story", event="prepared",
-                   due_at_utc=_due(cfg, date, tm[slot]), detail=f"replaces={replaces}" if replaces else "")
+                   due_at_utc=_due(cfg, date, hhmm), detail=("poll; " if poll else "") +
+                   (f"replaces={replaces}" if replaces else ""))
         made.append(key)
     return made
 
@@ -287,12 +325,37 @@ def schedule(cfg, date: dt.date, live: bool, client, now: dt.datetime | None = N
                 pass
         try:
             res = client.create(channel, "", e["due_at_utc"], [{"image": {"url": url, "metadata": {"altText": e["alt"]}}}],
-                                {"instagram": {"type": "story", "shouldShareToFeed": False}})
+                                {"instagram": {"type": "story", "shouldShareToFeed": False}},
+                                "notification" if e.get("poll") else "automatic")
         except PublishError as err:
             ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail=str(err)[:200])
             continue
-        ledger.put(key, state="scheduled", buffer_id=res["id"], replaces=None)
+        ledger.put(key, state="scheduled", buffer_id=res["id"], replaces=None, story_url=url)
         ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="scheduled", buffer_id=res["id"],
                    format="story")
         done.append(key)
     return done
+
+
+def poll_reminders(cfg, live: bool, now: dt.datetime | None = None, lead_min: int = 60) -> list[str]:
+    """ntfy push shortly before each TRUE/FALSE Story, telling John to add the Poll sticker."""
+    from . import alerts
+    ledger = Ledger(live)
+    now = now or dt.datetime.now(dt.timezone.utc)
+    sent = []
+    for key, e in list(ledger.entries.items()):
+        if not e.get("poll") or e.get("poll_pinged") or e.get("state") != "scheduled":
+            continue
+        due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
+        if not dt.timedelta(0) <= due - now <= dt.timedelta(minutes=lead_min):
+            continue
+        local = due.astimezone(ZoneInfo(cfg["timezone"]))
+        statement = e.get("alt", "").removeprefix("True or false: ")
+        alerts.push("Poll Story at " + _clock(local.strftime("%H:%M")),
+                    f"Buffer will ping you at {_clock(local.strftime('%H:%M'))} to post today's TRUE/FALSE Story: "
+                    f"\"{statement}\". In Instagram tap the sticker icon, pick Poll, set the options to "
+                    "TRUE and FALSE, drop it in the empty middle, then share. Tap this alert to see the image.",
+                    live, e.get("story_url"))
+        ledger.put(key, poll_pinged=True)
+        sent.append(key)
+    return sent

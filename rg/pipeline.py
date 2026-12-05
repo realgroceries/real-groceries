@@ -110,8 +110,27 @@ def _render_narrated(cfg, post, out_dir, engine, track, live, today, key) -> dic
     return render.render_reel(post, out_dir, vcfg, chosen, track, db)
 
 
+POLL_CTA = {"carousel": "TRUE or FALSE? Comment your answer before you swipe.",
+            "reel": "Did you think it was TRUE or FALSE? Comment before you scroll."}
+
+
+def has_myth(post: dict) -> bool:
+    """True when the post asks a myth-or-fact question (a myth_fact slide or Reel beat)."""
+    slides = list(post.get("slides") or []) + [b.get("slide") or {} for b in post.get("beats") or []]
+    return any(s.get("type") == "myth_fact" for s in slides)
+
+
+def cta_text(post: dict) -> str:
+    """The post's CTA; true/false posts open with a comment poll (Buffer can't add poll stickers)."""
+    cta = (post.get("cta") or "").strip()
+    if has_myth(post):
+        poll = POLL_CTA["reel" if post.get("format") == "reel" else "carousel"]
+        cta = f"{poll}\n{cta}" if cta else poll
+    return cta
+
+
 def caption_text(post: dict, plan: str = "free") -> str:
-    parts = [post["caption"].strip(), "", post["cta"].strip()]
+    parts = [post["caption"].strip(), "", cta_text(post)]
     if post.get("format") == "reel" and post.get("ai_voice", True):
         parts += ["", "Narration: AI voice."]
     if post.get("first_comment"):
@@ -228,7 +247,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             "series": post.get("series"), "topic": post.get("topic"), "hook_index": idx, "hook_reason": why,
             "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(dict(post, format=publish_format, ai_voice=ai_voice), cfg.get("buffer_plan", "free")),
             "kind": kind, "ai_voice": ai_voice,
-            "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": post.get("cta"),
+            "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": cta_text(dict(post, format=publish_format)),
             "beats": post.get("beats"), "slides": post.get("slides"), "sources": post.get("claims"),
             "files": files, "due_at_utc": due_at_utc(cfg, date, slot), "content_hash": posts.content_hash(post),
             "swapped_from": swapped_from, "swap_reason": swap_reason, "media": media,
@@ -419,6 +438,9 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
     """After posting time: verify publication, record the permalink, alert on problems."""
     ledger = Ledger(live)
     now = now or dt.datetime.now(dt.timezone.utc)
+    from . import stories
+    stories.poll_reminders(cfg, live, now)
+    ledger = Ledger(live)
     for key, e in list(ledger.entries.items()):
         if e.get("tiktok_id") and not e.get("tiktok_permalink") and e.get("due_at_utc"):
             if now >= dt.datetime.fromisoformat((e.get("tiktok_due_utc") or e["due_at_utc"]).replace("Z", "+00:00")):
@@ -457,6 +479,12 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
             alerts.send("Post failed", f"{key} ({e['post_id']}) failed in Buffer: {(p.get('error') or {}).get('message')}",
                         live, "error")
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="failed", buffer_id=e["buffer_id"])
+        elif e.get("poll"):
+            # Reminder-mode Story: John posts it by hand from Buffer's app. No late alarm.
+            if now - due > dt.timedelta(hours=18):
+                ledger.put(key, state="missed")
+                ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="missed",
+                           buffer_id=e["buffer_id"], detail="poll Story not posted by hand")
         elif now - due > dt.timedelta(minutes=grace_min):
             alerts.send("Post late", f"{key} ({e['post_id']}) is still '{p['status']}' {grace_min}+ min after due.", live)
 

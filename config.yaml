@@ -47,6 +47,8 @@ time_tuning:
 stories:                # daily Instagram Stories made from that day's posts (rg/stories.py)
   enabled: true
   quiz_time: "07:30"    # quiz Story; the Reel nudge goes 20 min after slot A, the answer 10 min after slot B
+  poll: sticker         # TRUE/FALSE Stories go to Buffer as reminders so John adds a Poll sticker; "reply" = auto-post
+  poll_time: "09:00"    # when Buffer pings John for the TRUE/FALSE Story (ntfy push ~20 min before)
   lead_hours: 168        # queue Stories up to a week ahead (Buffer Essentials has no queue cap)
 schedule_ahead_days: 2  # Buffer Free allows 10 queued posts per channel; 2 days = 4 posts
 

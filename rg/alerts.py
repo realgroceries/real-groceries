@@ -40,6 +40,22 @@ def send(title: str, body: str, live: bool, level: str = "warning") -> None:
         print("alert channel errors:", errors)
 
 
+def push(title: str, body: str, live: bool, click: str | None = None) -> None:
+    """Phone push only (ntfy), for to-dos like adding a poll sticker. No GitHub issue, no email."""
+    stamp = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
+    log = (DATA if live else DATA / "dryrun") / "alerts.log"
+    log.parent.mkdir(parents=True, exist_ok=True)
+    with log.open("a") as f:
+        f.write(json.dumps({"at": stamp, "level": "push", "title": title, "body": body}) + "\n")
+    if not live:
+        print(f"[dry-run push] {title}: {body}")
+        return
+    try:
+        _ntfy(title, body, "info", click)
+    except Exception as e:
+        print("ntfy push error:", e)
+
+
 def _github_issue(title, body, label="alert"):
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if not (token and repo):
@@ -51,13 +67,14 @@ def _github_issue(title, body, label="alert"):
     urllib.request.urlopen(req, timeout=30).read()
 
 
-def _ntfy(title, body, level):
+def _ntfy(title, body, level, click=None):
     topic = os.environ.get("RG_NTFY_TOPIC")
     if not topic:
         return
     req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode()[:3500], method="POST",
                                  headers={"Title": f"Real Groceries: {title}"[:200],
-                                          "Priority": "high" if level == "error" else "default"})
+                                          "Priority": "high" if level == "error" else "default",
+                                          **({"Click": click} if click else {})})
     urllib.request.urlopen(req, timeout=30).read()
 
 

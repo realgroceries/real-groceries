@@ -469,6 +469,24 @@ def main():
     check("A full Buffer queue leaves the next post prepared for the next run, not failed",
           states == ["scheduled", "prepared"] and len(fb6.queue) == 1, str(states))
 
+    # 26. True/false posts: comment poll in the caption, and the TRUE/FALSE Story goes to Buffer as a
+    #     reminder (so a Poll sticker can be added by hand) with an ntfy push before it.
+    d_poll = dt.date(2026, 12, 10)  # day 3 here (start Dec 8): d17b label myths carousel in slot B
+    fb7 = FakeBuffer()
+    cfg_p = dict(cfg, buffer_queue_cap=1000, stories=dict(cfg["stories"], enabled=True, lead_hours=48))
+    pipeline.prepare(cfg_p, d_poll, False, ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg_p, d_poll, False, fb7)
+    stories.schedule(cfg_p, d_poll, False, fb7, now=dt.datetime(2026, 12, 9, 20, tzinfo=dt.timezone.utc))
+    lg7 = ledger.Ledger(False)
+    eA7, eS2 = lg7.get(f"{d_poll}:B"), lg7.get(f"{d_poll}:S2") or {}
+    cap7 = fb7.queue[eA7["buffer_id"]]["text"] if eA7.get("buffer_id") else ""
+    s2_post = fb7.queue.get(eS2.get("buffer_id") or "", {})
+    pushed = stories.poll_reminders(cfg_p, False, now=dt.datetime(2026, 12, 10, 14, 40, tzinfo=dt.timezone.utc))
+    check("True/false posts ask for TRUE or FALSE in comments; the Story poll goes out as a Buffer reminder with a push",
+          "TRUE or FALSE?" in cap7 and eS2.get("post_id", "").startswith("story-myth:") and eS2.get("poll")
+          and s2_post.get("schedulingType") == "notification" and pushed == [f"{d_poll}:S2"],
+          f"S2={eS2.get('post_id')} sched={s2_post.get('schedulingType')} pushed={pushed}")
+
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     check("Dry run left live data untouched", after == live_files_before)
