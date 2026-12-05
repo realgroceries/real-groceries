@@ -502,7 +502,7 @@ post(id="d08a-farm-eggs-cheaper", day=19, slot="A", format="reel", series="farm_
              claim("rich", "Richardson $8.00/doz, pickup details", "price", S["richardson"]),
              claim("shirt", "Shirttail $9.75/doz, Mueller pickup", "price", S["shirttail"])])
 
-post(id="d08b-farm-eggs-details", day=8, slot="B", format="carousel", series="farm_price",
+post(id="d08b-farm-eggs-details", day=22, slot="B", format="carousel", series="farm_price",
      topic="How to buy pasture-raised eggs direct near Austin: who, where, when, cost",
      hooks=[H("local", "How to preorder farm eggs in Austin"),
             H("number", "2 Austin farm egg preorders, side by side"),
@@ -547,7 +547,7 @@ post(id="d09a-grass-fed", day=20, slot="A", format="reel", series="label_breakdo
      verification_gaps=["Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)"],
      claims=[claim("gf", "grass-fed definition", "definition", S["fsis_grass"])])
 
-post(id="d09b-how-raised-outdoor-access", day=9, slot="B", format="reel", series="how_raised",
+post(id="d09b-how-raised-outdoor-access", day=23, slot="B", format="reel", series="how_raised",
      topic="Outdoor access: what two egg farms actually show (real footage)",
      requires_footage_approval=True,
      hooks=[H("question", "What does 'outdoor access' look like on a real farm?", "What outdoor access looks like"),
@@ -577,7 +577,7 @@ post(id="d10a-farm-veg-sweet-potato", day=10, slot="A", format="reel", series="f
                         "Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"],
      claims=[claim("prices", "per-pound prices", "price")])
 
-post(id="d10b-ask-find-locally", day=10, slot="B", format="carousel", series="ask_austin",
+post(id="d10b-ask-find-locally", day=24, slot="B", format="carousel", series="ask_austin",
      topic="What do you want to find locally? (guide demand test)",
      hooks=[H("question", "What do you wish you could find locally in Austin?"),
             H("local", "Help us build a free Austin local food guide"),
@@ -614,7 +614,7 @@ post(id="d11a-sale-tag", day=11, slot="A", format="reel", series="smart_tip",
      cta="Follow for more Austin price checks.",
      claims=[claim("prices", "Vital sale $6.57 vs CM $5.98", "price", HEB_PASTURE)])
 
-post(id="d11b-hens-four-questions", day=11, slot="B", format="carousel", series="how_raised",
+post(id="d11b-hens-four-questions", day=25, slot="B", format="carousel", series="how_raised",
      topic="Four questions behind any animal-care claim (no footage)",
      hooks=[H("number", "4 questions to ask about how hens were raised"),
             H("question", "What does 'humanely raised' actually require?"),
@@ -1664,6 +1664,188 @@ post(id="v10-bowls-peanut-butter", day=6, slot="B", format="carousel", series="l
                    "checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.",
      claims=[claim("pb_ingr", "Ingredient lists in label order", "general", S4["heb_pb"], S4["jif"]),
              claim("pb_price", "Jif $2.98 vs H-E-B Natural $1.95, 16 oz", "price", S4["heb_pb"], S4["jif"]),
+             claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
+
+
+# =========================================================== MORE OF JOHN'S FORMATS (Dec 5, "recreate the idea and make new ones")
+# Cuts guide: labelled photo tiles with a price per lb (USDA weekly retail chicken ad report, South Central region,
+# which includes Texas). Bowls: ingredient lists copied in label order from grocery listings (read Dec 5, 2026).
+C6 = "2026-12-05"
+S7 = {
+    "usda_chx": src("https://www.ams.usda.gov/mnreports/AMS_2756.pdf", "price_report",
+                    "USDA AMS Weekly Grocery Store Chicken Feature Activity, released Fri Dec 4, 2026, ads ending 11/28-12/10/2026, "
+                    "South Central U.S. (AR,CO,KS,LA,MO,NM,OK,TX), conventional fresh, weighted avg advertised $/lb (stores): "
+                    "Whole Bagged Fryer 1.30 (368); Breast Boneless/Skinless Regular 2.60 (129); Breast Tenders Regular 1.92 (35); "
+                    "V-Cut Wings Regular 1.42 (138); Leg Quarters Regular 1.99 (68), 10 lbs or more 0.79 (59); Drumsticks Regular "
+                    "1.19 (116); Thighs Regular 0.99 (62); Thighs Boneless/Skinless Regular 4.99 (68)", C6),
+    "om_rb": src("https://foodlion.com/groceries/product/oscar-mayer-deli-fresh-slow-roasted-roast-beef-sliced-7-oz-pkg/152447",
+                 "retailer_listing", "Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredients: beef, water, cultured "
+                 "dextrose*, contains less than 2% of salt, honey, cultured celery juice*, vinegar, sodium phosphates, cherry powder, "
+                 "dried garlic, caramel color. Same list on bashas.instacart.com. Product also listed on heb.com (/753171)", C6),
+    "kraft": src("https://www.kingsoopers.com/p/kraft-american-singles-16-count/0002100002373", "retailer_listing",
+                 "Kraft Singles American 16 slices 12 oz ingredients: cheddar cheese (milk, cheese culture, salt, enzymes), whey, "
+                 "milk, milk protein concentrate, milkfat, whey protein concentrate, sodium citrate, contains less than 2% of "
+                 "calcium phosphate, salt, lactic acid, annatto and paprika extract (color), natamycin (a natural mold inhibitor), "
+                 "enzymes, cheese culture, vitamin D3. Product also listed on heb.com (/1199858)", C6),
+    "wonder": src("https://www.wegmans.com/shop/product/935104", "retailer_listing",
+                  "Wonder Classic White 20 oz ingredients: unbleached enriched flour (wheat flour, malted barley flour, niacin, "
+                  "reduced iron, thiamin mononitrate, riboflavin, folic acid), water, sugar, yeast, contains 2% or less of each: "
+                  "calcium carbonate, wheat gluten, soybean oil, salt, dough conditioners (one or more of 11 listed), vinegar, "
+                  "monocalcium phosphate, citric acid, cholecalciferol (vitamin D3), soy lecithin, calcium propionate (to retard "
+                  "spoilage). Product also listed on heb.com (/2197279)", C6),
+}
+CHX_SRC = ("USDA weekly grocery ad report, Dec 4, 2026: average advertised price per lb, South Central US (incl. Texas), "
+           "conventional fresh. Sale prices vary by store.")
+
+
+def tile(label, q, price):
+    return {"label": label, "photo_query": q, "price": price}
+
+
+post(id="v11-chicken-cuts-guide", day=8, slot="B", format="carousel", series="smart_tip",
+     topic="Complete chicken cuts guide with the average advertised price per lb in Texas-region grocery ads",
+     hooks=[H("number", "Thighs 99¢/lb. Boneless thighs $4.99. Same bird."),
+            H("question", "Which chicken cut is the cheapest per pound?"),
+            H("local", "Every chicken cut, priced from this week's Texas-region grocery ads")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "cuts", "title": "Complete Chicken", "heading": "Complete Chicken", "band": "Cuts Guide",
+          "sub": "Average sale price per lb in this week's grocery ads, Texas region",
+          "tiles": [tile("Whole chicken", "whole chicken raw", "$1.30"), tile("Breast (boneless)", "chicken breast raw", "$2.60"),
+                    tile("Tenders", "chicken tenderloin", "$1.92"), tile("Wings", "chicken wings raw", "$1.42"),
+                    tile("Thighs (bone-in)", "chicken thighs raw", "$0.99"), tile("Drumsticks", "chicken drumsticks raw", "$1.19"),
+                    tile("Leg quarters", "chicken legs raw", "$1.99"), tile("Thighs (boneless)", "boneless chicken thighs", "$4.99")],
+          "source": CHX_SRC},
+         {"type": "tier", "title": "Cheapest to priciest, per lb", "sub": "Average advertised price, South Central US",
+          "rows": [{"tier": "S", "items": [{"name": "Bone-in thighs", "value": "99¢"}]},
+                   {"tier": "A", "items": [{"name": "Drumsticks", "value": "$1.19"}, {"name": "Whole chicken", "value": "$1.30"},
+                                           {"name": "Wings", "value": "$1.42"}]},
+                   {"tier": "B", "items": [{"name": "Tenders", "value": "$1.92"}, {"name": "Leg quarters", "value": "$1.99"}]},
+                   {"tier": "C", "items": [{"name": "Boneless breast", "value": "$2.60"}]},
+                   {"tier": "D", "items": [{"name": "Boneless thighs", "value": "$4.99"}]}],
+          "show": 5, "source": CHX_SRC},
+         {"type": "text", "title": "Bones are the discount",
+          "body": "In this week's ads, bone-in thighs averaged 99¢ a pound and boneless thighs $4.99. "
+                  "Big bags of leg quarters (10 lb or more) averaged 79¢.",
+          "source": CHX_SRC},
+         {"type": "text", "title": "These are sale prices",
+          "body": "USDA averages the chicken prices that grocery stores advertise each week. Shelf prices can be higher. "
+                  "H-E-B SoCo listed its Natural boneless breasts at $4.99/lb on Dec 4.",
+          "source": "USDA AMS weekly retail chicken report; heb.com SoCo listing, Dec 4, 2026"},
+         {"type": "cta", "title": "Want beef and pork next?", "body": "Comment BEEF or PORK. " + FOLLOW}],
+     caption="Complete chicken cuts guide, with the average advertised price per lb from this week's grocery ads in USDA's "
+             "South Central region (Texas plus seven nearby states):\n"
+             "Bone-in thighs 99¢ · Drumsticks $1.19 · Whole chicken $1.30 · Wings $1.42 · Tenders $1.92 · Leg quarters $1.99 "
+             "(10 lb+ bags 79¢) · Boneless breast $2.60 · Boneless thighs $4.99\n\n"
+             "These are sale prices from store ads (USDA report released Dec 4, 2026), not shelf prices at every store.",
+     cta="Comment BEEF or PORK for the next guide.",
+     first_comment="Source: USDA AMS Weekly Grocery Store Chicken Feature Activity (report 2756), released Dec 4, 2026, "
+                   "South Central U.S., conventional fresh, weighted average advertised price. H-E-B SoCo shelf price from "
+                   "heb.com, Dec 4, 2026.",
+     claims=[claim("chx", "Average advertised price per lb by cut, South Central US", "price", S7["usda_chx"]),
+             claim("heb_breast", "H-E-B Natural boneless breast $4.99/lb at SoCo", "price", S5["heb_protein"])])
+
+RB = ["Beef", "Water", "Cultured dextrose", "Salt", "Honey", "Cultured celery juice", "Vinegar", "Sodium phosphates",
+      "Cherry powder", "Dried garlic", "Caramel color"]
+post(id="v12-bowls-roast-beef", day=9, slot="B", format="carousel", series="label_breakdown",
+     topic="Packaged deli roast beef vs home-roasted, every ingredient in its own bowl",
+     hooks=[H("number", "Packaged roast beef: 11 ingredients. Home-roasted: 3.", "Roast beef: 11 ingredients vs 3"),
+            H("question", "What's in a pack of deli roast beef?"),
+            H("myth", "Roast beef isn't just beef")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Every ingredient in its own bowl", "photo_query": "roast beef"},
+         {"type": "bowls", "title": "Lunch-meat pack vs home-roasted",
+          "sides": [{"tag": "PACKAGED", "name": "Oscar Mayer Deli Fresh Slow Roasted, 7 oz", "items": RB},
+                    {"tag": "HOMEMADE", "name": "Basic oven roast", "items": ["Beef", "Salt", "Black pepper"]}],
+          "source": "Ingredients in label order from grocery listings, Dec 5, 2026. Homemade = a basic recipe."},
+         {"type": "text", "title": "Two \"quality\" ingredients",
+          "body": "The label marks cultured dextrose and cultured celery juice as \"ingredients to support quality.\" "
+                  "Everything after water is under 2% of the pack.",
+          "source": "Product label as listed online, Dec 5, 2026"},
+         {"type": "text", "title": "Home-roasted takes one step",
+          "body": "Salt and pepper a beef roast, roast it to the doneness you like, rest it, then slice thin.",
+          "source": "A basic recipe, not a product"},
+         {"type": "cta", "title": "What should we put in bowls next?", "body": "Comment a product. " + FOLLOW}],
+     caption="Oscar Mayer Deli Fresh Slow Roasted Roast Beef lists 11 ingredients: beef, water, cultured dextrose, then under "
+             "2%: salt, honey, cultured celery juice, vinegar, sodium phosphates, cherry powder, dried garlic, caramel color.\n"
+             "A basic home roast is beef, salt and pepper.\n\nBowls are drawn illustrations, one per ingredient, in label order.",
+     cta="Comment what we should put in bowls next.",
+     first_comment="Source: Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredient list as shown on grocery listings "
+                   "(Food Lion, Bashas), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
+     claims=[claim("rb_ingr", "Ingredient list in label order", "general", S7["om_rb"]),
+             claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
+
+KS = ["Cheddar cheese", "Whey", "Milk", "Milk protein concentrate", "Milkfat", "Whey protein concentrate", "Sodium citrate",
+      "Calcium phosphate", "Salt", "Lactic acid", "Annatto and paprika extract", "Natamycin",
+      "Enzymes", "Cheese culture", "Vitamin D3"]
+post(id="v13-bowls-kraft-singles", day=10, slot="B", format="carousel", series="label_breakdown",
+     topic="Kraft Singles vs the cheddar inside them, every ingredient in its own bowl",
+     hooks=[H("number", "Kraft Singles: 15 ingredients. The cheddar inside: 4.", "Kraft Singles: 15 ingredients"),
+            H("question", "Is a Kraft Single cheese?"),
+            H("myth", "Kraft Singles start with real cheddar")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Every ingredient in its own bowl", "photo_query": "cheese slices"},
+         {"type": "bowls", "title": "Kraft Singles vs its cheddar",
+          "sides": [{"tag": "THE SLICE", "name": "Kraft Singles American, 12 oz", "items": KS},
+                    {"tag": "THE CHEDDAR", "name": "Listed inside the slice", "items": ["Milk", "Cheese culture", "Salt", "Enzymes"]}],
+          "source": "Ingredients in label order from a grocery listing, Dec 5, 2026."},
+         {"type": "text", "title": "Cheddar comes first",
+          "body": "Cheddar is the first ingredient. Whey, milk, milk protein concentrate and milkfat come next, "
+                  "then sodium citrate. Everything after that is under 2%.",
+          "source": "Labels list ingredients by weight, most first (21 CFR 101.4)"},
+         {"type": "text", "title": "A mold inhibitor, named",
+          "body": "Natamycin sits near the end of the list. The label itself calls it \"a natural mold inhibitor.\"",
+          "source": "Product label as listed online, Dec 5, 2026"},
+         {"type": "cta", "title": "What should we put in bowls next?", "body": "Comment a product. " + FOLLOW}],
+     caption="Kraft Singles American lists 15 ingredients. The first one is cheddar cheese, and the label lists what's in "
+             "that cheddar: milk, cheese culture, salt, enzymes.\nAfter the cheddar: whey, milk, milk protein concentrate, "
+             "milkfat, whey protein concentrate, sodium citrate, then under 2%: calcium phosphate, salt, lactic acid, annatto "
+             "and paprika extract (color), natamycin, enzymes, cheese culture, vitamin D3.\n\nBowls are drawn "
+             "illustrations, one per ingredient, in label order.",
+     cta="Comment what we should put in bowls next.",
+     first_comment="Source: Kraft Singles American 16 ct (12 oz) ingredient list as shown on a grocery listing (King Soopers), "
+                   "checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
+     claims=[claim("ks_ingr", "Ingredient list in label order", "general", S7["kraft"]),
+             claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
+
+WB = ["Enriched flour", "Water", "Sugar", "Yeast", "Calcium carbonate", "Wheat gluten", "Soybean oil", "Salt",
+      "Dough conditioners", "Vinegar", "Monocalcium phosphate", "Citric acid", "Vitamin D3", "Soy lecithin",
+      "Calcium propionate"]
+post(id="v14-bowls-white-bread", day=11, slot="B", format="carousel", series="label_breakdown",
+     topic="Wonder Classic White vs a basic homemade loaf, every ingredient in its own bowl",
+     hooks=[H("number", "Wonder bread: 15 ingredients. Homemade bread: 4.", "Wonder: 15 ingredients. Homemade: 4."),
+            H("question", "What's in a loaf of Wonder bread?"),
+            H("local", "Sandwich bread, one bowl per ingredient")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Every ingredient in its own bowl", "photo_query": "white bread loaf"},
+         {"type": "bowls", "title": "Store loaf vs homemade",
+          "sides": [{"tag": "STORE LOAF", "name": "Wonder Classic White, 20 oz", "items": WB},
+                    {"tag": "HOMEMADE", "name": "Basic bread recipe", "items": ["Flour", "Water", "Yeast", "Salt"]}],
+          "source": "Ingredients in label order from a grocery listing, Dec 5, 2026. Homemade = a basic recipe."},
+         {"type": "text", "title": "One bowl hides 11",
+          "body": "\"Dough conditioners\" on the label means one or more of 11 listed options, like DATEM, "
+                  "sodium stearoyl lactylate and ascorbic acid.",
+          "source": "Product label as listed online, Dec 5, 2026"},
+         {"type": "text", "title": "Why the calcium propionate?",
+          "body": "The label says it's there \"to retard spoilage.\" Homemade bread skips it and goes stale sooner.",
+          "source": "Product label as listed online, Dec 5, 2026"},
+         {"type": "cta", "title": "What should we put in bowls next?", "body": "Comment a product. " + FOLLOW}],
+     caption="Wonder Classic White lists 15 ingredients (counting \"dough conditioners\" as one, though it can mean any of "
+             "11): enriched flour, water, sugar, yeast, then 2% or less of calcium carbonate, wheat gluten, soybean oil, salt, "
+             "dough conditioners, vinegar, monocalcium phosphate, citric acid, vitamin D3, soy lecithin, calcium propionate.\n"
+             "A basic homemade loaf is flour, water, yeast and salt.\n\nBowls are drawn illustrations, one per ingredient, "
+             "in label order.",
+     cta="Comment what we should put in bowls next.",
+     first_comment="Source: Wonder Classic White 20 oz ingredient list as shown on a grocery listing (Wegmans), checked Dec 5, "
+                   "2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
+     claims=[claim("wb_ingr", "Ingredient list in label order", "general", S7["wonder"]),
              claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
 
 

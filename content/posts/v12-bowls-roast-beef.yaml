@@ -1,0 +1,98 @@
+id: v12-bowls-roast-beef
+day: 9
+slot: B
+format: carousel
+series: label_breakdown
+topic: Packaged deli roast beef vs home-roasted, every ingredient in its own bowl
+hooks:
+- style: number
+  say: 'Packaged roast beef: 11 ingredients. Home-roasted: 3.'
+  screen: 'Roast beef: 11 ingredients vs 3'
+- style: question
+  say: What's in a pack of deli roast beef?
+  screen: What's in a pack of deli roast beef?
+- style: myth
+  say: Roast beef isn't just beef
+  screen: Roast beef isn't just beef
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: Every ingredient in its own bowl
+  photo_query: roast beef
+- type: bowls
+  title: Lunch-meat pack vs home-roasted
+  sides:
+  - tag: PACKAGED
+    name: Oscar Mayer Deli Fresh Slow Roasted, 7 oz
+    items:
+    - Beef
+    - Water
+    - Cultured dextrose
+    - Salt
+    - Honey
+    - Cultured celery juice
+    - Vinegar
+    - Sodium phosphates
+    - Cherry powder
+    - Dried garlic
+    - Caramel color
+  - tag: HOMEMADE
+    name: Basic oven roast
+    items:
+    - Beef
+    - Salt
+    - Black pepper
+  source: Ingredients in label order from grocery listings, Dec 5, 2026. Homemade = a basic recipe.
+- type: text
+  title: Two "quality" ingredients
+  body: The label marks cultured dextrose and cultured celery juice as "ingredients to support quality." Everything
+    after water is under 2% of the pack.
+  source: Product label as listed online, Dec 5, 2026
+- type: text
+  title: Home-roasted takes one step
+  body: Salt and pepper a beef roast, roast it to the doneness you like, rest it, then slice thin.
+  source: A basic recipe, not a product
+- type: cta
+  title: What should we put in bowls next?
+  body: Comment a product. Follow @realgroceries for Austin grocery prices.
+caption: 'Oscar Mayer Deli Fresh Slow Roasted Roast Beef lists 11 ingredients: beef, water, cultured dextrose, then
+  under 2%: salt, honey, cultured celery juice, vinegar, sodium phosphates, cherry powder, dried garlic, caramel
+  color.
+
+  A basic home roast is beef, salt and pepper.
+
+
+  Bowls are drawn illustrations, one per ingredient, in label order.'
+cta: Comment what we should put in bowls next.
+first_comment: 'Source: Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredient list as shown on grocery
+  listings (Food Lion, Bashas), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.'
+claims:
+- id: rb_ingr
+  text: Ingredient list in label order
+  type: general
+  sources:
+  - url: https://foodlion.com/groceries/product/oscar-mayer-deli-fresh-slow-roasted-roast-beef-sliced-7-oz-pkg/152447
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredients: beef, water, cultured dextrose*,
+      contains less than 2% of salt, honey, cultured celery juice*, vinegar, sodium phosphates, cherry powder, dried
+      garlic, caramel color. Same list on bashas.instacart.com. Product also listed on heb.com (/753171)'
+- id: order
+  text: Ingredients listed by weight; 2% or less statement
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

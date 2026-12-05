@@ -589,11 +589,15 @@ def render_slideshow(post: dict, out_dir: Path, music: Path, music_db: float = -
 
 
 # ------------------------------------------------------------- Carousel slides
-def _slide_photo(q: str | None, size, seed: str) -> Image.Image | None:
-    """One relevant Pixabay photo cropped to size, or None (no key, no hit, network down)."""
+def _slide_photo(q: str | None, size, seed: str, strict: bool = False) -> Image.Image | None:
+    """One relevant Pixabay photo cropped to size, or None (no key, no hit, network down).
+    strict: every word of the query (4+ letters) must appear in the photo's tags."""
     if not q:
         return None
     hits = [h for h in photos._search(q) if photos._relevant(h, q)]
+    if strict:
+        need = {w.rstrip("s") for w in q.lower().split() if len(w) > 3}
+        hits = [h for h in hits if need <= {w.rstrip("s") for t in h.get("tags", "").lower().split(",") for w in t.split()}]
     if not hits:
         return None
     start = int(hashlib.sha1(seed.encode()).hexdigest(), 16) % min(len(hits), 5)
@@ -961,7 +965,11 @@ def slide_cart(spec, idx, n, post):
     return img
 
 
-BOWL_TINTS = [("water", "#D8ECF5"), ("cream", "#FFF8EC"), ("milk", "#FFF8EC"), ("salt", "#FFFFFF"),
+BOWL_TINTS = [("caramel", "#6B3A1A"), ("cherry", "#8E1B2E"), ("honey", "#E0A030"), ("celery", "#B8C98A"),
+              ("beef", "#8B2E2A"), ("pepper", "#3A3A3A"), ("garlic", "#F3EEDF"), ("vinegar", "#F4F1E6"),
+              ("cheese culture", "#F7F2E2"), ("cheddar", "#F2B33D"), ("whey", "#F5F0DC"), ("flour", "#FFFFFF"),
+              ("yeast", "#D9C39A"), ("gluten", "#E9DDBF"), ("dextrose", "#FFFFFF"), ("annatto", "#E8742C"),
+              ("enzyme", "#EFE9DA"), ("water", "#D8ECF5"), ("cream", "#FFF8EC"), ("milk", "#FFF8EC"), ("salt", "#FFFFFF"),
               ("sugar", "#FFFFFF"), ("molasses", "#5A2E12"), ("peanut", "#C99A5B"), ("oil", "#E8B64C"),
               ("palm", "#E39B3A"), ("lecithin", "#D9A441"), ("flavor", "#F1E3B8"), ("acid", "#F4F1E6"),
               ("vitamin", "#F6D77A"), ("carotene", "#F08A2E"), ("glyceride", "#F3E9C9")]
@@ -993,10 +1001,12 @@ def slide_bowls(spec, idx, n, post):
     y = int(draw_lines(d, (80, 100), lines, f, PALETTE["field"], size)) + 14
     sides = spec["sides"][:2]
     gap = 30
-    cw = (W - 120 - gap) // 2
+    ncols = [3 if len(sd["items"]) > 8 else 2 for sd in sides]
+    widths = [int((W - 120 - gap) * c / sum(ncols)) for c in ncols]
     bottom = 1250 if spec.get("source") else 1300
     for i, sd in enumerate(sides):
-        x = 60 + i * (cw + gap)
+        cw = widths[i]
+        x = 60 + sum(widths[:i]) + i * gap
         d.rounded_rectangle((x, y, x + cw, bottom), radius=26, fill=hexrgb("#FFFFFF" if i else PALETTE["sage"]))
         _pill(d, x + cw // 2, y + 20, sd["tag"], PALETTE["field"] if i else PALETTE["tomato"], PALETTE["cream"], size=26)
         fn = font("xbold", 34)
@@ -1011,11 +1021,11 @@ def slide_bowls(spec, idx, n, post):
         d.text((x + (cw - lw) / 2, yy + 4), cnt, font=fc, fill=PALETTE["tomato"])
         top = yy + 70
         items = sd["items"]
-        cols = 2 if len(items) > 1 else 1
+        cols = 3 if len(items) > 8 else 2 if len(items) > 1 else 1
         rows = max(1, -(-len(items) // cols))
         cell_h = min(300, (bottom - top - 10) // rows)
         r = int(min(cw / cols / 2 - 40, cell_h * 0.32))
-        fl = font("semi", 22 if r < 60 else 26)
+        fl = font("semi", 20 if r < 45 else 22 if r < 60 else 26)
         for k, it in enumerate(items):
             row, col = divmod(k, cols)
             cx = x + int(cw / cols * (col + 0.5))
@@ -1069,6 +1079,64 @@ def slide_expose(spec, idx, n, post, swipe=True):
     return img
 
 
+def slide_cuts(spec, idx, n, post):
+    """'Complete ___ cuts guide': white board, big title with a red banner, photo tiles with a price chip each."""
+    W, H = SLIDE_SIZE
+    img = Image.new("RGB", SLIDE_SIZE, (255, 255, 255))
+    d = ImageDraw.Draw(img)
+    if idx == 1:
+        _series_pill(d, 60, 40, post["series_label"], size=26)
+    elif not spec.get("_reel"):
+        d.text((60, 44), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    ft = font("black", 84)
+    _centered(d, spec.get("heading") or spec["title"], ft, 84, W, 92, PALETTE["ink"])
+    fb = font("black", 78)
+    band = spec.get("band", "Cuts Guide")
+    bw = d.textlength(band, font=fb) + 70
+    d.rounded_rectangle(((W - bw) / 2, 190, (W + bw) / 2, 290), radius=18, fill=hexrgb(PALETTE["tomato"]))
+    d.text(((W - bw) / 2 + 35, 196), band, font=fb, fill="#FFFFFF")
+    y = 306
+    if spec.get("sub"):
+        y = _centered(d, spec["sub"], font("semi", 28), 28, W, y + 4, PALETTE["ink"], max_w=W - 120) + 6
+    tiles = spec["tiles"][:8]
+    cols, gap = 2, 18
+    rows = -(-len(tiles) // cols)
+    tw = (W - 120 - gap) // cols
+    bottom = H - (96 if spec.get("source") else 50)
+    th = (bottom - y - gap * (rows - 1)) // rows
+    any_stock = False
+    for k, t in enumerate(tiles):
+        x0 = 60 + (k % cols) * (tw + gap)
+        y0 = y + (k // cols) * (th + gap)
+        ph = _slide_photo(t.get("photo_query"), (tw, th), f"{post['id']}-{idx}-{k}", strict=True)
+        tile = ph or Image.new("RGB", (tw, th), hexrgb(PALETTE["sage"]))
+        any_stock = any_stock or ph is not None
+        mask = Image.new("L", (tw, th), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, tw, th), radius=22, fill=255)
+        img.paste(tile, (x0, y0), mask)
+        fl = font("xbold", 34)
+        lw = d.textlength(t["label"], font=fl) + 32
+        d.rounded_rectangle((x0 + 12, y0 + th - 62, x0 + 12 + lw, y0 + th - 12), radius=25, fill=hexrgb("#FFFFFF"))
+        d.text((x0 + 28, y0 + th - 57), t["label"], font=fl, fill=PALETTE["ink"])
+        if t.get("price"):
+            fp = font("black", 36)
+            pw = d.textlength(t["price"], font=fp) + 32
+            d.rounded_rectangle((x0 + tw - 12 - pw, y0 + 12, x0 + tw - 12, y0 + 64), radius=26,
+                                fill=hexrgb(PALETTE["tomato"]))
+            d.text((x0 + tw - 12 - pw + 16, y0 + 17), t["price"], font=fp, fill="#FFFFFF")
+    if spec.get("source"):
+        sf = font("regular", 23)
+        lines = wrap(d, spec["source"], sf, W - 120)
+        yy = H - 18 - 27 * len(lines)
+        for ln in lines:
+            d.text((60, yy), ln, font=sf, fill=PALETTE["ink"])
+            yy += 27
+    if any_stock:
+        f = font("semi", 22)
+        d.text((W - 60 - d.textlength("Stock photos", font=f), 46), "Stock photos", font=f, fill=PALETTE["ink"])
+    return img
+
+
 def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
     if kind == "photo_title":
@@ -1083,6 +1151,8 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_headline(spec, idx, n, post)
     if kind == "tier":
         return slide_tier(spec, idx, n, post)
+    if kind == "cuts":
+        return slide_cuts(spec, idx, n, post)
     if kind == "bowls":
         return slide_bowls(spec, idx, n, post)
     if kind == "expose":

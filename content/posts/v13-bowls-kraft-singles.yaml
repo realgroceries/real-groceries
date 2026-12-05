@@ -1,0 +1,105 @@
+id: v13-bowls-kraft-singles
+day: 10
+slot: B
+format: carousel
+series: label_breakdown
+topic: Kraft Singles vs the cheddar inside them, every ingredient in its own bowl
+hooks:
+- style: number
+  say: 'Kraft Singles: 15 ingredients. The cheddar inside: 4.'
+  screen: 'Kraft Singles: 15 ingredients'
+- style: question
+  say: Is a Kraft Single cheese?
+  screen: Is a Kraft Single cheese?
+- style: myth
+  say: Kraft Singles start with real cheddar
+  screen: Kraft Singles start with real cheddar
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: Every ingredient in its own bowl
+  photo_query: cheese slices
+- type: bowls
+  title: Kraft Singles vs its cheddar
+  sides:
+  - tag: THE SLICE
+    name: Kraft Singles American, 12 oz
+    items:
+    - Cheddar cheese
+    - Whey
+    - Milk
+    - Milk protein concentrate
+    - Milkfat
+    - Whey protein concentrate
+    - Sodium citrate
+    - Calcium phosphate
+    - Salt
+    - Lactic acid
+    - Annatto and paprika extract
+    - Natamycin
+    - Enzymes
+    - Cheese culture
+    - Vitamin D3
+  - tag: THE CHEDDAR
+    name: Listed inside the slice
+    items:
+    - Milk
+    - Cheese culture
+    - Salt
+    - Enzymes
+  source: Ingredients in label order from a grocery listing, Dec 5, 2026.
+- type: text
+  title: Cheddar comes first
+  body: Cheddar is the first ingredient. Whey, milk, milk protein concentrate and milkfat come next, then sodium
+    citrate. Everything after that is under 2%.
+  source: Labels list ingredients by weight, most first (21 CFR 101.4)
+- type: text
+  title: A mold inhibitor, named
+  body: Natamycin sits near the end of the list. The label itself calls it "a natural mold inhibitor."
+  source: Product label as listed online, Dec 5, 2026
+- type: cta
+  title: What should we put in bowls next?
+  body: Comment a product. Follow @realgroceries for Austin grocery prices.
+caption: 'Kraft Singles American lists 15 ingredients. The first one is cheddar cheese, and the label lists what''s
+  in that cheddar: milk, cheese culture, salt, enzymes.
+
+  After the cheddar: whey, milk, milk protein concentrate, milkfat, whey protein concentrate, sodium citrate, then
+  under 2%: calcium phosphate, salt, lactic acid, annatto and paprika extract (color), natamycin, enzymes, cheese
+  culture, vitamin D3.
+
+
+  Bowls are drawn illustrations, one per ingredient, in label order.'
+cta: Comment what we should put in bowls next.
+first_comment: 'Source: Kraft Singles American 16 ct (12 oz) ingredient list as shown on a grocery listing (King
+  Soopers), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.'
+claims:
+- id: ks_ingr
+  text: Ingredient list in label order
+  type: general
+  sources:
+  - url: https://www.kingsoopers.com/p/kraft-american-singles-16-count/0002100002373
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'Kraft Singles American 16 slices 12 oz ingredients: cheddar cheese (milk, cheese culture, salt, enzymes),
+      whey, milk, milk protein concentrate, milkfat, whey protein concentrate, sodium citrate, contains less than
+      2% of calcium phosphate, salt, lactic acid, annatto and paprika extract (color), natamycin (a natural mold
+      inhibitor), enzymes, cheese culture, vitamin D3. Product also listed on heb.com (/1199858)'
+- id: order
+  text: Ingredients listed by weight; 2% or less statement
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

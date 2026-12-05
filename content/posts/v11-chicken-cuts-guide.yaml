@@ -1,0 +1,144 @@
+id: v11-chicken-cuts-guide
+day: 8
+slot: B
+format: carousel
+series: smart_tip
+topic: Complete chicken cuts guide with the average advertised price per lb in Texas-region grocery ads
+hooks:
+- style: number
+  say: Thighs 99¢/lb. Boneless thighs $4.99. Same bird.
+  screen: Thighs 99¢/lb. Boneless thighs $4.99. Same bird.
+- style: question
+  say: Which chicken cut is the cheapest per pound?
+  screen: Which chicken cut is the cheapest per pound?
+- style: local
+  say: Every chicken cut, priced from this week's Texas-region grocery ads
+  screen: Every chicken cut, priced from this week's Texas-region grocery ads
+chosen_hook: 0
+slideshow: false
+slides:
+- type: cuts
+  title: Complete Chicken
+  heading: Complete Chicken
+  band: Cuts Guide
+  sub: Average sale price per lb in this week's grocery ads, Texas region
+  tiles:
+  - label: Whole chicken
+    photo_query: whole chicken raw
+    price: $1.30
+  - label: Breast (boneless)
+    photo_query: chicken breast raw
+    price: $2.60
+  - label: Tenders
+    photo_query: chicken tenderloin
+    price: $1.92
+  - label: Wings
+    photo_query: chicken wings raw
+    price: $1.42
+  - label: Thighs (bone-in)
+    photo_query: chicken thighs raw
+    price: $0.99
+  - label: Drumsticks
+    photo_query: chicken drumsticks raw
+    price: $1.19
+  - label: Leg quarters
+    photo_query: chicken legs raw
+    price: $1.99
+  - label: Thighs (boneless)
+    photo_query: boneless chicken thighs
+    price: $4.99
+  source: 'USDA weekly grocery ad report, Dec 4, 2026: average advertised price per lb, South Central US (incl.
+    Texas), conventional fresh. Sale prices vary by store.'
+- type: tier
+  title: Cheapest to priciest, per lb
+  sub: Average advertised price, South Central US
+  rows:
+  - tier: S
+    items:
+    - name: Bone-in thighs
+      value: 99¢
+  - tier: A
+    items:
+    - name: Drumsticks
+      value: $1.19
+    - name: Whole chicken
+      value: $1.30
+    - name: Wings
+      value: $1.42
+  - tier: B
+    items:
+    - name: Tenders
+      value: $1.92
+    - name: Leg quarters
+      value: $1.99
+  - tier: C
+    items:
+    - name: Boneless breast
+      value: $2.60
+  - tier: D
+    items:
+    - name: Boneless thighs
+      value: $4.99
+  show: 5
+  source: 'USDA weekly grocery ad report, Dec 4, 2026: average advertised price per lb, South Central US (incl.
+    Texas), conventional fresh. Sale prices vary by store.'
+- type: text
+  title: Bones are the discount
+  body: In this week's ads, bone-in thighs averaged 99¢ a pound and boneless thighs $4.99. Big bags of leg quarters
+    (10 lb or more) averaged 79¢.
+  source: 'USDA weekly grocery ad report, Dec 4, 2026: average advertised price per lb, South Central US (incl.
+    Texas), conventional fresh. Sale prices vary by store.'
+- type: text
+  title: These are sale prices
+  body: USDA averages the chicken prices that grocery stores advertise each week. Shelf prices can be higher. H-E-B
+    SoCo listed its Natural boneless breasts at $4.99/lb on Dec 4.
+  source: USDA AMS weekly retail chicken report; heb.com SoCo listing, Dec 4, 2026
+- type: cta
+  title: Want beef and pork next?
+  body: Comment BEEF or PORK. Follow @realgroceries for Austin grocery prices.
+caption: 'Complete chicken cuts guide, with the average advertised price per lb from this week''s grocery ads in
+  USDA''s South Central region (Texas plus seven nearby states):
+
+  Bone-in thighs 99¢ · Drumsticks $1.19 · Whole chicken $1.30 · Wings $1.42 · Tenders $1.92 · Leg quarters $1.99
+  (10 lb+ bags 79¢) · Boneless breast $2.60 · Boneless thighs $4.99
+
+
+  These are sale prices from store ads (USDA report released Dec 4, 2026), not shelf prices at every store.'
+cta: Comment BEEF or PORK for the next guide.
+first_comment: 'Source: USDA AMS Weekly Grocery Store Chicken Feature Activity (report 2756), released Dec 4, 2026,
+  South Central U.S., conventional fresh, weighted average advertised price. H-E-B SoCo shelf price from heb.com,
+  Dec 4, 2026.'
+claims:
+- id: chx
+  text: Average advertised price per lb by cut, South Central US
+  type: price
+  sources:
+  - url: https://www.ams.usda.gov/mnreports/AMS_2756.pdf
+    checked: '2026-12-05'
+    kind: price_report
+    evidence: 'USDA AMS Weekly Grocery Store Chicken Feature Activity, released Fri Dec 4, 2026, ads ending 11/28-12/10/2026,
+      South Central U.S. (AR,CO,KS,LA,MO,NM,OK,TX), conventional fresh, weighted avg advertised $/lb (stores): Whole
+      Bagged Fryer 1.30 (368); Breast Boneless/Skinless Regular 2.60 (129); Breast Tenders Regular 1.92 (35); V-Cut
+      Wings Regular 1.42 (138); Leg Quarters Regular 1.99 (68), 10 lbs or more 0.79 (59); Drumsticks Regular 1.19
+      (116); Thighs Regular 0.99 (62); Thighs Boneless/Skinless Regular 4.99 (68)'
+- id: heb_breast
+  text: H-E-B Natural boneless breast $4.99/lb at SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-pinto-beans-32-oz/127789
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'heb.com SoCo H-E-B, Dec 4 2026 ~9:50 PM CT, price and Nutrition Facts on each listing: H-E-B Pinto
+      Beans 32 oz $2.25, 26 servings x 7 g protein; H-E-B Lentils 16 oz $1.92 [/123894], 13 x 8 g; H-E-B Natural
+      7g Protein Creamy PB 16 oz $1.95 [/8918546], 14 x 7 g; H-E-B Whole Milk 1 gal $3.99 [/314130], 16 x 8 g; H-E-B
+      Grade AA Cage Free Large White Eggs 12 ct $2.86 [/325137], 12 x 6 g; H-E-B Chunk Light Tuna in Water 5 oz
+      $1.00 [/6412035], 1 x 23 g; H-E-B Natural Boneless Chicken Breasts avg 2.85 lb $14.22 ($4.99/lb) [/1767797],
+      4 oz serving x 24 g; Chobani 16g Protein Non Fat Plain Greek Yogurt 32 oz $5.97 [/1502146], 5 x 16 g'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
