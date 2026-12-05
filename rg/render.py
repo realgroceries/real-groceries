@@ -965,7 +965,8 @@ def slide_cart(spec, idx, n, post):
     return img
 
 
-BOWL_TINTS = [("caramel", "#6B3A1A"), ("cherry", "#8E1B2E"), ("honey", "#E0A030"), ("celery", "#B8C98A"),
+BOWL_TINTS = [("red 40", "#C8102E"), ("rosin", "#D9A441"), ("starch", "#F3EEE2"), ("citrate", "#FAF8F2"),
+              ("phosphate", "#F7F5EE"), ("caramel", "#6B3A1A"), ("cherry", "#8E1B2E"), ("honey", "#E0A030"), ("celery", "#B8C98A"),
               ("beef", "#8B2E2A"), ("pepper", "#3A3A3A"), ("garlic", "#F3EEDF"), ("vinegar", "#F4F1E6"),
               ("cheese culture", "#F7F2E2"), ("cheddar", "#F2B33D"), ("whey", "#F5F0DC"), ("flour", "#FFFFFF"),
               ("yeast", "#D9C39A"), ("gluten", "#E9DDBF"), ("dextrose", "#FFFFFF"), ("annatto", "#E8742C"),
@@ -989,6 +990,114 @@ def _bowl(d, cx, cy, r, label, f, maxw=None):
         lw = d.textlength(ln, font=f)
         d.text((cx - lw / 2, yy), ln, font=f, fill=PALETTE["ink"])
         yy += f.size + 4
+
+
+GRAINY = ("sugar", "salt", "dextrose", "acid", "citrate", "phosphate", "starch")
+
+
+def _layer(img, box, label, seed):
+    """One ingredient layer in the clear bottle: its tint, plus speckles for crystals and powders."""
+    import random
+    d = ImageDraw.Draw(img)
+    tint = next((c for k, c in BOWL_TINTS if k in label.lower()), "#EFE6D2")
+    x0, y0, x1, y1 = box
+    d.rectangle(box, fill=hexrgb(tint))
+    low = label.lower()
+    if any(k in low for k in GRAINY):
+        rnd = random.Random(seed)
+        shade = tuple(max(0, c - 28) for c in hexrgb(tint))
+        for _ in range(int((x1 - x0) * (y1 - y0) / 90)):
+            px, py = rnd.uniform(x0, x1), rnd.uniform(y0, y1)
+            rr = rnd.uniform(1.2, 3.2)
+            d.ellipse((px - rr, py - rr, px + rr, py + rr), fill=shade)
+    elif "water" not in low:
+        hi = tuple(min(255, c + 40) for c in hexrgb(tint))
+        d.rectangle((x0, y0, x1, y0 + 6), fill=hi)  # liquid surface line
+    d.line((x0, y1, x1, y1), fill=hexrgb("#BDB6A8"), width=2)
+
+
+def _bottle_outline(x, y, w, h, neck):
+    """Points of a simple drink bottle: cap neck on top, shoulders, straight body."""
+    cx = x + w / 2
+    nw = w * 0.36
+    return [(cx - nw / 2, y), (cx + nw / 2, y), (cx + nw / 2, y + neck), (x + w, y + neck + w * 0.32),
+            (x + w, y + h - 30), (x + w - 30, y + h), (x + 30, y + h), (x, y + h - 30), (x, y + neck + w * 0.32),
+            (cx - nw / 2, y + neck)]
+
+
+def slide_inside(spec, idx, n, post):
+    """'What's actually inside': the product drawn on the left, a clear bottle on the right with every
+    ingredient as its own layer (label order, top = first), and a labelled pill per layer."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "sage")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel") and idx > 1:
+        d.text((60, 30), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    title = spec.get("heading", "what's actually inside:")
+    ft = font("black", 68)
+    tw = d.textlength(title, font=ft)
+    d.rectangle(((W - tw) / 2 - 24, 70, (W + tw) / 2 + 24, 170), fill=(255, 255, 255))
+    d.text(((W - tw) / 2, 80), title, font=ft, fill=PALETTE["ink"])
+    prod = spec["product"]
+    items = spec["items"]
+    top, bw, bh, neck = 260, 270, 900, 120
+    # left: the product, drawn (no logo), its name on a plain label
+    lx = 50
+    pts = _bottle_outline(lx, top, bw, bh, neck)
+    d.polygon(pts, fill=hexrgb(prod.get("liquid", "#C8102E")), outline=hexrgb(PALETTE["ink"]))
+    cap = prod.get("cap", "#F47920")
+    cx = lx + bw / 2
+    d.rounded_rectangle((cx - bw * 0.21, top - 70, cx + bw * 0.21, top + 6), radius=10, fill=hexrgb(cap))
+    ly0, ly1 = top + 380, top + 700
+    d.rectangle((lx, ly0, lx + bw, ly1), fill=hexrgb("#F4F1EA"))
+    fn = font("black", 38)
+    yy = ly0 + 30
+    for ln in wrap(d, prod["name"], fn, bw - 30)[:4]:
+        lw = d.textlength(ln, font=fn)
+        d.text((cx - lw / 2, yy), ln, font=fn, fill=PALETTE["ink"])
+        yy += 44
+    fs = font("semi", 28)
+    lw = d.textlength(prod.get("size", ""), font=fs)
+    d.text((cx - lw / 2, ly1 - 50), prod.get("size", ""), font=fs, fill=PALETTE["ink"])
+    # right: the clear bottle, one equal layer per ingredient
+    rx = 360
+    rpts = _bottle_outline(rx, top, bw, bh, neck)
+    layer_top = top + neck + int(bw * 0.32) + 10
+    layer_bot = top + bh - 8
+    mask = Image.new("L", SLIDE_SIZE, 0)
+    ImageDraw.Draw(mask).polygon(rpts, fill=255)
+    fill = Image.new("RGB", SLIDE_SIZE, hexrgb("#F7FBFD"))
+    lh = (layer_bot - layer_top) / len(items)
+    for k, it in enumerate(items):
+        _layer(fill, (rx, int(layer_top + k * lh), rx + bw, int(layer_top + (k + 1) * lh)), it, f"{post['id']}-{k}")
+    img.paste(fill, (0, 0), mask)
+    d = ImageDraw.Draw(img)
+    d.polygon(rpts, outline=hexrgb("#8FA3AD"), width=5)
+    d.rounded_rectangle((rx + bw / 2 - bw * 0.21, top - 70, rx + bw / 2 + bw * 0.21, top + 6), radius=10,
+                        fill=hexrgb(cap))
+    d.line((rx + 30, layer_top + 20, rx + 30, layer_bot - 60), fill=hexrgb("#FFFFFF"), width=5)  # glass glint
+    # pills, one per layer, joined by a short line
+    px = rx + bw + 34
+    fp = font("xbold", 29 if len(items) <= 12 else 25)
+    for k, it in enumerate(items):
+        cy = int(layer_top + (k + 0.5) * lh)
+        fpi = font("xbold", fp.size - 3) if len(it) > 20 else fp
+        lines = wrap(d, it.lower(), fpi, W - px - 24)[:2]
+        ph = len(lines) * (fpi.size + 2) + 14
+        pw = max(d.textlength(ln, font=fpi) for ln in lines) + 28
+        d.line((rx + bw - 4, cy, px, cy), fill=hexrgb(PALETTE["ink"]), width=2)
+        d.rounded_rectangle((px, cy - ph / 2, px + pw, cy + ph / 2), radius=14, fill=(255, 255, 255))
+        yy = cy - ph / 2 + 6
+        for ln in lines:
+            d.text((px + 14, yy), ln, font=fpi, fill=PALETTE["ink"])
+            yy += fpi.size + 2
+    note = spec.get("source", "")
+    sf = font("regular", 24)
+    yy = H - 30 - 28 * len(wrap(d, note, sf, W - 120))
+    for ln in wrap(d, note, sf, W - 120):
+        d.text((60, yy), ln, font=sf, fill=PALETTE["ink"])
+        yy += 28
+    return img
 
 
 def slide_bowls(spec, idx, n, post):
@@ -1151,6 +1260,8 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_cuts(spec, idx, n, post)
     if kind == "bowls":
         return slide_bowls(spec, idx, n, post)
+    if kind == "inside":
+        return slide_inside(spec, idx, n, post)
     if kind == "expose":
         return slide_expose(spec, idx, n, post, swipe)
     if kind == "cart":

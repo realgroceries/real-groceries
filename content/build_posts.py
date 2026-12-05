@@ -268,7 +268,7 @@ post(id="d03a-free-range", evergreen=True, priority=5, day=3, slot="A", format="
      claims=[claim("fr", "Free-range = cage-free + outdoor access during laying cycle", "definition", S["ams_qa"], S["usda_blog"]),
              claim("nomin", "No USDA minimum outdoor space or time", "definition", S["fr_2024"], S["ams_qa"])])
 
-post(id="d03b-egg-cheat-sheet", day=16, slot="B", format="carousel", series="label_breakdown",
+post(id="d03b-egg-cheat-sheet", day=27, slot="B", format="carousel", series="label_breakdown",
      topic="Egg label cheat sheet",
      hooks=[H("number", "The egg label cheat sheet (save it)"),
             H("question", "Which egg label means what?"),
@@ -1896,6 +1896,60 @@ post(id="v15-swap-coffee-creamer", day=17, slot="B", format="carousel", series="
      claims=[claim("cm_ingr", "Ingredient lists in label order", "general", S8["cmate"], S8["hh"]),
              claim("cm_price", "Coffee-mate $3.98 vs half & half $2.54, 32 oz", "price", S8["cmate"], S8["hh"]),
              claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
+
+
+S9 = {
+    "gat_publix": src("https://delivery.publix.com/store/publix/products/34848-gatorade-fruit-punch-thirst-quencher-20-fl-oz",
+                      "retailer_listing", "Publix listing, Gatorade Thirst Quencher, Fruit Punch, 20 fl oz: ingredients Water, "
+                      "Sugar, Dextrose, Citric Acid, Salt, Sodium Citrate, Monopotassium Phosphate, Modified Food Starch, Natural "
+                      "Flavor, Glycerol Ester Of Rosin, Red 40, Caramel Color; serving 591 mL, 140 calories, sodium 270 mg, "
+                      "34 g added sugars", C6),
+    "gat_brook": src("https://www.brookshires.com/product/gatorade-thirst-quencher-fruit-punch-id-00052000328660/",
+                     "retailer_listing", "Brookshire's (Texas grocer) listing, Gatorade Thirst Quencher Fruit Punch 20 fl oz: "
+                     "same 12 ingredients in the same order", C6),
+    "cfr_rosin": src("https://www.law.cornell.edu/cfr/text/21/172.735", "regulation",
+                     "21 CFR 172.735(b): glycerol ester of rosin is used to adjust the density of citrus oils used in "
+                     "preparing beverages; not over 100 ppm of the finished beverage", C6),
+}
+GI = ["Water", "Sugar", "Dextrose", "Citric acid", "Salt", "Sodium citrate", "Monopotassium phosphate",
+      "Modified food starch", "Natural flavor", "Glycerol ester of rosin", "Red 40", "Caramel color"]
+post(id="v16-inside-gatorade", day=16, slot="B", format="carousel", series="label_breakdown",
+     topic="What's actually inside Gatorade Fruit Punch: 12 ingredients, one layer each, in label order",
+     hooks=[H("number", "Gatorade Fruit Punch: 12 ingredients, one layer each", "12 ingredients, one layer each"),
+            H("question", "What's actually inside a Gatorade?"),
+            H("myth", "Sports drinks are just water and salt")],
+     chosen_hook=1,
+     slideshow=False,
+     slides=[
+         {"type": "inside", "heading": "what's actually inside:",
+          "product": {"name": "Gatorade Thirst Quencher Fruit Punch", "size": "20 fl oz", "liquid": "#D8232A",
+                      "cap": "#F47920"},
+          "items": GI,
+          "source": "Drawn illustration. Layers follow label order (most first by weight) and are equal size; "
+                    "the label gives no amounts."},
+         {"type": "text", "title": "Water first, then two sugars",
+          "body": "Water leads the list. Sugar and dextrose come next. Labels list ingredients by weight, most first.",
+          "source": "Ingredient list from grocery listings, Dec 5, 2026; 21 CFR 101.4"},
+         {"type": "text", "title": "The label numbers",
+          "body": "One 20 oz bottle: 140 calories, 34 g added sugars, 270 mg sodium.",
+          "source": "Nutrition facts from a grocery listing, Dec 5, 2026"},
+         {"type": "text", "title": "Glycerol ester of rosin?",
+          "body": "FDA rules allow it in drinks to adjust the density of citrus oils, at no more than 100 parts per "
+                  "million of the finished drink.",
+          "source": "21 CFR 172.735"},
+         {"type": "cta", "title": "What should we look inside next?", "body": "Comment a product. " + FOLLOW}],
+     caption="Gatorade Thirst Quencher Fruit Punch, 20 fl oz, lists 12 ingredients: water, sugar, dextrose, citric acid, "
+             "salt, sodium citrate, monopotassium phosphate, modified food starch, natural flavor, glycerol ester of rosin, "
+             "red 40, caramel color.\nPer bottle: 140 calories, 34 g added sugars, 270 mg sodium.\n\nThe bottle is a drawn "
+             "illustration. Layers are equal size because the label gives no amounts.",
+     cta="Comment what we should look inside next.",
+     first_comment="Sources: Gatorade Fruit Punch 20 fl oz ingredient list and nutrition facts from grocery listings "
+                   "(Publix; Brookshire's, Texas), checked Dec 5, 2026. Label order: 21 CFR 101.4. Glycerol ester of rosin: "
+                   "21 CFR 172.735.",
+     claims=[claim("gat_ingr", "Ingredient list in label order", "general", S9["gat_publix"], S9["gat_brook"]),
+             claim("gat_nutr", "140 calories, 34 g added sugars, 270 mg sodium per bottle", "general", S9["gat_publix"]),
+             claim("rosin", "Glycerol ester of rosin: density of citrus oils, max 100 ppm", "definition", S9["cfr_rosin"]),
+             claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
 
 
 def write():

@@ -35,7 +35,7 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 14,B,18:00,carousel,ask_austin,d14b-free-guide,Free Austin local food guide (demand test: link taps and DMs),sourced,
 15,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026
 16,A,12:00,reel,label_breakdown,d06a-natural-label,'Natural' on meat and poultry,sourced,
-16,B,18:00,carousel,label_breakdown,d03b-egg-cheat-sheet,Egg label cheat sheet,sourced,
+16,B,18:00,carousel,label_breakdown,v16-inside-gatorade,"What's actually inside Gatorade Fruit Punch: 12 ingredients, one layer each, in label order",sourced,
 17,A,12:00,reel,smart_tip,d04a-egg-price-range,"Twelve eggs, one Austin store: $1.67 to $9.49",sourced,
 17,B,18:00,carousel,better_swaps,v15-swap-coffee-creamer,Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo,sourced,
 18,A,12:00,reel,smart_tip,d07a-store-vs-name-brand,Store brand vs name brand pasture-raised eggs,sourced,
@@ -51,3 +51,4 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 25,B,18:00,carousel,how_raised,d11b-hens-four-questions,Four questions behind any animal-care claim (no footage),sourced,
 26,A,12:00,reel,farm_price,d10a-farm-veg-sweet-potato,"Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",verification gap,"Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront | Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"
 26,B,18:00,carousel,ask_austin,d04b-ask-buy-from-farm,What's the one grocery you'd buy directly from a farm?,sourced,
+27,B,18:00,carousel,label_breakdown,d03b-egg-cheat-sheet,Egg label cheat sheet,sourced,
