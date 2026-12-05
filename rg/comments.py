@@ -87,6 +87,15 @@ class IGError(Exception):
         return "other"
 
 
+def _cfg_user_id() -> str | None:
+    """Instagram account id from config.yaml (comments.ig_user_id); not secret, it is in the public profile."""
+    try:
+        from .config import load
+        return str((load().get("comments") or {}).get("ig_user_id") or "") or None
+    except Exception:
+        return None
+
+
 class IG:
     """Works with either token type John can make in a Meta app:
     - Instagram Login token (starts IG...): graph.instagram.com, account = /me
@@ -103,7 +112,7 @@ class IG:
                                 "or account ID, not an access token (tokens are 150+ characters starting IG or EAA)"})
         self.facebook = not self.token.startswith("IG")
         self.base = "https://graph.facebook.com/v23.0" if self.facebook else API
-        self.user_id = os.environ.get("IG_USER_ID") or None
+        self.user_id = os.environ.get("IG_USER_ID") or _cfg_user_id()
         self._me = None
 
     def _req(self, method: str, path: str, params: dict | None = None) -> dict:

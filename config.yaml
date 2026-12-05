@@ -82,6 +82,11 @@ buffer_channel_id: null   # filled from repository variable RG_BUFFER_CHANNEL_ID
 buffer_tiktok_channel_id: 6b11bbaa8541f09ecb34b8e0   # TikTok @realgroceries in Buffer; RG_BUFFER_TIKTOK_CHANNEL_ID overrides; null turns TikTok off
 media_base_url: null      # public URL where rendered media is served (GitHub Pages)
 
+# ---- Comments --------------------------------------------------------------
+comments:
+  auto_thank: true                  # thank plain praise automatically (no facts in those replies)
+  ig_user_id: "17841464952305553"   # @realgroceries; needed with a Facebook/unified-login (EAA) token
+
 # ---- Budget ----------------------------------------------------------------
 budget:
   monthly_cap_usd: 25
