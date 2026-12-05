@@ -226,3 +226,45 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T04:06:17+00:00,live,2026-12-11,S1,story-reel:v04-wtf-organic-eggs,story,,scheduled,6b138db97dfe7571aa285eab,,,,,
 2026-12-05T04:06:17+00:00,live,2026-12-11,S2,story-teaser:e02-shell-color,story,,scheduled,6b138db9eaa13026b6399692,,,,,
 2026-12-05T04:06:18+00:00,live,2026-12-11,S3,story-new:e02-shell-color,story,,scheduled,6b138db9791eaf0af24d24db,,,,,
+2026-12-05T04:37:36+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-07,B,d18b-wtf-pasture-raised,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-08,B,d15b-peanut-butter-labels,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-09,B,d07b-austin-markets,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:36+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:37+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:37+00:00,live,2026-12-10,B,e01-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:37+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:37+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:37+00:00,live,2026-12-11,B,e02-shell-color,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:37:37+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:38:40+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,skip_duplicate,6b1381d1eaa13026b634f474,,,,,already in Buffer
+2026-12-05T04:38:40+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_duplicate,6b1380f47dfe7571aa235c67,,,,,already in Buffer
+2026-12-05T04:38:40+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_duplicate,6b129a45ab1784d881614f58,,,,,already in Buffer
+2026-12-05T04:38:40+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_duplicate,6b1381d5eaa13026b634f79b,,,,,already in Buffer
+2026-12-05T04:38:40+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-05T04:38:40+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_duplicate,6b138da77dfe7571aa285778,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-07,B,d18b-wtf-pasture-raised,,,skip_duplicate,6b138da8440ea314295c3171,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_duplicate,6b138da9791eaf0af24d1eea,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_duplicate,6b138dab440ea314295c327c,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-08,B,d15b-peanut-butter-labels,,,skip_duplicate,6b138dac440ea314295c32c5,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_duplicate,6b138dad553e4aa09ce7bc48,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_duplicate,6b138dafa9e9f3efc0fcf90c,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-09,B,d07b-austin-markets,,,skip_duplicate,6b138db0791eaf0af24d21d8,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_duplicate,6b138db1553e4aa09ce7bdb1,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_duplicate,6b138db3440ea314295c35f2,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-10,B,e01-pack-date,,,skip_duplicate,6b138db4791eaf0af24d22b2,,,,,already in Buffer
+2026-12-05T04:38:41+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_duplicate,6b138db5a9e9f3efc0fcfb7f,,,,,already in Buffer
+2026-12-05T04:38:42+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b138db6440ea314295c36f3,,,,,already in Buffer
+2026-12-05T04:38:42+00:00,live,2026-12-11,B,e02-shell-color,,,skip_duplicate,6b138db7791eaf0af24d23a9,,,,,already in Buffer
+2026-12-05T04:38:42+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b138db8791eaf0af24d23f1,,,,,already in Buffer
