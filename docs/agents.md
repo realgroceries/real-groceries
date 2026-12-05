@@ -37,7 +37,7 @@ comment gets a draft John approves by ticking a box. Nothing that states a price
    and choose **Create app** > use case **Manage messaging and content on Instagram**. App type Business.
 2. In the app, open **Instagram > API setup with Instagram login**. Under *Generate access tokens* click **Add
    account**, sign in as @realgroceries and allow comment permissions.
-3. Click **Generate token** next to the account and copy it. It lasts 60 days; the workflow alerts John when it
+3. Click **Generate token** next to the account and copy the long token it shows (150+ characters, starts with `IG`). The App ID and Instagram app ID at the top of the page are short numbers and won't work. It lasts 60 days; the workflow alerts John when it
    expires and he repeats this step.
 4. In GitHub: realgroceries/real-groceries > Settings > Secrets and variables > Actions > **New repository
    secret**, name `IG_ACCESS_TOKEN`, paste the token. Don't paste the token anywhere else.
