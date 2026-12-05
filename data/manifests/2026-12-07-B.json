@@ -2,101 +2,125 @@
  "key": "2026-12-07:B",
  "date": "2026-12-07",
  "slot": "B",
- "post_id": "d18b-wtf-pasture-raised",
+ "post_id": "v09-egg-label-expose",
  "format": "carousel",
  "series": "label_breakdown",
- "topic": "What pasture-raised means on an egg carton",
+ "topic": "What cage-free, free-range, pasture-raised and organic egg labels guarantee",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "question",
-  "say": "wtf is pasture-raised",
-  "screen": "wtf is pasture-raised"
+  "style": "myth",
+  "say": "Your egg carton is promising less than you think",
+  "screen": "Your egg carton promises less than you think"
  },
  "hook_options": [
   {
-   "style": "question",
-   "say": "wtf is pasture-raised",
-   "screen": "wtf is pasture-raised"
+   "style": "myth",
+   "say": "Your egg carton is promising less than you think",
+   "screen": "Your egg carton promises less than you think"
   },
   {
-   "style": "myth",
-   "say": "Pasture-raised has no USDA definition",
-   "screen": "Pasture-raised has no USDA definition"
+   "style": "question",
+   "say": "Cage-free, free-range, pasture-raised: what do they guarantee?",
+   "screen": "Cage-free, free-range, pasture-raised: what do they guarantee?"
   },
   {
    "style": "number",
-   "say": "108 square feet per hen, if the carton is certified",
-   "screen": "108 square feet per hen, if the carton is certified"
+   "say": "$1.46 to $6.57 a dozen at one Austin H-E-B",
+   "screen": "$1.46 to $6.57 a dozen at one Austin H-E-B"
   }
  ],
- "caption": "Pasture-raised has no USDA definition. A certifier's logo on the carton tells you whose rules apply. Certified Humane's pasture-raised standard is 2.5 acres per 1,000 birds (about 108 sq ft each), rotated. Free-range means outdoor access, with no USDA minimum.\n\nSave this for your next egg run.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Egg labels, what each one actually requires:\nCage-free: indoors, room to move, no outdoor requirement.\nFree-range: outdoor access, no USDA minimum for time or space.\nPasture-raised: no USDA definition. 108 sq ft per hen is Certified Humane's standard, not a law.\nOrganic: organic feed, no antibiotics, year-round outdoor access (porches don't count).\n\nYolk color mostly reflects feed. USDA has no definitive data on a nutrition difference by housing.\n\nH-E-B SoCo online, Dec 4, 2026: $1.46 Sunups Grade A, $2.86 H-E-B cage-free, $6.57 Vital Farms pasture-raised (price cut from $7.46). Prices change.\n\nSave this for your next egg run.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Sources: FSIS notice, Federal Register Sept 10, 2024 (govinfo.gov); Certified Humane pasture-raised standard (certifiedhumane.org); USDA AMS shell egg Q&A. Checked Dec 2, 2026.",
+ "first_comment": "Sources: USDA AMS shell egg Q&A; FSIS notice, Federal Register Sept 10, 2024; Certified Humane pasture-raised standard; USDA organic livestock rules (OLPS fact sheet); FSIS Shell Eggs from Farm to Table; heb.com SoCo listings checked Dec 4, 2026.",
  "cta": "Save this for your next egg run.",
  "beats": null,
  "slides": [
   {
-   "type": "photo_title",
-   "style": "wtf",
-   "title": "",
-   "photo_query": "hens farm"
+   "type": "expose",
+   "text": "Your egg carton promises less than you think",
+   "kicker": "",
+   "photo_query": "eggs carton",
+   "source": "",
+   "big": true
   },
   {
-   "type": "text",
-   "title": "USDA doesn't define it",
-   "body": "No federal rule sets how much pasture a \"pasture-raised\" hen gets. In 2024, FSIS chose not to write definitions for raising claims.",
-   "source": "FSIS notice, Federal Register, Sept 10, 2024"
+   "type": "expose",
+   "text": "Cage-free means the hens live inside a barn. They can move around. Nothing requires them to ever go outside.",
+   "kicker": "Cage-free",
+   "photo_query": "chicken barn",
+   "source": "USDA AMS shell egg Q&A",
+   "big": false
   },
   {
-   "type": "text",
-   "title": "A certifier sets the bar",
-   "body": "Certified Humane's pasture-raised standard: 2.5 acres per 1,000 birds, about 108 sq ft per hen, with the pasture rotated.",
-   "source": "Certified Humane pasture-raised standard"
+   "type": "expose",
+   "text": "Free-range adds access to the outdoors. USDA sets no minimum for how much time or space.",
+   "kicker": "Free-range",
+   "photo_query": "hens farm",
+   "source": "USDA AMS Q&A; FSIS notice, Sept 2024",
+   "big": false
   },
   {
-   "type": "text",
-   "title": "Free-range is a different promise",
-   "body": "Free-range means cage-free hens with access to the outdoors. USDA sets no minimum time or space.",
-   "source": "USDA AMS shell egg Q&A"
+   "type": "expose",
+   "text": "Pasture-raised has no USDA definition. 108 sq ft per hen is Certified Humane's standard. It is not a law. Look for the certifier's logo.",
+   "kicker": "Pasture-raised",
+   "photo_query": "hens farm",
+   "source": "FSIS notice, Sept 2024; Certified Humane",
+   "big": false
   },
   {
-   "type": "cta",
-   "title": "Check the carton for a certifier",
-   "body": "Then compare the unit price. Follow @realgroceries for Austin grocery prices."
+   "type": "expose",
+   "text": "Organic means organic feed, no antibiotics and outdoor access all year. A covered porch doesn't count as outdoors.",
+   "kicker": "Organic",
+   "photo_query": "eggs basket",
+   "source": "USDA organic rules (OLPS)",
+   "big": false
+  },
+  {
+   "type": "expose",
+   "text": "A deep orange yolk doesn't prove the hen lived outside. Yolk color mostly comes from her feed, like corn or marigold petals. Added colors aren't allowed in eggs.",
+   "kicker": "Yolk color myth",
+   "photo_query": "egg yolk",
+   "source": "USDA FSIS",
+   "big": false
+  },
+  {
+   "type": "expose",
+   "text": "USDA says it has no definitive data showing a nutrition difference based on how hens are housed.",
+   "kicker": "Nutrition",
+   "photo_query": "eggs",
+   "source": "USDA AMS shell egg Q&A",
+   "big": false
+  },
+  {
+   "type": "expose",
+   "text": "One dozen at H-E-B SoCo: $1.46 for basic Grade A. $2.86 cage-free. $6.57 pasture-raised on sale.",
+   "kicker": "Same store, same night",
+   "photo_query": "eggs carton",
+   "source": "heb.com SoCo online prices, Dec 4, 2026. Prices change.",
+   "big": false
+  },
+  {
+   "type": "expose",
+   "text": "Pay for the promise you care about. Check the carton for a certifier. Save this for your next egg run.",
+   "kicker": "Before you buy",
+   "photo_query": "eggs",
+   "source": "",
+   "big": true
   }
  ],
  "sources": [
   {
-   "id": "nodef",
-   "text": "No USDA definition for pasture-raised",
+   "id": "cf",
+   "text": "Cage-free = indoor barn, no outdoor requirement",
    "type": "definition",
    "sources": [
     {
-     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
      "checked": "2026-12-02",
      "kind": "standard",
-     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
-    }
-   ]
-  },
-  {
-   "id": "ch",
-   "text": "Certified Humane 2.5 acres per 1,000 birds, 108 sq ft, rotated",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://certifiedhumane.org/?p=151",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"
-    },
-    {
-     "url": "https://certifiedhumane.org/truth-in-labeling/",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
     }
    ]
   },
@@ -112,32 +136,123 @@
      "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
     },
     {
-     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
      "checked": "2026-12-02",
      "kind": "standard",
-     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    }
+   ]
+  },
+  {
+   "id": "pr",
+   "text": "Pasture-raised has no USDA definition; 108 sq ft is Certified Humane's standard",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    },
+    {
+     "url": "https://certifiedhumane.org/?p=151",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"
+    },
+    {
+     "url": "https://certifiedhumane.org/truth-in-labeling/",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"
+    }
+   ]
+  },
+  {
+   "id": "org",
+   "text": "Organic: organic feed, no antibiotics, year-round outdoor access, porches not outdoors",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"
+    },
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+    }
+   ]
+  },
+  {
+   "id": "yolk",
+   "text": "Yolk color depends on diet; artificial colors not permitted",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-04",
+     "kind": "standard",
+     "evidence": "FSIS Shell Eggs from Farm to Table: yolk color varies in shades of yellow depending on the hen's diet (marigold petals, yellow corn); artificial color additives are not permitted in eggs"
+    }
+   ]
+  },
+  {
+   "id": "nutr",
+   "text": "USDA has no definitive data on nutrition difference by housing",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-04",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: USDA does not have definitive scientific data stating a nutritional difference in egg nutrition due to hen housing"
+    }
+   ]
+  },
+  {
+   "id": "eggprice",
+   "text": "Dozen prices at H-E-B SoCo: $1.46, $2.86, $6.57",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/search?q=eggs",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B (Austin), Dec 4 2026 ~9:30 PM CT: Sunups Grade A Large White Eggs 12 ct $1.46 ($0.12/ct); H-E-B Grade AA Cage Free Large White 12 ct $2.86 [/325137]; Vital Farms Pasture Raised Large Brown 12 ct price cut $6.57, was $7.46"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-05.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-06.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-07.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-08.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-09.jpg"
  ],
  "due_at_utc": "2026-12-08T02:00:00.000Z",
- "content_hash": "2986496e3f58ceee",
+ "content_hash": "18e006d9f89e477e",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-05.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-06.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-07.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-08.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/v09-egg-label-expose-09.jpg"
   ]
  }
 }
