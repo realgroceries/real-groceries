@@ -1,0 +1,137 @@
+id: v01-guess-peanut-butter
+day: 3
+slot: A
+format: reel
+series: smart_tip
+topic: 'Guess the price: H-E-B Natural vs Jif creamy peanut butter'
+hooks:
+- style: question
+  say: Same size jar. One costs a dollar more. Guess which.
+  screen: Guess which jar costs $1 more
+- style: number
+  say: Two 16 ounce jars. A $1.03 difference.
+  screen: '16 oz vs 16 oz: $1.03 apart'
+- style: local
+  say: Austin H-E-B peanut butter price check.
+  screen: Austin H-E-B price check
+chosen_hook: 0
+beats:
+- visual: slide
+  say: ''
+  screen: ''
+  slide:
+    type: photo_title
+    title: ''
+    sub: H-E-B Natural vs Jif Creamy
+    photo_query: peanut butter
+- visual: slide
+  slide:
+    type: labels
+    title: Guess the price
+    products:
+    - name: H-E-B Natural 7g Protein Creamy
+      size: 16 oz jar
+      price: $?.??
+      unit: Guess first
+      count: 5
+      ingredients: &id001
+      - Peanuts
+      - Cane Sugar
+      - Palm Oil
+      - Salt
+      - Molasses
+    - name: Jif Creamy
+      size: 16 oz jar
+      price: $?.??
+      unit: Guess first
+      count: 6
+      ingredients: &id002
+      - Roasted Peanuts
+      - Sugar
+      - 'Contains 2% or less of:'
+      - '  Molasses'
+      - '  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)'
+      - '  Mono and Diglycerides'
+      - '  Salt'
+    source: H-E-B SoCo online prices, Dec 4, 2026
+  say: H-E-B Natural or Jif. Both sixteen ounces at the South Congress H-E-B. Pause and guess.
+- visual: slide
+  slide:
+    type: labels
+    title: 12¢ vs 19¢ an ounce
+    products:
+    - name: H-E-B Natural 7g Protein Creamy
+      size: 16 oz jar
+      price: $1.95
+      unit: $0.12 / oz
+      count: 5
+      ingredients: *id001
+      hi: true
+    - name: Jif Creamy
+      size: 16 oz jar
+      price: $2.98
+      unit: $0.19 / oz
+      count: 6
+      ingredients: *id002
+      hi: false
+    source: H-E-B SoCo online prices, Dec 4, 2026. Prices change.
+  say: Jif is $2.98. H-E-B Natural is $1.95. That's $1.03 back on every jar.
+- visual: slide
+  slide:
+    type: text
+    title: Now read the back
+    body: Both start with peanuts and sugar. Jif adds fully hydrogenated oils and mono and diglycerides. H-E-B Natural
+      adds palm oil.
+    source: Ingredients in label order, by weight (21 CFR 101.4)
+  say: Both start with peanuts and sugar. Jif adds hydrogenated oils. The H-E-B jar adds palm oil.
+- visual: cta
+  screen: Comment the next aisle to compare
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Did you guess right? Comment the next aisle we should compare.
+caption: 'Guess first, then check: H-E-B Natural Creamy $1.95 vs Jif Creamy $2.98, both 16 oz (12¢ vs 19¢ an ounce).
+
+
+  Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.'
+cta: Comment the next aisle we should compare.
+first_comment: 'Sources: heb.com listings for the SoCo store, checked Dec 4, 2026. Ingredient order: 21 CFR 101.4.'
+claims:
+- id: pb_price
+  text: H-E-B Natural $1.95 ($0.12/oz) vs Jif $2.98 ($0.19/oz), 16 oz each
+  type: price
+  sources:
+  - &id003
+    url: https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Natural 7g Protein Creamy Peanut Butter 16
+      oz $1.95 each ($0.12/oz); ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses'
+  - &id004
+    url: https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz);
+      ingredients: Roasted Peanuts, Sugar, Contains 2% or less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed
+      and Soybean), Mono and Diglycerides, Salt'
+- id: pb_ingr
+  text: Ingredient lists in label order
+  type: general
+  sources:
+  - *id003
+  - *id004
+- id: order
+  text: Ingredients listed by weight, most first
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

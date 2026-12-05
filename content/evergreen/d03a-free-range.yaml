@@ -1,0 +1,82 @@
+id: d03a-free-range
+evergreen: true
+priority: 5
+day: 3
+slot: A
+format: reel
+series: label_breakdown
+topic: What free-range means under USDA
+hooks:
+- style: myth
+  say: Free-range eggs have no minimum time outside.
+  screen: Free-range has no minimum time outside
+- style: question
+  say: How long are free-range hens actually outside?
+  screen: How long are free-range hens outside?
+- style: warning
+  say: Paying extra for free-range? Read this first.
+  screen: Paying extra for free-range?
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: What USDA requires, and what it doesn't
+- visual: fact
+  kicker: USDA says
+  screen: Cage-free, plus access to the outdoors
+  say: For USDA-graded eggs, free-range means cage-free hens with access to the outdoors during the laying cycle.
+- visual: fact
+  kicker: USDA doesn't say
+  screen: How much space. How much time.
+  say: USDA doesn't set how much outdoor space or how much time.
+- visual: list
+  screen: Ask the seller
+  items:
+  - mark: q
+    text: How big is the outdoor area?
+  - mark: q
+    text: Is there shade and cover outside?
+  - mark: q
+    text: Is a third party auditing it?
+  say: 'So ask: how big is the outdoor area, is there cover, and who audits it?'
+- visual: cta
+  screen: Send this to whoever buys the eggs
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever buys the eggs at your house.
+caption: Free-range = cage-free + outdoor access during the laying cycle (USDA). USDA sets no minimum outdoor space
+  or time, so a third-party certifier tells you more than the word alone.
+cta: Send this to whoever buys the eggs.
+first_comment: 'Sources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice,
+  Sept 10, 2024. Checked Dec 2, 2026.'
+claims:
+- id: fr
+  text: Free-range = cage-free + outdoor access during laying cycle
+  type: definition
+  sources:
+  - &id001
+    url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+  - url: https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA blog: free-range hens have continuous access to the outdoors during the laying cycle'
+- id: nomin
+  text: No USDA minimum outdoor space or time
+  type: definition
+  sources:
+  - url: https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule'
+  - *id001
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

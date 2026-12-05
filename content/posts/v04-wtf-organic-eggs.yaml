@@ -1,0 +1,96 @@
+id: v04-wtf-organic-eggs
+day: 6
+slot: A
+format: reel
+series: label_breakdown
+topic: wtf is USDA Organic on eggs
+hooks:
+- style: question
+  say: wtf does organic mean on eggs?
+  screen: wtf is organic
+- style: myth
+  say: Organic eggs aren't only about the feed.
+  screen: Organic isn't only the feed
+- style: number
+  say: Three rules behind the organic seal on eggs.
+  screen: 3 rules behind the seal
+chosen_hook: 0
+beats:
+- visual: slide
+  say: ''
+  screen: ''
+  slide:
+    type: photo_title
+    style: wtf
+    title: ''
+    photo_query: eggs carton
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: Organic just means organic feed
+    fact: Organic feed, no antibiotics, and outdoor access all year
+    myth_query: chicken feed
+    fact_query: chickens on grass
+    source: USDA AMS organic livestock requirements
+  say: The organic seal on eggs means organic feed, no antibiotics, and outdoor access all year.
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: A covered porch counts as outdoors
+    fact: Under the newer USDA rule, porches don't count.
+    myth_query: chicken barn
+    fact_query: hens farm
+    source: USDA OLPS fact sheet
+  say: Under the newer rule, a covered porch doesn't count as outdoors.
+- visual: slide
+  slide:
+    type: text
+    title: Older farms get time
+    body: Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.
+    source: Federal Register, Nov 2, 2023 (OLPS final rule)
+  say: Farms certified before 2025 have until 2029 to meet the space rules.
+- visual: cta
+  screen: Save this for your next egg run
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Save this for your next egg run.
+caption: 'USDA Organic on eggs: 100% organic feed, no antibiotics, year-round outdoor access. Under the newer rule,
+  porches don''t count as outdoors; layer farms certified before 2025 have until Jan 2, 2029 for the space rules.'
+cta: Save this for your next egg run.
+first_comment: 'Sources: USDA AMS organic livestock requirements; OLPS fact sheet; Federal Register Nov 2, 2023.
+  Checked Dec 2, 2026.'
+claims:
+- id: org
+  text: 'Organic layers: organic feed, no antibiotics, year-round outdoor access'
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access'
+  - &id001
+    url: https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'OLPS fact sheet: poultry must have year-round outdoor access; porches don''t count as outdoors'
+- id: porch
+  text: Porches don't count as outdoors
+  type: definition
+  sources:
+  - *id001
+- id: '2029'
+  text: Layer farms certified before 2025 have until Jan 2, 2029
+  type: definition
+  sources:
+  - url: https://www.govinfo.gov/content/pkg/FR-2023-11-02/html/2023-23726.htm
+    checked: '2026-12-02'
+    kind: standard
+    evidence: OLPS final rule published 2023-11-02, effective 2024-01-02; layer operations certified before 2025
+      have until 2029-01-02 for outdoor space rules
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

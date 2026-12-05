@@ -1,4 +1,6 @@
 id: d05a-organic-eggs
+evergreen: true
+priority: 5
 day: 5
 slot: A
 format: reel

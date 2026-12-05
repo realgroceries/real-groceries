@@ -1,48 +1,57 @@
-id: d03a-free-range
-day: 3
+id: v02-wtf-free-range
+day: 4
 slot: A
 format: reel
 series: label_breakdown
-topic: What free-range means under USDA
+topic: wtf is free-range (USDA definition)
 hooks:
-- style: myth
-  say: Free-range eggs have no minimum time outside.
-  screen: Free-range has no minimum time outside
 - style: question
-  say: How long are free-range hens actually outside?
-  screen: How long are free-range hens outside?
+  say: wtf is free-range, actually?
+  screen: wtf is free-range
+- style: myth
+  say: Free-range hens don't have to spend any set time outside.
+  screen: No set time outside
 - style: warning
-  say: Paying extra for free-range? Read this first.
+  say: Paying extra for free-range? Watch this first.
   screen: Paying extra for free-range?
+chosen_hook: 0
 beats:
-- visual: title
+- visual: slide
   say: ''
   screen: ''
-  sub: What USDA requires, and what it doesn't
-- visual: fact
-  kicker: USDA says
-  screen: Cage-free, plus access to the outdoors
-  say: For USDA-graded eggs, free-range means cage-free hens with access to the outdoors during the laying cycle.
-- visual: fact
-  kicker: USDA doesn't say
-  screen: How much space. How much time.
-  say: USDA doesn't set how much outdoor space or how much time.
-- visual: list
-  screen: Ask the seller
-  items:
-  - mark: q
-    text: How big is the outdoor area?
-  - mark: q
-    text: Is there shade and cover outside?
-  - mark: q
-    text: Is a third party auditing it?
-  say: 'So ask: how big is the outdoor area, is there cover, and who audits it?'
+  slide:
+    type: photo_title
+    style: wtf
+    title: ''
+    photo_query: chickens farm
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: Free-range hens live outside
+    fact: 'USDA: cage-free hens with access to the outdoors'
+    myth_query: chickens on grass
+    fact_query: chicken barn
+    source: USDA AMS shell egg Q&A
+  say: For USDA-graded eggs, free-range means cage-free hens with access to the outdoors.
+- visual: slide
+  slide:
+    type: text
+    title: USDA doesn't say
+    body: How big the outdoor area is. How long the hens spend out there.
+    source: USDA AMS; FSIS notice, Sept 10, 2024
+  say: USDA doesn't set how much outdoor space, or how much time.
+- visual: slide
+  slide:
+    type: text
+    title: Look for a certifier
+    body: A third-party seal on the carton tells you whose rules apply.
+  say: So look for a third-party certifier on the carton.
 - visual: cta
   screen: Send this to whoever buys the eggs
   sub: Follow @realgroceries for Austin grocery prices.
   say: Send this to whoever buys the eggs at your house.
-caption: Free-range = cage-free + outdoor access during the laying cycle (USDA). USDA sets no minimum outdoor space
-  or time, so a third-party certifier tells you more than the word alone.
+caption: Free-range = cage-free + access to the outdoors during the laying cycle (USDA). USDA sets no minimum outdoor
+  space or time, so a third-party certifier tells you more than the word alone.
 cta: Send this to whoever buys the eggs.
 first_comment: 'Sources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice,
   Sept 10, 2024. Checked Dec 2, 2026.'

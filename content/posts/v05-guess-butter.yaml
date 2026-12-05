@@ -1,0 +1,135 @@
+id: v05-guess-butter
+day: 7
+slot: A
+format: reel
+series: smart_tip
+topic: 'Guess the price: H-E-B butter vs I Can''t Believe It''s Not Butter'
+hooks:
+- style: question
+  say: Real butter or the spread. Guess which costs less.
+  screen: Guess which costs less
+- style: myth
+  say: The spread isn't the cheap option right now.
+  screen: The spread isn't cheaper
+- style: number
+  say: 2 ingredients vs 8. Guess the price.
+  screen: 2 ingredients vs 8
+chosen_hook: 0
+beats:
+- visual: slide
+  say: ''
+  screen: ''
+  slide:
+    type: photo_title
+    title: ''
+    sub: H-E-B salted butter vs I Can't Believe It's Not Butter!
+    photo_query: butter
+- visual: slide
+  slide:
+    type: labels
+    title: Guess the price
+    products:
+    - name: H-E-B Sweet Cream Salted Butter
+      size: 4 sticks, 1 lb
+      price: $?.??
+      unit: Guess first
+      count: 2
+      ingredients: &id001
+      - Pasteurized Cream
+      - Salt
+    - name: I Can't Believe It's Not Butter! Original
+      size: 15 oz tub
+      price: $?.??
+      unit: Guess first
+      count: 8
+      ingredients: &id002
+      - Water
+      - Good Oils (Soybean, Palm Kernel, Palm)
+      - Salt
+      - Lecithin (Soy)
+      - Natural Flavors
+      - Lactic Acid
+      - Vitamins (E, D2, A, B12)
+      - Beta Carotene (Color)
+    source: H-E-B SoCo online prices, Dec 4, 2026
+  say: A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Guess which costs less.
+- visual: slide
+  slide:
+    type: labels
+    title: 22¢ vs 26¢ an ounce
+    products:
+    - name: H-E-B Sweet Cream Salted Butter
+      size: 4 sticks, 1 lb
+      price: $3.58
+      unit: $0.22 / oz · price cut
+      count: 2
+      ingredients: *id001
+      hi: true
+    - name: I Can't Believe It's Not Butter! Original
+      size: 15 oz tub
+      price: $3.97
+      unit: $0.26 / oz
+      count: 8
+      ingredients: *id002
+      hi: false
+    source: H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98.
+  say: The butter is $3.58 on a price cut. The spread is $3.97 for fifteen ounces. Butter wins per ounce.
+- visual: slide
+  slide:
+    type: text
+    title: Read the first ingredient
+    body: The butter starts with cream. The spread starts with water, then oils.
+    source: Ingredients in label order, by weight (21 CFR 101.4)
+  say: And read the first ingredient. Butter starts with cream. The spread starts with water.
+- visual: cta
+  screen: Comment what we compare next
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Comment what we should compare next.
+caption: 'H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22¢ an ounce, 2 ingredients. I Can''t
+  Believe It''s Not Butter! Original: $3.97, 26¢ an ounce, 8 ingredients.
+
+
+  Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.'
+cta: Comment what we should compare next.
+first_comment: 'Sources: heb.com listings for the SoCo store, checked Dec 4, 2026. Ingredient order: 21 CFR 101.4.'
+claims:
+- id: bu_price
+  text: Butter $3.58 price cut, was $3.98 ($0.22/oz) vs spread $3.97 ($0.26/oz)
+  type: price
+  sources:
+  - &id003
+    url: https://www.heb.com/product-detail/h-e-b-sweet-cream-salted-butter-sticks/126467
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Sweet Cream Salted Butter Sticks 4 ct (pack
+      shows net wt 16 oz), ''Price cut'' $3.58 each, was $3.98 ($0.22/oz); ingredients: Pasteurized Cream, Salt'
+  - &id004
+    url: https://www.heb.com/product-detail/i-can-t-believe-it-s-not-butter-original-spread-15-oz/122114
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: I Can''t Believe It''s Not Butter! Original Spread
+      15 oz $3.97 ($0.26/oz); ingredients: Water, Good Oils (Soybean, Palm Kernel, Palm), Salt, Lecithin (Soy),
+      Natural Flavors, Lactic Acid, Vitamins (E, D2, A, B12), Beta Carotene (Color)'
+- id: bu_ingr
+  text: Ingredient lists in label order
+  type: general
+  sources:
+  - *id003
+  - *id004
+- id: order
+  text: Ingredients listed by weight, most first
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

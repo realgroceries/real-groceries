@@ -263,11 +263,34 @@ def frame_cta(beat, post, t):
     return img
 
 
-FRAMES = {"title": frame_title, "fact": frame_fact, "bars": frame_bars, "list": frame_list, "cta": frame_cta}
+_SLIDE_CACHE: dict = {}
+SLIDE_K, SLIDE_Y = 0.84, 190  # slide scale and top inside the Reel frame; keeps it clear of the Reels UI
+
+
+def frame_slide(beat, post, t):
+    """A carousel-style slide (labels, myth/fact, photo title, headline, grid) as a Reel shot.
+    The slide sits near the top over a blurred, darkened copy of itself; captions run below it."""
+    spec = dict(beat["slide"])
+    if not spec.get("title") and beat.get("screen"):
+        spec["title"] = beat["screen"]
+    key = (post["id"], json.dumps(spec, sort_keys=True, default=str))
+    if key not in _SLIDE_CACHE:
+        from PIL import ImageFilter, ImageEnhance
+        sl = slide(dict(spec, _reel=True), 1, 1, post, swipe=False)
+        bg = _cover(sl, REEL_SIZE).filter(ImageFilter.GaussianBlur(36))
+        bg = ImageEnhance.Brightness(bg).enhance(0.45)
+        small = sl.resize((round(sl.width * SLIDE_K), round(sl.height * SLIDE_K)), Image.LANCZOS)
+        bg.paste(small, ((REEL_SIZE[0] - small.width) // 2, SLIDE_Y))
+        _SLIDE_CACHE[key] = bg
+    return _SLIDE_CACHE[key].copy()
+
+
+FRAMES = {"title": frame_title, "fact": frame_fact, "bars": frame_bars, "list": frame_list, "cta": frame_cta,
+          "slide": frame_slide}
 
 
 # Captions: two or three words at a time, synced to the voice, current word highlighted.
-CAP_Y = {"bars": 1250}
+CAP_Y = {"bars": 1250, "slide": 1450}
 CAP_Y_DEFAULT = 1440
 NO_CAPTION = ("title", "cta")
 
@@ -610,7 +633,7 @@ def slide_photo_title(spec, idx, n, post, swipe=True):
     if idx == 1:
         _series_pill(d, 80, 80, post["series_label"], size=32)
     else:
-        d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=PALETTE["cream"])
+        if not spec.get("_reel"): d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=PALETTE["cream"])
     wtf = spec.get("style") == "wtf"
     text = spec["title"].lower() if wtf else spec["title"].upper()
     f, lines, size = fit_text(d, text, "serif" if wtf else "black", W - 160, 620, start=130 if wtf else 150,
@@ -672,7 +695,7 @@ def slide_myth_fact(spec, idx, n, post):
         img.paste(_shade(ph, 0.35, 0.55) if ph else Image.new("RGB", (W, half), hexrgb(fallback)), (0, k * half))
     d = ImageDraw.Draw(img)
     d.line((0, half, W, half), fill=hexrgb(PALETTE["cream"]), width=4)
-    d.text((80, 60), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
+    if not spec.get("_reel"): d.text((80, 60), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
     fm = font("bold", 64)
     myth_lines = wrap(d, spec["myth"], fm, W - 200)
     y = int((half - (len(myth_lines) * 72 + 70)) / 2) + 30
@@ -749,7 +772,7 @@ def slide_labels(spec, idx, n, post):
     W, H = SLIDE_SIZE
     img = new_canvas(SLIDE_SIZE, "cream")
     d = ImageDraw.Draw(img)
-    d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["field"])
+    if not spec.get("_reel"): d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["field"])
     f, lines, size = fit_text(d, spec["title"], "black", W - 160, 190, start=84)
     y = int(draw_lines(d, (80, 120), lines, f, PALETTE["field"], size)) + 30
     cols = spec["products"][:2]
@@ -803,7 +826,7 @@ def slide_grid(spec, idx, n, post):
     W, H = SLIDE_SIZE
     img = new_canvas(SLIDE_SIZE, "field")
     d = ImageDraw.Draw(img)
-    d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
+    if not spec.get("_reel"): d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
     f, lines, size = fit_text(d, spec["title"], "black", W - 160, 200, start=88)
     y = int(draw_lines(d, (80, 120), lines, f, PALETTE["cream"], size, align="center", box_w=W - 160)) + 30
     tiles = spec["tiles"][:4]
@@ -867,7 +890,7 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         if swipe:
             d.text((830, 1250), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])
         return img
-    d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=fg)
+    if not spec.get("_reel"): d.text((80, 80), f"{idx} / {n}", font=font("semi", 32), fill=fg)
     big = kind in ("text", "cta")
     f, lines, size = fit_text(d, spec["title"], "black", W, 420 if big else 330, start=112 if big else 96)
     y0 = 150

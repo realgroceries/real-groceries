@@ -242,7 +242,7 @@ post(id="d02b-ask-which-store", day=2, slot="B", format="carousel", series="ask_
      cta="Comment one store and one item.",
      claims=[claim("started", "We checked egg prices at H-E-B SoCo on Dec 2, 2026", "general", HEB_PASTURE)])
 
-post(id="d03a-free-range", day=3, slot="A", format="reel", series="label_breakdown",
+post(id="d03a-free-range", evergreen=True, priority=5, day=3, slot="A", format="reel", series="label_breakdown",
      topic="What free-range means under USDA",
      hooks=[H("myth", "Free-range eggs have no minimum time outside.", "Free-range has no minimum time outside"),
             H("question", "How long are free-range hens actually outside?", "How long are free-range hens outside?"),
@@ -294,7 +294,7 @@ post(id="d03b-egg-cheat-sheet", day=16, slot="B", format="carousel", series="lab
              claim("org", "organic layer rules", "definition", S["org_req"], S["olps_fact"]),
              claim("color", "shell color from breed; nutrients not significantly different", "health", S["fsis_eggs"])])
 
-post(id="d04a-egg-price-range", day=4, slot="A", format="reel", series="smart_tip",
+post(id="d04a-egg-price-range", day=17, slot="A", format="reel", series="smart_tip",
      topic="Twelve eggs, one Austin store: $1.67 to $9.49",
      hooks=[H("number", "Twelve eggs at one Austin store: $1.67 to $9.49.", "12 eggs: $1.67 to $9.49"),
             H("question", "Why do a dozen eggs cost $1.67 or $9.49?", "$1.67 or $9.49?"),
@@ -333,7 +333,7 @@ post(id="d04b-ask-buy-from-farm", day=17, slot="B", format="carousel", series="a
      claims=[claim("vendors", "Austin-area market organizers list vendors selling eggs, meat, vegetables, goat milk",
                    "general", S["tfm_mueller"], S["barton"])])
 
-post(id="d05a-organic-eggs", day=5, slot="A", format="reel", series="label_breakdown",
+post(id="d05a-organic-eggs", evergreen=True, priority=5, day=5, slot="A", format="reel", series="label_breakdown",
      topic="What the USDA Organic seal requires for eggs",
      hooks=[H("number", "Three things the organic seal requires for eggs.", "3 things organic eggs require"),
             H("myth", "Organic eggs aren't just about the feed.", "Organic isn't just the feed"),
@@ -379,7 +379,7 @@ post(id="d05b-five-checks", day=18, slot="B", format="carousel", series="smart_t
              claim("pack", "pack date day-of-year", "definition", S["ams_qa"]),
              claim("color", "shell color", "health", S["fsis_eggs"])])
 
-post(id="d06a-natural-label", day=6, slot="A", format="reel", series="label_breakdown",
+post(id="d06a-natural-label", day=16, slot="A", format="reel", series="label_breakdown",
      topic="'Natural' on meat and poultry",
      hooks=[H("myth", "'Natural' on meat is about ingredients, not the farm.", "'Natural' is about ingredients"),
             H("question", "What does 'natural' on a meat label mean?", "What does 'natural' mean?"),
@@ -420,7 +420,7 @@ post(id="d06b-unit-tag-anatomy", day=19, slot="B", format="carousel", series="sm
      claims=[claim("unit", "unit price definition", "definition", S["nist"]),
              claim("vital", "Vital Farms sale 12ct $0.55/ct, 18ct $0.54/ct", "price", HEB_PASTURE)])
 
-post(id="d07a-store-vs-name-brand", day=7, slot="A", format="reel", series="smart_tip",
+post(id="d07a-store-vs-name-brand", day=18, slot="A", format="reel", series="smart_tip",
      topic="Store brand vs name brand pasture-raised eggs",
      hooks=[H("number", "Same label, $1.48 apart per dozen.", "Same label. $1.48 apart."),
             H("question", "Store-brand pasture-raised eggs or Vital Farms?", "Store brand or Vital Farms?"),
@@ -1234,6 +1234,202 @@ post(id="e06-organic-porch", evergreen=True, priority=3, format="reel", series="
      caption="USDA organic hens: year-round outdoor access; porches don't count as outdoor space (OLPS).",
      cta="Follow for more label breakdowns.",
      claims=[claim("olps", "OLPS", "definition", S["olps_fr"], S["olps_fact"])])
+
+# =========================================================== VIDEO VERSIONS OF THE NEW FORMATS (John, Dec 4: "posted sooner")
+# Narrated Reels built from the viral carousel looks (guess the price, wtf is, myth vs fact).
+# Each shot is a full slide; the voice and synced captions run underneath.
+PB_COLS = [
+    {"name": "H-E-B Natural 7g Protein Creamy", "size": "16 oz jar", "price": "$1.95", "unit": "$0.12 / oz", "count": 5,
+     "ingredients": ["Peanuts", "Cane Sugar", "Palm Oil", "Salt", "Molasses"]},
+    {"name": "Jif Creamy", "size": "16 oz jar", "price": "$2.98", "unit": "$0.19 / oz", "count": 6,
+     "ingredients": ["Roasted Peanuts", "Sugar", "Contains 2% or less of:", "  Molasses",
+                     "  Fully Hydrogenated Vegetable Oils (Rapeseed and Soybean)", "  Mono and Diglycerides", "  Salt"]}]
+BU_COLS = [
+    {"name": "H-E-B Sweet Cream Salted Butter", "size": "4 sticks, 1 lb", "price": "$3.58",
+     "unit": "$0.22 / oz · price cut", "count": 2, "ingredients": ["Pasteurized Cream", "Salt"]},
+    {"name": "I Can't Believe It's Not Butter! Original", "size": "15 oz tub", "price": "$3.97", "unit": "$0.26 / oz",
+     "count": 8, "ingredients": ["Water", "Good Oils (Soybean, Palm Kernel, Palm)", "Salt", "Lecithin (Soy)",
+                                 "Natural Flavors", "Lactic Acid", "Vitamins (E, D2, A, B12)", "Beta Carotene (Color)"]}]
+
+
+def hidden(cols):
+    """The guess shot: same cards with the prices covered."""
+    return [dict(c, price="$?.??", unit="Guess first") for c in cols]
+
+
+def winner(cols, i):
+    return [dict(c, hi=(k == i)) for k, c in enumerate(cols)]
+
+
+post(id="v01-guess-peanut-butter", day=3, slot="A", format="reel", series="smart_tip",
+     topic="Guess the price: H-E-B Natural vs Jif creamy peanut butter",
+     hooks=[H("question", "Same size jar. One costs a dollar more. Guess which.", "Guess which jar costs $1 more"),
+            H("number", "Two 16 ounce jars. A $1.03 difference.", "16 oz vs 16 oz: $1.03 apart"),
+            H("local", "Austin H-E-B peanut butter price check.", "Austin H-E-B price check")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "title": "", "sub": "H-E-B Natural vs Jif Creamy", "photo_query": "peanut butter"}},
+         {"visual": "slide", "slide": {"type": "labels", "title": "Guess the price", "products": hidden(PB_COLS),
+                                       "source": "H-E-B SoCo online prices, Dec 4, 2026"},
+          "say": "H-E-B Natural or Jif. Both sixteen ounces at the South Congress H-E-B. Pause and guess."},
+         {"visual": "slide", "slide": {"type": "labels", "title": "12¢ vs 19¢ an ounce", "products": winner(PB_COLS, 0),
+                                       "source": "H-E-B SoCo online prices, Dec 4, 2026. Prices change."},
+          "say": "Jif is $2.98. H-E-B Natural is $1.95. That's $1.03 back on every jar."},
+         {"visual": "slide", "slide": {"type": "text", "title": "Now read the back",
+                                       "body": "Both start with peanuts and sugar. Jif adds fully hydrogenated oils and "
+                                               "mono and diglycerides. H-E-B Natural adds palm oil.",
+                                       "source": "Ingredients in label order, by weight (21 CFR 101.4)"},
+          "say": "Both start with peanuts and sugar. Jif adds hydrogenated oils. The H-E-B jar adds palm oil."},
+         {"visual": "cta", "screen": "Comment the next aisle to compare", "sub": FOLLOW,
+          "say": "Did you guess right? Comment the next aisle we should compare."}],
+     caption="Guess first, then check: H-E-B Natural Creamy $1.95 vs Jif Creamy $2.98, both 16 oz (12¢ vs 19¢ an ounce).\n\n"
+             "Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.",
+     cta="Comment the next aisle we should compare.",
+     first_comment="Sources: heb.com listings for the SoCo store, checked Dec 4, 2026. Ingredient order: 21 CFR 101.4.",
+     claims=[claim("pb_price", "H-E-B Natural $1.95 ($0.12/oz) vs Jif $2.98 ($0.19/oz), 16 oz each",
+                   "price", S4["heb_pb"], S4["jif"]),
+             claim("pb_ingr", "Ingredient lists in label order", "general", S4["heb_pb"], S4["jif"]),
+             claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
+
+post(id="v02-wtf-free-range", day=4, slot="A", format="reel", series="label_breakdown",
+     topic="wtf is free-range (USDA definition)",
+     hooks=[H("question", "wtf is free-range, actually?", "wtf is free-range"),
+            H("myth", "Free-range hens don't have to spend any set time outside.", "No set time outside"),
+            H("warning", "Paying extra for free-range? Watch this first.", "Paying extra for free-range?")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "chickens farm"}},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Free-range hens live outside",
+                                       "fact": "USDA: cage-free hens with access to the outdoors",
+                                       "myth_query": "chickens on grass", "fact_query": "chicken barn",
+                                       "source": "USDA AMS shell egg Q&A"},
+          "say": "For USDA-graded eggs, free-range means cage-free hens with access to the outdoors."},
+         {"visual": "slide", "slide": {"type": "text", "title": "USDA doesn't say",
+                                       "body": "How big the outdoor area is. How long the hens spend out there.",
+                                       "source": "USDA AMS; FSIS notice, Sept 10, 2024"},
+          "say": "USDA doesn't set how much outdoor space, or how much time."},
+         {"visual": "slide", "slide": {"type": "text", "title": "Look for a certifier",
+                                       "body": "A third-party seal on the carton tells you whose rules apply."},
+          "say": "So look for a third-party certifier on the carton."},
+         {"visual": "cta", "screen": "Send this to whoever buys the eggs", "sub": FOLLOW,
+          "say": "Send this to whoever buys the eggs at your house."}],
+     caption="Free-range = cage-free + access to the outdoors during the laying cycle (USDA). USDA sets no minimum "
+             "outdoor space or time, so a third-party certifier tells you more than the word alone.",
+     cta="Send this to whoever buys the eggs.",
+     first_comment="Sources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice, "
+                   "Sept 10, 2024. Checked Dec 2, 2026.",
+     claims=[claim("fr", "Free-range = cage-free + outdoor access during laying cycle", "definition", S["ams_qa"], S["usda_blog"]),
+             claim("nomin", "No USDA minimum outdoor space or time", "definition", S["fr_2024"], S["ams_qa"])])
+
+post(id="v03-four-label-myths", day=5, slot="A", format="reel", series="label_breakdown",
+     topic="Four more grocery label myths, corrected with USDA sources",
+     hooks=[H("number", "Four grocery label myths, busted in 30 seconds.", "4 label myths in 30 seconds"),
+            H("myth", "'Fresh' chicken doesn't mean what you think.", "'Fresh' isn't what you think"),
+            H("question", "How many of these did you believe?", "How many did you believe?")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "title": "", "sub": "Corrected with USDA sources", "photo_query": "supermarket"}},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Cage-free hens go outside",
+                                       "fact": "Cage-free hens roam inside the barn. Outdoor access isn't required.",
+                                       "myth_query": "chickens on grass", "fact_query": "chicken barn",
+                                       "source": "USDA AMS shell egg Q&A"},
+          "say": "One. Cage-free hens roam inside a barn. Going outside isn't required."},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "\"Fresh\" chicken was packed today",
+                                       "fact": "\"Fresh\" means it was never below 26°F.",
+                                       "myth_query": "raw chicken", "fact_query": "thermometer",
+                                       "source": "USDA FSIS, Meat and Poultry Labeling Terms"},
+          "say": "Two. Fresh chicken means it was never below twenty-six degrees. It says nothing about when it was packed."},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "\"Product of USA\" just means packed here",
+                                       "fact": "Since 2026: born, raised, slaughtered and processed in the US.",
+                                       "myth_query": "meat counter", "fact_query": "cattle ranch",
+                                       "source": "USDA FSIS final rule, Mar 18, 2024"},
+          "say": "Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here."},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Best if Used By is a safety date",
+                                       "fact": "It's about best flavor or quality, not safety.",
+                                       "myth_query": "food packaging", "fact_query": "refrigerator food",
+                                       "source": "USDA FSIS, Food Product Dating"},
+          "say": "Four. Best if used by is about flavor and quality, not safety."},
+         {"visual": "cta", "screen": "Which one got you?", "sub": FOLLOW,
+          "say": "Comment the number that got you."}],
+     caption="Four label myths, corrected:\n1. Cage-free hens roam inside a barn; outdoor access isn't required (USDA AMS).\n"
+             "2. 'Fresh' poultry has never been below 26°F (FSIS).\n3. Since Jan 1, 2026, 'Product of USA' on meat, poultry "
+             "and eggs means born, raised, slaughtered and processed in the US (FSIS).\n4. 'Best if Used By' is about "
+             "flavor or quality, not safety (FSIS).",
+     cta="Comment the number that got you.",
+     first_comment="Sources: USDA AMS shell egg Q&A; FSIS Meat and Poultry Labeling Terms; Federal Register Mar 18, 2024; "
+                   "FSIS Food Product Dating. Checked Dec 2 to 3, 2026.",
+     claims=[claim("cf", "Cage-free: indoors, no outdoor requirement", "definition", S["ams_qa"]),
+             claim("fresh", "'Fresh' poultry never below 26F", "definition", S3["terms"]),
+             claim("pusa", "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026", "definition", S3["pusa"]),
+             claim("bibu", "Best if Used By = quality, not safety", "definition", S3["dating"])])
+
+post(id="v04-wtf-organic-eggs", day=6, slot="A", format="reel", series="label_breakdown",
+     topic="wtf is USDA Organic on eggs",
+     hooks=[H("question", "wtf does organic mean on eggs?", "wtf is organic"),
+            H("myth", "Organic eggs aren't only about the feed.", "Organic isn't only the feed"),
+            H("number", "Three rules behind the organic seal on eggs.", "3 rules behind the seal")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "style": "wtf", "title": "", "photo_query": "eggs carton"}},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Organic just means organic feed",
+                                       "fact": "Organic feed, no antibiotics, and outdoor access all year",
+                                       "myth_query": "chicken feed", "fact_query": "chickens on grass",
+                                       "source": "USDA AMS organic livestock requirements"},
+          "say": "The organic seal on eggs means organic feed, no antibiotics, and outdoor access all year."},
+         {"visual": "slide", "slide": {"type": "myth_fact", "myth": "A covered porch counts as outdoors",
+                                       "fact": "Under the newer USDA rule, porches don't count.",
+                                       "myth_query": "chicken barn", "fact_query": "hens farm",
+                                       "source": "USDA OLPS fact sheet"},
+          "say": "Under the newer rule, a covered porch doesn't count as outdoors."},
+         {"visual": "slide", "slide": {"type": "text", "title": "Older farms get time",
+                                       "body": "Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.",
+                                       "source": "Federal Register, Nov 2, 2023 (OLPS final rule)"},
+          "say": "Farms certified before 2025 have until 2029 to meet the space rules."},
+         {"visual": "cta", "screen": "Save this for your next egg run", "sub": FOLLOW,
+          "say": "Save this for your next egg run."}],
+     caption="USDA Organic on eggs: 100% organic feed, no antibiotics, year-round outdoor access. Under the newer rule, "
+             "porches don't count as outdoors; layer farms certified before 2025 have until Jan 2, 2029 for the space rules.",
+     cta="Save this for your next egg run.",
+     first_comment="Sources: USDA AMS organic livestock requirements; OLPS fact sheet; Federal Register Nov 2, 2023. "
+                   "Checked Dec 2, 2026.",
+     claims=[claim("org", "Organic layers: organic feed, no antibiotics, year-round outdoor access", "definition", S["org_req"], S["olps_fact"]),
+             claim("porch", "Porches don't count as outdoors", "definition", S["olps_fact"]),
+             claim("2029", "Layer farms certified before 2025 have until Jan 2, 2029", "definition", S["olps_fr"])])
+
+post(id="v05-guess-butter", day=7, slot="A", format="reel", series="smart_tip",
+     topic="Guess the price: H-E-B butter vs I Can't Believe It's Not Butter",
+     hooks=[H("question", "Real butter or the spread. Guess which costs less.", "Guess which costs less"),
+            H("myth", "The spread isn't the cheap option right now.", "The spread isn't cheaper"),
+            H("number", "2 ingredients vs 8. Guess the price.", "2 ingredients vs 8")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "title": "", "sub": "H-E-B salted butter vs I Can't Believe It's Not Butter!",
+                    "photo_query": "butter"}},
+         {"visual": "slide", "slide": {"type": "labels", "title": "Guess the price", "products": hidden(BU_COLS),
+                                       "source": "H-E-B SoCo online prices, Dec 4, 2026"},
+          "say": "A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Guess which costs less."},
+         {"visual": "slide", "slide": {"type": "labels", "title": "22¢ vs 26¢ an ounce", "products": winner(BU_COLS, 0),
+                                       "source": "H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98."},
+          "say": "The butter is $3.58 on a price cut. The spread is $3.97 for fifteen ounces. Butter wins per ounce."},
+         {"visual": "slide", "slide": {"type": "text", "title": "Read the first ingredient",
+                                       "body": "The butter starts with cream. The spread starts with water, then oils.",
+                                       "source": "Ingredients in label order, by weight (21 CFR 101.4)"},
+          "say": "And read the first ingredient. Butter starts with cream. The spread starts with water."},
+         {"visual": "cta", "screen": "Comment what we compare next", "sub": FOLLOW,
+          "say": "Comment what we should compare next."}],
+     caption="H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22¢ an ounce, 2 ingredients. "
+             "I Can't Believe It's Not Butter! Original: $3.97, 26¢ an ounce, 8 ingredients.\n\n"
+             "Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.",
+     cta="Comment what we should compare next.",
+     first_comment="Sources: heb.com listings for the SoCo store, checked Dec 4, 2026. Ingredient order: 21 CFR 101.4.",
+     claims=[claim("bu_price", "Butter $3.58 price cut, was $3.98 ($0.22/oz) vs spread $3.97 ($0.26/oz)", "price", S4["heb_butter"], S4["icbinb"]),
+             claim("bu_ingr", "Ingredient lists in label order", "general", S4["heb_butter"], S4["icbinb"]),
+             claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
 
 
 def write():

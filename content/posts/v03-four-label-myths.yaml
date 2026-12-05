@@ -1,0 +1,128 @@
+id: v03-four-label-myths
+day: 5
+slot: A
+format: reel
+series: label_breakdown
+topic: Four more grocery label myths, corrected with USDA sources
+hooks:
+- style: number
+  say: Four grocery label myths, busted in 30 seconds.
+  screen: 4 label myths in 30 seconds
+- style: myth
+  say: '''Fresh'' chicken doesn''t mean what you think.'
+  screen: '''Fresh'' isn''t what you think'
+- style: question
+  say: How many of these did you believe?
+  screen: How many did you believe?
+chosen_hook: 0
+beats:
+- visual: slide
+  say: ''
+  screen: ''
+  slide:
+    type: photo_title
+    title: ''
+    sub: Corrected with USDA sources
+    photo_query: supermarket
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: Cage-free hens go outside
+    fact: Cage-free hens roam inside the barn. Outdoor access isn't required.
+    myth_query: chickens on grass
+    fact_query: chicken barn
+    source: USDA AMS shell egg Q&A
+  say: One. Cage-free hens roam inside a barn. Going outside isn't required.
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: '"Fresh" chicken was packed today'
+    fact: '"Fresh" means it was never below 26°F.'
+    myth_query: raw chicken
+    fact_query: thermometer
+    source: USDA FSIS, Meat and Poultry Labeling Terms
+  say: Two. Fresh chicken means it was never below twenty-six degrees. It says nothing about when it was packed.
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: '"Product of USA" just means packed here'
+    fact: 'Since 2026: born, raised, slaughtered and processed in the US.'
+    myth_query: meat counter
+    fact_query: cattle ranch
+    source: USDA FSIS final rule, Mar 18, 2024
+  say: Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here.
+- visual: slide
+  slide:
+    type: myth_fact
+    myth: Best if Used By is a safety date
+    fact: It's about best flavor or quality, not safety.
+    myth_query: food packaging
+    fact_query: refrigerator food
+    source: USDA FSIS, Food Product Dating
+  say: Four. Best if used by is about flavor and quality, not safety.
+- visual: cta
+  screen: Which one got you?
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Comment the number that got you.
+caption: 'Four label myths, corrected:
+
+  1. Cage-free hens roam inside a barn; outdoor access isn''t required (USDA AMS).
+
+  2. ''Fresh'' poultry has never been below 26°F (FSIS).
+
+  3. Since Jan 1, 2026, ''Product of USA'' on meat, poultry and eggs means born, raised, slaughtered and processed
+  in the US (FSIS).
+
+  4. ''Best if Used By'' is about flavor or quality, not safety (FSIS).'
+cta: Comment the number that got you.
+first_comment: 'Sources: USDA AMS shell egg Q&A; FSIS Meat and Poultry Labeling Terms; Federal Register Mar 18,
+  2024; FSIS Food Product Dating. Checked Dec 2 to 3, 2026.'
+claims:
+- id: cf
+  text: 'Cage-free: indoors, no outdoor requirement'
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/publications/qa-shell-eggs
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range
+      adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality'
+- id: fresh
+  text: '''Fresh'' poultry never below 26F'
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so ''no hormones added''
+      on pork or poultry must say federal regulations prohibit hormones; ''no antibiotics added'' allowed with producer
+      documentation; ''fresh'' poultry has never been below 26 F'
+- id: pusa
+  text: Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026
+  type: definition
+  sources:
+  - url: https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS final rule, Mar 18, 2024: ''Product of USA'' and ''Made in the USA'' on meat, poultry and egg
+      products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026'
+- id: bibu
+  text: Best if Used By = quality, not safety
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used
+      By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for
+      inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula;
+      product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the
+      refrigerator, not in the door'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
