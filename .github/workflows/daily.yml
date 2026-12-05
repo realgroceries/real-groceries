@@ -1,7 +1,8 @@
 name: daily-posts
-# Prepares, renders and queues the next two days of posts in Buffer.
+# Prepares, renders and queues the next seven days of posts in Buffer.
 # Runs at 10:00 UTC (4 AM CST / 5 AM CDT). Safe to re-run: duplicates are blocked.
 on:
+  # 4 AM CST. Buffer Essentials (since Dec 4, 2026) has no queue cap, so one run keeps 7 days queued.
   schedule: [{cron: "0 10 * * *"}]
   workflow_dispatch:
 concurrency: {group: rg-pipeline, cancel-in-progress: false}
@@ -40,9 +41,9 @@ jobs:
         with: {path: ~/.cache/rg-kokoro, key: kokoro-v1.0-int8}
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
-      - name: Pick dates (next 2 days, plus any queued Reel still in an old voice)
+      - name: Pick dates (next 7 days, plus any queued Reel still in an old voice)
         run: |
-          dates="$(TZ=America/Chicago date -d '+1 day' +%F) $(TZ=America/Chicago date -d '+2 day' +%F)"
+          dates="$(for i in 1 2 3 4 5 6 7; do TZ=America/Chicago date -d "+$i day" +%F; done)"
           if [ "$RG_LIVE_MODE" = "true" ]; then dates="$(python -m rg revoice) $dates"; fi
           echo "RG_DATES=$(echo $dates | tr ' ' '\n' | sort -u | tr '\n' ' ')" >> "$GITHUB_ENV"
       - name: Prepare (choose, verify, render)

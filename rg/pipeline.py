@@ -280,12 +280,44 @@ def _tiktok_payload(manifest, urls) -> tuple[str, list, dict]:
     return text, assets_for({"format": "carousel"}, urls[:10], alts=slide_alts(manifest)[:10]), {"tiktok": {"title": title}}
 
 
+def queue_room(cfg, ledger, network: str, now: dt.datetime | None = None) -> int:
+    """Free spots left in Buffer's queue for one channel. Buffer Free holds 10 scheduled posts per channel,
+    and every Story counts, so the pipeline counts its own queued posts from the ledger before adding one."""
+    cap = int(cfg.get("buffer_queue_cap") or (10 if cfg.get("buffer_plan", "free") == "free" else 2000))
+    now_s = (now or dt.datetime.now(dt.timezone.utc)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    n = 0
+    for e in ledger.entries.values():
+        if not isinstance(e, dict):
+            continue
+        tt_post = e.get("channel") == "tiktok"
+        if e.get("state") == "scheduled" and (e.get("due_at_utc") or "") > now_s and tt_post == (network == "tiktok"):
+            n += 1
+        if network == "tiktok" and e.get("tiktok_id") and not e.get("tiktok_permalink") \
+                and (e.get("tiktok_due_utc") or e.get("due_at_utc") or "") > now_s:
+            n += 1
+    return cap - n
+
+
+def defer_full(cfg, ledger, key, e, network, live) -> None:
+    """Leave a post prepared for the next run when the Buffer queue is full; alert only if it's close."""
+    date, slot = key[:10], key[11:]
+    ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="deferred_queue_full", detail=network)
+    due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
+    if due - dt.datetime.now(dt.timezone.utc) < dt.timedelta(hours=13):
+        alerts.send("Buffer queue full", f"{key} ({e.get('post_id')}) is due within 13 hours but the {network} queue "
+                    "in Buffer is full. Free a spot in Buffer or it will miss its time.", live, "error")
+
+
 def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
     """Mirror a post to TikTok in the same slot. A TikTok failure alerts but never blocks Instagram."""
     channel = cfg.get("buffer_tiktok_channel_id")
     if not channel or e.get("tiktok_id") or e.get("channel") == "tiktok":
         return
     date, slot = key[:10], key[11:]
+    if queue_room(cfg, ledger, "tiktok") <= 0:
+        ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="deferred_queue_full",
+                   detail="tiktok copy; next run adds it")
+        return
     text, assets, meta = _tiktok_payload(manifest, urls)
     tt_due = tiktok_due_utc(cfg, dt.date.fromisoformat(date), slot)
     if tt_due <= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"):
@@ -337,6 +369,9 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
         if bad:
             alerts.send("Media not reachable", f"{key}: {bad[0]} is not reachable; post not scheduled.", live, "error")
             ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail="media unreachable")
+            continue
+        if not e.get("replaces") and queue_room(cfg, ledger, "tiktok" if tt_only else "instagram") <= 0:
+            defer_full(cfg, ledger, key, e, "tiktok" if tt_only else "instagram", live)
             continue
         if e.get("replaces"):
             if not _retire_old_post(ledger, client, key, e, date, slot):

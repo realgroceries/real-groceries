@@ -47,7 +47,7 @@ time_tuning:
 stories:                # daily Instagram Stories made from that day's posts (rg/stories.py)
   enabled: true
   quiz_time: "07:30"    # quiz Story; the Reel nudge goes 20 min after slot A, the answer 10 min after slot B
-  lead_hours: 36        # queue about a day ahead; Buffer Free caps the queue at 10 per channel
+  lead_hours: 168        # queue Stories up to a week ahead (Buffer Essentials has no queue cap)
 schedule_ahead_days: 2  # Buffer Free allows 10 queued posts per channel; 2 days = 4 posts
 
 # ---- Verification ----------------------------------------------------------
@@ -87,7 +87,7 @@ ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels
 
 # ---- Publishing ------------------------------------------------------------
 publisher: buffer         # buffer | meta (fallback)
-buffer_plan: free         # free | essentials. First-comment scheduling needs Essentials.
+buffer_plan: essentials   # free | essentials. John upgraded to Essentials Dec 4, 2026 (no 10-post cap, first comments).
 buffer_channel_id: null   # filled from repository variable RG_BUFFER_CHANNEL_ID
 buffer_tiktok_channel_id: 6b11bbaa8541f09ecb34b8e0   # TikTok @realgroceries in Buffer; RG_BUFFER_TIKTOK_CHANNEL_ID overrides; null turns TikTok off
 media_base_url: null      # public URL where rendered media is served (GitHub Pages)

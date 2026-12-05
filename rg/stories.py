@@ -270,6 +270,10 @@ def schedule(cfg, date: dt.date, live: bool, client, now: dt.datetime | None = N
         due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
         if due <= now or due - now > lead:
             continue
+        from .pipeline import queue_room, defer_full
+        if not e.get("replaces") and queue_room(cfg, ledger, "instagram", now) <= 0:
+            defer_full(cfg, ledger, key, e, "instagram", live)
+            continue
         path = Path(e["story_file"])
         url = (f"{cfg['media_base_url']}/media/{date}/{slot}/{path.name}" if live else path.resolve().as_uri())
         if not url_reachable(url):

@@ -84,6 +84,7 @@ def main():
     # Fixed noon/6 PM times and no Stories by default; test 22 covers weekday times and Stories.
     weekday_times, cfg["slots_by_weekday"], cfg["_tuned_times"] = cfg.get("slots_by_weekday"), {}, {}
     tiktok_times = cfg.pop("tiktok_times_by_weekday", None)
+    cfg["buffer_queue_cap"] = 1000  # test 25 covers the Buffer Free cap
     cfg["stories"] = dict(cfg.get("stories") or {}, enabled=False)
     d1 = dt.date(2026, 12, 8)
     tmp, data = sandbox()
@@ -419,7 +420,7 @@ def main():
 
     # 22. Weekday posting times, and Stories made from the day's posts and queued a day ahead.
     from rg import stories
-    cfg = dict(cfg, slots_by_weekday=weekday_times, stories=dict(cfg["stories"], enabled=True))
+    cfg = dict(cfg, slots_by_weekday=weekday_times, stories=dict(cfg["stories"], enabled=True, lead_hours=36))
     d_st = dt.date(2026, 12, 30)  # a Wednesday
     fb4 = FakeBuffer()
     pipeline.prepare(cfg, d_st, False, ENGINE, today=dt.date(2026, 12, 8))
@@ -455,6 +456,18 @@ def main():
     check("TikTok copy of a Saturday Reel goes out at 5 PM Central",
           pipeline.tiktok_due_utc(cfg_tt, dt.date(2026, 12, 12), "A") == "2026-12-12T23:00:00.000Z"
           and pipeline.tiktok_due_utc(cfg_tt, dt.date(2026, 12, 13), "A") == "2026-12-13T15:00:00.000Z")
+
+    # 25. Buffer Free cap: a full queue defers posts to the next run instead of failing them.
+    tmp6, data6 = sandbox()
+    fb6 = FakeBuffer()
+    cfg_cap = dict(cfg, buffer_queue_cap=1)
+    d_cap = dt.date(2026, 12, 9)
+    pipeline.prepare(cfg_cap, d_cap, False, ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg_cap, d_cap, False, fb6)
+    lg6 = ledger.Ledger(False)
+    states = [lg6.get(f"{d_cap}:{s_}")["state"] for s_ in ("A", "B")]
+    check("A full Buffer queue leaves the next post prepared for the next run, not failed",
+          states == ["scheduled", "prepared"] and len(fb6.queue) == 1, str(states))
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
