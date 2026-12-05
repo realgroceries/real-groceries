@@ -762,7 +762,7 @@ S4 = {
 }
 NEXT_UP = "Comment one. The most votes gets compared next."
 
-post(id="d15b-peanut-butter-labels", day=6, slot="B", format="carousel", series="label_breakdown",
+post(id="d15b-peanut-butter-labels", day=21, slot="B", format="carousel", series="label_breakdown",
      topic="H-E-B Natural vs Jif creamy peanut butter: price and ingredients",
      hooks=[H("number", "Same size jar. $1.03 cheaper."),
             H("question", "Store brand or Jif? Read the back first."),
@@ -1056,7 +1056,7 @@ post(id="d17b-label-myths", day=3, slot="B", format="carousel", series="label_br
              claim("natural", "FSIS natural definition", "definition", S["fsis_terms"]),
              claim("door", "Store eggs in the coldest part, not the door", "practice", S3["dating"])])
 
-post(id="d18b-wtf-pasture-raised", day=5, slot="B", format="carousel", series="label_breakdown",
+post(id="d18b-wtf-pasture-raised", day=20, slot="B", format="carousel", series="label_breakdown",
      topic="What pasture-raised means on an egg carton",
      hooks=[H("question", "wtf is pasture-raised"),
             H("myth", "Pasture-raised has no USDA definition"),
@@ -1551,6 +1551,120 @@ post(id="v07-protein-tier-list", day=5, slot="A", format="reel", series="smart_t
      cta="Comment what we should rank next.",
      first_comment="Sources: heb.com listings for the SoCo store, price and Nutrition Facts panel, checked Dec 4, 2026.",
      claims=[claim("protein", "Cost per 20 g protein for eight H-E-B items", "price", S5["heb_protein"])])
+
+
+# =========================================================== VIRAL FORMATS FROM JOHN'S SCREENSHOTS (Dec 5)
+# (a) exposé carousel: bold all-caps text over darkened stock photos. Our own wording, sourced, no fear claims.
+# (b) ingredient bowls: one drawn bowl per ingredient, in label order. Real products only; the
+#     "homemade" side is a basic recipe, labelled as one, with no historical date.
+S6 = {
+    "fsis_yolk": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+                     "standard", "FSIS Shell Eggs from Farm to Table: yolk color varies in shades of yellow depending on "
+                     "the hen's diet (marigold petals, yellow corn); artificial color additives are not permitted in eggs", C5),
+    "ams_nutr": src("https://www.ams.usda.gov/publications/qa-shell-eggs", "standard",
+                    "USDA AMS shell egg Q&A: USDA does not have definitive scientific data stating a nutritional difference "
+                    "in egg nutrition due to hen housing", C5),
+    "heb_eggs": src("https://www.heb.com/search?q=eggs", "retailer_listing",
+                    "heb.com, store SoCo H-E-B (Austin), Dec 4 2026 ~9:30 PM CT: Sunups Grade A Large White Eggs 12 ct $1.46 "
+                    "($0.12/ct); H-E-B Grade AA Cage Free Large White 12 ct $2.86 [/325137]; Vital Farms Pasture Raised Large "
+                    "Brown 12 ct price cut $6.57, was $7.46", C5),
+}
+EGG_PHOTOS = ["eggs carton", "chicken barn", "hens farm", "hens farm", "eggs basket", "egg yolk", "eggs", "eggs carton", "eggs"]
+
+
+def ex(text, q, kicker="", source="", big=False):
+    return {"type": "expose", "text": text, "kicker": kicker, "photo_query": q, "source": source, "big": big}
+
+
+post(id="v09-egg-label-expose", day=5, slot="B", format="carousel", series="label_breakdown",
+     topic="What cage-free, free-range, pasture-raised and organic egg labels guarantee",
+     hooks=[H("myth", "Your egg carton is promising less than you think", "Your egg carton promises less than you think"),
+            H("question", "Cage-free, free-range, pasture-raised: what do they guarantee?"),
+            H("number", "$1.46 to $6.57 a dozen at one Austin H-E-B")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         ex("Your egg carton promises less than you think", "eggs carton", big=True),
+         ex("Cage-free means the hens live inside a barn. They can move around. Nothing requires them to ever go outside.",
+            "chicken barn", "Cage-free", "USDA AMS shell egg Q&A"),
+         ex("Free-range adds access to the outdoors. USDA sets no minimum for how much time or space.",
+            "hens farm", "Free-range", "USDA AMS Q&A; FSIS notice, Sept 2024"),
+         ex("Pasture-raised has no USDA definition. 108 sq ft per hen is Certified Humane's standard. It is not a law. "
+            "Look for the certifier's logo.", "hens farm", "Pasture-raised", "FSIS notice, Sept 2024; Certified Humane"),
+         ex("Organic means organic feed, no antibiotics and outdoor access all year. A covered porch doesn't count as outdoors.",
+            "eggs basket", "Organic", "USDA organic rules (OLPS)"),
+         ex("A deep orange yolk doesn't prove the hen lived outside. Yolk color mostly comes from her feed, like corn or "
+            "marigold petals. Added colors aren't allowed in eggs.", "egg yolk", "Yolk color myth", "USDA FSIS"),
+         ex("USDA says it has no definitive data showing a nutrition difference based on how hens are housed.",
+            "eggs", "Nutrition", "USDA AMS shell egg Q&A"),
+         ex("One dozen at H-E-B SoCo: $1.46 for basic Grade A. $2.86 cage-free. $6.57 pasture-raised on sale.",
+            "eggs carton", "Same store, same night", "heb.com SoCo online prices, Dec 4, 2026. Prices change."),
+         ex("Pay for the promise you care about. Check the carton for a certifier. Save this for your next egg run.",
+            "eggs", "Before you buy", big=True)],
+     caption="Egg labels, what each one actually requires:\n"
+             "Cage-free: indoors, room to move, no outdoor requirement.\n"
+             "Free-range: outdoor access, no USDA minimum for time or space.\n"
+             "Pasture-raised: no USDA definition. 108 sq ft per hen is Certified Humane's standard, not a law.\n"
+             "Organic: organic feed, no antibiotics, year-round outdoor access (porches don't count).\n\n"
+             "Yolk color mostly reflects feed. USDA has no definitive data on a nutrition difference by housing.\n\n"
+             "H-E-B SoCo online, Dec 4, 2026: $1.46 Sunups Grade A, $2.86 H-E-B cage-free, $6.57 Vital Farms pasture-raised "
+             "(price cut from $7.46). Prices change.",
+     cta="Save this for your next egg run.",
+     first_comment="Sources: USDA AMS shell egg Q&A; FSIS notice, Federal Register Sept 10, 2024; Certified Humane "
+                   "pasture-raised standard; USDA organic livestock rules (OLPS fact sheet); FSIS Shell Eggs from Farm to "
+                   "Table; heb.com SoCo listings checked Dec 4, 2026.",
+     claims=[claim("cf", "Cage-free = indoor barn, no outdoor requirement", "definition", S["ams_qa"]),
+             claim("fr", "Free-range = outdoor access, no USDA minimum", "definition", S["ams_qa"], S["fr_2024"]),
+             claim("pr", "Pasture-raised has no USDA definition; 108 sq ft is Certified Humane's standard", "definition",
+                   S["fr_2024"], S["ch_pasture"], S["ch_truth"]),
+             claim("org", "Organic: organic feed, no antibiotics, year-round outdoor access, porches not outdoors",
+                   "definition", S["org_req"], S["olps_fact"]),
+             claim("yolk", "Yolk color depends on diet; artificial colors not permitted", "definition", S6["fsis_yolk"]),
+             claim("nutr", "USDA has no definitive data on nutrition difference by housing", "definition", S6["ams_nutr"]),
+             claim("eggprice", "Dozen prices at H-E-B SoCo: $1.46, $2.86, $6.57", "price", S6["heb_eggs"])])
+
+JIF = ["Roasted peanuts", "Sugar", "Molasses", "Fully hydrogenated vegetable oils (rapeseed, soybean)",
+       "Mono and diglycerides", "Salt"]
+HEBN = ["Peanuts", "Cane sugar", "Palm oil", "Salt", "Molasses"]
+BOWL_SRC = "Ingredients in label order from heb.com (H-E-B SoCo), Dec 4, 2026. Homemade = a basic recipe."
+
+post(id="v10-bowls-peanut-butter", day=6, slot="B", format="carousel", series="label_breakdown",
+     topic="Jif vs homemade vs H-E-B Natural peanut butter, every ingredient in its own bowl",
+     hooks=[H("number", "Jif has 6 ingredients. Homemade needs 2.", "Jif: 6 ingredients. Homemade: 2."),
+            H("question", "What's actually in a jar of Jif?"),
+            H("local", "Austin H-E-B peanut butter, one bowl per ingredient")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Every ingredient in its own bowl", "photo_query": "peanuts"},
+         {"type": "bowls", "title": "Store jar vs homemade",
+          "sides": [{"tag": "STORE JAR", "name": "Jif Creamy, 16 oz", "items": JIF},
+                    {"tag": "HOMEMADE", "name": "Basic recipe", "items": ["Peanuts", "Salt"]}],
+          "source": BOWL_SRC},
+         {"type": "bowls", "title": "Jif vs H-E-B Natural",
+          "sides": [{"tag": "$2.98", "name": "Jif Creamy, 16 oz", "items": JIF},
+                    {"tag": "$1.95", "name": "H-E-B Natural 7g Protein Creamy, 16 oz", "items": HEBN}],
+          "source": "H-E-B SoCo online prices and ingredients, Dec 4, 2026. Prices change."},
+         {"type": "text", "title": "Read the list top down",
+          "body": "Labels list ingredients by weight, most first. On Jif, everything after sugar is under 2% "
+                  "of the jar, grouped under \"Contains 2% or less of.\"",
+          "source": "21 CFR 101.4"},
+         {"type": "text", "title": "Homemade takes one step",
+          "body": "Blend roasted peanuts in a food processor for a few minutes until smooth. Salt to taste.",
+          "source": "A basic recipe, not a product"},
+         {"type": "cta", "title": "What should we put in bowls next?", "body": "Comment a product. " + FOLLOW}],
+     caption="Jif Creamy lists 6 ingredients: roasted peanuts, sugar, then under 2%: molasses, fully hydrogenated "
+             "vegetable oils (rapeseed and soybean), mono and diglycerides, salt.\n"
+             "H-E-B Natural 7g Protein Creamy lists 5: peanuts, cane sugar, palm oil, salt, molasses.\n"
+             "A basic homemade version is peanuts and salt.\n\n"
+             "H-E-B SoCo online, Dec 4, 2026: Jif 16 oz $2.98, H-E-B Natural 16 oz $1.95. Prices change. "
+             "Bowls are drawn illustrations, one per ingredient, in label order.",
+     cta="Comment what we should put in bowls next.",
+     first_comment="Sources: heb.com listings for the SoCo store (Jif Creamy 16 oz, H-E-B Natural 7g Protein Creamy 16 oz), "
+                   "checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.",
+     claims=[claim("pb_ingr", "Ingredient lists in label order", "general", S4["heb_pb"], S4["jif"]),
+             claim("pb_price", "Jif $2.98 vs H-E-B Natural $1.95, 16 oz", "price", S4["heb_pb"], S4["jif"]),
+             claim("order", "Ingredients listed by weight; 2% or less statement", "definition", S4["cfr_order"])])
 
 
 def write():

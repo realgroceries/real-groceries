@@ -1,0 +1,122 @@
+id: v10-bowls-peanut-butter
+day: 6
+slot: B
+format: carousel
+series: label_breakdown
+topic: Jif vs homemade vs H-E-B Natural peanut butter, every ingredient in its own bowl
+hooks:
+- style: number
+  say: Jif has 6 ingredients. Homemade needs 2.
+  screen: 'Jif: 6 ingredients. Homemade: 2.'
+- style: question
+  say: What's actually in a jar of Jif?
+  screen: What's actually in a jar of Jif?
+- style: local
+  say: Austin H-E-B peanut butter, one bowl per ingredient
+  screen: Austin H-E-B peanut butter, one bowl per ingredient
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: Every ingredient in its own bowl
+  photo_query: peanuts
+- type: bowls
+  title: Store jar vs homemade
+  sides:
+  - tag: STORE JAR
+    name: Jif Creamy, 16 oz
+    items: &id001
+    - Roasted peanuts
+    - Sugar
+    - Molasses
+    - Fully hydrogenated vegetable oils (rapeseed, soybean)
+    - Mono and diglycerides
+    - Salt
+  - tag: HOMEMADE
+    name: Basic recipe
+    items:
+    - Peanuts
+    - Salt
+  source: Ingredients in label order from heb.com (H-E-B SoCo), Dec 4, 2026. Homemade = a basic recipe.
+- type: bowls
+  title: Jif vs H-E-B Natural
+  sides:
+  - tag: $2.98
+    name: Jif Creamy, 16 oz
+    items: *id001
+  - tag: $1.95
+    name: H-E-B Natural 7g Protein Creamy, 16 oz
+    items:
+    - Peanuts
+    - Cane sugar
+    - Palm oil
+    - Salt
+    - Molasses
+  source: H-E-B SoCo online prices and ingredients, Dec 4, 2026. Prices change.
+- type: text
+  title: Read the list top down
+  body: Labels list ingredients by weight, most first. On Jif, everything after sugar is under 2% of the jar, grouped
+    under "Contains 2% or less of."
+  source: 21 CFR 101.4
+- type: text
+  title: Homemade takes one step
+  body: Blend roasted peanuts in a food processor for a few minutes until smooth. Salt to taste.
+  source: A basic recipe, not a product
+- type: cta
+  title: What should we put in bowls next?
+  body: Comment a product. Follow @realgroceries for Austin grocery prices.
+caption: 'Jif Creamy lists 6 ingredients: roasted peanuts, sugar, then under 2%: molasses, fully hydrogenated vegetable
+  oils (rapeseed and soybean), mono and diglycerides, salt.
+
+  H-E-B Natural 7g Protein Creamy lists 5: peanuts, cane sugar, palm oil, salt, molasses.
+
+  A basic homemade version is peanuts and salt.
+
+
+  H-E-B SoCo online, Dec 4, 2026: Jif 16 oz $2.98, H-E-B Natural 16 oz $1.95. Prices change. Bowls are drawn illustrations,
+  one per ingredient, in label order.'
+cta: Comment what we should put in bowls next.
+first_comment: 'Sources: heb.com listings for the SoCo store (Jif Creamy 16 oz, H-E-B Natural 7g Protein Creamy
+  16 oz), checked Dec 4, 2026. Ingredient order rule: 21 CFR 101.4.'
+claims:
+- id: pb_ingr
+  text: Ingredient lists in label order
+  type: general
+  sources:
+  - &id002
+    url: https://www.heb.com/product-detail/h-e-b-natural-7g-protein-creamy-peanut-butter-16-oz/8918546
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: H-E-B Natural 7g Protein Creamy Peanut Butter 16
+      oz $1.95 each ($0.12/oz); ingredients: Peanuts, Cane Sugar, Palm Oil, Salt, Molasses'
+  - &id003
+    url: https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) listing, 2026-12-04 16:35 CT: Jif Creamy Peanut Butter 16 oz $2.98 ($0.19/oz);
+      ingredients: Roasted Peanuts, Sugar, Contains 2% or less of: Molasses, Fully Hydrogenated Vegetable Oils (Rapeseed
+      and Soybean), Mono and Diglycerides, Salt'
+- id: pb_price
+  text: Jif $2.98 vs H-E-B Natural $1.95, 16 oz
+  type: price
+  sources:
+  - *id002
+  - *id003
+- id: order
+  text: Ingredients listed by weight; 2% or less statement
+  type: definition
+  sources:
+  - url: https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4
+    checked: '2026-12-04'
+    kind: standard
+    evidence: '21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients
+      at 2% or less may follow a ''Contains 2 percent or less of'' statement'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

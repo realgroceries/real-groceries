@@ -961,6 +961,114 @@ def slide_cart(spec, idx, n, post):
     return img
 
 
+BOWL_TINTS = [("water", "#D8ECF5"), ("cream", "#FFF8EC"), ("milk", "#FFF8EC"), ("salt", "#FFFFFF"),
+              ("sugar", "#FFFFFF"), ("molasses", "#5A2E12"), ("peanut", "#C99A5B"), ("oil", "#E8B64C"),
+              ("palm", "#E39B3A"), ("lecithin", "#D9A441"), ("flavor", "#F1E3B8"), ("acid", "#F4F1E6"),
+              ("vitamin", "#F6D77A"), ("carotene", "#F08A2E"), ("glyceride", "#F3E9C9")]
+
+
+def _bowl(d, cx, cy, r, label, f, maxw=None):
+    tint = next((c for k, c in BOWL_TINTS if k in label.lower()), "#EFE6D2")
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=hexrgb("#E9E4DA"), outline=hexrgb("#BDB6A8"), width=4)
+    ri = int(r * 0.74)
+    d.ellipse((cx - ri, cy - ri, cx + ri, cy + ri), fill=hexrgb(tint), outline=hexrgb("#CFC8BA"), width=2)
+    d.ellipse((cx - r * 0.55, cy - r * 0.62, cx - r * 0.2, cy - r * 0.45), fill=(255, 255, 255))  # glass glint
+    if len(label) > 28:
+        f = font("semi", f.size - 4)
+    lines = wrap(d, label, f, maxw or r * 2 + 40)[:5]
+    yy = cy + r + 8
+    for ln in lines:
+        lw = d.textlength(ln, font=f)
+        d.text((cx - lw / 2, yy), ln, font=f, fill=PALETTE["ink"])
+        yy += f.size + 4
+
+
+def slide_bowls(spec, idx, n, post):
+    """Then-vs-now style: two products, every ingredient in its own bowl, in label order."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel"): d.text((80, 60), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["field"])
+    f, lines, size = fit_text(d, spec["title"], "black", W - 160, 150, start=72)
+    y = int(draw_lines(d, (80, 100), lines, f, PALETTE["field"], size)) + 14
+    sides = spec["sides"][:2]
+    gap = 30
+    cw = (W - 120 - gap) // 2
+    bottom = 1250 if spec.get("source") else 1300
+    for i, sd in enumerate(sides):
+        x = 60 + i * (cw + gap)
+        d.rounded_rectangle((x, y, x + cw, bottom), radius=26, fill=hexrgb("#FFFFFF" if i else PALETTE["sage"]))
+        _pill(d, x + cw // 2, y + 20, sd["tag"], PALETTE["field"] if i else PALETTE["tomato"], PALETTE["cream"], size=26)
+        fn = font("xbold", 34)
+        yy = y + 74
+        for ln in wrap(d, sd["name"], fn, cw - 40)[:2]:
+            lw = d.textlength(ln, font=fn)
+            d.text((x + (cw - lw) / 2, yy), ln, font=fn, fill=PALETTE["ink"])
+            yy += 40
+        cnt = f"{len(sd['items'])} ingredient" + ("s" if len(sd["items"]) != 1 else "")
+        fc = font("black", 40)
+        lw = d.textlength(cnt, font=fc)
+        d.text((x + (cw - lw) / 2, yy + 4), cnt, font=fc, fill=PALETTE["tomato"])
+        top = yy + 70
+        items = sd["items"]
+        cols = 2 if len(items) > 1 else 1
+        rows = max(1, -(-len(items) // cols))
+        cell_h = min(300, (bottom - top - 10) // rows)
+        r = int(min(cw / cols / 2 - 40, cell_h * 0.32))
+        fl = font("semi", 22 if r < 60 else 26)
+        for k, it in enumerate(items):
+            row, col = divmod(k, cols)
+            cx = x + int(cw / cols * (col + 0.5))
+            cy = top + row * cell_h + r + 6
+            _bowl(d, cx, cy, r, it, fl, int(cw / cols) - 14)
+    if spec.get("source"):
+        sf = font("regular", 24)
+        yy = H - 36 - 28 * len(wrap(d, spec["source"], sf, W - 160))
+        for ln in wrap(d, spec["source"], sf, W - 160):
+            d.text((80, yy), ln, font=sf, fill=PALETTE["ink"])
+            yy += 28
+    return img
+
+
+def slide_expose(spec, idx, n, post, swipe=True):
+    """Dense all-caps text centered over a darkened photo, kicker on top, 'Swipe' at the bottom."""
+    W, H = SLIDE_SIZE
+    ph = _slide_photo(spec.get("photo_query"), SLIDE_SIZE, f"{post['id']}-{idx}")
+    img = _shade(ph, 0.55, 0.75) if ph else new_canvas(SLIDE_SIZE, "field")
+    if ph:
+        img = Image.blend(img, Image.new("RGB", SLIDE_SIZE, (0, 0, 0)), 0.25)
+    d = ImageDraw.Draw(img)
+    if idx == 1:
+        _series_pill(d, 80, 70, post["series_label"], size=30)
+    elif not spec.get("_reel"):
+        d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["cream"])
+    big = idx == 1 or spec.get("big")
+    text = spec["text"].upper()
+    f, lines, size = fit_text(d, text, "black" if big else "xbold", W - 180, 760 if big else 820,
+                              start=104 if big else 56, spacing=1.08)
+    kick = spec.get("kicker", "").upper()
+    fk = font("black", 44)
+    block = len(lines) * size * 1.08 + (80 if kick else 0)
+    y = int((H - block) / 2)
+    if kick:
+        lw = d.textlength(kick, font=fk)
+        d.text(((W - lw) / 2, y), kick, font=fk, fill=PALETTE["butter"], stroke_width=3, stroke_fill=PALETTE["ink"])
+        y += 80
+    for ln in lines:
+        lw = d.textlength(ln, font=f)
+        d.text(((W - lw) / 2, y), ln, font=f, fill="#FFFFFF", stroke_width=max(3, size // 18), stroke_fill=PALETTE["ink"])
+        y += int(size * 1.08)
+    if spec.get("source"):
+        sf = font("medium", 24)
+        _centered(d, spec["source"], sf, 24, W, H - 120, PALETTE["cream"], stroke=2, max_w=W - 160)
+    if swipe and idx < n and not spec.get("_reel"):
+        lw = d.textlength("Swipe", font=font("semi", 32))
+        d.text(((W - lw) / 2, H - 70), "Swipe", font=font("semi", 32), fill=PALETTE["cream"])
+    if ph:
+        _stock_tag(d, W - 80, 82, right=True)
+    return img
+
+
 def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
     if kind == "photo_title":
@@ -975,6 +1083,10 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_headline(spec, idx, n, post)
     if kind == "tier":
         return slide_tier(spec, idx, n, post)
+    if kind == "bowls":
+        return slide_bowls(spec, idx, n, post)
+    if kind == "expose":
+        return slide_expose(spec, idx, n, post, swipe)
     if kind == "cart":
         return slide_cart(spec, idx, n, post)
     bg = "field" if kind in ("cover", "cta") else "cream"
