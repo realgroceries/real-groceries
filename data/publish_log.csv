@@ -324,3 +324,59 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T04:52:39+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b138db6440ea314295c36f3,,,,,already in Buffer
 2026-12-05T04:52:39+00:00,live,2026-12-11,B,e02-shell-color,,,skip_duplicate,6b138db7791eaf0af24d23a9,,,,,already in Buffer
 2026-12-05T04:52:39+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b138db8791eaf0af24d23f1,,,,,already in Buffer
+2026-12-05T05:35:14+00:00,live,2026-12-10,B,e01-pack-date,,,revoice_marked,6b138db4791eaf0af24d22b2,,,,,calendar now has v11-chicken-cuts-guide
+2026-12-05T05:35:14+00:00,live,2026-12-11,B,e02-shell-color,,,revoice_marked,6b138db7791eaf0af24d23a9,,,,,calendar now has v12-bowls-roast-beef
+2026-12-05T05:35:15+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-09,B,d07b-austin-markets,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:15+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:16+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:18+00:00,live,2026-12-10,B,v11-chicken-cuts-guide,carousel,smart_tip,prepared,,2026-12-10T19:00:00.000Z,,Thighs 99¢/lb. Boneless thighs $4.99. Same bird.,eca77b0576fabbc4,
+2026-12-05T05:35:18+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:18+00:00,live,2026-12-10,S2,story-teaser:v11-chicken-cuts-guide,story,,prepared,,2026-12-10T13:30:00.000Z,,,,
+2026-12-05T05:35:18+00:00,live,2026-12-10,S3,story-new:v11-chicken-cuts-guide,story,,prepared,,2026-12-10T19:10:00.000Z,,,,
+2026-12-05T05:35:18+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:19+00:00,live,2026-12-11,B,v12-bowls-roast-beef,carousel,label_breakdown,prepared,,2026-12-12T03:00:00.000Z,,Roast beef: 11 ingredients vs 3,5ab2ca3ec200194f,
+2026-12-05T05:35:19+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-05T05:35:19+00:00,live,2026-12-11,S2,story-teaser:v12-bowls-roast-beef,story,,prepared,,2026-12-11T13:30:00.000Z,,,,replaces=6b138db9eaa13026b6399692
+2026-12-05T05:35:19+00:00,live,2026-12-11,S3,story-new:v12-bowls-roast-beef,story,,prepared,,2026-12-12T03:10:00.000Z,,,,replaces=6b138db9791eaf0af24d24db
+2026-12-05T05:35:42+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,skip_duplicate,6b1381d1eaa13026b634f474,,,,,already in Buffer
+2026-12-05T05:35:42+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_duplicate,6b1380f47dfe7571aa235c67,,,,,already in Buffer
+2026-12-05T05:35:42+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_duplicate,6b129a45ab1784d881614f58,,,,,already in Buffer
+2026-12-05T05:35:42+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_duplicate,6b1381d5eaa13026b634f79b,,,,,already in Buffer
+2026-12-05T05:35:42+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-05T05:35:42+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_duplicate,6b138da77dfe7571aa285778,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_duplicate,6b139892440ea3142960028a,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_duplicate,6b138da9791eaf0af24d1eea,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_duplicate,6b138dab440ea314295c327c,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_duplicate,6b139895440ea314296003dc,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_duplicate,6b138dad553e4aa09ce7bc48,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_duplicate,6b138dafa9e9f3efc0fcf90c,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-09,B,d07b-austin-markets,,,skip_duplicate,6b138db0791eaf0af24d21d8,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_duplicate,6b138db1553e4aa09ce7bdb1,,,,,already in Buffer
+2026-12-05T05:35:43+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_duplicate,6b138db3440ea314295c35f2,,,,,already in Buffer
+2026-12-05T05:35:44+00:00,live,2026-12-10,B,v11-chicken-cuts-guide,,,revoice_replaced,6b138db4791eaf0af24d22b2,,,,,old-voice post removed; new render queued next
+2026-12-05T05:35:44+00:00,live,2026-12-10,B,v11-chicken-cuts-guide,carousel,smart_tip,scheduled,6b13a2b0440ea3142963f1f5,2026-12-10T19:00:00.000Z,,Thighs 99¢/lb. Boneless thighs $4.99. Same bird.,eca77b0576fabbc4,
+2026-12-05T05:35:45+00:00,live,2026-12-10,B,v11-chicken-cuts-guide,,,tiktok_scheduled,6b13a2b1791eaf0af255414a,2026-12-11T04:00:00.000Z,,,,
+2026-12-05T05:35:45+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_duplicate,6b138db5a9e9f3efc0fcfb7f,,,,,already in Buffer
+2026-12-05T05:35:45+00:00,live,2026-12-10,S2,story-teaser:v11-chicken-cuts-guide,story,,scheduled,6b13a2b1a9e9f3efc004f53f,,,,,
+2026-12-05T05:35:45+00:00,live,2026-12-10,S3,story-new:v11-chicken-cuts-guide,story,,scheduled,6b13a2b1a9e9f3efc004f569,,,,,
+2026-12-05T05:35:45+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b138db6440ea314295c36f3,,,,,already in Buffer
+2026-12-05T05:35:46+00:00,live,2026-12-11,B,v12-bowls-roast-beef,,,revoice_replaced,6b138db7791eaf0af24d23a9,,,,,old-voice post removed; new render queued next
+2026-12-05T05:35:46+00:00,live,2026-12-11,B,v12-bowls-roast-beef,carousel,label_breakdown,scheduled,6b13a2b2791eaf0af25541e8,2026-12-12T03:00:00.000Z,,Roast beef: 11 ingredients vs 3,5ab2ca3ec200194f,
+2026-12-05T05:35:47+00:00,live,2026-12-11,B,v12-bowls-roast-beef,,,tiktok_scheduled,6b13a2b37dfe7571aa303b3f,2026-12-12T03:00:00.000Z,,,,
+2026-12-05T05:35:47+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b138db8791eaf0af24d23f1,,,,,already in Buffer
+2026-12-05T05:35:47+00:00,live,2026-12-11,S2,story-teaser:v12-bowls-roast-beef,story,,scheduled,6b13a2b3791eaf0af255423a,,,,,
+2026-12-05T05:35:48+00:00,live,2026-12-11,S3,story-new:v12-bowls-roast-beef,story,,scheduled,6b13a2b47dfe7571aa303b85,,,,,

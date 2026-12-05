@@ -398,16 +398,17 @@
   "updated_at_utc": "2026-12-05T04:06:12+00:00"
  },
  "2026-12-10:B": {
-  "buffer_id": "6b138db4791eaf0af24d22b2",
+  "buffer_id": "6b13a2b0440ea3142963f1f5",
   "channel": "instagram",
-  "content_hash": "fa9bbaebde1358b1",
+  "content_hash": "eca77b0576fabbc4",
   "due_at_utc": "2026-12-10T19:00:00.000Z",
   "manifest": "data/manifests/2026-12-10-B.json",
-  "post_id": "e01-pack-date",
+  "post_id": "v11-chicken-cuts-guide",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-11T04:00:00.000Z",
-  "tiktok_id": "6b138db5a9e9f3efc0fcfb2a",
-  "updated_at_utc": "2026-12-05T04:06:13+00:00"
+  "tiktok_id": "6b13a2b1791eaf0af255414a",
+  "updated_at_utc": "2026-12-05T05:35:45+00:00"
  },
  "2026-12-10:C": {
   "buffer_id": "6b138db5a9e9f3efc0fcfb7f",
@@ -430,6 +431,28 @@
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/S1/story-reel-v03-four-label-myths.jpg",
   "updated_at_utc": "2026-12-05T04:06:14+00:00"
  },
+ "2026-12-10:S2": {
+  "alt": "Tonight at 1 PM: Thighs 99\u00a2/lb. Boneless thighs $4.99. Same bird.",
+  "buffer_id": "6b13a2b1a9e9f3efc004f53f",
+  "due_at_utc": "2026-12-10T13:30:00.000Z",
+  "kind": "story",
+  "post_id": "story-teaser:v11-chicken-cuts-guide",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/S2/story-teaser-v11-chicken-cuts-guide.jpg",
+  "updated_at_utc": "2026-12-05T05:35:45+00:00"
+ },
+ "2026-12-10:S3": {
+  "alt": "New post: Thighs 99\u00a2/lb. Boneless thighs $4.99. Same bird.",
+  "buffer_id": "6b13a2b1a9e9f3efc004f569",
+  "due_at_utc": "2026-12-10T19:10:00.000Z",
+  "kind": "story",
+  "post_id": "story-new:v11-chicken-cuts-guide",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/S3/story-new-v11-chicken-cuts-guide.jpg",
+  "updated_at_utc": "2026-12-05T05:35:45+00:00"
+ },
  "2026-12-11:A": {
   "buffer_id": "6b138db6440ea314295c36f3",
   "channel": "instagram",
@@ -443,16 +466,17 @@
   "updated_at_utc": "2026-12-05T04:06:15+00:00"
  },
  "2026-12-11:B": {
-  "buffer_id": "6b138db7791eaf0af24d23a9",
+  "buffer_id": "6b13a2b2791eaf0af25541e8",
   "channel": "instagram",
-  "content_hash": "00315a11a0b5661b",
+  "content_hash": "5ab2ca3ec200194f",
   "due_at_utc": "2026-12-12T03:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-B.json",
-  "post_id": "e02-shell-color",
+  "post_id": "v12-bowls-roast-beef",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-12T03:00:00.000Z",
-  "tiktok_id": "6b138db87dfe7571aa285e43",
-  "updated_at_utc": "2026-12-05T04:06:16+00:00"
+  "tiktok_id": "6b13a2b37dfe7571aa303b3f",
+  "updated_at_utc": "2026-12-05T05:35:47+00:00"
  },
  "2026-12-11:C": {
   "buffer_id": "6b138db8791eaf0af24d23f1",
@@ -476,25 +500,25 @@
   "updated_at_utc": "2026-12-05T04:06:17+00:00"
  },
  "2026-12-11:S2": {
-  "alt": "Tonight at 9 PM: Brown eggs aren't healthier. Here's why.",
-  "buffer_id": "6b138db9eaa13026b6399692",
+  "alt": "Tonight at 9 PM: Roast beef: 11 ingredients vs 3",
+  "buffer_id": "6b13a2b3791eaf0af255423a",
   "due_at_utc": "2026-12-11T13:30:00.000Z",
   "kind": "story",
-  "post_id": "story-teaser:e02-shell-color",
+  "post_id": "story-teaser:v12-bowls-roast-beef",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-e02-shell-color.jpg",
-  "updated_at_utc": "2026-12-05T04:06:17+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-v12-bowls-roast-beef.jpg",
+  "updated_at_utc": "2026-12-05T05:35:47+00:00"
  },
  "2026-12-11:S3": {
-  "alt": "New post: Brown eggs aren't healthier. Here's why.",
-  "buffer_id": "6b138db9791eaf0af24d24db",
+  "alt": "New post: Roast beef: 11 ingredients vs 3",
+  "buffer_id": "6b13a2b47dfe7571aa303b85",
   "due_at_utc": "2026-12-12T03:10:00.000Z",
   "kind": "story",
-  "post_id": "story-new:e02-shell-color",
+  "post_id": "story-new:v12-bowls-roast-beef",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-e02-shell-color.jpg",
-  "updated_at_utc": "2026-12-05T04:06:18+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-v12-bowls-roast-beef.jpg",
+  "updated_at_utc": "2026-12-05T05:35:48+00:00"
  }
 }

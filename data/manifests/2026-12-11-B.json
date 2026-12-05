@@ -2,108 +2,144 @@
  "key": "2026-12-11:B",
  "date": "2026-12-11",
  "slot": "B",
- "post_id": "e02-shell-color",
+ "post_id": "v12-bowls-roast-beef",
  "format": "carousel",
- "series": "evergreen",
- "topic": "Shell color and nutrition",
+ "series": "label_breakdown",
+ "topic": "Packaged deli roast beef vs home-roasted, every ingredient in its own bowl",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "say": "Brown eggs aren't healthier. Here's why.",
-  "screen": "Brown eggs aren't healthier. Here's why."
+  "style": "number",
+  "say": "Packaged roast beef: 11 ingredients. Home-roasted: 3.",
+  "screen": "Roast beef: 11 ingredients vs 3"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "say": "Brown eggs aren't healthier. Here's why.",
-   "screen": "Brown eggs aren't healthier. Here's why."
+   "style": "number",
+   "say": "Packaged roast beef: 11 ingredients. Home-roasted: 3.",
+   "screen": "Roast beef: 11 ingredients vs 3"
   },
   {
    "style": "question",
-   "say": "Brown or white eggs: which is better?",
-   "screen": "Brown or white eggs: which is better?"
+   "say": "What's in a pack of deli roast beef?",
+   "screen": "What's in a pack of deli roast beef?"
   },
   {
-   "style": "number",
-   "say": "1 egg myth, 3 slides",
-   "screen": "1 egg myth, 3 slides"
+   "style": "myth",
+   "say": "Roast beef isn't just beef",
+   "screen": "Roast beef isn't just beef"
   }
  ],
- "caption": "Shell color comes from the hen's breed. Nutrients aren't significantly different (USDA FSIS).\n\nFollow for Austin grocery prices.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Oscar Mayer Deli Fresh Slow Roasted Roast Beef lists 11 ingredients: beef, water, cultured dextrose, then under 2%: salt, honey, cultured celery juice, vinegar, sodium phosphates, cherry powder, dried garlic, caramel color.\nA basic home roast is beef, salt and pepper.\n\nBowls are drawn illustrations, one per ingredient, in label order.\n\nComment what we should put in bowls next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": null,
- "cta": "Follow for Austin grocery prices.",
+ "first_comment": "Source: Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredient list as shown on grocery listings (Food Lion, Bashas), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
+ "cta": "Comment what we should put in bowls next.",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
+   "type": "photo_title",
    "title": "",
-   "sub": "What shell color tells you"
+   "sub": "Every ingredient in its own bowl",
+   "photo_query": "roast beef"
+  },
+  {
+   "type": "bowls",
+   "title": "Lunch-meat pack vs home-roasted",
+   "sides": [
+    {
+     "tag": "PACKAGED",
+     "name": "Oscar Mayer Deli Fresh Slow Roasted, 7 oz",
+     "items": [
+      "Beef",
+      "Water",
+      "Cultured dextrose",
+      "Salt",
+      "Honey",
+      "Cultured celery juice",
+      "Vinegar",
+      "Sodium phosphates",
+      "Cherry powder",
+      "Dried garlic",
+      "Caramel color"
+     ]
+    },
+    {
+     "tag": "HOMEMADE",
+     "name": "Basic oven roast",
+     "items": [
+      "Beef",
+      "Salt",
+      "Black pepper"
+     ]
+    }
+   ],
+   "source": "Ingredients in label order from grocery listings, Dec 5, 2026. Homemade = a basic recipe."
   },
   {
    "type": "text",
-   "title": "Breed sets the color",
-   "body": "The hen's breed determines shell color.",
-   "source": "USDA FSIS"
+   "title": "Two \"quality\" ingredients",
+   "body": "The label marks cultured dextrose and cultured celery juice as \"ingredients to support quality.\" Everything after water is under 2% of the pack.",
+   "source": "Product label as listed online, Dec 5, 2026"
   },
   {
    "type": "text",
-   "title": "Nutrition: no real difference",
-   "body": "Nutrient levels aren't significantly different in white and brown eggs.",
-   "source": "USDA FSIS"
+   "title": "Home-roasted takes one step",
+   "body": "Salt and pepper a beef roast, roast it to the doneness you like, rest it, then slice thin.",
+   "source": "A basic recipe, not a product"
   },
   {
    "type": "cta",
-   "title": "Compare price per egg instead",
-   "body": "Follow @realgroceries for Austin grocery prices."
+   "title": "What should we put in bowls next?",
+   "body": "Comment a product. Follow @realgroceries for Austin grocery prices."
   }
  ],
  "sources": [
   {
-   "id": "color",
-   "text": "shell color",
-   "type": "health",
+   "id": "rb_ingr",
+   "text": "Ingredient list in label order",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+     "url": "https://foodlion.com/groceries/product/oscar-mayer-deli-fresh-slow-roasted-roast-beef-sliced-7-oz-pkg/152447",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredients: beef, water, cultured dextrose*, contains less than 2% of salt, honey, cultured celery juice*, vinegar, sodium phosphates, cherry powder, dried garlic, caramel color. Same list on bashas.instacart.com. Product also listed on heb.com (/753171)"
     }
    ]
   },
   {
-   "id": "q",
-   "text": "quality",
+   "id": "order",
+   "text": "Ingredients listed by weight; 2% or less statement",
    "type": "definition",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
+     "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
+     "checked": "2026-12-04",
      "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "evidence": "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-04.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-05.jpg"
  ],
  "due_at_utc": "2026-12-12T03:00:00.000Z",
- "content_hash": "00315a11a0b5661b",
- "swapped_from": "d09b-how-raised-outdoor-access",
- "swap_reason": "held for footage approval",
+ "content_hash": "5ab2ca3ec200194f",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/e02-shell-color-04.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-05.jpg"
   ]
  }
 }
