@@ -25,6 +25,7 @@ import hashlib
 import json
 import os
 import re
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -67,29 +68,83 @@ def asker_hash(username: str) -> str:
 
 # ---- Instagram API -------------------------------------------------------------
 
+class IGError(RuntimeError):
+    """Meta's error, kept readable: code 190 = token problem (subcode 463 = expired), 10/200 = permission."""
+
+    def __init__(self, status: int, err: dict):
+        self.status, self.code, self.subcode = status, err.get("code"), err.get("error_subcode")
+        self.type, self.msg = err.get("type"), err.get("message") or "unknown error"
+        super().__init__(f"HTTP {status} {self.type} code {self.code}/{self.subcode}: {self.msg}")
+
+    @property
+    def kind(self) -> str:
+        if self.code == 190 and self.subcode in (463, 467):
+            return "expired"
+        if self.code == 190:
+            return "bad_token"
+        if self.code in (10, 200, 3) or (self.code or 0) // 100 == 2:
+            return "permission"
+        return "other"
+
+
 class IG:
+    """Works with either token type John can make in a Meta app:
+    - Instagram Login token (starts IG...): graph.instagram.com, account = /me
+    - Facebook / unified login token (starts EAA...): graph.facebook.com, account = the Instagram
+      professional account linked to a Page the token can see, or IG_USER_ID if set."""
+
     def __init__(self, token: str | None = None):
-        self.token = token or os.environ.get("IG_ACCESS_TOKEN")
+        self.token = (token or os.environ.get("IG_ACCESS_TOKEN") or "").strip()
         if not self.token:
             raise RuntimeError("IG_ACCESS_TOKEN is not set")
+        self.facebook = not self.token.startswith("IG")
+        self.base = "https://graph.facebook.com/v23.0" if self.facebook else API
+        self.user_id = os.environ.get("IG_USER_ID") or None
+        self._me = None
 
     def _req(self, method: str, path: str, params: dict | None = None) -> dict:
         params = dict(params or {}, access_token=self.token)
-        url = path if path.startswith("http") else f"{API}/{path}"
+        url = path if path.startswith("http") else f"{self.base}/{path}"
         data = None
         if method == "GET":
             url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
         else:
             data = urllib.parse.urlencode(params).encode()
         req = urllib.request.Request(url, data=data, method=method)
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.loads(r.read())
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            try:
+                err = json.loads(e.read()).get("error") or {}
+            except ValueError:
+                err = {}
+            raise IGError(e.code, err) from None
 
     def me(self) -> dict:
-        return self._req("GET", "me", {"fields": "user_id,username"})
+        if self._me:
+            return self._me
+        if not self.facebook:
+            self._me = self._req("GET", "me", {"fields": "user_id,username"})
+            self.user_id = self.user_id or self._me.get("user_id") or self._me.get("id")
+            return self._me
+        if not self.user_id:
+            pages = self._req("GET", "me/accounts", {"fields": "name,instagram_business_account{id,username}"})
+            for pg in pages.get("data", []):
+                if pg.get("instagram_business_account"):
+                    self.user_id = pg["instagram_business_account"]["id"]
+                    break
+            if not self.user_id:
+                raise IGError(400, {"code": 200, "type": "Setup", "message":
+                                    "this token can't see an Instagram professional account linked to a Facebook "
+                                    "Page; set repo variable IG_USER_ID or use an Instagram Login token"})
+        self._me = self._req("GET", self.user_id, {"fields": "id,username"})
+        return self._me
 
     def media(self, since: dt.datetime) -> list[dict]:
-        out, res = [], self._req("GET", "me/media", {"fields": "id,permalink,timestamp,comments_count", "limit": 50})
+        self.me()
+        path = "me/media" if not self.facebook else f"{self.user_id}/media"
+        out, res = [], self._req("GET", path, {"fields": "id,permalink,timestamp,comments_count", "limit": 50})
         while True:
             for m in res.get("data", []):
                 if dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) < since:

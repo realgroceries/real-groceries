@@ -1,0 +1,18 @@
+name: ig-check
+# Temporary: diagnose the Instagram token from this branch. Removed before merge.
+on:
+  push:
+    branches: [claude/ig-token-fix-1796439710]
+permissions: {contents: read}
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install pyyaml
+      - run: python -m rg comments check
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          RG_LIVE_MODE: "false"
