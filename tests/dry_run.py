@@ -162,8 +162,8 @@ def main():
           and any(x["title"] == "Swapped to evergreen" for x in alerts_logged(data)),
           f"{broken['id']} -> {a['post_id']}: {a['swap_reason']}")
 
-    # 6. Footage approval: How It Was Raised (day 9 B) is held, never queued, and an evergreen post fills the slot.
-    d9 = d1 + dt.timedelta(days=8)
+    # 6. Footage approval: How It Was Raised (day 23 B) is held, never queued, and an evergreen post fills the slot.
+    d9 = d1 + dt.timedelta(days=22)
     ms = pipeline.prepare(cfg, d9, False, ENGINE)
     b = [x for x in ms if x["slot"] == "B"][0]
     pend = yaml.safe_load((data / "dryrun" / "pending_approvals.yaml").read_text())
