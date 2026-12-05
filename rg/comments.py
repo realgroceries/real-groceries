@@ -68,7 +68,7 @@ def asker_hash(username: str) -> str:
 
 # ---- Instagram API -------------------------------------------------------------
 
-class IGError(RuntimeError):
+class IGError(Exception):
     """Meta's error, kept readable: code 190 = token problem (subcode 463 = expired), 10/200 = permission."""
 
     def __init__(self, status: int, err: dict):
@@ -97,6 +97,10 @@ class IG:
         self.token = (token or os.environ.get("IG_ACCESS_TOKEN") or "").strip()
         if not self.token:
             raise RuntimeError("IG_ACCESS_TOKEN is not set")
+        if len(self.token) < 60 or self.token.isdigit():
+            raise IGError(400, {"code": 190, "type": "Setup", "message":
+                                f"IG_ACCESS_TOKEN holds a {len(self.token)}-character value, which looks like an app "
+                                "or account ID, not an access token (tokens are 150+ characters starting IG or EAA)"})
         self.facebook = not self.token.startswith("IG")
         self.base = "https://graph.facebook.com/v23.0" if self.facebook else API
         self.user_id = os.environ.get("IG_USER_ID") or None
