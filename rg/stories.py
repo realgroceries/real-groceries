@@ -194,6 +194,11 @@ def frame_new_post(slide1: Path) -> Image.Image:
 
 
 # ------------------------------------------------------------------ plan + prepare
+def _mins(hhmm: str) -> int:
+    h, m = map(int, hhmm.split(":"))
+    return h * 60 + m
+
+
 def _myth(manifest: dict) -> dict | None:
     """First myth_fact slide of a Reel's beats."""
     return next((b["slide"] for b in manifest.get("beats") or []
@@ -211,7 +216,7 @@ def poll_mode(cfg) -> str:
 
 
 def build(ledger, date, answer_at: str = "6 PM", post_at: str = "6 PM",
-          poll: bool = True) -> list[tuple[str, str, Image.Image, str]]:
+          poll: bool = True, poll_at: str = "09:00") -> list[tuple[str, str, Image.Image, str]]:
     """[(slot, story_id, image, alt_text)] for the date, from its prepared A and B posts."""
     out = []
     ma, mb = _manifest(ledger, date, "A"), _manifest(ledger, date, "B")
@@ -242,7 +247,8 @@ def build(ledger, date, answer_at: str = "6 PM", post_at: str = "6 PM",
                     f"True or false: {myth['myth']}"))
         out.append(("S3", f"story-reveal:{mb['post_id']}", frame_reveal("FALSE", myth["fact"], "", slide1),
                     f"False. {myth['fact']}"))
-    elif ma and _myth(ma) and poll:
+    elif ma and _myth(ma) and poll and _mins(_reel_time(ma)) - _mins(poll_at) >= 120:
+        # The poll needs a couple of hours before the Reel answers it.
         m = _myth(ma)
         reel_at = _clock(_reel_time(ma))
         out.append(("S2", f"story-myth:{ma['post_id']}",
@@ -263,11 +269,12 @@ def prepare(cfg, date: dt.date, live: bool, out_root: Path) -> list[str]:
     tm = times(cfg, date)
     sticker = poll_mode(cfg) == "sticker"
     made = []
-    for slot, sid, img, alt in build(ledger, date, _clock(tm["S3"]), _clock(slot_time(cfg, date, "B")), sticker):
+    poll_at = (cfg.get("stories") or {}).get("poll_time", "09:00")
+    for slot, sid, img, alt in build(ledger, date, _clock(tm["S3"]), _clock(slot_time(cfg, date, "B")), sticker, poll_at):
         key = f"{date}:{slot}"
         e = ledger.get(key) or {}
         poll = sticker and sid.startswith("story-myth:")
-        hhmm = (cfg.get("stories") or {}).get("poll_time", "09:00") if poll else tm[slot]
+        hhmm = poll_at if poll else tm[slot]
         if e.get("post_id") == sid and e.get("state") in ("prepared", "scheduled", "published") \
                 and (bool(e.get("poll")) == poll or e.get("state") == "published"):
             continue
