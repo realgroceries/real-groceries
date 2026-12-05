@@ -2,150 +2,225 @@
  "key": "2026-12-09:B",
  "date": "2026-12-09",
  "slot": "B",
- "post_id": "d07b-austin-markets",
+ "post_id": "v18-plates-under-2",
  "format": "carousel",
- "series": "ask_austin",
- "topic": "Austin farmers markets this winter, and which one people use",
+ "series": "smart_tip",
+ "topic": "Three 3-ingredient plates under $2 each, priced at H-E-B SoCo",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "local",
-  "say": "Austin's farmers markets changed this month",
-  "screen": "Austin's farmers markets changed this month"
+  "style": "number",
+  "say": "3 plates under $2 at H-E-B",
+  "screen": "3 plates under $2 at H-E-B"
  },
  "hook_options": [
   {
-   "style": "local",
-   "say": "Austin's farmers markets changed this month",
-   "screen": "Austin's farmers markets changed this month"
+   "style": "number",
+   "say": "3 plates under $2 at H-E-B",
+   "screen": "3 plates under $2 at H-E-B"
   },
   {
    "style": "question",
-   "say": "Which Austin farmers market do you actually shop?",
-   "screen": "Which Austin farmers market do you actually shop?"
+   "say": "What does a $1 plate look like at H-E-B?",
+   "screen": "What does a $1 plate look like at H-E-B?"
   },
   {
-   "style": "number",
-   "say": "4 Austin-area farmers markets, one swipe",
-   "screen": "4 Austin-area farmers markets, one swipe"
+   "style": "local",
+   "say": "Three H-E-B plates, priced per plate",
+   "screen": "Three H-E-B plates, priced per plate"
   }
  ],
- "caption": "Austin-area farmers markets, checked with each organizer on Dec 2, 2026. Hours can change for holidays and weather, so check the organizer before you go.\n\nComment your market and the one thing you always buy.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Three plates, three ingredients each, all under $2 a plate at H-E-B SoCo.\n\n3 plates worth knowing:\n\u2022 Breakfast tacos: 2 fajita flour tortillas, 2 eggs, 1/4 cup shredded cheddar: about $1.06.\n\u2022 Yogurt bowl: 3/4 cup plain Greek yogurt, 1 cup frozen blueberries, 2 Tbsp peanut butter: about $1.98.\n\u2022 PB toast + carrots: 2 slices white bread, 2 Tbsp peanut butter, 1/2 cup baby carrots: about $0.55.\n\nPer-plate cost = package price \u00f7 servings on the label, so you still pay for the whole package up front.\n\nComment GUIDE and we'll reply with our free Austin grocery guide. No signup.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": null,
- "cta": "Comment your market and the one thing you always buy.",
+ "first_comment": "Sources: heb.com product pages at SoCo H-E-B, Dec 5, 2026 (prices and label servings). Prices change; check the shelf tag.",
+ "cta": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
+   "type": "photo_title",
    "title": "",
-   "sub": "Days, hours and addresses, checked Dec 2, 2026"
+   "sub": "3 ingredients each, priced at H-E-B SoCo",
+   "photo_query": "breakfast plate"
+  },
+  {
+   "type": "plate",
+   "title": "Breakfast tacos",
+   "items": [
+    {
+     "short": "Tortillas",
+     "name": "2 H-E-B fajita flour tortillas",
+     "cost": "$0.21"
+    },
+    {
+     "short": "Eggs",
+     "name": "2 H-E-B cage-free large eggs",
+     "cost": "$0.48"
+    },
+    {
+     "short": "Cheddar",
+     "name": "1/4 cup H-E-B shredded cheddar",
+     "cost": "$0.37"
+    }
+   ],
+   "total": "$1.06",
+   "source": "Per-plate cost = price \u00f7 servings on the label. Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
+  },
+  {
+   "type": "plate",
+   "title": "Yogurt bowl",
+   "items": [
+    {
+     "short": "Yogurt",
+     "name": "3/4 cup H-E-B plain Greek yogurt",
+     "cost": "$0.98"
+    },
+    {
+     "short": "Blueberries",
+     "name": "1 cup H-E-B frozen blueberries",
+     "cost": "$0.84"
+    },
+    {
+     "short": "Peanut butter",
+     "name": "2 Tbsp H-E-B creamy peanut butter",
+     "cost": "$0.16"
+    }
+   ],
+   "total": "$1.98",
+   "source": "Per-plate cost = price \u00f7 servings on the label. Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
+  },
+  {
+   "type": "plate",
+   "title": "PB toast + carrots",
+   "items": [
+    {
+     "short": "Bread",
+     "name": "2 slices H-E-B Round Top white bread",
+     "cost": "$0.21"
+    },
+    {
+     "short": "Peanut butter",
+     "name": "2 Tbsp H-E-B creamy peanut butter",
+     "cost": "$0.16"
+    },
+    {
+     "short": "Carrots",
+     "name": "1/2 cup H-E-B baby carrots",
+     "cost": "$0.18"
+    }
+   ],
+   "total": "$0.55",
+   "source": "Per-plate cost = price \u00f7 servings on the label. Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
   },
   {
    "type": "text",
-   "title": "SFC Farmers' Market",
-   "body": "From Dec 5: one combined market. Saturdays 9am to 1pm, Toney Burger Center, 3200 Jones Rd. Republic Square is no longer the spot.",
-   "source": "sustainablefoodcenter.org/farmers-market"
-  },
-  {
-   "type": "text",
-   "title": "Texas Farmers' Market at Mueller",
-   "body": "Sundays 10am to 2pm, 2006 Philomena St. Year-round.",
-   "source": "texasfarmersmarket.org/mueller"
-  },
-  {
-   "type": "text",
-   "title": "Barton Creek Farmers Market",
-   "body": "Saturdays 9am to 1pm, 2901 S Capital of Texas Hwy.",
-   "source": "bartoncreekfarmersmarket.org"
-  },
-  {
-   "type": "text",
-   "title": "Texas Farmers' Market at Bell (Cedar Park)",
-   "body": "Saturdays 9am to 1pm, 200 S Bell Blvd. This is the market that used to be at Lakeline.",
-   "source": "texasfarmersmarket.org/bell"
+   "title": "How we priced it",
+   "body": "Each item's heb.com price divided by the servings on its label. Labels say \"about\" for most, so treat these as close, not exact. You still buy the whole package up front.",
+   "source": "Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
   },
   {
    "type": "cta",
-   "title": "Which one do you actually shop?",
-   "body": "Comment the market and the one thing you always buy there."
+   "title": "Want the full price list?",
+   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
   }
  ],
  "sources": [
   {
-   "id": "sfc",
-   "text": "SFC combined market from Dec 5, Sat 9-1 Toney Burger",
-   "type": "general",
+   "id": "p_tacos",
+   "text": "Taco plate costs",
+   "type": "price",
    "sources": [
     {
-     "url": "https://sustainablefoodcenter.org/farmers-market",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
+     "url": "https://www.heb.com/product-detail/h-e-b-original-fajita-flour-tortillas-20-ct/324983",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Original Fajita Flour Tortillas 20 ct $2.12; serving 1 tortilla (34g), 20 servings"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-white-eggs-12-ct/325137",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Grade AA Cage Free Large White Eggs 12 ct $2.86 ($0.24/ct)"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Mild Cheddar Shredded Cheese 8 oz $2.98 ($0.37/oz); serving 1/4 cup (28g), about 8 servings"
     }
    ]
   },
   {
-   "id": "mueller",
-   "text": "Mueller Sun 10-2",
-   "type": "general",
+   "id": "p_bowl",
+   "text": "Yogurt bowl costs",
+   "type": "price",
    "sources": [
     {
-     "url": "https://texasfarmersmarket.org/mueller",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+     "url": "https://www.heb.com/product-detail/h-e-b-17g-protein-nonfat-greek-yogurt-plain-32-oz/1715428",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B 17g Protein Nonfat Greek Yogurt Plain 32 oz $4.88; serving 3/4 cup (170g), about 5 servings"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-frozen-blueberries-16-oz/126221",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Frozen Blueberries 16 oz $2.53; serving 1 cup (140g), about 3 servings"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-made-in-texas-creamy-peanut-butter-18-oz/1581938",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Made in Texas Creamy Peanut Butter 18 oz $2.62; serving 2 Tbsp (32g), about 16 servings"
     }
    ]
   },
   {
-   "id": "barton",
-   "text": "Barton Creek Sat 9-1",
-   "type": "general",
+   "id": "p_toast",
+   "text": "Toast plate costs",
+   "type": "price",
    "sources": [
     {
-     "url": "https://bartoncreekfarmersmarket.org",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
-    }
-   ]
-  },
-  {
-   "id": "bell",
-   "text": "TFM at Bell Sat 9-1, formerly Lakeline",
-   "type": "general",
-   "sources": [
+     "url": "https://www.heb.com/product-detail/h-e-b-round-top-large-white-enriched-sliced-bread-20-oz/395830",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Round Top Large White Enriched Sliced Bread 20 oz $2.48; serving 1 slice, about 24 servings"
+    },
     {
-     "url": "https://texasfarmersmarket.org/bell/",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"
+     "url": "https://www.heb.com/product-detail/h-e-b-made-in-texas-creamy-peanut-butter-18-oz/1581938",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Made in Texas Creamy Peanut Butter 18 oz $2.62; serving 2 Tbsp (32g), about 16 servings"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-fresh-baby-carrots-1-lb/4833574",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Fresh Baby Carrots 1 lb $0.89 ($0.06/oz); serving 1/2 cup (85g), about 5 servings"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-05.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-06.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-06.jpg"
  ],
  "due_at_utc": "2026-12-10T00:00:00.000Z",
- "content_hash": "22d09f0d720638a8",
+ "content_hash": "ceada0c3f993d406",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-05.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/d07b-austin-markets-06.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/B/v18-plates-under-2-06.jpg"
   ]
  }
 }

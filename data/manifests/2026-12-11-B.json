@@ -2,144 +2,207 @@
  "key": "2026-12-11:B",
  "date": "2026-12-11",
  "slot": "B",
- "post_id": "v12-bowls-roast-beef",
+ "post_id": "v17-swaps-heb",
  "format": "carousel",
- "series": "label_breakdown",
- "topic": "Packaged deli roast beef vs home-roasted, every ingredient in its own bowl",
+ "series": "better_swaps",
+ "topic": "If you buy these, try these: three cheaper swaps at H-E-B SoCo, price and unit price",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "Packaged roast beef: 11 ingredients. Home-roasted: 3.",
-  "screen": "Roast beef: 11 ingredients vs 3"
+  "say": "If you buy these, try these instead",
+  "screen": "If you buy these, try these"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "Packaged roast beef: 11 ingredients. Home-roasted: 3.",
-   "screen": "Roast beef: 11 ingredients vs 3"
+   "say": "If you buy these, try these instead",
+   "screen": "If you buy these, try these"
   },
   {
    "style": "question",
-   "say": "What's in a pack of deli roast beef?",
-   "screen": "What's in a pack of deli roast beef?"
+   "say": "Paying for convenience at H-E-B?",
+   "screen": "Paying for convenience at H-E-B?"
   },
   {
-   "style": "myth",
-   "say": "Roast beef isn't just beef",
-   "screen": "Roast beef isn't just beef"
+   "style": "local",
+   "say": "3 swaps at H-E-B SoCo, priced",
+   "screen": "3 swaps at H-E-B SoCo, priced"
   }
  ],
- "caption": "Oscar Mayer Deli Fresh Slow Roasted Roast Beef lists 11 ingredients: beef, water, cultured dextrose, then under 2%: salt, honey, cultured celery juice, vinegar, sodium phosphates, cherry powder, dried garlic, caramel color.\nA basic home roast is beef, salt and pepper.\n\nBowls are drawn illustrations, one per ingredient, in label order.\n\nComment what we should put in bowls next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Three swaps at H-E-B SoCo, checked on heb.com Dec 5.\n\n3 swaps worth knowing:\n\u2022 Oatmeal: Quaker Instant Original is $0.30/oz (10 packets \u00d7 28 g); H-E-B Old Fashioned Oats is $0.10/oz.\n\u2022 Rice: Minute Instant White Rice is $0.20/oz; H-E-B Long Grain White Rice is $0.06/oz.\n\u2022 Carrots: H-E-B Sweet Petite Baby Carrots are $0.17/oz; regular H-E-B baby carrots are $0.06/oz.\n\nOne that doesn't save: H-E-B shredded and block mild cheddar are both $0.37/oz. Prices may vary in store.\n\nComment GUIDE and we'll reply with our free Austin grocery guide. No signup.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Source: Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredient list as shown on grocery listings (Food Lion, Bashas), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
- "cta": "Comment what we should put in bowls next.",
+ "first_comment": "Sources: heb.com product pages at SoCo H-E-B, Dec 5, 2026. Quaker per-oz price = $2.97 / (10 \u00d7 28 g). Prices change; check the shelf tag.",
+ "cta": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.",
  "beats": null,
  "slides": [
   {
    "type": "photo_title",
    "title": "",
-   "sub": "Every ingredient in its own bowl",
-   "photo_query": "roast beef"
+   "sub": "3 swaps, priced at H-E-B SoCo",
+   "photo_query": "grocery shopping"
   },
   {
-   "type": "bowls",
-   "title": "Lunch-meat pack vs home-roasted",
-   "sides": [
-    {
-     "tag": "PACKAGED",
-     "name": "Oscar Mayer Deli Fresh Slow Roasted, 7 oz",
-     "items": [
-      "Beef",
-      "Water",
-      "Cultured dextrose",
-      "Salt",
-      "Honey",
-      "Cultured celery juice",
-      "Vinegar",
-      "Sodium phosphates",
-      "Cherry powder",
-      "Dried garlic",
-      "Caramel color"
-     ]
-    },
-    {
-     "tag": "HOMEMADE",
-     "name": "Basic oven roast",
-     "items": [
-      "Beef",
-      "Salt",
-      "Black pepper"
-     ]
-    }
-   ],
-   "source": "Ingredients in label order from grocery listings, Dec 5, 2026. Homemade = a basic recipe."
+   "type": "swap",
+   "buy": {
+    "name": "Quaker Instant Oatmeal, Original",
+    "size": "10 packets \u00d7 28 g",
+    "price": "$2.97",
+    "unit": "$0.30 per oz"
+   },
+   "try": {
+    "name": "H-E-B Old Fashioned Oats",
+    "size": "42 oz canister",
+    "price": "$3.99",
+    "unit": "$0.10 per oz"
+   },
+   "note": "Instant label: whole grain oats, calcium carbonate, salt, reduced iron.",
+   "source": "Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
+  },
+  {
+   "type": "swap",
+   "buy": {
+    "name": "Minute Instant White Rice",
+    "size": "14 oz",
+    "price": "$2.74",
+    "unit": "$0.20 per oz"
+   },
+   "try": {
+    "name": "H-E-B Long Grain White Rice",
+    "size": "2 lb bag",
+    "price": "$1.82",
+    "unit": "$0.06 per oz"
+   },
+   "note": "Minute's label: precooked long grain rice. Prices are per ounce, dry.",
+   "source": "Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
+  },
+  {
+   "type": "swap",
+   "buy": {
+    "name": "H-E-B Sweet Petite Baby Carrots",
+    "size": "12 oz",
+    "price": "$2.04",
+    "unit": "$0.17 per oz"
+   },
+   "try": {
+    "name": "H-E-B Fresh Baby Carrots",
+    "size": "1 lb bag",
+    "price": "$0.89",
+    "unit": "$0.06 per oz"
+   },
+   "source": "Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
   },
   {
    "type": "text",
-   "title": "Two \"quality\" ingredients",
-   "body": "The label marks cultured dextrose and cultured celery juice as \"ingredients to support quality.\" Everything after water is under 2% of the pack.",
-   "source": "Product label as listed online, Dec 5, 2026"
-  },
-  {
-   "type": "text",
-   "title": "Home-roasted takes one step",
-   "body": "Salt and pepper a beef roast, roast it to the doneness you like, rest it, then slice thin.",
-   "source": "A basic recipe, not a product"
+   "title": "Not every swap saves",
+   "body": "H-E-B mild cheddar costs $0.37 per oz shredded and $0.37 per oz as a block (8 oz each). Check the unit price before you switch.",
+   "source": "Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
   },
   {
    "type": "cta",
-   "title": "What should we put in bowls next?",
-   "body": "Comment a product. Follow @realgroceries for Austin grocery prices."
+   "title": "Want the full price list?",
+   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
   }
  ],
  "sources": [
   {
-   "id": "rb_ingr",
-   "text": "Ingredient list in label order",
-   "type": "general",
+   "id": "p_oat",
+   "text": "Oatmeal prices",
+   "type": "price",
    "sources": [
     {
-     "url": "https://foodlion.com/groceries/product/oscar-mayer-deli-fresh-slow-roasted-roast-beef-sliced-7-oz-pkg/152447",
+     "url": "https://www.heb.com/product-detail/quaker-instant-oatmeal-original-10-ct/103484",
      "checked": "2026-12-05",
      "kind": "retailer_listing",
-     "evidence": "Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredients: beef, water, cultured dextrose*, contains less than 2% of salt, honey, cultured celery juice*, vinegar, sodium phosphates, cherry powder, dried garlic, caramel color. Same list on bashas.instacart.com. Product also listed on heb.com (/753171)"
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: Quaker Instant Oatmeal - Original, 10 ct, $2.97 ($0.30/ct); serving 1 packet (28g); ingredients Whole Grain Oats, Calcium Carbonate, Salt, Reduced Iron"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-old-fashioned-oats-42-oz/1527031",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Old Fashioned Oats 42 oz $3.99 ($0.10/oz); serving 1/2 cup (40g), about 30 servings"
     }
    ]
   },
   {
-   "id": "order",
-   "text": "Ingredients listed by weight; 2% or less statement",
-   "type": "definition",
+   "id": "p_rice",
+   "text": "Rice prices",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
-     "checked": "2026-12-04",
-     "kind": "standard",
-     "evidence": "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement"
+     "url": "https://www.heb.com/product-detail/minute-instant-white-rice-14-oz/1088685",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: Minute Instant White Rice 14 oz $2.74 ($0.20/oz); ingredients Precooked Long Grain Rice"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-enriched-long-grain-white-rice-2-lbs/127178",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Enriched Long Grain White Rice 2 lbs $1.82 ($0.06/oz)"
+    }
+   ]
+  },
+  {
+   "id": "p_car",
+   "text": "Carrot prices",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-fresh-sweet-petite-baby-carrots-12-oz/4833592",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Fresh Sweet Petite Baby Carrots 12 oz $2.04 ($0.17/oz)"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-fresh-baby-carrots-1-lb/4833574",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Fresh Baby Carrots 1 lb $0.89 ($0.06/oz); serving 1/2 cup (85g), about 5 servings"
+    }
+   ]
+  },
+  {
+   "id": "p_ched",
+   "text": "Cheddar shredded vs block",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Mild Cheddar Shredded Cheese 8 oz $2.98 ($0.37/oz); serving 1/4 cup (28g), about 8 servings"
+    },
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-mild-cheddar-cheese-8-oz/127743",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Mild Cheddar Cheese (block) 8 oz $2.98 ($0.37/oz)"
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-05.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-06.jpg"
  ],
  "due_at_utc": "2026-12-12T03:00:00.000Z",
- "content_hash": "5ab2ca3ec200194f",
+ "content_hash": "7dc23c91e92b8302",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v12-bowls-roast-beef-05.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/B/v17-swaps-heb-06.jpg"
   ]
  }
 }

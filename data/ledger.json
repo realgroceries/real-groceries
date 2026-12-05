@@ -333,16 +333,17 @@
   "updated_at_utc": "2026-12-05T04:06:08+00:00"
  },
  "2026-12-09:B": {
-  "buffer_id": "6b138db0791eaf0af24d21d8",
+  "buffer_id": null,
   "channel": "instagram",
-  "content_hash": "22d09f0d720638a8",
+  "content_hash": "ceada0c3f993d406",
   "due_at_utc": "2026-12-10T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-09-B.json",
-  "post_id": "d07b-austin-markets",
-  "state": "scheduled",
+  "post_id": "v18-plates-under-2",
+  "replaces": null,
+  "state": "pending",
   "tiktok_due_utc": "2026-12-10T00:00:00.000Z",
-  "tiktok_id": "6b138db17dfe7571aa285c33",
-  "updated_at_utc": "2026-12-05T04:06:09+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-05T20:16:21+00:00"
  },
  "2026-12-09:C": {
   "buffer_id": "6b138db1553e4aa09ce7bdb1",
@@ -366,26 +367,30 @@
   "updated_at_utc": "2026-12-05T04:06:10+00:00"
  },
  "2026-12-09:S2": {
-  "alt": "Tonight at 6 PM: Austin's farmers markets changed this month",
-  "buffer_id": "6b138db2a9e9f3efc0fcfa23",
+  "alt": "Tonight at 6 PM: 3 plates under $2 at H-E-B",
+  "buffer_id": null,
   "due_at_utc": "2026-12-09T13:30:00.000Z",
   "kind": "story",
-  "post_id": "story-teaser:d07b-austin-markets",
-  "replaces": null,
-  "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/S2/story-teaser-d07b-austin-markets.jpg",
-  "updated_at_utc": "2026-12-05T04:06:10+00:00"
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:v18-plates-under-2",
+  "replaces": "6b138db2a9e9f3efc0fcfa23",
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/S2/story-teaser-v18-plates-under-2.jpg",
+  "updated_at_utc": "2026-12-05T20:15:43+00:00"
  },
  "2026-12-09:S3": {
-  "alt": "New post: Austin's farmers markets changed this month",
-  "buffer_id": "6b138db3eaa13026b63994d7",
+  "alt": "New post: 3 plates under $2 at H-E-B",
+  "buffer_id": null,
   "due_at_utc": "2026-12-10T00:10:00.000Z",
   "kind": "story",
-  "post_id": "story-new:d07b-austin-markets",
-  "replaces": null,
-  "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/S3/story-new-d07b-austin-markets.jpg",
-  "updated_at_utc": "2026-12-05T04:06:11+00:00"
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:v18-plates-under-2",
+  "replaces": "6b138db3eaa13026b63994d7",
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/S3/story-new-v18-plates-under-2.jpg",
+  "updated_at_utc": "2026-12-05T20:15:43+00:00"
  },
  "2026-12-10:A": {
   "buffer_id": "6b138db3440ea314295c35f2",
@@ -470,15 +475,15 @@
  "2026-12-11:B": {
   "buffer_id": "6b13a2b2791eaf0af25541e8",
   "channel": "instagram",
-  "content_hash": "5ab2ca3ec200194f",
+  "content_hash": "7dc23c91e92b8302",
   "due_at_utc": "2026-12-12T03:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-B.json",
-  "post_id": "v12-bowls-roast-beef",
-  "replaces": null,
-  "state": "scheduled",
+  "post_id": "v17-swaps-heb",
+  "replaces": "6b13a2b2791eaf0af25541e8",
+  "state": "prepared",
   "tiktok_due_utc": "2026-12-12T03:00:00.000Z",
   "tiktok_id": "6b13a2b37dfe7571aa303b3f",
-  "updated_at_utc": "2026-12-05T05:35:47+00:00"
+  "updated_at_utc": "2026-12-05T20:15:44+00:00"
  },
  "2026-12-11:C": {
   "buffer_id": "6b138db8791eaf0af24d23f1",
@@ -502,26 +507,30 @@
   "updated_at_utc": "2026-12-05T04:06:17+00:00"
  },
  "2026-12-11:S2": {
-  "alt": "Tonight at 9 PM: Roast beef: 11 ingredients vs 3",
-  "buffer_id": "6b13a2b3791eaf0af255423a",
+  "alt": "Tonight at 9 PM: If you buy these, try these",
+  "buffer_id": null,
   "due_at_utc": "2026-12-11T13:30:00.000Z",
   "kind": "story",
-  "post_id": "story-teaser:v12-bowls-roast-beef",
-  "replaces": null,
-  "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-v12-bowls-roast-beef.jpg",
-  "updated_at_utc": "2026-12-05T05:35:47+00:00"
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:v17-swaps-heb",
+  "replaces": "6b13a2b3791eaf0af255423a",
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
+  "updated_at_utc": "2026-12-05T20:15:44+00:00"
  },
  "2026-12-11:S3": {
-  "alt": "New post: Roast beef: 11 ingredients vs 3",
-  "buffer_id": "6b13a2b47dfe7571aa303b85",
+  "alt": "New post: If you buy these, try these",
+  "buffer_id": null,
   "due_at_utc": "2026-12-12T03:10:00.000Z",
   "kind": "story",
-  "post_id": "story-new:v12-bowls-roast-beef",
-  "replaces": null,
-  "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-v12-bowls-roast-beef.jpg",
-  "updated_at_utc": "2026-12-05T05:35:48+00:00"
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:v17-swaps-heb",
+  "replaces": "6b13a2b47dfe7571aa303b85",
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-v17-swaps-heb.jpg",
+  "updated_at_utc": "2026-12-05T20:15:44+00:00"
  },
  "2026-12-12:A": {
   "buffer_id": "6b13eb2c87057e4ad9c8d27c",
