@@ -392,6 +392,14 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
         if now < due:
             continue
         p = client.get(e["buffer_id"])
+        if p.get("status") == "scheduled" and p.get("dueAt"):
+            # The post was moved in Buffer (by hand or by Buffer): follow Buffer's time, no false alarm.
+            b_due = dt.datetime.fromisoformat(p["dueAt"].replace("Z", "+00:00"))
+            if b_due > due:
+                ledger.put(key, due_at_utc=p["dueAt"])
+                ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="due_moved",
+                           buffer_id=e["buffer_id"], detail=p["dueAt"])
+                continue
         if p["status"] == "sent" and (p.get("externalLink") or e.get("kind") == "story"):
             ledger.put(key, state="published", permalink=p.get("externalLink"), sent_at=p.get("sentAt"))
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="published",

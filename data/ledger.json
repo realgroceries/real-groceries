@@ -38,7 +38,7 @@
  "2026-12-04:B": {
   "buffer_id": "6b10ea9bf0f85dd52c532b71",
   "content_hash": "81fb2bfd788f2104",
-  "due_at_utc": "2026-12-05T00:00:00.000Z",
+  "due_at_utc": "2026-12-05T03:00:00.000Z",
   "manifest": "data/manifests/2026-12-04-B.json",
   "post_id": "d02b-ask-which-store",
   "state": "scheduled",

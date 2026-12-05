@@ -433,6 +433,22 @@ def main():
           and set(metas) == {"story"} and all(Path(e_["story_file"]).exists() for e_ in st_entries if e_),
           f"{len(st_done)} stories, A due {eA['due_at_utc']}")
 
+    # 23. A post moved later in Buffer follows Buffer's time and raises no "Post late" alarm.
+    tmp5, data5 = sandbox()
+    fb5 = FakeBuffer()
+    d_mv = dt.date(2026, 12, 9)
+    pipeline.prepare(cfg, d_mv, False, ENGINE, today=dt.date(2026, 12, 8))
+    pipeline.schedule(cfg, d_mv, False, fb5)
+    eB = ledger.Ledger(False).get(f"{d_mv}:B")
+    old_due = dt.datetime.fromisoformat(eB["due_at_utc"].replace("Z", "+00:00"))
+    fb5.queue[eB["buffer_id"]]["dueAt"] = (old_due + dt.timedelta(hours=5)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    pipeline.confirm(cfg, False, fb5, now=old_due + dt.timedelta(hours=2))
+    eB2 = ledger.Ledger(False).get(f"{d_mv}:B")
+    check("A post moved in Buffer updates its due time without a late alarm",
+          not any(x["title"] == "Post late" and f"{d_mv}:B" in x.get("body", x.get("message", "")) for x in alerts_logged(data5))
+          and eB2["due_at_utc"] == fb5.queue[eB["buffer_id"]]["dueAt"] and eB2["state"] == "scheduled",
+          eB2["due_at_utc"])
+
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     check("Dry run left live data untouched", after == live_files_before)
