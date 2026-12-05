@@ -71,8 +71,13 @@ def slide_alts(manifest: dict) -> list[str]:
             bits.append(t["label"])
         for c in s.get("cards") or []:
             bits.append(f"{c['label']}: {c['price']} {c.get('unit', '')}")
+        if s.get("type") == "inside":
+            pr = s.get("product") or {}
+            bits = [f"Drawn illustration: {pr.get('name', '')} {pr.get('size', '')} next to a clear bottle with one "
+                    "layer per ingredient, in label order", "Ingredients: " + ", ".join(s.get("items") or [])]
         for it in s.get("items") or []:
-            bits.append(it["text"])
+            if isinstance(it, dict):
+                bits.append(it["text"])
         if s.get("sub"):
             bits.append(s["sub"])
         if s.get("body"):
