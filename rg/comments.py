@@ -1,0 +1,297 @@
+"""Instagram comments: fetch new ones, auto-reply to plain praise, and send
+reply drafts John ticks in the "Reply drafts" GitHub issue.
+
+Why this shape:
+- Instagram's API lets our own professional account read and reply to
+  comments (Instagram API with Instagram Login, instagram_business_manage_comments).
+  Secret IG_ACCESS_TOKEN holds the long-lived token.
+- TikTok has no API for reading or replying to comments on a personal
+  account, so TikTok replies are drafts only (see docs/agents.md).
+- The repo is public. data/inbox keeps comment text and ids (already public on
+  Instagram) but never usernames: askers are stored as a short hash.
+- Drafts are written by a Claude scheduled task (no API bill) into
+  data/inbox/drafts.json. Nothing is sent until John ticks a box, except the
+  auto-replies below, which never state a fact.
+
+Files:
+  data/inbox/comments.json  {comment_id: {media_id, permalink, post_id, text, at, asker, state}}
+      state: new | auto_replied | needs_draft | drafted | sent | answered | ignored
+  data/inbox/drafts.json    {comment_id: {reply, note, drafted_at, state, sent_at}}
+"""
+from __future__ import annotations
+
+import datetime as dt
+import hashlib
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+
+from .config import DATA
+
+API = "https://graph.instagram.com/v23.0"
+INBOX = DATA / "inbox"
+LABEL = "reply-drafts"
+ISSUE_TITLE = "Reply drafts: tick a box to send"
+LOOKBACK_DAYS = 21
+MAX_AUTO_PER_RUN = 8
+
+PRAISE = {"love", "this", "great", "amazing", "awesome", "thanks", "thank", "you", "so", "helpful", "useful",
+          "nice", "cool", "wow", "omg", "yes", "facts", "true", "fr", "needed", "good", "info", "tip", "saved",
+          "saving", "perfect", "!", "lol", "same", "real", "yesss", "yess", "🔥", "🙌", "❤️", "👏", "💯"}
+THANKS = [
+    "Thank you! What should we break down next?",
+    "Appreciate you! Got a label that confuses you? Drop it here.",
+    "Thanks for watching! Which Austin store should we check next?",
+    "Glad it helped! Send it to the person who does your grocery runs.",
+]
+SPAM = re.compile(r"(https?://|www\.|dm (me|us)|promo|collab|crypto|followers|check my|onlyfans)", re.I)
+
+
+# ---- storage ------------------------------------------------------------------
+
+def _load(name: str) -> dict:
+    p = INBOX / name
+    return json.loads(p.read_text()) if p.exists() else {}
+
+
+def _save(name: str, data: dict) -> None:
+    INBOX.mkdir(parents=True, exist_ok=True)
+    (INBOX / name).write_text(json.dumps(data, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+
+
+def asker_hash(username: str) -> str:
+    return "u_" + hashlib.sha256(username.lower().encode()).hexdigest()[:10]
+
+
+# ---- Instagram API -------------------------------------------------------------
+
+class IG:
+    def __init__(self, token: str | None = None):
+        self.token = token or os.environ.get("IG_ACCESS_TOKEN")
+        if not self.token:
+            raise RuntimeError("IG_ACCESS_TOKEN is not set")
+
+    def _req(self, method: str, path: str, params: dict | None = None) -> dict:
+        params = dict(params or {}, access_token=self.token)
+        url = path if path.startswith("http") else f"{API}/{path}"
+        data = None
+        if method == "GET":
+            url += ("&" if "?" in url else "?") + urllib.parse.urlencode(params)
+        else:
+            data = urllib.parse.urlencode(params).encode()
+        req = urllib.request.Request(url, data=data, method=method)
+        with urllib.request.urlopen(req, timeout=30) as r:
+            return json.loads(r.read())
+
+    def me(self) -> dict:
+        return self._req("GET", "me", {"fields": "user_id,username"})
+
+    def media(self, since: dt.datetime) -> list[dict]:
+        out, res = [], self._req("GET", "me/media", {"fields": "id,permalink,timestamp,comments_count", "limit": 50})
+        while True:
+            for m in res.get("data", []):
+                if dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) < since:
+                    return out
+                out.append(m)
+            nxt = res.get("paging", {}).get("next")
+            if not nxt:
+                return out
+            res = self._req("GET", nxt)
+
+    def comments(self, media_id: str) -> list[dict]:
+        res = self._req("GET", f"{media_id}/comments",
+                        {"fields": "id,text,timestamp,username,replies{id,username}", "limit": 50})
+        return res.get("data", [])
+
+    def reply(self, comment_id: str, message: str) -> dict:
+        return self._req("POST", f"{comment_id}/replies", {"message": message})
+
+    def refresh(self) -> dict:
+        return self._req("GET", "https://graph.instagram.com/refresh_access_token", {"grant_type": "ig_refresh_token"})
+
+
+# ---- rules ---------------------------------------------------------------------
+
+def classify(text: str) -> str:
+    """praise (safe to auto-thank) | spam (ignore) | needs_draft (Claude drafts, John sends)."""
+    t = text.strip()
+    if SPAM.search(t):
+        return "spam"
+    if "?" in t:
+        return "needs_draft"
+    words = re.findall(r"[\w']+|[^\w\s]", t.lower())
+    if words and len(words) <= 6 and all(w in PRAISE or not w.isalnum() for w in words):
+        return "praise"
+    return "needs_draft"
+
+
+def _shortcode(link: str | None) -> str | None:
+    m = re.search(r"/(?:p|reel|reels)/([^/?]+)", link or "")
+    return m.group(1) if m else None
+
+
+def _post_ids_by_shortcode() -> dict:
+    ledger = json.loads((DATA / "ledger.json").read_text()) if (DATA / "ledger.json").exists() else {}
+    return {_shortcode(e.get("permalink")): e.get("post_id") for e in ledger.values() if _shortcode(e.get("permalink"))}
+
+
+# ---- commands ------------------------------------------------------------------
+
+def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto_reply: bool = True) -> dict:
+    """Pull new comments on our recent posts; auto-thank plain praise; queue the rest for drafts."""
+    now = now or dt.datetime.now(dt.timezone.utc)
+    ig = ig or IG()
+    me = ig.me().get("username", "")
+    inbox = _load("comments.json")
+    posts = _post_ids_by_shortcode()
+    stats = {"new": 0, "auto_replied": 0, "needs_draft": 0, "ignored": 0}
+    auto_sent = 0
+    for m in ig.media(now - dt.timedelta(days=LOOKBACK_DAYS)):
+        if not m.get("comments_count"):
+            continue
+        for c in ig.comments(m["id"]):
+            if c.get("username", "").lower() == me.lower() or c["id"] in inbox:
+                continue
+            ours = any(r.get("username", "").lower() == me.lower() for r in (c.get("replies") or {}).get("data", []))
+            kind = classify(c.get("text", ""))
+            rec = {"media_id": m["id"], "permalink": m.get("permalink"),
+                   "post_id": posts.get(_shortcode(m.get("permalink"))), "text": c.get("text", ""),
+                   "at": c.get("timestamp"), "asker": asker_hash(c.get("username", "?")), "state": "new"}
+            stats["new"] += 1
+            if ours:
+                rec["state"] = "answered"
+            elif kind == "spam":
+                rec["state"] = "ignored"
+                stats["ignored"] += 1
+            elif kind == "praise" and auto_reply and auto_sent < MAX_AUTO_PER_RUN:
+                msg = THANKS[int(hashlib.sha256(c["id"].encode()).hexdigest(), 16) % len(THANKS)]
+                if live:
+                    ig.reply(c["id"], msg)
+                rec.update(state="auto_replied", reply=msg, replied_at=now.isoformat(timespec="seconds"))
+                auto_sent += 1
+                stats["auto_replied"] += 1
+            else:
+                rec["state"] = "needs_draft"
+                stats["needs_draft"] += 1
+            inbox[c["id"]] = rec
+    _save("comments.json", inbox)
+    return stats
+
+
+ITEM = re.compile(r"^- \[(?P<x>[ xX])\] \*\*#(?P<n>\d+)\*\*.*?<!-- cid:(?P<cid>[\w-]+) -->\s*$", re.M)
+REPLY = re.compile(r"reply:\s*“(?P<reply>.*?)”", re.S)
+
+
+def issue_body(inbox: dict, drafts: dict) -> str:
+    lines = ["Tick a box to post that reply on Instagram. To change a reply, edit the text inside the quotes "
+             "first, save, then tick. Sent replies move to the bottom.", "",
+             "TikTok comments can't be read automatically. Paste them in a comment below and the next drafting run "
+             "replies with drafts you can copy into TikTok.", "", "## Waiting"]
+    pending, sent = [], []
+    for n, (cid, d) in enumerate(sorted(drafts.items(), key=lambda kv: kv[1].get("drafted_at", "")), start=1):
+        c = inbox.get(cid, {})
+        text = (c.get("text") or "").replace("\n", " ")[:200]
+        where = c.get("permalink") or "post"
+        if d.get("state") == "sent":
+            sent.append(f"- ✅ **#{n}** “{text}” → “{d['reply']}”")
+        elif d.get("state") == "skip":
+            continue
+        else:
+            note = f" _({d['note']})_" if d.get("note") else ""
+            pending.append(f"- [ ] **#{n}** on [{c.get('post_id') or 'post'}]({where}): “{text}”{note}\n"
+                           f"  reply: “{d['reply']}” <!-- cid:{cid} -->")
+    lines += pending or ["Nothing waiting."]
+    lines += ["", "## Sent", *(sent[-30:] or ["None yet."])]
+    return "\n".join(lines) + "\n"
+
+
+def parse_ticked(body: str) -> list[tuple[str, str]]:
+    """[(comment_id, reply_text)] for ticked items, using the text as John left it."""
+    out = []
+    blocks = re.split(r"\n(?=- \[)", body)
+    for b in blocks:
+        m = re.match(r"- \[(?P<x>[ xX])\].*?<!-- cid:(?P<cid>[\w-]+) -->", b, re.S)
+        if not m or m.group("x") == " ":
+            continue
+        r = REPLY.search(b)
+        if r:
+            out.append((m.group("cid"), r.group("reply").strip()))
+    return out
+
+
+# ---- GitHub issue + push ------------------------------------------------------
+
+def _gh(method: str, path: str, payload: dict | None = None) -> dict | list:
+    token, repo = os.environ["GITHUB_TOKEN"], os.environ["GITHUB_REPOSITORY"]
+    url = f"https://api.github.com/repos/{repo}/{path}" if not path.startswith("http") else path
+    req = urllib.request.Request(url, method=method, data=json.dumps(payload).encode() if payload else None,
+                                 headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raw = r.read()
+        return json.loads(raw) if raw else {}
+
+
+def _issue() -> dict | None:
+    found = _gh("GET", f"issues?labels={LABEL}&state=open&per_page=5")
+    return found[0] if found else None
+
+
+def _push(title: str, body: str, click: str | None = None) -> None:
+    topic = os.environ.get("RG_NTFY_TOPIC")
+    if not topic:
+        return
+    headers = {"Title": title[:200]}
+    if click:
+        headers["Click"] = click
+    req = urllib.request.Request(f"https://ntfy.sh/{topic}", data=body.encode()[:3500], method="POST", headers=headers)
+    urllib.request.urlopen(req, timeout=30).read()
+
+
+def sync(live: bool) -> str:
+    """Write the drafts issue; push a phone notice when new drafts arrived since the last sync."""
+    inbox, drafts = _load("comments.json"), _load("drafts.json")
+    fresh = [cid for cid, d in drafts.items() if d.get("state", "draft") == "draft" and not d.get("announced")]
+    body = issue_body(inbox, drafts)
+    if not live:
+        print(body)
+        return "dry run"
+    issue = _issue()
+    if issue is None:
+        if not fresh:
+            return "no drafts"
+        issue = _gh("POST", "issues", {"title": ISSUE_TITLE, "body": body, "labels": [LABEL]})
+    elif issue.get("body") != body:
+        _gh("PATCH", f"issues/{issue['number']}", {"body": body})
+    if fresh:
+        _push(f"Real Groceries: {len(fresh)} reply drafts", "Open the issue and tick the ones to send.",
+              issue.get("html_url"))
+        for cid in fresh:
+            drafts[cid]["announced"] = True
+        _save("drafts.json", drafts)
+    return f"issue #{issue['number']}, {len(fresh)} new"
+
+
+def send_ticked(live: bool, body: str, sender: str, ig: IG | None = None) -> list[str]:
+    """Post replies John ticked. Only people with write access to the repo count."""
+    if live:
+        perm = _gh("GET", f"collaborators/{sender}/permission").get("permission")
+        if perm not in ("admin", "write", "maintain"):
+            raise PermissionError(f"{sender} can't send replies (permission {perm})")
+    ig = ig or (IG() if live else None)
+    inbox, drafts = _load("comments.json"), _load("drafts.json")
+    sent = []
+    for cid, text in parse_ticked(body):
+        d = drafts.get(cid)
+        if not d or d.get("state") == "sent" or not text:
+            continue
+        if live:
+            ig.reply(cid, text)
+        d.update(state="sent", reply=text, sent_at=dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds"))
+        if cid in inbox:
+            inbox[cid]["state"] = "sent"
+        sent.append(cid)
+    _save("drafts.json", drafts)
+    _save("comments.json", inbox)
+    return sent

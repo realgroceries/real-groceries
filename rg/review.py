@@ -39,9 +39,10 @@ def snapshots_at_48h(path: Path) -> list[dict]:
         age = _f(r["age_hours"])
         if age is None or not (LO <= age <= HI):
             continue
-        cur = best.get(r["post_id"])
+        k = (r["post_id"], r.get("platform") or "instagram")
+        cur = best.get(k)
         if cur is None or abs(age - TARGET_AGE) < abs(_f(cur["age_hours"]) - TARGET_AGE):
-            best[r["post_id"]] = r
+            best[k] = r
     return list(best.values())
 
 
@@ -130,10 +131,54 @@ def tune_times(rows: list[dict], cfg: dict, current: dict) -> tuple[dict, list[s
     return tuned, lines
 
 
+def tiktok_section(rows: list[dict]) -> list[str]:
+    """TikTok gets its own table: views are its main number (reach is often blank there)."""
+    out = [f"## TikTok ({len(rows)} posts with a 48 h snapshot)"]
+    if len(rows) < 3:
+        return out + ["Not enough data yet (need 3+).", ""]
+    med = _med([_f(r.get("views")) for r in rows])
+    out += [f"Median views: {_fmt('reach', med)}", "", "| post | format | slot | views | shares | comments |",
+            "|---|---|---|---|---|---|"]
+    for r in sorted(rows, key=lambda r: -(_f(r.get("views")) or 0)):
+        v = _f(r.get("views"))
+        cell = f"**{_fmt('reach', v)}**" if v and med and v > med else _fmt("reach", v)
+        out.append(f"| {r['post_id']} | {r['format']} | {r['slot']} | {cell} | {r.get('shares') or ''} | "
+                   f"{r.get('comments') or ''} |")
+    return out + [""]
+
+
+def post_scores(rows: list[dict], today: dt.date) -> dict:
+    """data/review.json for the Sunday performance task: every post's 48 h result as a ratio to the
+    median of its platform and format (1.0 = typical). Score = reach-or-views ratio, nudged up by
+    saves and shares, which predict reach on both apps."""
+    groups = defaultdict(list)
+    for r in rows:
+        groups[(r.get("platform") or "instagram", r["format"])].append(r)
+    posts = []
+    for (platform, fmt), rs in groups.items():
+        size = lambda r: _f(r.get("reach")) or _f(r.get("views"))  # noqa: E731
+        med = _med([size(r) for r in rs])
+        eng_med = _med([((_f(r.get("saves")) or 0) + (_f(r.get("shares")) or 0)) / size(r) for r in rs if size(r)])
+        for r in rs:
+            n = size(r)
+            if not n or not med:
+                continue
+            eng = ((_f(r.get("saves")) or 0) + (_f(r.get("shares")) or 0)) / n
+            score = n / med * (1 + (0.5 if eng_med and eng > eng_med else 0))
+            posts.append({"post_id": r["post_id"], "platform": platform, "format": fmt, "slot": r["slot"],
+                          "series": r.get("series"), "hook_style": r.get("hook_style"),
+                          "published_at": r.get("published_at"), "size": n, "size_ratio": round(n / med, 2),
+                          "engagement_rate": round(eng, 4), "score": round(score, 2), "group_posts": len(rs)})
+    return {"generated": today.isoformat(), "note": "group_posts < 3 means too little data to call a winner",
+            "posts": sorted(posts, key=lambda p: -p["score"])}
+
+
 def run(live: bool = True, today: dt.date | None = None, report: Path | None = None) -> str:
     today = today or dt.date.today()
     base = DATA if live else DATA / "dryrun"
-    rows = snapshots_at_48h(base / "metrics.csv")
+    all_rows = snapshots_at_48h(base / "metrics.csv")
+    rows = [r for r in all_rows if (r.get("platform") or "instagram") == "instagram"]
+    tt_rows = [r for r in all_rows if r.get("platform") == "tiktok"]
     lines = [f"# What works (week ending {today})", "",
              "Compared at 48 h after posting, within format, against the account median. "
              "A pattern counts only when 2 or more posts show it.", ""]
@@ -178,6 +223,8 @@ def run(live: bool = True, today: dt.date | None = None, report: Path | None = N
                 found.append(f"- Series **{s}** beat median save rate on {len(above)} posts. Give it a saveable slot.")
         lines += ["### Findings", *(found or ["- No repeated pattern yet. Single high posts are noted above, not "
                                              "treated as findings."]), ""]
+    lines += tiktok_section(tt_rows)
+    (base / "review.json").write_text(json.dumps(post_scores(all_rows, today), indent=1))
     cands = roundup_candidates(base / "austin_requests.csv", today=today)
     lines.append("## Austin demand signals")
     if cands:

@@ -20,7 +20,7 @@ from .config import DATA
 from .ledger import Ledger
 from .pipeline import load_manifest
 
-FIELDS = ["post_id", "date", "slot", "format", "series", "hook_style", "permalink", "published_at",
+FIELDS = ["post_id", "platform", "date", "slot", "format", "series", "hook_style", "permalink", "published_at",
           "snapshot_at", "age_hours", "reach", "views", "impressions", "saves", "shares", "follows",
           "comments", "reactions", "avg_watch_s"]
 WINDOWS = [(18, 30), (40, 56), (160, 184)]
@@ -29,10 +29,29 @@ MAP = {"reach": "reach", "views": "views", "impressions": "impressions", "saves"
        "averageTimeWatched": "avg_watch_s"}
 
 
+def _upgrade_header(path: Path) -> None:
+    """Older files have no platform column: rewrite them once, marking old rows Instagram."""
+    if not path.exists():
+        return
+    rows = list(csv.DictReader(path.open()))
+    with path.open() as f:
+        header = f.readline().strip().split(",")
+    if header == FIELDS:
+        return
+    with path.open("w", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
+        w.writeheader()
+        for r in rows:
+            r.setdefault("platform", "instagram")
+            r["platform"] = r.get("platform") or "instagram"
+            w.writerow(r)
+
+
 def pull(live: bool, client, now: dt.datetime | None = None, path: Path | None = None) -> int:
     now = now or dt.datetime.now(dt.timezone.utc)
     ledger = Ledger(live)
     path = path or ((DATA if live else DATA / "dryrun") / "metrics.csv")
+    _upgrade_header(path)
     new = not path.exists()
     n = 0
     with path.open("a", newline="") as f:
@@ -50,15 +69,28 @@ def pull(live: bool, client, now: dt.datetime | None = None, path: Path | None =
             # around 6 calls a day, well under the Free plan's 1,000 a month.
             if not any(lo <= age <= hi for lo, hi in WINDOWS):
                 continue
-            m = client.metrics(e["buffer_id"])
             manifest = load_manifest(e["manifest"])
-            row = {"post_id": e["post_id"], "date": key[:10], "slot": key[11:], "format": manifest.get("kind", manifest["format"]),
-                   "series": manifest.get("series"), "hook_style": manifest["hook"].get("style"),
-                   "permalink": e.get("permalink"), "published_at": sent,
-                   "snapshot_at": now.isoformat(timespec="seconds"), "age_hours": round(age, 1)}
-            for mt in m.get("metrics") or []:
-                if mt["type"] in MAP:
-                    row[MAP[mt["type"]]] = mt["value"]
-            w.writerow(row)
-            n += 1
+            base = {"post_id": e["post_id"], "date": key[:10], "slot": key[11:],
+                    "format": manifest.get("kind", manifest["format"]),
+                    "series": manifest.get("series"), "hook_style": manifest["hook"].get("style"),
+                    "published_at": sent, "snapshot_at": now.isoformat(timespec="seconds"),
+                    "age_hours": round(age, 1)}
+            main = "tiktok" if e.get("channel") == "tiktok" else "instagram"
+            targets = [(main, e.get("buffer_id"), e.get("permalink"))]
+            if e.get("tiktok_id"):
+                targets.append(("tiktok", e["tiktok_id"], e.get("tiktok_permalink")))
+            for platform, bid, link in targets:
+                if not bid:
+                    continue
+                try:
+                    m = client.metrics(bid)
+                except Exception as err:  # one missing post must not stop the rest
+                    print(f"metrics skipped for {e['post_id']} {platform}: {err}")
+                    continue
+                row = dict(base, platform=platform, permalink=link or m.get("externalLink"))
+                for mt in m.get("metrics") or []:
+                    if mt["type"] in MAP:
+                        row[MAP[mt["type"]]] = mt["value"]
+                w.writerow(row)
+                n += 1
     return n

@@ -1,5 +1,5 @@
 name: metrics-and-review
-# Daily metrics snapshot (13:00 UTC). Weekly review every Monday writes reports/what-works.md.
+# Daily metrics snapshot (13:00 UTC). Weekly review every Sunday (before the 10:40 AM CT performance task) writes reports/what-works.md and data/review.json.
 on:
   schedule: [{cron: "0 13 * * *"}]
   workflow_dispatch:
@@ -19,8 +19,8 @@ jobs:
         with: {python-version: "3.12", cache: pip}
       - run: pip install -r requirements.txt
       - run: python -m rg metrics
-      - name: Weekly review (Mondays)
+      - name: Weekly review (Sundays)
         run: |
-          if [ "$(date -u +%u)" = "1" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python -m rg review; fi
+          if [ "$(date -u +%u)" = "7" ] || [ "${{ github.event_name }}" = "workflow_dispatch" ]; then python -m rg review; fi
       - if: always()
         run: bash scripts/commit_data.sh "metrics"

@@ -25,7 +25,7 @@ def send(title: str, body: str, live: bool, level: str = "warning") -> None:
         return
     errors = []
     try:
-        _github_issue(title, body)
+        _github_issue(title, body, "weekly-summary" if level == "info" else "alert")
     except Exception as e:  # keep going; another channel may work
         errors.append(f"github: {e}")
     try:
@@ -40,13 +40,13 @@ def send(title: str, body: str, live: bool, level: str = "warning") -> None:
         print("alert channel errors:", errors)
 
 
-def _github_issue(title, body):
+def _github_issue(title, body, label="alert"):
     token, repo = os.environ.get("GITHUB_TOKEN"), os.environ.get("GITHUB_REPOSITORY")
     if not (token and repo):
         return
     req = urllib.request.Request(
         f"https://api.github.com/repos/{repo}/issues", method="POST",
-        data=json.dumps({"title": f"[Real Groceries] {title}", "body": body, "labels": ["alert"]}).encode(),
+        data=json.dumps({"title": f"[Real Groceries] {title}", "body": body, "labels": [label]}).encode(),
         headers={"Authorization": f"Bearer {token}", "Accept": "application/vnd.github+json"})
     urllib.request.urlopen(req, timeout=30).read()
 
