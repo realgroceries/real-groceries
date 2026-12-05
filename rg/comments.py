@@ -182,9 +182,17 @@ class IG:
 
 # ---- rules ---------------------------------------------------------------------
 
+KEYWORD = re.compile(r"^\W*guide\W*$", re.I)
+GUIDE_REPLY = ("Here you go: our free Austin grocery guide, no signup. It's the link in our bio: "
+               "realgroceries.github.io/real-groceries")
+
+
 def classify(text: str) -> str:
-    """praise (safe to auto-thank) | spam (ignore) | needs_draft (Claude drafts, John sends)."""
+    """keyword (GUIDE: auto-reply with the guide link) | praise (safe to auto-thank) | spam (ignore) |
+    needs_draft (Claude drafts, John sends)."""
     t = text.strip()
+    if KEYWORD.match(t):
+        return "keyword"
     if SPAM.search(t):
         return "spam"
     if "?" in t:
@@ -233,6 +241,12 @@ def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto
             elif kind == "spam":
                 rec["state"] = "ignored"
                 stats["ignored"] += 1
+            elif kind == "keyword" and auto_reply and auto_sent < MAX_AUTO_PER_RUN:
+                if live:
+                    ig.reply(c["id"], GUIDE_REPLY)
+                rec.update(state="auto_replied", reply=GUIDE_REPLY, replied_at=now.isoformat(timespec="seconds"))
+                auto_sent += 1
+                stats["auto_replied"] += 1
             elif kind == "praise" and auto_reply and auto_sent < MAX_AUTO_PER_RUN:
                 msg = THANKS[int(hashlib.sha256(c["id"].encode()).hexdigest(), 16) % len(THANKS)]
                 if live:

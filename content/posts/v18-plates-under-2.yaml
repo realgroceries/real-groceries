@@ -1,0 +1,152 @@
+id: v18-plates-under-2
+day: 7
+slot: B
+format: carousel
+series: smart_tip
+topic: Three 3-ingredient plates under $2 each, priced at H-E-B SoCo
+hooks:
+- style: number
+  say: 3 plates under $2 at H-E-B
+  screen: 3 plates under $2 at H-E-B
+- style: question
+  say: What does a $1 plate look like at H-E-B?
+  screen: What does a $1 plate look like at H-E-B?
+- style: local
+  say: Three H-E-B plates, priced per plate
+  screen: Three H-E-B plates, priced per plate
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: 3 ingredients each, priced at H-E-B SoCo
+  photo_query: breakfast plate
+- type: plate
+  title: Breakfast tacos
+  items:
+  - short: Tortillas
+    name: 2 H-E-B fajita flour tortillas
+    cost: $0.21
+  - short: Eggs
+    name: 2 H-E-B cage-free large eggs
+    cost: $0.48
+  - short: Cheddar
+    name: 1/4 cup H-E-B shredded cheddar
+    cost: $0.37
+  total: $1.06
+  source: 'Per-plate cost = price ÷ servings on the label. Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: plate
+  title: Yogurt bowl
+  items:
+  - short: Yogurt
+    name: 3/4 cup H-E-B plain Greek yogurt
+    cost: $0.98
+  - short: Blueberries
+    name: 1 cup H-E-B frozen blueberries
+    cost: $0.84
+  - short: Peanut butter
+    name: 2 Tbsp H-E-B creamy peanut butter
+    cost: $0.16
+  total: $1.98
+  source: 'Per-plate cost = price ÷ servings on the label. Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: plate
+  title: PB toast + carrots
+  items:
+  - short: Bread
+    name: 2 slices H-E-B Round Top white bread
+    cost: $0.21
+  - short: Peanut butter
+    name: 2 Tbsp H-E-B creamy peanut butter
+    cost: $0.16
+  - short: Carrots
+    name: 1/2 cup H-E-B baby carrots
+    cost: $0.18
+  total: $0.55
+  source: 'Per-plate cost = price ÷ servings on the label. Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: text
+  title: How we priced it
+  body: Each item's heb.com price divided by the servings on its label. Labels say "about" for most, so treat these
+    as close, not exact. You still buy the whole package up front.
+  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: cta
+  title: Want the full price list?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'Three plates, three ingredients each, all under $2 a plate at H-E-B SoCo.
+
+
+  3 plates worth knowing:
+
+  • Breakfast tacos: 2 fajita flour tortillas, 2 eggs, 1/4 cup shredded cheddar: about $1.06.
+
+  • Yogurt bowl: 3/4 cup plain Greek yogurt, 1 cup frozen blueberries, 2 Tbsp peanut butter: about $1.98.
+
+  • PB toast + carrots: 2 slices white bread, 2 Tbsp peanut butter, 1/2 cup baby carrots: about $0.55.
+
+
+  Per-plate cost = package price ÷ servings on the label, so you still pay for the whole package up front.'
+cta: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+first_comment: 'Sources: heb.com product pages at SoCo H-E-B, Dec 5, 2026 (prices and label servings). Prices change;
+  check the shelf tag.'
+claims:
+- id: p_tacos
+  text: Taco plate costs
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-original-fajita-flour-tortillas-20-ct/324983
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Original Fajita Flour Tortillas 20 ct $2.12;
+      serving 1 tortilla (34g), 20 servings'
+  - url: https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-white-eggs-12-ct/325137
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Grade AA Cage Free Large White Eggs 12 ct
+      $2.86 ($0.24/ct)'
+  - url: https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Mild Cheddar Shredded Cheese 8 oz $2.98
+      ($0.37/oz); serving 1/4 cup (28g), about 8 servings'
+- id: p_bowl
+  text: Yogurt bowl costs
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-17g-protein-nonfat-greek-yogurt-plain-32-oz/1715428
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B 17g Protein Nonfat Greek Yogurt Plain 32
+      oz $4.88; serving 3/4 cup (170g), about 5 servings'
+  - url: https://www.heb.com/product-detail/h-e-b-frozen-blueberries-16-oz/126221
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Frozen Blueberries 16 oz $2.53; serving
+      1 cup (140g), about 3 servings'
+  - &id001
+    url: https://www.heb.com/product-detail/h-e-b-made-in-texas-creamy-peanut-butter-18-oz/1581938
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Made in Texas Creamy Peanut Butter 18 oz
+      $2.62; serving 2 Tbsp (32g), about 16 servings'
+- id: p_toast
+  text: Toast plate costs
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-round-top-large-white-enriched-sliced-bread-20-oz/395830
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Round Top Large White Enriched Sliced Bread
+      20 oz $2.48; serving 1 slice, about 24 servings'
+  - *id001
+  - url: https://www.heb.com/product-detail/h-e-b-fresh-baby-carrots-1-lb/4833574
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Fresh Baby Carrots 1 lb $0.89 ($0.06/oz);
+      serving 1/2 cup (85g), about 5 servings'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

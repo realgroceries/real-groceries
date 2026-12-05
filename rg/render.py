@@ -658,6 +658,8 @@ def slide_photo_title(spec, idx, n, post, swipe=True):
         lw = d.textlength(ln, font=fs)
         d.text(((W - lw) / 2, y), ln, font=fs, fill=PALETTE["butter"], stroke_width=4, stroke_fill=PALETTE["ink"])
         y += 60
+    if spec.get("source"):
+        _centered(d, spec["source"], font("medium", 26), 26, W, H - 170, PALETTE["cream"], stroke=2, max_w=W - 200)
     handle_tag(d, 80, H - 100)
     if swipe and idx < n:
         d.text((W - 250, H - 100), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])
@@ -1100,6 +1102,135 @@ def slide_inside(spec, idx, n, post):
     return img
 
 
+def slide_swap(spec, idx, n, post):
+    """'If you buy X, try Y': usual product on top, a thin rule, the swap below; prices and unit prices."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel"):
+        d.text((60, 30), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    half = (H - 120) // 2
+    for k, (tag, p, bg) in enumerate((("IF YOU BUY", spec["buy"], "#FFFFFF"), ("TRY", spec["try"], PALETTE["sage"]))):
+        y0 = 90 + k * (half + 10)
+        d.rounded_rectangle((50, y0, W - 50, y0 + half - 10), radius=30, fill=hexrgb(bg))
+        _pill(d, W // 2, y0 + 30, tag, PALETTE["tomato"] if k == 0 else PALETTE["field"], PALETTE["cream"], size=30)
+        fn = font("black", 60)
+        yy = y0 + 110
+        for ln in wrap(d, p["name"], fn, W - 200)[:2]:
+            lw = d.textlength(ln, font=fn)
+            d.text(((W - lw) / 2, yy), ln, font=fn, fill=PALETTE["ink"])
+            yy += 68
+        fs = font("semi", 34)
+        lw = d.textlength(p["size"], font=fs)
+        d.text(((W - lw) / 2, yy + 4), p["size"], font=fs, fill=PALETTE["ink"])
+        fp = font("black", 92)
+        line = p["price"]
+        lw = d.textlength(line, font=fp)
+        d.text(((W - lw) / 2, yy + 60), line, font=fp, fill=PALETTE["tomato"] if k == 0 else PALETTE["field"])
+        fu = font("xbold", 40)
+        lw = d.textlength(p["unit"], font=fu)
+        d.text(((W - lw) / 2, yy + 170), p["unit"], font=fu, fill=PALETTE["ink"])
+    if spec.get("note"):
+        _centered(d, spec["note"], font("bold", 30), 30, W, H - 120, PALETTE["field"], max_w=W - 120)
+    if spec.get("source"):
+        sf = font("regular", 22)
+        _centered(d, spec["source"], sf, 22, W, H - 44, PALETTE["ink"], max_w=W - 120)
+    return img
+
+
+PLATE_TINTS = [("blueberr", "#4B5C9E"), ("yogurt", "#F7F4EC"), ("egg", "#F6D77A"), ("tortilla", "#E9D3A6"),
+               ("carrot", "#F08A2E"), ("bread", "#E3C28F"), ("peanut", "#C99A5B"), ("cheddar", "#F2B33D")]
+
+
+def slide_plate(spec, idx, n, post):
+    """One plate: a drawn plate with its 3 ingredients, a cost line per ingredient, the plate total."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel"):
+        d.text((60, 30), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    f, lines, size = fit_text(d, spec["title"], "black", W - 160, 160, start=80)
+    y = int(draw_lines(d, (80, 90), lines, f, PALETTE["field"], size)) + 10
+    cx, cy, r = W // 2, y + 300, 285
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=(255, 255, 255), outline=hexrgb("#D8D2C4"), width=6)
+    d.ellipse((cx - r + 40, cy - r + 40, cx + r - 40, cy + r - 40), outline=hexrgb("#ECE6D8"), width=4)
+    items = spec["items"][:3]
+    tints = [next((c for k2, c in PLATE_TINTS + BOWL_TINTS if k2 in it["short"].lower()), "#E9C46A") for it in items]
+    for k, it in enumerate(items):
+        a = -1.5708 + k * 2.0944
+        px, py = cx + int(135 * np.cos(a)), cy + int(135 * np.sin(a))
+        d.ellipse((px - 112, py - 112, px + 112, py + 112), fill=hexrgb(tints[k]), outline=hexrgb("#BDB6A8"), width=3)
+        lab = it["short"]
+        fl = font("xbold", 30)
+        lw = d.textlength(lab, font=fl)
+        d.rounded_rectangle((px - lw / 2 - 12, py - 22, px + lw / 2 + 12, py + 22), radius=20, fill=(255, 255, 255))
+        d.text((px - lw / 2, py - 18), lab, font=fl, fill=PALETTE["ink"])
+    y = cy + r + 50
+    fr, fc = font("semi", 34), font("xbold", 36)
+    for it in items:
+        d.text((80, y), it["name"], font=fr, fill=PALETTE["ink"])
+        lw = d.textlength(it["cost"], font=fc)
+        d.text((W - 80 - lw, y), it["cost"], font=fc, fill=PALETTE["ink"])
+        y += 52
+    d.line((80, y + 6, W - 80, y + 6), fill=hexrgb(PALETTE["ink"]), width=3)
+    ft = font("black", 64)
+    tot = spec["total"]
+    d.text((80, y + 24), "Per plate", font=font("black", 48), fill=PALETTE["field"])
+    lw = d.textlength(tot, font=ft)
+    d.text((W - 80 - lw, y + 14), tot, font=ft, fill=PALETTE["tomato"])
+    if spec.get("source"):
+        _centered(d, spec["source"], font("regular", 22), 22, W, H - 70, PALETTE["ink"], max_w=W - 120)
+    return img
+
+
+def slide_store(spec, idx, n, post):
+    """'Store it right': one food, fridge and freezer times side by side, one tip, the source."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel"):
+        d.text((60, 30), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    f, lines, size = fit_text(d, spec["title"], "black", W - 160, 260, start=100)
+    y = int(draw_lines(d, (80, 110), lines, f, PALETTE["field"], size)) + 40
+    cw = (W - 160 - 30) // 2
+    for k, (lab, val, bg) in enumerate((("FRIDGE · 40°F", spec["fridge"], "#D8ECF5"), ("FREEZER · 0°F", spec["freezer"], "#E6E2F3"))):
+        x = 80 + k * (cw + 30)
+        d.rounded_rectangle((x, y, x + cw, y + 560), radius=30, fill=hexrgb(bg))
+        _pill(d, x + cw // 2, y + 30, lab, PALETTE["field"], PALETTE["cream"], size=26)
+        fv, vl, vs = fit_text(d, val, "black", cw - 50, 380, start=84)
+        yy = y + 120 + max(0, (380 - len(vl) * vs * 1.08) / 2)
+        for ln in vl:
+            lw = d.textlength(ln, font=fv)
+            d.text((x + (cw - lw) / 2, yy), ln, font=fv, fill=PALETTE["ink"])
+            yy += int(vs * 1.08)
+    y += 610
+    if spec.get("tip"):
+        _centered(d, spec["tip"], font("bold", 40), 40, W, y, PALETTE["ink"], max_w=W - 160)
+    if spec.get("source"):
+        _centered(d, spec["source"], font("regular", 24), 24, W, H - 80, PALETTE["ink"], max_w=W - 120)
+    return img
+
+
+def badge(img: Image.Image, cover: bool = False) -> Image.Image:
+    """Small round RG badge top right on every carousel slide; '<<< SWIPE' beside it on the cover."""
+    W, _ = img.size
+    d = ImageDraw.Draw(img)
+    r = 30
+    cx, cy = W - 36 - r, 18 + r
+    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=hexrgb(PALETTE["field"]), outline=hexrgb(PALETTE["cream"]), width=3)
+    fb = font("black", 26)
+    lw = d.textlength("RG", font=fb)
+    d.text((cx - lw / 2, cy - 16), "RG", font=fb, fill=PALETTE["cream"])
+    if cover:
+        fs = font("black", 28)
+        t = "<<< SWIPE"
+        tw = d.textlength(t, font=fs)
+        x1 = cx - r - 14
+        d.rounded_rectangle((x1 - tw - 32, cy - 24, x1, cy + 24), radius=24, fill=hexrgb(PALETTE["butter"]))
+        d.text((x1 - tw - 16, cy - 17), t, font=fs, fill=PALETTE["ink"])
+    return img
+
+
 def slide_bowls(spec, idx, n, post):
     """Then-vs-now style: two products, every ingredient in its own bowl, in label order."""
     W, H = SLIDE_SIZE
@@ -1262,6 +1393,12 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_bowls(spec, idx, n, post)
     if kind == "inside":
         return slide_inside(spec, idx, n, post)
+    if kind == "swap":
+        return slide_swap(spec, idx, n, post)
+    if kind == "plate":
+        return slide_plate(spec, idx, n, post)
+    if kind == "store":
+        return slide_store(spec, idx, n, post)
     if kind == "expose":
         return slide_expose(spec, idx, n, post, swipe)
     if kind == "cart":
@@ -1335,7 +1472,7 @@ def render_carousel(post: dict, out_dir: Path) -> dict:
     slides = [dict(post["slides"][0], title=hook["screen"])] + post["slides"][1:]
     paths = []
     for i, s in enumerate(slides, start=1):
-        img = slide(s, i, len(slides), post)
+        img = badge(slide(s, i, len(slides), post, swipe=i > 1), cover=i == 1)
         p = out_dir / f"{post['id']}-{i:02d}.jpg"
         img.save(p, quality=93)
         paths.append(str(p))

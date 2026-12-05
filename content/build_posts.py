@@ -442,7 +442,7 @@ post(id="d07a-store-vs-name-brand", day=18, slot="A", format="reel", series="sma
      claims=[claim("prices", "CM $5.98 vs Vital $7.46 regular", "price", HEB_PASTURE),
              claim("hq", "Vital Farms HQ in Austin", "general", S["sec_vital"])])
 
-post(id="d07b-austin-markets", day=7, slot="B", format="carousel", series="ask_austin",
+post(id="d07b-austin-markets", day=28, slot="B", format="carousel", series="ask_austin",
      topic="Austin farmers markets this winter, and which one people use",
      hooks=[H("local", "Austin's farmers markets changed this month"),
             H("question", "Which Austin farmers market do you actually shop?"),
@@ -577,7 +577,7 @@ post(id="d10a-farm-veg-sweet-potato", day=26, slot="A", format="reel", series="f
                         "Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"],
      claims=[claim("prices", "per-pound prices", "price")])
 
-post(id="d10b-ask-find-locally", day=24, slot="B", format="carousel", series="ask_austin",
+post(id="d10b-ask-find-locally", day=30, slot="B", format="carousel", series="ask_austin",
      topic="What do you want to find locally? (guide demand test)",
      hooks=[H("question", "What do you wish you could find locally in Austin?"),
             H("local", "Help us build a free Austin local food guide"),
@@ -1748,7 +1748,7 @@ post(id="v11-chicken-cuts-prices", day=8, slot="B", format="carousel", series="s
 
 RB = ["Beef", "Water", "Cultured dextrose", "Salt", "Honey", "Cultured celery juice", "Vinegar", "Sodium phosphates",
       "Cherry powder", "Dried garlic", "Caramel color"]
-post(id="v12-bowls-roast-beef", day=9, slot="B", format="carousel", series="label_breakdown",
+post(id="v12-bowls-roast-beef", day=29, slot="B", format="carousel", series="label_breakdown",
      topic="Packaged deli roast beef vs home-roasted, every ingredient in its own bowl",
      hooks=[H("number", "Packaged roast beef: 11 ingredients. Home-roasted: 3.", "Roast beef: 11 ingredients vs 3"),
             H("question", "What's in a pack of deli roast beef?"),
@@ -1950,6 +1950,219 @@ post(id="v16-inside-gatorade", day=16, slot="B", format="carousel", series="labe
              claim("gat_nutr", "140 calories, 34 g added sugars, 270 mg sodium per bottle", "general", S9["gat_publix"]),
              claim("rosin", "Glycerol ester of rosin: density of citrus oils, max 100 ppm", "definition", S9["cfr_rosin"]),
              claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
+
+
+# =========================================================== @nourishing formats (Dec 5, John approved ranks 1-6)
+KEYWORD_CTA = "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
+
+
+def tcap(hook, label, bullets, closer):
+    """Caption template: hook line, 'N <label> worth knowing:', 'Label: one sentence' bullets, closing line."""
+    lines = [hook, "", f"{len(bullets)} {label} worth knowing:"]
+    lines += [f"• {k}: {v}" for k, v in bullets]
+    return "\n".join(lines + ["", closer])
+
+
+C7 = "2026-12-05"
+HEB = "heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: "
+S10 = {
+    "quaker": src("https://www.heb.com/product-detail/quaker-instant-oatmeal-original-10-ct/103484", "retailer_listing",
+                  HEB + "Quaker Instant Oatmeal - Original, 10 ct, $2.97 ($0.30/ct); serving 1 packet (28g); ingredients "
+                  "Whole Grain Oats, Calcium Carbonate, Salt, Reduced Iron", C7),
+    "oats": src("https://www.heb.com/product-detail/h-e-b-old-fashioned-oats-42-oz/1527031", "retailer_listing",
+                HEB + "H-E-B Old Fashioned Oats 42 oz $3.99 ($0.10/oz); serving 1/2 cup (40g), about 30 servings", C7),
+    "minute": src("https://www.heb.com/product-detail/minute-instant-white-rice-14-oz/1088685", "retailer_listing",
+                  HEB + "Minute Instant White Rice 14 oz $2.74 ($0.20/oz); ingredients Precooked Long Grain Rice", C7),
+    "rice": src("https://www.heb.com/product-detail/h-e-b-enriched-long-grain-white-rice-2-lbs/127178", "retailer_listing",
+                HEB + "H-E-B Enriched Long Grain White Rice 2 lbs $1.82 ($0.06/oz)", C7),
+    "petite": src("https://www.heb.com/product-detail/h-e-b-fresh-sweet-petite-baby-carrots-12-oz/4833592", "retailer_listing",
+                  HEB + "H-E-B Fresh Sweet Petite Baby Carrots 12 oz $2.04 ($0.17/oz)", C7),
+    "baby": src("https://www.heb.com/product-detail/h-e-b-fresh-baby-carrots-1-lb/4833574", "retailer_listing",
+                HEB + "H-E-B Fresh Baby Carrots 1 lb $0.89 ($0.06/oz); serving 1/2 cup (85g), about 5 servings", C7),
+    "shred": src("https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182", "retailer_listing",
+                 HEB + "H-E-B Mild Cheddar Shredded Cheese 8 oz $2.98 ($0.37/oz); serving 1/4 cup (28g), about 8 servings", C7),
+    "block": src("https://www.heb.com/product-detail/h-e-b-mild-cheddar-cheese-8-oz/127743", "retailer_listing",
+                 HEB + "H-E-B Mild Cheddar Cheese (block) 8 oz $2.98 ($0.37/oz)", C7),
+    "eggs": src("https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-white-eggs-12-ct/325137", "retailer_listing",
+                HEB + "H-E-B Grade AA Cage Free Large White Eggs 12 ct $2.86 ($0.24/ct)", C7),
+    "bread": src("https://www.heb.com/product-detail/h-e-b-round-top-large-white-enriched-sliced-bread-20-oz/395830",
+                 "retailer_listing", HEB + "H-E-B Round Top Large White Enriched Sliced Bread 20 oz $2.48; serving 1 slice, "
+                 "about 24 servings", C7),
+    "yog": src("https://www.heb.com/product-detail/h-e-b-17g-protein-nonfat-greek-yogurt-plain-32-oz/1715428",
+               "retailer_listing", HEB + "H-E-B 17g Protein Nonfat Greek Yogurt Plain 32 oz $4.88; serving 3/4 cup (170g), "
+               "about 5 servings", C7),
+    "blue": src("https://www.heb.com/product-detail/h-e-b-frozen-blueberries-16-oz/126221", "retailer_listing",
+                HEB + "H-E-B Frozen Blueberries 16 oz $2.53; serving 1 cup (140g), about 3 servings", C7),
+    "pb": src("https://www.heb.com/product-detail/h-e-b-made-in-texas-creamy-peanut-butter-18-oz/1581938", "retailer_listing",
+              HEB + "H-E-B Made in Texas Creamy Peanut Butter 18 oz $2.62; serving 2 Tbsp (32g), about 16 servings", C7),
+    "tort": src("https://www.heb.com/product-detail/h-e-b-original-fajita-flour-tortillas-20-ct/324983", "retailer_listing",
+                HEB + "H-E-B Original Fajita Flour Tortillas 20 ct $2.12; serving 1 tortilla (34g), 20 servings", C7),
+    "cold": src("https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts", "standard",
+                "FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in shell "
+                "3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2 days / "
+                "9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to 2 months; "
+                "freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely", C7),
+}
+SRC_HEB = "Prices: heb.com, SoCo H-E-B, Dec 5, 2026"
+
+post(id="v17-swaps-heb", day=9, slot="B", format="carousel", series="better_swaps",
+     topic="If you buy these, try these: three cheaper swaps at H-E-B SoCo, price and unit price",
+     hooks=[H("number", "If you buy these, try these instead", "If you buy these, try these"),
+            H("question", "Paying for convenience at H-E-B?"),
+            H("local", "3 swaps at H-E-B SoCo, priced")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "3 swaps, priced at H-E-B SoCo", "photo_query": "grocery shopping"},
+         {"type": "swap", "buy": {"name": "Quaker Instant Oatmeal, Original", "size": "10 packets × 28 g", "price": "$2.97",
+                                   "unit": "$0.30 per oz"},
+          "try": {"name": "H-E-B Old Fashioned Oats", "size": "42 oz canister", "price": "$3.99", "unit": "$0.10 per oz"},
+          "note": "Instant label: whole grain oats, calcium carbonate, salt, reduced iron.", "source": SRC_HEB},
+         {"type": "swap", "buy": {"name": "Minute Instant White Rice", "size": "14 oz", "price": "$2.74", "unit": "$0.20 per oz"},
+          "try": {"name": "H-E-B Long Grain White Rice", "size": "2 lb bag", "price": "$1.82", "unit": "$0.06 per oz"},
+          "note": "Minute's label: precooked long grain rice. Prices are per ounce, dry.", "source": SRC_HEB},
+         {"type": "swap", "buy": {"name": "H-E-B Sweet Petite Baby Carrots", "size": "12 oz", "price": "$2.04",
+                                   "unit": "$0.17 per oz"},
+          "try": {"name": "H-E-B Fresh Baby Carrots", "size": "1 lb bag", "price": "$0.89", "unit": "$0.06 per oz"},
+          "source": SRC_HEB},
+         {"type": "text", "title": "Not every swap saves",
+          "body": "H-E-B mild cheddar costs $0.37 per oz shredded and $0.37 per oz as a block (8 oz each). "
+                  "Check the unit price before you switch.",
+          "source": SRC_HEB},
+         {"type": "cta", "title": "Want the full price list?", "body": KEYWORD_CTA}],
+     caption=tcap("Three swaps at H-E-B SoCo, checked on heb.com Dec 5.", "swaps",
+                  [("Oatmeal", "Quaker Instant Original is $0.30/oz (10 packets × 28 g); H-E-B Old Fashioned Oats "
+                                "is $0.10/oz."),
+                   ("Rice", "Minute Instant White Rice is $0.20/oz; H-E-B Long Grain White Rice is $0.06/oz."),
+                   ("Carrots", "H-E-B Sweet Petite Baby Carrots are $0.17/oz; regular H-E-B baby carrots are $0.06/oz.")],
+                  "One that doesn't save: H-E-B shredded and block mild cheddar are both $0.37/oz. "
+                  "Prices may vary in store."),
+     cta=KEYWORD_CTA,
+     first_comment="Sources: heb.com product pages at SoCo H-E-B, Dec 5, 2026. Quaker per-oz price = $2.97 / (10 × 28 g). "
+                   "Prices change; check the shelf tag.",
+     claims=[claim("p_oat", "Oatmeal prices", "price", S10["quaker"], S10["oats"]),
+             claim("p_rice", "Rice prices", "price", S10["minute"], S10["rice"]),
+             claim("p_car", "Carrot prices", "price", S10["petite"], S10["baby"]),
+             claim("p_ched", "Cheddar shredded vs block", "price", S10["shred"], S10["block"])])
+
+PL = "Per-plate cost = price ÷ servings on the label. " + SRC_HEB
+post(id="v18-plates-under-2", day=7, slot="B", format="carousel", series="smart_tip",
+     topic="Three 3-ingredient plates under $2 each, priced at H-E-B SoCo",
+     hooks=[H("number", "3 plates under $2 at H-E-B", "3 plates under $2 at H-E-B"),
+            H("question", "What does a $1 plate look like at H-E-B?"),
+            H("local", "Three H-E-B plates, priced per plate")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "3 ingredients each, priced at H-E-B SoCo", "photo_query": "breakfast plate"},
+         {"type": "plate", "title": "Breakfast tacos",
+          "items": [{"short": "Tortillas", "name": "2 H-E-B fajita flour tortillas", "cost": "$0.21"},
+                    {"short": "Eggs", "name": "2 H-E-B cage-free large eggs", "cost": "$0.48"},
+                    {"short": "Cheddar", "name": "1/4 cup H-E-B shredded cheddar", "cost": "$0.37"}],
+          "total": "$1.06", "source": PL},
+         {"type": "plate", "title": "Yogurt bowl",
+          "items": [{"short": "Yogurt", "name": "3/4 cup H-E-B plain Greek yogurt", "cost": "$0.98"},
+                    {"short": "Blueberries", "name": "1 cup H-E-B frozen blueberries", "cost": "$0.84"},
+                    {"short": "Peanut butter", "name": "2 Tbsp H-E-B creamy peanut butter", "cost": "$0.16"}],
+          "total": "$1.98", "source": PL},
+         {"type": "plate", "title": "PB toast + carrots",
+          "items": [{"short": "Bread", "name": "2 slices H-E-B Round Top white bread", "cost": "$0.21"},
+                    {"short": "Peanut butter", "name": "2 Tbsp H-E-B creamy peanut butter", "cost": "$0.16"},
+                    {"short": "Carrots", "name": "1/2 cup H-E-B baby carrots", "cost": "$0.18"}],
+          "total": "$0.55", "source": PL},
+         {"type": "text", "title": "How we priced it",
+          "body": "Each item's heb.com price divided by the servings on its label. Labels say \"about\" for most, "
+                  "so treat these as close, not exact. You still buy the whole package up front.",
+          "source": SRC_HEB},
+         {"type": "cta", "title": "Want the full price list?", "body": KEYWORD_CTA}],
+     caption=tcap("Three plates, three ingredients each, all under $2 a plate at H-E-B SoCo.", "plates",
+                  [("Breakfast tacos", "2 fajita flour tortillas, 2 eggs, 1/4 cup shredded cheddar: about $1.06."),
+                   ("Yogurt bowl", "3/4 cup plain Greek yogurt, 1 cup frozen blueberries, 2 Tbsp peanut butter: about "
+                                   "$1.98."),
+                   ("PB toast + carrots", "2 slices white bread, 2 Tbsp peanut butter, 1/2 cup baby carrots: about $0.55.")],
+                  "Per-plate cost = package price ÷ servings on the label, so you still pay for the whole package "
+                  "up front."),
+     cta=KEYWORD_CTA,
+     first_comment="Sources: heb.com product pages at SoCo H-E-B, Dec 5, 2026 (prices and label servings). "
+                   "Prices change; check the shelf tag.",
+     claims=[claim("p_tacos", "Taco plate costs", "price", S10["tort"], S10["eggs"], S10["shred"]),
+             claim("p_bowl", "Yogurt bowl costs", "price", S10["yog"], S10["blue"], S10["pb"]),
+             claim("p_toast", "Toast plate costs", "price", S10["bread"], S10["pb"], S10["baby"])])
+
+post(id="v19-wtf-terms", day=24, slot="B", format="carousel", series="better_swaps",
+     topic="wtf is it: five confusing grocery label terms, one per slide, with the federal definition",
+     hooks=[H("question", "wtf do these labels mean?", "wtf do these labels mean?"),
+            H("number", "5 grocery labels, decoded"),
+            H("myth", "Most label words don't mean what you think")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "style": "wtf", "title": "", "sub": "5 labels, decoded", "photo_query": "grocery aisle"},
+         {"type": "photo_title", "style": "wtf", "title": "wtf is sell-by?", "photo_query": "milk carton",
+          "sub": "A date for the store's display, not a safety date.", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "photo_title", "style": "wtf", "title": "wtf is pasture-raised?", "photo_query": "hens farm",
+          "sub": "No federal rule sets how much pasture. Look for a certifier.",
+          "source": "FSIS notice, Sept 10, 2024"},
+         {"type": "photo_title", "style": "wtf", "title": "wtf is \"natural\"?", "photo_query": "raw meat",
+          "sub": "On meat and poultry: no artificial ingredients or added color, minimally processed.",
+          "source": "USDA FSIS labeling terms"},
+         {"type": "photo_title", "style": "wtf", "title": "wtf is unit price?", "photo_query": "supermarket shelf",
+          "sub": "Price per ounce or pound, so you can compare sizes and brands.",
+          "source": "NIST Handbook 130 (2026)"},
+         {"type": "photo_title", "style": "wtf", "title": "wtf is Product of USA?", "photo_query": "beef",
+          "sub": "On meat, poultry and eggs: born, raised, slaughtered and processed in the US.",
+          "source": "FSIS final rule, in force Jan 1, 2026"},
+         {"type": "cta", "title": "Which label should we decode next?", "body": KEYWORD_CTA}],
+     caption=tcap("Five label words people pay extra for, and what they mean.", "labels",
+                  [("Sell-by", "tells the store how long to display the product; it isn't a safety date (FSIS)."),
+                   ("Pasture-raised", "no federal rule sets how much pasture; a third-party certifier sets one (FSIS, 2024)."),
+                   ("Natural", "on meat and poultry, no artificial ingredients or added color and minimally processed (FSIS)."),
+                   ("Unit price", "the price per ounce or pound, for comparing sizes and brands (NIST Handbook 130)."),
+                   ("Product of USA", "on meat, poultry and eggs, born, raised, slaughtered and processed in the US since "
+                                      "Jan 1, 2026 (FSIS).")],
+                  "Photos are stock photos."),
+     cta=KEYWORD_CTA,
+     first_comment="Sources: FSIS Food Product Dating; FSIS Federal Register notice Sept 10, 2024; FSIS meat and poultry "
+                   "labeling terms; NIST Handbook 130 (2026) unit pricing; FSIS final rule Mar 18, 2024.",
+     claims=[claim("sellby", "Sell-by is not a safety date", "definition", S3["dating"]),
+             claim("pasture", "No federal pasture-raised standard", "definition", S["fr_2024"]),
+             claim("natural", "FSIS natural definition", "definition", S["fsis_terms"]),
+             claim("unit", "Unit price definition", "definition", S["nist"]),
+             claim("pusa", "Product of USA rule", "definition", S3["pusa"])])
+
+ST = "FoodSafety.gov cold food storage chart"
+post(id="e07-store-it-right", evergreen=True, priority=2, format="carousel", series="evergreen",
+     topic="Store it right, waste less: fridge and freezer times for five foods",
+     hooks=[H("number", "Store it right, waste less", "Store it right, waste less"),
+            H("question", "How long does it really last in the fridge?"),
+            H("warning", "Stop tossing food you could have frozen")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "photo_title", "title": "", "sub": "Fridge vs freezer, five foods", "photo_query": "refrigerator food"},
+         {"type": "store", "title": "Raw eggs in the shell", "fridge": "3 to 5 weeks", "freezer": "Don't freeze in shell",
+          "tip": "To freeze, beat yolks and whites together first.", "source": ST},
+         {"type": "store", "title": "Ground beef or turkey", "fridge": "1 to 2 days", "freezer": "3 to 4 months",
+          "tip": "Not cooking it in 2 days? Freeze it the day you buy it.", "source": ST},
+         {"type": "store", "title": "Chicken pieces", "fridge": "1 to 2 days", "freezer": "9 months", "source": ST},
+         {"type": "store", "title": "Bacon", "fridge": "1 week", "freezer": "1 month", "source": ST},
+         {"type": "store", "title": "Lunch meat", "fridge": "3 to 5 days once opened", "freezer": "1 to 2 months",
+          "tip": "Unopened: 2 weeks in the fridge.", "source": ST},
+         {"type": "text", "title": "Freezer times are for quality",
+          "body": "Food kept frozen at 0°F stays safe indefinitely. The freezer times above are for best quality.",
+          "source": ST},
+         {"type": "cta", "title": "Which food should we do next?", "body": KEYWORD_CTA}],
+     caption=tcap("Fridge vs freezer for five foods people toss the most. Fridge at 40°F or below, freezer at 0°F.",
+                  "storage times",
+                  [("Raw eggs", "3 to 5 weeks in the fridge; don't freeze them in the shell."),
+                   ("Ground meat", "1 to 2 days in the fridge, 3 to 4 months frozen."),
+                   ("Chicken pieces", "1 to 2 days in the fridge, 9 months frozen."),
+                   ("Bacon", "1 week in the fridge, 1 month frozen."),
+                   ("Lunch meat", "3 to 5 days once opened, 2 weeks unopened, 1 to 2 months frozen.")],
+                  "Freezer times are for quality; food kept at 0°F stays safe indefinitely."),
+     cta=KEYWORD_CTA,
+     first_comment="Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
+     claims=[claim("store", "Fridge and freezer times", "definition", S10["cold"])])
 
 
 def write():

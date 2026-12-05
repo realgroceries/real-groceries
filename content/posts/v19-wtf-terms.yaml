@@ -1,0 +1,133 @@
+id: v19-wtf-terms
+day: 24
+slot: B
+format: carousel
+series: better_swaps
+topic: 'wtf is it: five confusing grocery label terms, one per slide, with the federal definition'
+hooks:
+- style: question
+  say: wtf do these labels mean?
+  screen: wtf do these labels mean?
+- style: number
+  say: 5 grocery labels, decoded
+  screen: 5 grocery labels, decoded
+- style: myth
+  say: Most label words don't mean what you think
+  screen: Most label words don't mean what you think
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  style: wtf
+  title: ''
+  sub: 5 labels, decoded
+  photo_query: grocery aisle
+- type: photo_title
+  style: wtf
+  title: wtf is sell-by?
+  photo_query: milk carton
+  sub: A date for the store's display, not a safety date.
+  source: USDA FSIS, Food Product Dating
+- type: photo_title
+  style: wtf
+  title: wtf is pasture-raised?
+  photo_query: hens farm
+  sub: No federal rule sets how much pasture. Look for a certifier.
+  source: FSIS notice, Sept 10, 2024
+- type: photo_title
+  style: wtf
+  title: wtf is "natural"?
+  photo_query: raw meat
+  sub: 'On meat and poultry: no artificial ingredients or added color, minimally processed.'
+  source: USDA FSIS labeling terms
+- type: photo_title
+  style: wtf
+  title: wtf is unit price?
+  photo_query: supermarket shelf
+  sub: Price per ounce or pound, so you can compare sizes and brands.
+  source: NIST Handbook 130 (2026)
+- type: photo_title
+  style: wtf
+  title: wtf is Product of USA?
+  photo_query: beef
+  sub: 'On meat, poultry and eggs: born, raised, slaughtered and processed in the US.'
+  source: FSIS final rule, in force Jan 1, 2026
+- type: cta
+  title: Which label should we decode next?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'Five label words people pay extra for, and what they mean.
+
+
+  5 labels worth knowing:
+
+  • Sell-by: tells the store how long to display the product; it isn''t a safety date (FSIS).
+
+  • Pasture-raised: no federal rule sets how much pasture; a third-party certifier sets one (FSIS, 2024).
+
+  • Natural: on meat and poultry, no artificial ingredients or added color and minimally processed (FSIS).
+
+  • Unit price: the price per ounce or pound, for comparing sizes and brands (NIST Handbook 130).
+
+  • Product of USA: on meat, poultry and eggs, born, raised, slaughtered and processed in the US since Jan 1, 2026
+  (FSIS).
+
+
+  Photos are stock photos.'
+cta: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+first_comment: 'Sources: FSIS Food Product Dating; FSIS Federal Register notice Sept 10, 2024; FSIS meat and poultry
+  labeling terms; NIST Handbook 130 (2026) unit pricing; FSIS final rule Mar 18, 2024.'
+claims:
+- id: sellby
+  text: Sell-by is not a safety date
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used
+      By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for
+      inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula;
+      product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the
+      refrigerator, not in the door'
+- id: pasture
+  text: No federal pasture-raised standard
+  type: definition
+  sources:
+  - url: https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule'
+- id: natural
+  text: FSIS natural definition
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed'
+- id: unit
+  text: Unit price definition
+  type: definition
+  sources:
+  - url: https://www.nist.gov/document/2026-hb-130-section-iv-c
+    checked: '2026-12-02'
+    kind: standard
+    evidence: 'NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands;
+      applies where stores provide unit pricing'
+- id: pusa
+  text: Product of USA rule
+  type: definition
+  sources:
+  - url: https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm
+    checked: '2026-12-03'
+    kind: standard
+    evidence: 'FSIS final rule, Mar 18, 2024: ''Product of USA'' and ''Made in the USA'' on meat, poultry and egg
+      products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026'
+series_label: BETTER SWAPS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

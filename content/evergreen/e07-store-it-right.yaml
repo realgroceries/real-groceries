@@ -1,0 +1,97 @@
+id: e07-store-it-right
+evergreen: true
+priority: 2
+format: carousel
+series: evergreen
+topic: 'Store it right, waste less: fridge and freezer times for five foods'
+hooks:
+- style: number
+  say: Store it right, waste less
+  screen: Store it right, waste less
+- style: question
+  say: How long does it really last in the fridge?
+  screen: How long does it really last in the fridge?
+- style: warning
+  say: Stop tossing food you could have frozen
+  screen: Stop tossing food you could have frozen
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: Fridge vs freezer, five foods
+  photo_query: refrigerator food
+- type: store
+  title: Raw eggs in the shell
+  fridge: 3 to 5 weeks
+  freezer: Don't freeze in shell
+  tip: To freeze, beat yolks and whites together first.
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Ground beef or turkey
+  fridge: 1 to 2 days
+  freezer: 3 to 4 months
+  tip: Not cooking it in 2 days? Freeze it the day you buy it.
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Chicken pieces
+  fridge: 1 to 2 days
+  freezer: 9 months
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Bacon
+  fridge: 1 week
+  freezer: 1 month
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Lunch meat
+  fridge: 3 to 5 days once opened
+  freezer: 1 to 2 months
+  tip: 'Unopened: 2 weeks in the fridge.'
+  source: FoodSafety.gov cold food storage chart
+- type: text
+  title: Freezer times are for quality
+  body: Food kept frozen at 0°F stays safe indefinitely. The freezer times above are for best quality.
+  source: FoodSafety.gov cold food storage chart
+- type: cta
+  title: Which food should we do next?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'Fridge vs freezer for five foods people toss the most. Fridge at 40°F or below, freezer at 0°F.
+
+
+  5 storage times worth knowing:
+
+  • Raw eggs: 3 to 5 weeks in the fridge; don''t freeze them in the shell.
+
+  • Ground meat: 1 to 2 days in the fridge, 3 to 4 months frozen.
+
+  • Chicken pieces: 1 to 2 days in the fridge, 9 months frozen.
+
+  • Bacon: 1 week in the fridge, 1 month frozen.
+
+  • Lunch meat: 3 to 5 days once opened, 2 weeks unopened, 1 to 2 months frozen.
+
+
+  Freezer times are for quality; food kept at 0°F stays safe indefinitely.'
+cta: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+first_comment: 'Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.'
+claims:
+- id: store
+  text: Fridge and freezer times
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-05'
+    kind: standard
+    evidence: 'FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in
+      shell 3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2
+      days / 9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to
+      2 months; freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely'
+series_label: GROCERY BASICS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

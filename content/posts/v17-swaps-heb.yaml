@@ -1,0 +1,149 @@
+id: v17-swaps-heb
+day: 9
+slot: B
+format: carousel
+series: better_swaps
+topic: 'If you buy these, try these: three cheaper swaps at H-E-B SoCo, price and unit price'
+hooks:
+- style: number
+  say: If you buy these, try these instead
+  screen: If you buy these, try these
+- style: question
+  say: Paying for convenience at H-E-B?
+  screen: Paying for convenience at H-E-B?
+- style: local
+  say: 3 swaps at H-E-B SoCo, priced
+  screen: 3 swaps at H-E-B SoCo, priced
+chosen_hook: 0
+slideshow: false
+slides:
+- type: photo_title
+  title: ''
+  sub: 3 swaps, priced at H-E-B SoCo
+  photo_query: grocery shopping
+- type: swap
+  buy:
+    name: Quaker Instant Oatmeal, Original
+    size: 10 packets × 28 g
+    price: $2.97
+    unit: $0.30 per oz
+  try:
+    name: H-E-B Old Fashioned Oats
+    size: 42 oz canister
+    price: $3.99
+    unit: $0.10 per oz
+  note: 'Instant label: whole grain oats, calcium carbonate, salt, reduced iron.'
+  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: swap
+  buy:
+    name: Minute Instant White Rice
+    size: 14 oz
+    price: $2.74
+    unit: $0.20 per oz
+  try:
+    name: H-E-B Long Grain White Rice
+    size: 2 lb bag
+    price: $1.82
+    unit: $0.06 per oz
+  note: 'Minute''s label: precooked long grain rice. Prices are per ounce, dry.'
+  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: swap
+  buy:
+    name: H-E-B Sweet Petite Baby Carrots
+    size: 12 oz
+    price: $2.04
+    unit: $0.17 per oz
+  try:
+    name: H-E-B Fresh Baby Carrots
+    size: 1 lb bag
+    price: $0.89
+    unit: $0.06 per oz
+  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: text
+  title: Not every swap saves
+  body: H-E-B mild cheddar costs $0.37 per oz shredded and $0.37 per oz as a block (8 oz each). Check the unit price
+    before you switch.
+  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: cta
+  title: Want the full price list?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'Three swaps at H-E-B SoCo, checked on heb.com Dec 5.
+
+
+  3 swaps worth knowing:
+
+  • Oatmeal: Quaker Instant Original is $0.30/oz (10 packets × 28 g); H-E-B Old Fashioned Oats is $0.10/oz.
+
+  • Rice: Minute Instant White Rice is $0.20/oz; H-E-B Long Grain White Rice is $0.06/oz.
+
+  • Carrots: H-E-B Sweet Petite Baby Carrots are $0.17/oz; regular H-E-B baby carrots are $0.06/oz.
+
+
+  One that doesn''t save: H-E-B shredded and block mild cheddar are both $0.37/oz. Prices may vary in store.'
+cta: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+first_comment: 'Sources: heb.com product pages at SoCo H-E-B, Dec 5, 2026. Quaker per-oz price = $2.97 / (10 × 28
+  g). Prices change; check the shelf tag.'
+claims:
+- id: p_oat
+  text: Oatmeal prices
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/quaker-instant-oatmeal-original-10-ct/103484
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: Quaker Instant Oatmeal - Original, 10 ct, $2.97
+      ($0.30/ct); serving 1 packet (28g); ingredients Whole Grain Oats, Calcium Carbonate, Salt, Reduced Iron'
+  - url: https://www.heb.com/product-detail/h-e-b-old-fashioned-oats-42-oz/1527031
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Old Fashioned Oats 42 oz $3.99 ($0.10/oz);
+      serving 1/2 cup (40g), about 30 servings'
+- id: p_rice
+  text: Rice prices
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/minute-instant-white-rice-14-oz/1088685
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: Minute Instant White Rice 14 oz $2.74 ($0.20/oz);
+      ingredients Precooked Long Grain Rice'
+  - url: https://www.heb.com/product-detail/h-e-b-enriched-long-grain-white-rice-2-lbs/127178
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Enriched Long Grain White Rice 2 lbs $1.82
+      ($0.06/oz)'
+- id: p_car
+  text: Carrot prices
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-fresh-sweet-petite-baby-carrots-12-oz/4833592
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Fresh Sweet Petite Baby Carrots 12 oz $2.04
+      ($0.17/oz)'
+  - url: https://www.heb.com/product-detail/h-e-b-fresh-baby-carrots-1-lb/4833574
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Fresh Baby Carrots 1 lb $0.89 ($0.06/oz);
+      serving 1/2 cup (85g), about 5 servings'
+- id: p_ched
+  text: Cheddar shredded vs block
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Mild Cheddar Shredded Cheese 8 oz $2.98
+      ($0.37/oz); serving 1/4 cup (28g), about 8 servings'
+  - url: https://www.heb.com/product-detail/h-e-b-mild-cheddar-cheese-8-oz/127743
+    checked: '2026-12-05'
+    kind: retailer_listing
+    evidence: 'heb.com, store SoCo H-E-B, Dec 5 2026 ~2:20 PM CT: H-E-B Mild Cheddar Cheese (block) 8 oz $2.98 ($0.37/oz)'
+series_label: BETTER SWAPS
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
