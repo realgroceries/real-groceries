@@ -19,17 +19,27 @@ slots:                  # fallback times; slots_by_weekday wins, and data/slot_t
   C: "20:30"
 # Dec 4, 2026 starting schedule (Central time). A = Reel, B = carousel, C = TikTok-only Reel.
 # IG: Buffer's 2026 study of 9.6M posts (audience local time), top times per weekday.
-# TikTok C: Buffer's 2026 study of 7.1M TikTok posts, primary time per weekday (Thu uses the
-# secondary 10 PM so it doesn't collide with the 1 PM carousel). Studies disagree, so the
-# weekly review moves times once our own data shows a better hour.
+# TikTok: Buffer's 2026 study of 7.1M TikTok posts. Since Dec 5 the TikTok copy of the day's Reel (A)
+# takes TikTok's best hour for that weekday, and the TikTok-only Reel (C) moves to the Instagram
+# Reel time so the three TikToks stay spread out. Thu: the carousel copy uses TikTok's secondary
+# 10 PM so it doesn't share 1 PM with the Reel. Studies disagree, so the weekly review moves the
+# Instagram times once our own data shows a better hour.
 slots_by_weekday:
-  mon: {A: "18:00", B: "20:00", C: "13:00"}
-  tue: {A: "15:00", B: "19:00", C: "06:00"}
-  wed: {A: "12:00", B: "18:00", C: "22:00"}
-  thu: {A: "09:00", B: "13:00", C: "22:00"}
-  fri: {A: "06:00", B: "21:00", C: "18:00"}
-  sat: {A: "20:00", B: "21:30", C: "17:00"}
-  sun: {A: "20:00", B: "21:30", C: "09:00"}
+  mon: {A: "18:00", B: "20:00", C: "18:00"}
+  tue: {A: "15:00", B: "19:00", C: "15:00"}
+  wed: {A: "12:00", B: "18:00", C: "12:00"}
+  thu: {A: "09:00", B: "13:00", C: "09:00"}
+  fri: {A: "06:00", B: "21:00", C: "06:00"}
+  sat: {A: "20:00", B: "21:30", C: "20:00"}
+  sun: {A: "20:00", B: "21:30", C: "20:00"}
+tiktok_times_by_weekday:   # TikTok copies of the Instagram Reel (A) and carousel (B)
+  mon: {A: "13:00", B: "20:00"}
+  tue: {A: "06:00", B: "19:00"}
+  wed: {A: "22:00", B: "18:00"}
+  thu: {A: "13:00", B: "22:00"}
+  fri: {A: "18:00", B: "21:00"}
+  sat: {A: "17:00", B: "21:30"}
+  sun: {A: "09:00", B: "21:30"}
 time_tuning:
   min_posts_per_hour: 2   # an hour needs this many 48 h snapshots before it counts
   min_lift: 1.2           # best hour must beat the slot's median reach by 20%...

@@ -83,6 +83,7 @@ def main():
     cfg.update(live_mode=False, paused=False, start_date="2026-12-08")
     # Fixed noon/6 PM times and no Stories by default; test 22 covers weekday times and Stories.
     weekday_times, cfg["slots_by_weekday"], cfg["_tuned_times"] = cfg.get("slots_by_weekday"), {}, {}
+    tiktok_times = cfg.pop("tiktok_times_by_weekday", None)
     cfg["stories"] = dict(cfg.get("stories") or {}, enabled=False)
     d1 = dt.date(2026, 12, 8)
     tmp, data = sandbox()
@@ -448,6 +449,12 @@ def main():
           not any(x["title"] == "Post late" and f"{d_mv}:B" in x.get("body", x.get("message", "")) for x in alerts_logged(data5))
           and eB2["due_at_utc"] == fb5.queue[eB["buffer_id"]]["dueAt"] and eB2["state"] == "scheduled",
           eB2["due_at_utc"])
+
+    # 24. TikTok copies go out at TikTok's own best hour for the weekday.
+    cfg_tt = dict(cfg, tiktok_times_by_weekday=tiktok_times)
+    check("TikTok copy of a Saturday Reel goes out at 5 PM Central",
+          pipeline.tiktok_due_utc(cfg_tt, dt.date(2026, 12, 12), "A") == "2026-12-12T23:00:00.000Z"
+          and pipeline.tiktok_due_utc(cfg_tt, dt.date(2026, 12, 13), "A") == "2026-12-13T15:00:00.000Z")
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}

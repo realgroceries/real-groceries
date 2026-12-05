@@ -67,6 +67,16 @@ def due_at_utc(cfg, date: dt.date, slot: str) -> str:
     return local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
+def tiktok_due_utc(cfg, date: dt.date, slot: str) -> str:
+    """When the TikTok copy of an Instagram post goes out: TikTok's own best hour for that weekday."""
+    t = (cfg.get("tiktok_times_by_weekday") or {}).get(WEEKDAYS[date.weekday()], {}).get(slot)
+    if not t:
+        return due_at_utc(cfg, date, slot)
+    hh, mm = map(int, t.split(":"))
+    local = dt.datetime(date.year, date.month, date.day, hh, mm, tzinfo=ZoneInfo(cfg["timezone"]))
+    return local.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+
+
 def day_number(cfg, date: dt.date) -> int | None:
     if not cfg.get("start_date"):
         return None
@@ -277,15 +287,18 @@ def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
         return
     date, slot = key[:10], key[11:]
     text, assets, meta = _tiktok_payload(manifest, urls)
+    tt_due = tiktok_due_utc(cfg, dt.date.fromisoformat(date), slot)
+    if tt_due <= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"):
+        tt_due = manifest["due_at_utc"]  # TikTok's hour already passed today: go out with Instagram
     try:
-        res = client.create(channel, text, manifest["due_at_utc"], assets, meta)
+        res = client.create(channel, text, tt_due, assets, meta)
     except PublishError as err:
         alerts.send("TikTok upload failed", f"{key} ({e.get('post_id')}): {err}. Instagram is unaffected.", live)
         ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_failed", detail=str(err))
         return
-    ledger.put(key, tiktok_id=res["id"])
+    ledger.put(key, tiktok_id=res["id"], tiktok_due_utc=tt_due)
     ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_scheduled", buffer_id=res["id"],
-               due_at_utc=manifest["due_at_utc"])
+               due_at_utc=tt_due)
 
 
 def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, retries: int = 2) -> None:
@@ -373,7 +386,7 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
     now = now or dt.datetime.now(dt.timezone.utc)
     for key, e in list(ledger.entries.items()):
         if e.get("tiktok_id") and not e.get("tiktok_permalink") and e.get("due_at_utc"):
-            if now >= dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00")):
+            if now >= dt.datetime.fromisoformat((e.get("tiktok_due_utc") or e["due_at_utc"]).replace("Z", "+00:00")):
                 try:
                     tp = client.get(e["tiktok_id"])
                 except PublishError:
