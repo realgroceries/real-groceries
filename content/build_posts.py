@@ -473,7 +473,7 @@ post(id="d07b-austin-markets", day=7, slot="B", format="carousel", series="ask_a
 FARM_GAPS = ["Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting",
              "Confirm from each farm's own page how its hens are raised so the comparison is like for like"]
 
-post(id="d08a-farm-eggs-cheaper", day=8, slot="A", format="reel", series="farm_price",
+post(id="d08a-farm-eggs-cheaper", day=19, slot="A", format="reel", series="farm_price",
      topic="Pasture-raised eggs: grocery store vs market vendor vs farm direct",
      hooks=[H("question", "Are farm eggs cheaper than H-E-B? We checked.", "Are farm eggs cheaper?"),
             H("number", "$5.98, $8.00 or $9.75 for a dozen eggs?", "$5.98, $8.00 or $9.75?"),
@@ -528,7 +528,7 @@ post(id="d08b-farm-eggs-details", day=8, slot="B", format="carousel", series="fa
              claim("shirt", "Shirttail details", "price", S["shirttail"]),
              claim("heb", "CM $5.98", "price", HEB_PASTURE)])
 
-post(id="d09a-grass-fed", day=9, slot="A", format="reel", series="label_breakdown",
+post(id="d09a-grass-fed", day=20, slot="A", format="reel", series="label_breakdown",
      topic="Grass-fed beef label",
      hooks=[H("myth", "Grass-fed beef has a USDA-approved meaning. Here it is.", "What grass-fed has to mean"),
             H("question", "Is grass-fed beef worth the extra cost?", "Is grass-fed worth it?"),
@@ -1323,7 +1323,7 @@ post(id="v02-wtf-is-free-range", day=4, slot="A", format="reel", series="label_b
      claims=[claim("fr", "Free-range = cage-free + outdoor access during laying cycle", "definition", S["ams_qa"], S["usda_blog"]),
              claim("nomin", "No USDA minimum outdoor space or time", "definition", S["fr_2024"], S["ams_qa"])])
 
-post(id="v03-four-label-myths", day=5, slot="A", format="reel", series="label_breakdown",
+post(id="v03-four-label-myths", day=8, slot="A", format="reel", series="label_breakdown",
      topic="Four more grocery label myths, corrected with USDA sources",
      hooks=[H("number", "Four grocery label myths, busted in 30 seconds.", "4 label myths in 30 seconds"),
             H("myth", "'Fresh' chicken doesn't mean what you think.", "'Fresh' isn't what you think"),
@@ -1366,7 +1366,7 @@ post(id="v03-four-label-myths", day=5, slot="A", format="reel", series="label_br
              claim("pusa", "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026", "definition", S3["pusa"]),
              claim("bibu", "Best if Used By = quality, not safety", "definition", S3["dating"])])
 
-post(id="v04-wtf-organic-eggs", day=6, slot="A", format="reel", series="label_breakdown",
+post(id="v04-wtf-organic-eggs", day=9, slot="A", format="reel", series="label_breakdown",
      topic="wtf is USDA Organic on eggs",
      hooks=[H("question", "wtf does organic mean on eggs?", "wtf is organic"),
             H("myth", "Organic eggs aren't only about the feed.", "Organic isn't only the feed"),
@@ -1430,6 +1430,126 @@ post(id="v05-guess-butter", day=7, slot="A", format="reel", series="smart_tip",
      claims=[claim("bu_price", "Butter $3.58 price cut, was $3.98 ($0.22/oz) vs spread $3.97 ($0.26/oz)", "price", S4["heb_butter"], S4["icbinb"]),
              claim("bu_ingr", "Ingredient lists in label order", "general", S4["heb_butter"], S4["icbinb"]),
              claim("order", "Ingredients listed by weight, most first", "definition", S4["cfr_order"])])
+
+
+# =========================================================== PRICE VIDEOS FROM STORE WEBSITES (John approved Dec 4, 9:22 PM CT)
+# Online prices with an Austin store selected on each site, read Dec 4, 2026 about 9:30 to 9:50 PM CT.
+# Target's site would not load, so it isn't in the comparison.
+C5 = "2026-12-04"
+HEBU = "https://www.heb.com/product-detail/"
+WMU = "https://www.walmart.com/ip/"
+S5 = {
+    "heb_cart": src(HEBU + "jif-creamy-peanut-butter-16-oz/116561", "retailer_listing",
+                    "heb.com, store SoCo H-E-B (Austin), Dec 4 2026 ~9:40 PM CT: Jif Creamy 16 oz $2.98; Vital Farms Pasture "
+                    "Raised Large Brown Eggs 12 ct $6.57 price cut (reg $7.46) [/2091628]; Horizon Organic Whole Milk 1/2 gal "
+                    "$5.98 [/946515]; H-E-B Whole Milk 1 gal $3.99 [/314130]; Fresh Bunch of Bananas $0.50/lb [/377497]", C5),
+    "wm_cart": src(WMU + "Jif-Creamy-Peanut-Butter-16-Ounce-Jar/777839120", "retailer_listing",
+                   "walmart.com, store Austin E Ben White Blvd Supercenter (78741), Dec 4 2026 ~9:45 PM CT, online price: Jif "
+                   "Creamy 16 oz $2.98; Vital Farms Pasture Raised Large Brown 12 ct $6.57 [/115864065]; Horizon Organic Whole "
+                   "Milk 64 fl oz $5.96 [/10309701]; Great Value Whole Milk 1 gal $3.74 [/10450114]; Fresh Banana $0.50/lb "
+                   "[/44390948]", C5),
+    "cm_cart": src("https://www.centralmarket.com/search?q=jif", "retailer_listing",
+                   "centralmarket.com, pickup store Austin North Lamar, Dec 4 2026 ~9:40 PM CT: Jif Creamy 16 oz $2.98; Vital "
+                   "Farms Pasture Raised Large Brown 12 ct $7.46; Horizon Organic Whole Milk 1/2 gal $5.98; H-E-B Whole Milk "
+                   "1 gal $3.89; Fresh Bunch of Bananas $0.55/lb", C5),
+    "heb_protein": src(HEBU + "h-e-b-pinto-beans-32-oz/127789", "retailer_listing",
+                       "heb.com SoCo H-E-B, Dec 4 2026 ~9:50 PM CT, price and Nutrition Facts on each listing: H-E-B Pinto "
+                       "Beans 32 oz $2.25, 26 servings x 7 g protein; H-E-B Lentils 16 oz $1.92 [/123894], 13 x 8 g; H-E-B "
+                       "Natural 7g Protein Creamy PB 16 oz $1.95 [/8918546], 14 x 7 g; H-E-B Whole Milk 1 gal $3.99 [/314130], "
+                       "16 x 8 g; H-E-B Grade AA Cage Free Large White Eggs 12 ct $2.86 [/325137], 12 x 6 g; H-E-B Chunk "
+                       "Light Tuna in Water 5 oz $1.00 [/6412035], 1 x 23 g; H-E-B Natural Boneless Chicken Breasts avg "
+                       "2.85 lb $14.22 ($4.99/lb) [/1767797], 4 oz serving x 24 g; Chobani 16g Protein Non Fat Plain Greek "
+                       "Yogurt 32 oz $5.97 [/1502146], 5 x 16 g", C5),
+}
+CART_SRC = "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change."
+CART = {"type": "cart", "title": "Same cart, 3 Austin stores", "stores": ["H-E-B SoCo", "Walmart Ben White", "Central Market N Lamar"],
+        "rows": [{"item": "Jif Creamy, 16 oz", "prices": ["$2.98", "$2.98", "$2.98"]},
+                 {"item": "Vital Farms pasture-raised eggs, 12", "prices": ["$6.57", "$6.57", "$7.46"]},
+                 {"item": "Horizon Organic whole milk, 1/2 gal", "prices": ["$5.98", "$5.96", "$5.98"]},
+                 {"item": "Store-brand whole milk, 1 gal", "prices": ["$3.99", "$3.74", "$3.89"]},
+                 {"item": "Bananas, 1 lb", "prices": ["$0.50", "$0.50", "$0.55"]}],
+        "totals": ["$20.02", "$19.75", "$20.86"], "source": CART_SRC}
+
+
+def cart(show, totals=False, title=None):
+    return dict(CART, show=show, show_totals=totals, **({"title": title} if title else {}))
+
+
+post(id="v06-same-cart-3-stores", day=6, slot="A", format="reel", series="smart_tip",
+     topic="Same 5-item cart at H-E-B SoCo, Walmart Ben White and Central Market North Lamar",
+     hooks=[H("question", "Same cart. Three Austin stores. Guess the cheapest.", "Same cart, 3 Austin stores"),
+            H("number", "Five groceries, three stores, $1.11 apart.", "5 items, 3 stores, $1.11 apart"),
+            H("local", "H-E-B, Walmart or Central Market: who wins this cart?", "H-E-B vs Walmart vs Central Market")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "title": "", "sub": "H-E-B vs Walmart vs Central Market", "photo_query": "grocery cart"}},
+         {"visual": "slide", "slide": cart(0, title="Guess the cheapest store"),
+          "say": "Five items, priced online tonight at the South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar."},
+         {"visual": "slide", "slide": cart(2),
+          "say": "Jif is $2.98 everywhere. Vital Farms eggs are $6.57 at H-E-B and Walmart, and $7.46 at Central Market."},
+         {"visual": "slide", "slide": cart(5),
+          "say": "Walmart wins milk by a few cents. Bananas are fifty cents a pound at both big stores."},
+         {"visual": "slide", "slide": cart(5, totals=True),
+          "say": "Walmart $19.75. H-E-B $20.02. Central Market $20.86. A $1.11 spread."},
+         {"visual": "slide", "slide": {"type": "text", "title": "H-E-B milk, cheaper at Central Market",
+                                       "body": "The same H-E-B gallon was $3.89 at Central Market North Lamar and $3.99 at H-E-B SoCo.",
+                                       "source": CART_SRC},
+          "say": "And the H-E-B gallon of milk was ten cents cheaper at Central Market than at H-E-B."},
+         {"visual": "cta", "screen": "Comment your store and what to add", "sub": FOLLOW,
+          "say": "Comment your store and what we should add to the cart."}],
+     caption="Same 5 items, online prices with an Austin store picked on each site (Dec 4, 2026, about 9:40 PM):\n"
+             "Jif Creamy 16 oz: $2.98 / $2.98 / $2.98\nVital Farms pasture-raised eggs 12: $6.57 / $6.57 / $7.46\n"
+             "Horizon Organic whole milk 1/2 gal: $5.98 / $5.96 / $5.98\nStore-brand whole milk gal: $3.99 / $3.74 / $3.89\n"
+             "Bananas 1 lb: $0.50 / $0.50 / $0.55\nTotal: H-E-B SoCo $20.02, Walmart E Ben White $19.75, Central Market "
+             "N Lamar $20.86.\n\nWalmart shows its online price. H-E-B's eggs were on a price cut. Prices change.",
+     cta="Comment your store and what we should add.",
+     first_comment="Sources: heb.com (SoCo H-E-B), walmart.com (Austin E Ben White Blvd Supercenter), centralmarket.com "
+                   "(Austin North Lamar), checked Dec 4, 2026. Target's site didn't load.",
+     claims=[claim("cart", "Five-item cart prices at three Austin stores", "price", S5["heb_cart"], S5["wm_cart"], S5["cm_cart"])])
+
+TIER = {"type": "tier", "title": "Cheapest protein at H-E-B", "sub": "Cost per 20 g of protein, from the label",
+        "rows": [{"tier": "S", "items": [{"name": "Dry pinto beans", "value": "25¢"}]},
+                 {"tier": "A", "items": [{"name": "Dry lentils", "value": "37¢"}, {"name": "Peanut butter", "value": "40¢"}]},
+                 {"tier": "B", "items": [{"name": "Whole milk", "value": "62¢"}, {"name": "Eggs", "value": "79¢"},
+                                         {"name": "Canned tuna", "value": "87¢"}]},
+                 {"tier": "C", "items": [{"name": "Chicken breast", "value": "$1.04"}]},
+                 {"tier": "D", "items": [{"name": "Greek yogurt", "value": "$1.49"}]}],
+        "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking."}
+
+
+def tier(show):
+    return dict(TIER, show=show)
+
+
+post(id="v07-protein-tier-list", day=5, slot="A", format="reel", series="smart_tip",
+     topic="Cost per 20 g of protein at H-E-B SoCo, tier list",
+     hooks=[H("question", "Ranking H-E-B protein by price. Chicken isn't the cheapest.", "Cheapest protein at H-E-B"),
+            H("number", "25 cents vs $1.49 for the same 20 grams of protein.", "25¢ vs $1.49, same protein"),
+            H("myth", "Chicken breast lands in C tier on price.", "Chicken lands in C tier")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "slide", "say": "", "screen": "",
+          "slide": {"type": "photo_title", "title": "", "sub": "Cost per 20 g of protein, H-E-B SoCo", "photo_query": "beans lentils"}},
+         {"visual": "slide", "slide": tier(0),
+          "say": "We priced eight protein foods at the South Congress H-E-B and used each label's protein."},
+         {"visual": "slide", "slide": tier(1),
+          "say": "S tier: dry pinto beans. Twenty grams of protein for twenty-five cents."},
+         {"visual": "slide", "slide": tier(2),
+          "say": "A tier: lentils at thirty-seven cents and peanut butter at forty."},
+         {"visual": "slide", "slide": tier(3),
+          "say": "B tier: milk, eggs and canned tuna, all under ninety cents."},
+         {"visual": "slide", "slide": tier(5),
+          "say": "Chicken breast lands in C at $1.04. Greek yogurt is D at $1.49."},
+         {"visual": "cta", "screen": "Price only. Comment what to rank next", "sub": FOLLOW,
+          "say": "This ranks price, not health. Comment what we should rank next."}],
+     caption="Cost per 20 g of protein at H-E-B SoCo, from each listing's price and Nutrition Facts (Dec 4, 2026):\n"
+             "S: dry pinto beans 25¢\nA: dry lentils 37¢, peanut butter 40¢\nB: whole milk 62¢, eggs 79¢, canned tuna 87¢\n"
+             "C: chicken breast $1.04\nD: plain Greek yogurt $1.49\n\nH-E-B brands except Chobani yogurt. Beans and lentils "
+             "use the dry label serving. This ranks price only, not nutrition overall. Prices change.",
+     cta="Comment what we should rank next.",
+     first_comment="Sources: heb.com listings for the SoCo store, price and Nutrition Facts panel, checked Dec 4, 2026.",
+     claims=[claim("protein", "Cost per 20 g protein for eight H-E-B items", "price", S5["heb_protein"])])
 
 
 def write():

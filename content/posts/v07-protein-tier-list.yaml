@@ -1,0 +1,140 @@
+id: v07-protein-tier-list
+day: 5
+slot: A
+format: reel
+series: smart_tip
+topic: Cost per 20 g of protein at H-E-B SoCo, tier list
+hooks:
+- style: question
+  say: Ranking H-E-B protein by price. Chicken isn't the cheapest.
+  screen: Cheapest protein at H-E-B
+- style: number
+  say: 25 cents vs $1.49 for the same 20 grams of protein.
+  screen: 25¢ vs $1.49, same protein
+- style: myth
+  say: Chicken breast lands in C tier on price.
+  screen: Chicken lands in C tier
+chosen_hook: 0
+beats:
+- visual: slide
+  say: ''
+  screen: ''
+  slide:
+    type: photo_title
+    title: ''
+    sub: Cost per 20 g of protein, H-E-B SoCo
+    photo_query: beans lentils
+- visual: slide
+  slide:
+    type: tier
+    title: Cheapest protein at H-E-B
+    sub: Cost per 20 g of protein, from the label
+    rows: &id001
+    - tier: S
+      items:
+      - name: Dry pinto beans
+        value: 25¢
+    - tier: A
+      items:
+      - name: Dry lentils
+        value: 37¢
+      - name: Peanut butter
+        value: 40¢
+    - tier: B
+      items:
+      - name: Whole milk
+        value: 62¢
+      - name: Eggs
+        value: 79¢
+      - name: Canned tuna
+        value: 87¢
+    - tier: C
+      items:
+      - name: Chicken breast
+        value: $1.04
+    - tier: D
+      items:
+      - name: Greek yogurt
+        value: $1.49
+    source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
+    show: 0
+  say: We priced eight protein foods at the South Congress H-E-B and used each label's protein.
+- visual: slide
+  slide:
+    type: tier
+    title: Cheapest protein at H-E-B
+    sub: Cost per 20 g of protein, from the label
+    rows: *id001
+    source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
+    show: 1
+  say: 'S tier: dry pinto beans. Twenty grams of protein for twenty-five cents.'
+- visual: slide
+  slide:
+    type: tier
+    title: Cheapest protein at H-E-B
+    sub: Cost per 20 g of protein, from the label
+    rows: *id001
+    source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
+    show: 2
+  say: 'A tier: lentils at thirty-seven cents and peanut butter at forty.'
+- visual: slide
+  slide:
+    type: tier
+    title: Cheapest protein at H-E-B
+    sub: Cost per 20 g of protein, from the label
+    rows: *id001
+    source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
+    show: 3
+  say: 'B tier: milk, eggs and canned tuna, all under ninety cents.'
+- visual: slide
+  slide:
+    type: tier
+    title: Cheapest protein at H-E-B
+    sub: Cost per 20 g of protein, from the label
+    rows: *id001
+    source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
+    show: 5
+  say: Chicken breast lands in C at $1.04. Greek yogurt is D at $1.49.
+- visual: cta
+  screen: Price only. Comment what to rank next
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: This ranks price, not health. Comment what we should rank next.
+caption: 'Cost per 20 g of protein at H-E-B SoCo, from each listing''s price and Nutrition Facts (Dec 4, 2026):
+
+  S: dry pinto beans 25¢
+
+  A: dry lentils 37¢, peanut butter 40¢
+
+  B: whole milk 62¢, eggs 79¢, canned tuna 87¢
+
+  C: chicken breast $1.04
+
+  D: plain Greek yogurt $1.49
+
+
+  H-E-B brands except Chobani yogurt. Beans and lentils use the dry label serving. This ranks price only, not nutrition
+  overall. Prices change.'
+cta: Comment what we should rank next.
+first_comment: 'Sources: heb.com listings for the SoCo store, price and Nutrition Facts panel, checked Dec 4, 2026.'
+claims:
+- id: protein
+  text: Cost per 20 g protein for eight H-E-B items
+  type: price
+  sources:
+  - url: https://www.heb.com/product-detail/h-e-b-pinto-beans-32-oz/127789
+    checked: '2026-12-04'
+    kind: retailer_listing
+    evidence: 'heb.com SoCo H-E-B, Dec 4 2026 ~9:50 PM CT, price and Nutrition Facts on each listing: H-E-B Pinto
+      Beans 32 oz $2.25, 26 servings x 7 g protein; H-E-B Lentils 16 oz $1.92 [/123894], 13 x 8 g; H-E-B Natural
+      7g Protein Creamy PB 16 oz $1.95 [/8918546], 14 x 7 g; H-E-B Whole Milk 1 gal $3.99 [/314130], 16 x 8 g; H-E-B
+      Grade AA Cage Free Large White Eggs 12 ct $2.86 [/325137], 12 x 6 g; H-E-B Chunk Light Tuna in Water 5 oz
+      $1.00 [/6412035], 1 x 23 g; H-E-B Natural Boneless Chicken Breasts avg 2.85 lb $14.22 ($4.99/lb) [/1767797],
+      4 oz serving x 24 g; Chobani 16g Protein Non Fat Plain Greek Yogurt 32 oz $5.97 [/1502146], 5 x 16 g'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

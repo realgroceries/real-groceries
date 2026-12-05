@@ -859,6 +859,108 @@ def slide_grid(spec, idx, n, post):
     return img
 
 
+def slide_tier(spec, idx, n, post):
+    """Tier list: S to D rows, each with item chips (name + value). Rows can be revealed one at a time."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel"): d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["field"])
+    f, lines, size = fit_text(d, spec["title"], "black", W - 160, 170, start=80)
+    y = int(draw_lines(d, (80, 110), lines, f, PALETTE["field"], size)) + 10
+    if spec.get("sub"):
+        d.text((80, y), spec["sub"], font=font("semi", 30), fill=PALETTE["ink"])
+        y += 50
+    colors = {"S": "#E2482D", "A": "#F08A2E", "B": "#F6C94C", "C": "#9CC27E", "D": "#7FA7C9"}
+    rows = spec["rows"]
+    bottom = 1250 if spec.get("source") else 1290
+    rh = min(190, (bottom - y) // max(1, len(rows)))
+    show = spec.get("show", len(rows))
+    fn, fv = font("xbold", 30), font("black", 36)
+    for i, r in enumerate(rows):
+        top = y + i * rh
+        d.rounded_rectangle((80, top + 6, 200, top + rh - 6), radius=18, fill=hexrgb(colors.get(r["tier"], PALETTE["sage"])))
+        tw = d.textlength(r["tier"], font=font("black", 72))
+        d.text((140 - tw / 2, top + rh / 2 - 44), r["tier"], font=font("black", 72), fill=PALETTE["ink"])
+        d.rounded_rectangle((216, top + 6, W - 80, top + rh - 6), radius=18, fill=hexrgb(PALETTE["sage"]))
+        if i >= show:
+            continue
+        x = 236
+        for it in r["items"]:
+            w = max(d.textlength(it["name"], font=fn), d.textlength(it["value"], font=fv)) + 36
+            if x + w > W - 96:
+                break
+            d.rounded_rectangle((x, top + 20, x + w, top + rh - 20), radius=16, fill=hexrgb("#FFFFFF"))
+            d.text((x + 18, top + 30), it["name"], font=fn, fill=PALETTE["ink"])
+            d.text((x + 18, top + 70), it["value"], font=fv, fill=PALETTE["tomato"])
+            x += w + 14
+    if spec.get("source"):
+        sf = font("regular", 24)
+        yy = H - 36 - 28 * len(wrap(d, spec["source"], sf, W - 160))
+        for ln in wrap(d, spec["source"], sf, W - 160):
+            d.text((80, yy), ln, font=sf, fill=PALETTE["ink"])
+            yy += 28
+    return img
+
+
+def slide_cart(spec, idx, n, post):
+    """Same cart, several stores: one row per item, one column per store, cheapest per row marked, totals."""
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel"): d.text((80, 70), f"{idx} / {n}", font=font("semi", 30), fill=PALETTE["field"])
+    f, lines, size = fit_text(d, spec["title"], "black", W - 160, 170, start=80)
+    y = int(draw_lines(d, (80, 110), lines, f, PALETTE["field"], size)) + 20
+    stores = spec["stores"]
+    namew = 360
+    cw = (W - 160 - namew) // len(stores)
+    fh = font("xbold", 26)
+    for j, st in enumerate(stores):
+        x = 80 + namew + j * cw
+        for k, ln in enumerate(wrap(d, st, fh, cw - 12)[:3]):
+            lw = d.textlength(ln, font=fh)
+            d.text((x + (cw - lw) / 2, y + k * 30), ln, font=fh, fill=PALETTE["field"])
+    y += 104
+    rows = spec["rows"]
+    show = spec.get("show", len(rows))
+    bottom = 1080
+    rh = min(130, (bottom - y) // max(1, len(rows)))
+    fi, fp = font("bold", 30), font("black", 40)
+    for i, r in enumerate(rows):
+        top = y + i * rh
+        d.rounded_rectangle((80, top + 4, W - 80, top + rh - 4), radius=16, fill=hexrgb(PALETTE["sage"] if i % 2 == 0 else "#FFFFFF"))
+        for k, ln in enumerate(wrap(d, r["item"], fi, namew - 30)[:2]):
+            d.text((100, top + rh / 2 - (34 if len(wrap(d, r["item"], fi, namew - 30)) > 1 else 18) + k * 34), ln, font=fi, fill=PALETTE["ink"])
+        if i >= show:
+            continue
+        vals = r["prices"]
+        nums = [float(v.replace("$", "").split()[0].split("/")[0]) for v in vals]
+        lo = min(nums)
+        for j, v in enumerate(vals):
+            x = 80 + namew + j * cw
+            best = nums[j] == lo and nums.count(lo) < len(nums)
+            if best:
+                d.rounded_rectangle((x + 10, top + 14, x + cw - 10, top + rh - 14), radius=14, fill=hexrgb(PALETTE["butter"]))
+            lw = d.textlength(v, font=fp)
+            d.text((x + (cw - lw) / 2, top + rh / 2 - 24), v, font=fp, fill=PALETTE["tomato"] if best else PALETTE["ink"])
+    if spec.get("totals") and spec.get("show_totals", True):
+        top = y + len(rows) * rh + 16
+        d.rounded_rectangle((80, top, W - 80, top + 110), radius=18, fill=hexrgb(PALETTE["field"]))
+        d.text((100, top + 32), "Total", font=font("black", 44), fill=PALETTE["cream"])
+        nums = [float(v.replace("$", "")) for v in spec["totals"]]
+        for j, v in enumerate(spec["totals"]):
+            x = 80 + namew + j * cw
+            col = PALETTE["butter"] if nums[j] == min(nums) else PALETTE["cream"]
+            lw = d.textlength(v, font=font("black", 46))
+            d.text((x + (cw - lw) / 2, top + 30), v, font=font("black", 46), fill=col)
+    if spec.get("source"):
+        sf = font("regular", 24)
+        yy = H - 36 - 28 * len(wrap(d, spec["source"], sf, W - 160))
+        for ln in wrap(d, spec["source"], sf, W - 160):
+            d.text((80, yy), ln, font=sf, fill=PALETTE["ink"])
+            yy += 28
+    return img
+
+
 def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
     if kind == "photo_title":
@@ -871,6 +973,10 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_myth_fact(spec, idx, n, post)
     if kind == "headline":
         return slide_headline(spec, idx, n, post)
+    if kind == "tier":
+        return slide_tier(spec, idx, n, post)
+    if kind == "cart":
+        return slide_cart(spec, idx, n, post)
     bg = "field" if kind in ("cover", "cta") else "cream"
     img = new_canvas(SLIDE_SIZE, bg)
     d = ImageDraw.Draw(img)

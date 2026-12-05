@@ -9,19 +9,19 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 4,A,12:00,reel,label_breakdown,v02-wtf-is-free-range,wtf is free-range (USDA definition),sourced,
 4,B,18:00,carousel,label_breakdown,d16b-butter-vs-spread,H-E-B salted butter vs I Can't Believe It's Not Butter: price and ingredients,sourced,
 4,C,20:30,reel,smart_tip,c04-sell-by,Sell-By dates are for the store,sourced,
-5,A,12:00,reel,label_breakdown,v03-four-label-myths,"Four more grocery label myths, corrected with USDA sources",sourced,
+5,A,12:00,reel,smart_tip,v07-protein-tier-list,"Cost per 20 g of protein at H-E-B SoCo, tier list",sourced,
 5,B,18:00,carousel,label_breakdown,d18b-wtf-pasture-raised,What pasture-raised means on an egg carton,sourced,
 5,C,20:30,reel,label_breakdown,c05-no-hormones-chicken,No hormones added on chicken,sourced,
-6,A,12:00,reel,label_breakdown,v04-wtf-organic-eggs,wtf is USDA Organic on eggs,sourced,
+6,A,12:00,reel,smart_tip,v06-same-cart-3-stores,"Same 5-item cart at H-E-B SoCo, Walmart Ben White and Central Market North Lamar",sourced,
 6,B,18:00,carousel,label_breakdown,d15b-peanut-butter-labels,H-E-B Natural vs Jif creamy peanut butter: price and ingredients,sourced,
 6,C,20:30,reel,smart_tip,c06-eggs-fridge-door,Where to keep eggs in the fridge,sourced,
 7,A,12:00,reel,smart_tip,v05-guess-butter,Guess the price: H-E-B butter vs I Can't Believe It's Not Butter,sourced,
 7,B,18:00,carousel,ask_austin,d07b-austin-markets,"Austin farmers markets this winter, and which one people use",sourced,
 7,C,20:30,reel,label_breakdown,c07-product-of-usa,"New Product of USA rule for meat, poultry and eggs",sourced,
-8,A,12:00,reel,farm_price,d08a-farm-eggs-cheaper,Pasture-raised eggs: grocery store vs market vendor vs farm direct,verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
+8,A,12:00,reel,label_breakdown,v03-four-label-myths,"Four more grocery label myths, corrected with USDA sources",sourced,
 8,B,18:00,carousel,farm_price,d08b-farm-eggs-details,"How to buy pasture-raised eggs direct near Austin: who, where, when, cost",verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
 8,C,20:30,reel,label_breakdown,c08-fresh-chicken,What 'fresh' means on chicken,sourced,
-9,A,12:00,reel,label_breakdown,d09a-grass-fed,Grass-fed beef label,verification gap,Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)
+9,A,12:00,reel,label_breakdown,v04-wtf-organic-eggs,wtf is USDA Organic on eggs,sourced,
 9,B,18:00,reel,how_raised,d09b-how-raised-outdoor-access,Outdoor access: what two egg farms actually show (real footage),needs footage approval,
 9,C,20:30,reel,label_breakdown,c09-no-antibiotics,No antibiotics added label,sourced,
 10,A,12:00,reel,farm_price,d10a-farm-veg-sweet-potato,"Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",verification gap,"Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront | Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"
@@ -41,4 +41,6 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 17,B,18:00,carousel,ask_austin,d04b-ask-buy-from-farm,What's the one grocery you'd buy directly from a farm?,sourced,
 18,A,12:00,reel,smart_tip,d07a-store-vs-name-brand,Store brand vs name brand pasture-raised eggs,sourced,
 18,B,18:00,carousel,smart_tip,d05b-five-checks,Five checks before paying more for eggs,sourced,
+19,A,12:00,reel,farm_price,d08a-farm-eggs-cheaper,Pasture-raised eggs: grocery store vs market vendor vs farm direct,verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
 19,B,18:00,carousel,smart_tip,d06b-unit-tag-anatomy,How to read a shelf tag,sourced,
+20,A,12:00,reel,label_breakdown,d09a-grass-fed,Grass-fed beef label,verification gap,Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)
