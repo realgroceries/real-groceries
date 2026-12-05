@@ -1,0 +1,444 @@
+{
+ "key": "2026-12-07:A",
+ "date": "2026-12-07",
+ "slot": "A",
+ "post_id": "v07-protein-tier-list",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Cost per 20 g of protein at H-E-B SoCo, tier list",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "Ranking H-E-B protein by price. Chicken isn't the cheapest.",
+  "screen": "Cheapest protein at H-E-B"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Ranking H-E-B protein by price. Chicken isn't the cheapest.",
+   "screen": "Cheapest protein at H-E-B"
+  },
+  {
+   "style": "number",
+   "say": "25 cents vs $1.49 for the same 20 grams of protein.",
+   "screen": "25\u00a2 vs $1.49, same protein"
+  },
+  {
+   "style": "myth",
+   "say": "Chicken breast lands in C tier on price.",
+   "screen": "Chicken lands in C tier"
+  }
+ ],
+ "caption": "Cost per 20 g of protein at H-E-B SoCo, from each listing's price and Nutrition Facts (Dec 4, 2026):\nS: dry pinto beans 25\u00a2\nA: dry lentils 37\u00a2, peanut butter 40\u00a2\nB: whole milk 62\u00a2, eggs 79\u00a2, canned tuna 87\u00a2\nC: chicken breast $1.04\nD: plain Greek yogurt $1.49\n\nH-E-B brands except Chobani yogurt. Beans and lentils use the dry label serving. This ranks price only, not nutrition overall. Prices change.\n\nComment what we should rank next.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Sources: heb.com listings for the SoCo store, price and Nutrition Facts panel, checked Dec 4, 2026.",
+ "cta": "Comment what we should rank next.",
+ "beats": [
+  {
+   "visual": "slide",
+   "say": "",
+   "screen": "",
+   "slide": {
+    "type": "photo_title",
+    "title": "",
+    "sub": "Cost per 20 g of protein, H-E-B SoCo",
+    "photo_query": "beans lentils"
+   }
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "tier",
+    "title": "Cheapest protein at H-E-B",
+    "sub": "Cost per 20 g of protein, from the label",
+    "rows": [
+     {
+      "tier": "S",
+      "items": [
+       {
+        "name": "Dry pinto beans",
+        "value": "25\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "items": [
+       {
+        "name": "Dry lentils",
+        "value": "37\u00a2"
+       },
+       {
+        "name": "Peanut butter",
+        "value": "40\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "items": [
+       {
+        "name": "Whole milk",
+        "value": "62\u00a2"
+       },
+       {
+        "name": "Eggs",
+        "value": "79\u00a2"
+       },
+       {
+        "name": "Canned tuna",
+        "value": "87\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "C",
+      "items": [
+       {
+        "name": "Chicken breast",
+        "value": "$1.04"
+       }
+      ]
+     },
+     {
+      "tier": "D",
+      "items": [
+       {
+        "name": "Greek yogurt",
+        "value": "$1.49"
+       }
+      ]
+     }
+    ],
+    "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
+    "show": 0
+   },
+   "say": "We priced eight protein foods at the South Congress H-E-B and used each label's protein."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "tier",
+    "title": "Cheapest protein at H-E-B",
+    "sub": "Cost per 20 g of protein, from the label",
+    "rows": [
+     {
+      "tier": "S",
+      "items": [
+       {
+        "name": "Dry pinto beans",
+        "value": "25\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "items": [
+       {
+        "name": "Dry lentils",
+        "value": "37\u00a2"
+       },
+       {
+        "name": "Peanut butter",
+        "value": "40\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "items": [
+       {
+        "name": "Whole milk",
+        "value": "62\u00a2"
+       },
+       {
+        "name": "Eggs",
+        "value": "79\u00a2"
+       },
+       {
+        "name": "Canned tuna",
+        "value": "87\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "C",
+      "items": [
+       {
+        "name": "Chicken breast",
+        "value": "$1.04"
+       }
+      ]
+     },
+     {
+      "tier": "D",
+      "items": [
+       {
+        "name": "Greek yogurt",
+        "value": "$1.49"
+       }
+      ]
+     }
+    ],
+    "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
+    "show": 1
+   },
+   "say": "S tier: dry pinto beans. Twenty grams of protein for twenty-five cents."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "tier",
+    "title": "Cheapest protein at H-E-B",
+    "sub": "Cost per 20 g of protein, from the label",
+    "rows": [
+     {
+      "tier": "S",
+      "items": [
+       {
+        "name": "Dry pinto beans",
+        "value": "25\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "items": [
+       {
+        "name": "Dry lentils",
+        "value": "37\u00a2"
+       },
+       {
+        "name": "Peanut butter",
+        "value": "40\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "items": [
+       {
+        "name": "Whole milk",
+        "value": "62\u00a2"
+       },
+       {
+        "name": "Eggs",
+        "value": "79\u00a2"
+       },
+       {
+        "name": "Canned tuna",
+        "value": "87\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "C",
+      "items": [
+       {
+        "name": "Chicken breast",
+        "value": "$1.04"
+       }
+      ]
+     },
+     {
+      "tier": "D",
+      "items": [
+       {
+        "name": "Greek yogurt",
+        "value": "$1.49"
+       }
+      ]
+     }
+    ],
+    "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
+    "show": 2
+   },
+   "say": "A tier: lentils at thirty-seven cents and peanut butter at forty."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "tier",
+    "title": "Cheapest protein at H-E-B",
+    "sub": "Cost per 20 g of protein, from the label",
+    "rows": [
+     {
+      "tier": "S",
+      "items": [
+       {
+        "name": "Dry pinto beans",
+        "value": "25\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "items": [
+       {
+        "name": "Dry lentils",
+        "value": "37\u00a2"
+       },
+       {
+        "name": "Peanut butter",
+        "value": "40\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "items": [
+       {
+        "name": "Whole milk",
+        "value": "62\u00a2"
+       },
+       {
+        "name": "Eggs",
+        "value": "79\u00a2"
+       },
+       {
+        "name": "Canned tuna",
+        "value": "87\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "C",
+      "items": [
+       {
+        "name": "Chicken breast",
+        "value": "$1.04"
+       }
+      ]
+     },
+     {
+      "tier": "D",
+      "items": [
+       {
+        "name": "Greek yogurt",
+        "value": "$1.49"
+       }
+      ]
+     }
+    ],
+    "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
+    "show": 3
+   },
+   "say": "B tier: milk, eggs and canned tuna, all under ninety cents."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "tier",
+    "title": "Cheapest protein at H-E-B",
+    "sub": "Cost per 20 g of protein, from the label",
+    "rows": [
+     {
+      "tier": "S",
+      "items": [
+       {
+        "name": "Dry pinto beans",
+        "value": "25\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "A",
+      "items": [
+       {
+        "name": "Dry lentils",
+        "value": "37\u00a2"
+       },
+       {
+        "name": "Peanut butter",
+        "value": "40\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "B",
+      "items": [
+       {
+        "name": "Whole milk",
+        "value": "62\u00a2"
+       },
+       {
+        "name": "Eggs",
+        "value": "79\u00a2"
+       },
+       {
+        "name": "Canned tuna",
+        "value": "87\u00a2"
+       }
+      ]
+     },
+     {
+      "tier": "C",
+      "items": [
+       {
+        "name": "Chicken breast",
+        "value": "$1.04"
+       }
+      ]
+     },
+     {
+      "tier": "D",
+      "items": [
+       {
+        "name": "Greek yogurt",
+        "value": "$1.49"
+       }
+      ]
+     }
+    ],
+    "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
+    "show": 5
+   },
+   "say": "Chicken breast lands in C at $1.04. Greek yogurt is D at $1.49."
+  },
+  {
+   "visual": "cta",
+   "screen": "Price only. Comment what to rank next",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "This ranks price, not health. Comment what we should rank next."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "protein",
+   "text": "Cost per 20 g protein for eight H-E-B items",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-pinto-beans-32-oz/127789",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "heb.com SoCo H-E-B, Dec 4 2026 ~9:50 PM CT, price and Nutrition Facts on each listing: H-E-B Pinto Beans 32 oz $2.25, 26 servings x 7 g protein; H-E-B Lentils 16 oz $1.92 [/123894], 13 x 8 g; H-E-B Natural 7g Protein Creamy PB 16 oz $1.95 [/8918546], 14 x 7 g; H-E-B Whole Milk 1 gal $3.99 [/314130], 16 x 8 g; H-E-B Grade AA Cage Free Large White Eggs 12 ct $2.86 [/325137], 12 x 6 g; H-E-B Chunk Light Tuna in Water 5 oz $1.00 [/6412035], 1 x 23 g; H-E-B Natural Boneless Chicken Breasts avg 2.85 lb $14.22 ($4.99/lb) [/1767797], 4 oz serving x 24 g; Chobani 16g Protein Non Fat Plain Greek Yogurt 32 oz $5.97 [/1502146], 5 x 16 g"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-08T00:00:00.000Z",
+ "content_hash": "3d4e74ae3b8ded85",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/cover.jpg",
+  "seconds": 38.6,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {},
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m2"
+ }
+}

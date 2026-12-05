@@ -1,0 +1,124 @@
+{
+ "key": "2026-12-07:C",
+ "date": "2026-12-07",
+ "slot": "C",
+ "post_id": "c05-no-hormones-chicken",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "No hormones added on chicken",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "Every chicken in the store is raised without added hormones.",
+  "screen": "All chicken: no added hormones"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "Every chicken in the store is raised without added hormones.",
+   "screen": "All chicken: no added hormones"
+  },
+  {
+   "style": "warning",
+   "say": "Paying more for 'no hormones' chicken? Read this.",
+   "screen": "Paying more for 'no hormones'?"
+  },
+  {
+   "style": "question",
+   "say": "Is 'no hormones added' chicken worth extra?",
+   "screen": "Is 'no hormones' worth extra?"
+  }
+ ],
+ "caption": "Hormones aren't allowed in raising poultry or hogs (USDA FSIS), so 'no hormones added' on chicken or pork must say federal regulations prohibit them. Compare price per pound instead.\n\nFollow for more label breakdowns.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+ "cta": "Follow for more label breakdowns.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "What the label really tells you"
+  },
+  {
+   "visual": "fact",
+   "kicker": "USDA rule",
+   "screen": "Hormones aren't allowed in raising poultry or hogs",
+   "say": "USDA says hormones are not allowed in raising poultry or hogs. That's every chicken and every pork chop."
+  },
+  {
+   "visual": "fact",
+   "kicker": "The fine print",
+   "screen": "'Federal regulations prohibit the use of hormones'",
+   "say": "So a 'no hormones added' chicken label has to add that federal regulations prohibit hormones."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Shop smarter",
+   "screen": "Compare price per pound instead",
+   "say": "On chicken and pork, that claim isn't a reason to pay more. Compare the price per pound instead."
+  },
+  {
+   "visual": "cta",
+   "screen": "Follow for label breakdowns",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Follow for more label breakdowns."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "ban",
+   "text": "Hormones not allowed in raising poultry or hogs",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  },
+  {
+   "id": "stmt",
+   "text": "'No hormones added' on poultry/pork must state federal prohibition",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/c05-no-hormones-chicken-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-08T00:00:00.000Z",
+ "content_hash": "2bd9cb48dad651e6",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/c05-no-hormones-chicken-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/cover.jpg",
+  "seconds": 27.4,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:10589914",
+   "1": "pixabay:10534017",
+   "2": "pixabay:3070851"
+  },
+  "photo_search": true,
+  "music": "bed-04.mp3",
+  "style": "m2"
+ }
+}

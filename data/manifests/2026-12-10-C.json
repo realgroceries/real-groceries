@@ -1,0 +1,111 @@
+{
+ "key": "2026-12-10:C",
+ "date": "2026-12-10",
+ "slot": "C",
+ "post_id": "c08-fresh-chicken",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "What 'fresh' means on chicken",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "'Fresh' chicken has a temperature rule: 26 degrees.",
+  "screen": "'Fresh' chicken: the 26\u00b0 rule"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "'Fresh' chicken has a temperature rule: 26 degrees.",
+   "screen": "'Fresh' chicken: the 26\u00b0 rule"
+  },
+  {
+   "style": "question",
+   "say": "What does 'fresh' on chicken actually mean?",
+   "screen": "What does 'fresh' chicken mean?"
+  },
+  {
+   "style": "myth",
+   "say": "'Fresh' chicken doesn't mean it came in today.",
+   "screen": "'Fresh' doesn't mean today"
+  }
+ ],
+ "caption": "'Fresh' on whole poultry and cuts means it has never been below 26\u00b0F (USDA FSIS). It's a temperature rule, not a packing date. Compare price per pound on fresh and frozen.\n\nFollow for more label breakdowns.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+ "cta": "Follow for more label breakdowns.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "One word, one temperature"
+  },
+  {
+   "visual": "fact",
+   "kicker": "USDA rule",
+   "screen": "Never below 26\u00b0F",
+   "say": "On whole chicken and cuts, USDA says 'fresh' means it has never been below 26 degrees."
+  },
+  {
+   "visual": "fact",
+   "kicker": "What it isn't",
+   "screen": "Not a promise about when it was packed",
+   "say": "It's a temperature rule. It doesn't tell you when the chicken was packed."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Shop smarter",
+   "screen": "Frozen can be the better deal",
+   "say": "So compare price per pound on fresh and frozen before you pick."
+  },
+  {
+   "visual": "cta",
+   "screen": "Follow for label breakdowns",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Follow for more label breakdowns."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fresh",
+   "text": "'Fresh' poultry never below 26F",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-10T15:00:00.000Z",
+ "content_hash": "7c21250e0f40c665",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/cover.jpg",
+  "seconds": 22.5,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:10589914",
+   "1": "pixabay:3070851",
+   "2": "pixabay:10534017"
+  },
+  "photo_search": true,
+  "music": "bed-04.mp3",
+  "style": "m2"
+ }
+}

@@ -1,0 +1,123 @@
+{
+ "key": "2026-12-10:B",
+ "date": "2026-12-10",
+ "slot": "B",
+ "post_id": "e01-pack-date",
+ "format": "reel",
+ "series": "evergreen",
+ "topic": "Read the pack date on an egg carton",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "The 3-digit code on your egg carton is a date",
+  "screen": "The 3-digit code on your egg carton is a date"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "The 3-digit code on your egg carton is a date",
+   "screen": "The 3-digit code on your egg carton is a date"
+  },
+  {
+   "style": "question",
+   "say": "How old are the eggs in your fridge?",
+   "screen": "How old are the eggs in your fridge?"
+  },
+  {
+   "style": "warning",
+   "say": "Check this number before you buy eggs",
+   "screen": "Check this number before you buy eggs"
+  }
+ ],
+ "caption": "The 3-digit number on a USDA-graded egg carton is the pack date: the day of the year the eggs were packed (001 = Jan 1). Sell-by/exp dates are optional; if present, they can't be more than 30 days after packing.\n\nSave this and check your fridge.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "slideshow",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Save this and check your fridge.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "How to read the pack date"
+  },
+  {
+   "type": "text",
+   "title": "Find the 3-digit number",
+   "body": "On USDA-graded cartons, it's the day of the year the eggs were packed. 001 is January 1. 365 is December 31.",
+   "source": "USDA AMS shell egg Q&A"
+  },
+  {
+   "type": "compare",
+   "title": "Examples",
+   "cards": [
+    {
+     "label": "Code 032",
+     "price": "Feb 1",
+     "unit": "packed"
+    },
+    {
+     "label": "Code 336",
+     "price": "Dec 2",
+     "unit": "packed (2026)",
+     "hi": true
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Sell-by and exp dates",
+   "body": "They're optional. When a carton has one, it can be no more than 30 days after the pack date.",
+   "source": "USDA FSIS, shell eggs from farm to table"
+  },
+  {
+   "type": "cta",
+   "title": "Save this and check your fridge",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "pack",
+   "text": "pack date day-of-year",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    }
+   ]
+  },
+  {
+   "id": "sellby",
+   "text": "sell-by max 30 days after pack",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/e01-pack-date.mp4"
+ ],
+ "due_at_utc": "2026-12-10T19:00:00.000Z",
+ "content_hash": "fa9bbaebde1358b1",
+ "swapped_from": "d08b-farm-eggs-details",
+ "swap_reason": "open verification gap: Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting; open verification gap: Confirm from each farm's own page how its hens are raised so the comparison is like for like; rich: price evidence is 8 days old (max 7); shirt: price evidence is 8 days old (max 7); heb: price evidence is 8 days old (max 7)",
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/e01-pack-date.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/cover.jpg",
+  "seconds": 25.3,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "music": "bed-01.mp3"
+ }
+}

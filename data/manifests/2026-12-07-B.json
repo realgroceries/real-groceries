@@ -1,0 +1,143 @@
+{
+ "key": "2026-12-07:B",
+ "date": "2026-12-07",
+ "slot": "B",
+ "post_id": "d18b-wtf-pasture-raised",
+ "format": "carousel",
+ "series": "label_breakdown",
+ "topic": "What pasture-raised means on an egg carton",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "wtf is pasture-raised",
+  "screen": "wtf is pasture-raised"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "wtf is pasture-raised",
+   "screen": "wtf is pasture-raised"
+  },
+  {
+   "style": "myth",
+   "say": "Pasture-raised has no USDA definition",
+   "screen": "Pasture-raised has no USDA definition"
+  },
+  {
+   "style": "number",
+   "say": "108 square feet per hen, if the carton is certified",
+   "screen": "108 square feet per hen, if the carton is certified"
+  }
+ ],
+ "caption": "Pasture-raised has no USDA definition. A certifier's logo on the carton tells you whose rules apply. Certified Humane's pasture-raised standard is 2.5 acres per 1,000 birds (about 108 sq ft each), rotated. Free-range means outdoor access, with no USDA minimum.\n\nSave this for your next egg run.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FSIS notice, Federal Register Sept 10, 2024 (govinfo.gov); Certified Humane pasture-raised standard (certifiedhumane.org); USDA AMS shell egg Q&A. Checked Dec 2, 2026.",
+ "cta": "Save this for your next egg run.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "photo_title",
+   "style": "wtf",
+   "title": "",
+   "photo_query": "hens farm"
+  },
+  {
+   "type": "text",
+   "title": "USDA doesn't define it",
+   "body": "No federal rule sets how much pasture a \"pasture-raised\" hen gets. In 2024, FSIS chose not to write definitions for raising claims.",
+   "source": "FSIS notice, Federal Register, Sept 10, 2024"
+  },
+  {
+   "type": "text",
+   "title": "A certifier sets the bar",
+   "body": "Certified Humane's pasture-raised standard: 2.5 acres per 1,000 birds, about 108 sq ft per hen, with the pasture rotated.",
+   "source": "Certified Humane pasture-raised standard"
+  },
+  {
+   "type": "text",
+   "title": "Free-range is a different promise",
+   "body": "Free-range means cage-free hens with access to the outdoors. USDA sets no minimum time or space.",
+   "source": "USDA AMS shell egg Q&A"
+  },
+  {
+   "type": "cta",
+   "title": "Check the carton for a certifier",
+   "body": "Then compare the unit price. Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "nodef",
+   "text": "No USDA definition for pasture-raised",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    }
+   ]
+  },
+  {
+   "id": "ch",
+   "text": "Certified Humane 2.5 acres per 1,000 birds, 108 sq ft, rotated",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://certifiedhumane.org/?p=151",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"
+    },
+    {
+     "url": "https://certifiedhumane.org/truth-in-labeling/",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"
+    }
+   ]
+  },
+  {
+   "id": "fr",
+   "text": "Free-range = outdoor access, no USDA minimum",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    },
+    {
+     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-05.jpg"
+ ],
+ "due_at_utc": "2026-12-08T02:00:00.000Z",
+ "content_hash": "2986496e3f58ceee",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/B/d18b-wtf-pasture-raised-05.jpg"
+  ]
+ }
+}

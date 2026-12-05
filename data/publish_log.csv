@@ -146,3 +146,83 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T03:15:33+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
 2026-12-05T03:15:33+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
 2026-12-05T03:40:15+00:00,live,2026-12-04,B,d02b-ask-which-store,,,published,6b10ea9bf0f85dd52c532b71,,https://www.instagram.com/p/DgjRHjAFpxj/,,,
+2026-12-05T04:00:22+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:00:22+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:00:22+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:00:22+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:00:22+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:00:22+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T04:00:44+00:00,live,2026-12-07,A,v07-protein-tier-list,reel,smart_tip,prepared,,2026-12-08T00:00:00.000Z,,Cheapest protein at H-E-B,3d4e74ae3b8ded85,
+2026-12-05T04:00:45+00:00,live,2026-12-07,B,d18b-wtf-pasture-raised,carousel,label_breakdown,prepared,,2026-12-08T02:00:00.000Z,,wtf is pasture-raised,2986496e3f58ceee,
+2026-12-05T04:01:20+00:00,live,2026-12-07,C,c05-no-hormones-chicken,reel,label_breakdown,prepared,,2026-12-08T00:00:00.000Z,,All chicken: no added hormones,2bd9cb48dad651e6,
+2026-12-05T04:01:20+00:00,live,2026-12-07,S1,story-reel:v07-protein-tier-list,story,,prepared,,2026-12-08T00:20:00.000Z,,,,
+2026-12-05T04:01:20+00:00,live,2026-12-07,S2,story-teaser:d18b-wtf-pasture-raised,story,,prepared,,2026-12-07T13:30:00.000Z,,,,
+2026-12-05T04:01:20+00:00,live,2026-12-07,S3,story-new:d18b-wtf-pasture-raised,story,,prepared,,2026-12-08T02:10:00.000Z,,,,
+2026-12-05T04:01:49+00:00,live,2026-12-08,A,v06-same-cart-3-stores,reel,smart_tip,prepared,,2026-12-08T21:00:00.000Z,,"Same cart, 3 Austin stores",a583238331a91e2a,
+2026-12-05T04:01:52+00:00,live,2026-12-08,B,d15b-peanut-butter-labels,carousel,label_breakdown,prepared,,2026-12-09T01:00:00.000Z,,Same size jar. $1.03 cheaper.,dba2cf56687a9d83,
+2026-12-05T04:02:23+00:00,live,2026-12-08,C,c06-eggs-fridge-door,reel,smart_tip,prepared,,2026-12-08T21:00:00.000Z,,Stop keeping eggs in the door,b0a739db3c35cd38,
+2026-12-05T04:02:23+00:00,live,2026-12-08,S1,story-reel:v06-same-cart-3-stores,story,,prepared,,2026-12-08T21:20:00.000Z,,,,
+2026-12-05T04:02:23+00:00,live,2026-12-08,S2,story-guess:d15b-peanut-butter-labels,story,,prepared,,2026-12-08T13:30:00.000Z,,,,
+2026-12-05T04:02:23+00:00,live,2026-12-08,S3,story-reveal:d15b-peanut-butter-labels,story,,prepared,,2026-12-09T01:10:00.000Z,,,,
+2026-12-05T04:02:40+00:00,live,2026-12-09,A,v05-guess-butter,reel,smart_tip,prepared,,2026-12-09T18:00:00.000Z,,Guess which costs less,1fbaf5c2b489296f,
+2026-12-05T04:02:41+00:00,live,2026-12-09,B,d07b-austin-markets,carousel,ask_austin,prepared,,2026-12-10T00:00:00.000Z,,Austin's farmers markets changed this month,22d09f0d720638a8,
+2026-12-05T04:03:26+00:00,live,2026-12-09,C,c07-product-of-usa,reel,label_breakdown,prepared,,2026-12-09T18:00:00.000Z,,'Product of USA' used to mean less,4985d11fd9b98504,
+2026-12-05T04:03:26+00:00,live,2026-12-09,S1,story-reel:v05-guess-butter,story,,prepared,,2026-12-09T18:20:00.000Z,,,,
+2026-12-05T04:03:26+00:00,live,2026-12-09,S2,story-teaser:d07b-austin-markets,story,,prepared,,2026-12-09T13:30:00.000Z,,,,
+2026-12-05T04:03:26+00:00,live,2026-12-09,S3,story-new:d07b-austin-markets,story,,prepared,,2026-12-10T00:10:00.000Z,,,,
+2026-12-05T04:03:50+00:00,live,2026-12-10,A,v03-four-label-myths,reel,label_breakdown,prepared,,2026-12-10T15:00:00.000Z,,4 label myths in 30 seconds,82572ab91ed5b50b,
+2026-12-05T04:03:58+00:00,live,2026-12-10,B,e01-pack-date,slideshow,evergreen,prepared,,2026-12-10T19:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,swapped_from=d08b-farm-eggs-details
+2026-12-05T04:04:26+00:00,live,2026-12-10,C,c08-fresh-chicken,reel,label_breakdown,prepared,,2026-12-10T15:00:00.000Z,,'Fresh' chicken: the 26° rule,7c21250e0f40c665,
+2026-12-05T04:04:26+00:00,live,2026-12-10,S1,story-reel:v03-four-label-myths,story,,prepared,,2026-12-10T15:20:00.000Z,,,,
+2026-12-05T04:04:41+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,reel,label_breakdown,prepared,,2026-12-11T12:00:00.000Z,,wtf is organic,4ef31138a47ffcb5,
+2026-12-05T04:04:42+00:00,live,2026-12-11,B,e02-shell-color,carousel,evergreen,prepared,,2026-12-12T03:00:00.000Z,,Brown eggs aren't healthier. Here's why.,00315a11a0b5661b,swapped_from=d09b-how-raised-outdoor-access
+2026-12-05T04:05:22+00:00,live,2026-12-11,C,c09-no-antibiotics,reel,label_breakdown,prepared,,2026-12-11T12:00:00.000Z,,Who checks 'no antibiotics'?,0d59ad2fc5b5e40f,
+2026-12-05T04:05:22+00:00,live,2026-12-11,S1,story-reel:v04-wtf-organic-eggs,story,,prepared,,2026-12-11T12:20:00.000Z,,,,
+2026-12-05T04:05:22+00:00,live,2026-12-11,S2,story-teaser:e02-shell-color,story,,prepared,,2026-12-11T13:30:00.000Z,,,,
+2026-12-05T04:05:22+00:00,live,2026-12-11,S3,story-new:e02-shell-color,story,,prepared,,2026-12-12T03:10:00.000Z,,,,
+2026-12-05T04:05:56+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,skip_duplicate,6b1381d1eaa13026b634f474,,,,,already in Buffer
+2026-12-05T04:05:56+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_duplicate,6b1380f47dfe7571aa235c67,,,,,already in Buffer
+2026-12-05T04:05:56+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_duplicate,6b129a45ab1784d881614f58,,,,,already in Buffer
+2026-12-05T04:05:57+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_duplicate,6b1381d5eaa13026b634f79b,,,,,already in Buffer
+2026-12-05T04:05:57+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-05T04:05:57+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T04:05:57+00:00,live,2026-12-06,S1,story-reel:v02-wtf-is-free-range,story,,scheduled,6b138da5a9e9f3efc0fcf5a1,,,,,
+2026-12-05T04:05:58+00:00,live,2026-12-06,S3,story-reveal:d16b-butter-vs-spread,story,,scheduled,6b138da67dfe7571aa285739,,,,,
+2026-12-05T04:05:59+00:00,live,2026-12-07,A,v07-protein-tier-list,reel,smart_tip,scheduled,6b138da77dfe7571aa285778,2026-12-08T00:00:00.000Z,,Cheapest protein at H-E-B,3d4e74ae3b8ded85,
+2026-12-05T04:05:59+00:00,live,2026-12-07,A,v07-protein-tier-list,,,tiktok_scheduled,6b138da7440ea314295c3135,2026-12-07T19:00:00.000Z,,,,
+2026-12-05T04:06:00+00:00,live,2026-12-07,B,d18b-wtf-pasture-raised,carousel,label_breakdown,scheduled,6b138da8440ea314295c3171,2026-12-08T02:00:00.000Z,,wtf is pasture-raised,2986496e3f58ceee,
+2026-12-05T04:06:01+00:00,live,2026-12-07,B,d18b-wtf-pasture-raised,,,tiktok_scheduled,6b138da9791eaf0af24d1e8b,2026-12-08T02:00:00.000Z,,,,
+2026-12-05T04:06:01+00:00,live,2026-12-07,C,c05-no-hormones-chicken,reel,label_breakdown,scheduled,6b138da9791eaf0af24d1eea,2026-12-08T00:00:00.000Z,,All chicken: no added hormones,2bd9cb48dad651e6,
+2026-12-05T04:06:02+00:00,live,2026-12-07,S1,story-reel:v07-protein-tier-list,story,,scheduled,6b138daa7dfe7571aa285941,,,,,
+2026-12-05T04:06:02+00:00,live,2026-12-07,S2,story-teaser:d18b-wtf-pasture-raised,story,,scheduled,6b138daa440ea314295c322d,,,,,
+2026-12-05T04:06:03+00:00,live,2026-12-07,S3,story-new:d18b-wtf-pasture-raised,story,,scheduled,6b138daaa9e9f3efc0fcf6c9,,,,,
+2026-12-05T04:06:03+00:00,live,2026-12-08,A,v06-same-cart-3-stores,reel,smart_tip,scheduled,6b138dab440ea314295c327c,2026-12-08T21:00:00.000Z,,"Same cart, 3 Austin stores",a583238331a91e2a,
+2026-12-05T04:06:04+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,tiktok_scheduled,6b138daca9e9f3efc0fcf71e,2026-12-08T12:00:00.000Z,,,,
+2026-12-05T04:06:04+00:00,live,2026-12-08,B,d15b-peanut-butter-labels,carousel,label_breakdown,scheduled,6b138dac440ea314295c32c5,2026-12-09T01:00:00.000Z,,Same size jar. $1.03 cheaper.,dba2cf56687a9d83,
+2026-12-05T04:06:05+00:00,live,2026-12-08,B,d15b-peanut-butter-labels,,,tiktok_scheduled,6b138dada9e9f3efc0fcf7c2,2026-12-09T01:00:00.000Z,,,,
+2026-12-05T04:06:05+00:00,live,2026-12-08,C,c06-eggs-fridge-door,reel,smart_tip,scheduled,6b138dad553e4aa09ce7bc48,2026-12-08T21:00:00.000Z,,Stop keeping eggs in the door,b0a739db3c35cd38,
+2026-12-05T04:06:06+00:00,live,2026-12-08,S1,story-reel:v06-same-cart-3-stores,story,,scheduled,6b138dae553e4aa09ce7bc74,,,,,
+2026-12-05T04:06:06+00:00,live,2026-12-08,S2,story-guess:d15b-peanut-butter-labels,story,,scheduled,6b138dae440ea314295c3379,,,,,
+2026-12-05T04:06:07+00:00,live,2026-12-08,S3,story-reveal:d15b-peanut-butter-labels,story,,scheduled,6b138daf553e4aa09ce7bcb3,,,,,
+2026-12-05T04:06:07+00:00,live,2026-12-09,A,v05-guess-butter,reel,smart_tip,scheduled,6b138dafa9e9f3efc0fcf90c,2026-12-09T18:00:00.000Z,,Guess which costs less,1fbaf5c2b489296f,
+2026-12-05T04:06:08+00:00,live,2026-12-09,A,v05-guess-butter,,,tiktok_scheduled,6b138db0a9e9f3efc0fcf93b,2026-12-10T04:00:00.000Z,,,,
+2026-12-05T04:06:09+00:00,live,2026-12-09,B,d07b-austin-markets,carousel,ask_austin,scheduled,6b138db0791eaf0af24d21d8,2026-12-10T00:00:00.000Z,,Austin's farmers markets changed this month,22d09f0d720638a8,
+2026-12-05T04:06:09+00:00,live,2026-12-09,B,d07b-austin-markets,,,tiktok_scheduled,6b138db17dfe7571aa285c33,2026-12-10T00:00:00.000Z,,,,
+2026-12-05T04:06:10+00:00,live,2026-12-09,C,c07-product-of-usa,reel,label_breakdown,scheduled,6b138db1553e4aa09ce7bdb1,2026-12-09T18:00:00.000Z,,'Product of USA' used to mean less,4985d11fd9b98504,
+2026-12-05T04:06:10+00:00,live,2026-12-09,S1,story-reel:v05-guess-butter,story,,scheduled,6b138db2553e4aa09ce7bdef,,,,,
+2026-12-05T04:06:10+00:00,live,2026-12-09,S2,story-teaser:d07b-austin-markets,story,,scheduled,6b138db2a9e9f3efc0fcfa23,,,,,
+2026-12-05T04:06:11+00:00,live,2026-12-09,S3,story-new:d07b-austin-markets,story,,scheduled,6b138db3eaa13026b63994d7,,,,,
+2026-12-05T04:06:12+00:00,live,2026-12-10,A,v03-four-label-myths,reel,label_breakdown,scheduled,6b138db3440ea314295c35f2,2026-12-10T15:00:00.000Z,,4 label myths in 30 seconds,82572ab91ed5b50b,
+2026-12-05T04:06:12+00:00,live,2026-12-10,A,v03-four-label-myths,,,tiktok_scheduled,6b138db4eaa13026b6399511,2026-12-10T19:00:00.000Z,,,,
+2026-12-05T04:06:12+00:00,live,2026-12-10,B,e01-pack-date,reel,evergreen,scheduled,6b138db4791eaf0af24d22b2,2026-12-10T19:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,
+2026-12-05T04:06:13+00:00,live,2026-12-10,B,e01-pack-date,,,tiktok_scheduled,6b138db5a9e9f3efc0fcfb2a,2026-12-11T04:00:00.000Z,,,,
+2026-12-05T04:06:13+00:00,live,2026-12-10,C,c08-fresh-chicken,reel,label_breakdown,scheduled,6b138db5a9e9f3efc0fcfb7f,2026-12-10T15:00:00.000Z,,'Fresh' chicken: the 26° rule,7c21250e0f40c665,
+2026-12-05T04:06:14+00:00,live,2026-12-10,S1,story-reel:v03-four-label-myths,story,,scheduled,6b138db6a9e9f3efc0fcfbba,,,,,
+2026-12-05T04:06:14+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,reel,label_breakdown,scheduled,6b138db6440ea314295c36f3,2026-12-11T12:00:00.000Z,,wtf is organic,4ef31138a47ffcb5,
+2026-12-05T04:06:15+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,tiktok_scheduled,6b138db7eaa13026b63995c5,2026-12-12T00:00:00.000Z,,,,
+2026-12-05T04:06:15+00:00,live,2026-12-11,B,e02-shell-color,carousel,evergreen,scheduled,6b138db7791eaf0af24d23a9,2026-12-12T03:00:00.000Z,,Brown eggs aren't healthier. Here's why.,00315a11a0b5661b,
+2026-12-05T04:06:16+00:00,live,2026-12-11,B,e02-shell-color,,,tiktok_scheduled,6b138db87dfe7571aa285e43,2026-12-12T03:00:00.000Z,,,,
+2026-12-05T04:06:16+00:00,live,2026-12-11,C,c09-no-antibiotics,reel,label_breakdown,scheduled,6b138db8791eaf0af24d23f1,2026-12-11T12:00:00.000Z,,Who checks 'no antibiotics'?,0d59ad2fc5b5e40f,
+2026-12-05T04:06:17+00:00,live,2026-12-11,S1,story-reel:v04-wtf-organic-eggs,story,,scheduled,6b138db97dfe7571aa285eab,,,,,
+2026-12-05T04:06:17+00:00,live,2026-12-11,S2,story-teaser:e02-shell-color,story,,scheduled,6b138db9eaa13026b6399692,,,,,
+2026-12-05T04:06:18+00:00,live,2026-12-11,S3,story-new:e02-shell-color,story,,scheduled,6b138db9791eaf0af24d24db,,,,,

@@ -1,0 +1,125 @@
+{
+ "key": "2026-12-11:C",
+ "date": "2026-12-11",
+ "slot": "C",
+ "post_id": "c09-no-antibiotics",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "No antibiotics added label",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "question",
+  "say": "Who checks 'no antibiotics' on meat labels?",
+  "screen": "Who checks 'no antibiotics'?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Who checks 'no antibiotics' on meat labels?",
+   "screen": "Who checks 'no antibiotics'?"
+  },
+  {
+   "style": "myth",
+   "say": "'No antibiotics added' needs paperwork behind it.",
+   "screen": "'No antibiotics' needs paperwork"
+  },
+  {
+   "style": "warning",
+   "say": "Read this before paying extra for 'no antibiotics'.",
+   "screen": "Before paying extra for it"
+  }
+ ],
+ "caption": "'No antibiotics added' may appear on meat and poultry labels if the producer gives USDA enough documentation (FSIS). Hormones are banned in poultry, but antibiotics aren't, so this claim means more.\n\nFollow for more label breakdowns.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+ "cta": "Follow for more label breakdowns.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "What backs the claim"
+  },
+  {
+   "visual": "fact",
+   "kicker": "USDA rule",
+   "screen": "Allowed with producer documentation",
+   "say": "USDA allows 'no antibiotics added' on meat and poultry labels if the producer provides enough documentation."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Not the same",
+   "screen": "Unlike hormones, antibiotics are allowed",
+   "say": "That's different from hormones, which aren't allowed in poultry at all. So this claim does say something."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Shop smarter",
+   "screen": "Look for a third-party certifier too",
+   "say": "If it matters to you, look for a third-party certifier on the package as well."
+  },
+  {
+   "visual": "cta",
+   "screen": "Follow for label breakdowns",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Follow for more label breakdowns."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "abx",
+   "text": "'No antibiotics added' allowed with producer documentation",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  },
+  {
+   "id": "ban",
+   "text": "Hormones not allowed in raising poultry",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-11T12:00:00.000Z",
+ "content_hash": "0d59ad2fc5b5e40f",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/cover.jpg",
+  "seconds": 25.5,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:2216491",
+   "1": "pixabay:7394899",
+   "2": "pixabay:2580929",
+   "3": "pixabay:379406"
+  },
+  "photo_search": true,
+  "music": "bed-01.mp3",
+  "style": "m2"
+ }
+}

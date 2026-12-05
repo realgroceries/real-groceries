@@ -1,0 +1,368 @@
+{
+ "key": "2026-12-08:A",
+ "date": "2026-12-08",
+ "slot": "A",
+ "post_id": "v06-same-cart-3-stores",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Same 5-item cart at H-E-B SoCo, Walmart Ben White and Central Market North Lamar",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "Same cart. Three Austin stores. Guess the cheapest.",
+  "screen": "Same cart, 3 Austin stores"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Same cart. Three Austin stores. Guess the cheapest.",
+   "screen": "Same cart, 3 Austin stores"
+  },
+  {
+   "style": "number",
+   "say": "Five groceries, three stores, $1.11 apart.",
+   "screen": "5 items, 3 stores, $1.11 apart"
+  },
+  {
+   "style": "local",
+   "say": "H-E-B, Walmart or Central Market: who wins this cart?",
+   "screen": "H-E-B vs Walmart vs Central Market"
+  }
+ ],
+ "caption": "Same 5 items, online prices with an Austin store picked on each site (Dec 4, 2026, about 9:40 PM):\nJif Creamy 16 oz: $2.98 / $2.98 / $2.98\nVital Farms pasture-raised eggs 12: $6.57 / $6.57 / $7.46\nHorizon Organic whole milk 1/2 gal: $5.98 / $5.96 / $5.98\nStore-brand whole milk gal: $3.99 / $3.74 / $3.89\nBananas 1 lb: $0.50 / $0.50 / $0.55\nTotal: H-E-B SoCo $20.02, Walmart E Ben White $19.75, Central Market N Lamar $20.86.\n\nWalmart shows its online price. H-E-B's eggs were on a price cut. Prices change.\n\nComment your store and what we should add.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Sources: heb.com (SoCo H-E-B), walmart.com (Austin E Ben White Blvd Supercenter), centralmarket.com (Austin North Lamar), checked Dec 4, 2026. Target's site didn't load.",
+ "cta": "Comment your store and what we should add.",
+ "beats": [
+  {
+   "visual": "slide",
+   "say": "",
+   "screen": "",
+   "slide": {
+    "type": "photo_title",
+    "title": "",
+    "sub": "H-E-B vs Walmart vs Central Market",
+    "photo_query": "grocery cart"
+   }
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "cart",
+    "title": "Guess the cheapest store",
+    "stores": [
+     "H-E-B SoCo",
+     "Walmart Ben White",
+     "Central Market N Lamar"
+    ],
+    "rows": [
+     {
+      "item": "Jif Creamy, 16 oz",
+      "prices": [
+       "$2.98",
+       "$2.98",
+       "$2.98"
+      ]
+     },
+     {
+      "item": "Vital Farms pasture-raised eggs, 12",
+      "prices": [
+       "$6.57",
+       "$6.57",
+       "$7.46"
+      ]
+     },
+     {
+      "item": "Horizon Organic whole milk, 1/2 gal",
+      "prices": [
+       "$5.98",
+       "$5.96",
+       "$5.98"
+      ]
+     },
+     {
+      "item": "Store-brand whole milk, 1 gal",
+      "prices": [
+       "$3.99",
+       "$3.74",
+       "$3.89"
+      ]
+     },
+     {
+      "item": "Bananas, 1 lb",
+      "prices": [
+       "$0.50",
+       "$0.50",
+       "$0.55"
+      ]
+     }
+    ],
+    "totals": [
+     "$20.02",
+     "$19.75",
+     "$20.86"
+    ],
+    "source": "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.",
+    "show": 0,
+    "show_totals": false
+   },
+   "say": "Five items, priced online tonight at the South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "cart",
+    "title": "Same cart, 3 Austin stores",
+    "stores": [
+     "H-E-B SoCo",
+     "Walmart Ben White",
+     "Central Market N Lamar"
+    ],
+    "rows": [
+     {
+      "item": "Jif Creamy, 16 oz",
+      "prices": [
+       "$2.98",
+       "$2.98",
+       "$2.98"
+      ]
+     },
+     {
+      "item": "Vital Farms pasture-raised eggs, 12",
+      "prices": [
+       "$6.57",
+       "$6.57",
+       "$7.46"
+      ]
+     },
+     {
+      "item": "Horizon Organic whole milk, 1/2 gal",
+      "prices": [
+       "$5.98",
+       "$5.96",
+       "$5.98"
+      ]
+     },
+     {
+      "item": "Store-brand whole milk, 1 gal",
+      "prices": [
+       "$3.99",
+       "$3.74",
+       "$3.89"
+      ]
+     },
+     {
+      "item": "Bananas, 1 lb",
+      "prices": [
+       "$0.50",
+       "$0.50",
+       "$0.55"
+      ]
+     }
+    ],
+    "totals": [
+     "$20.02",
+     "$19.75",
+     "$20.86"
+    ],
+    "source": "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.",
+    "show": 2,
+    "show_totals": false
+   },
+   "say": "Jif is $2.98 everywhere. Vital Farms eggs are $6.57 at H-E-B and Walmart, and $7.46 at Central Market."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "cart",
+    "title": "Same cart, 3 Austin stores",
+    "stores": [
+     "H-E-B SoCo",
+     "Walmart Ben White",
+     "Central Market N Lamar"
+    ],
+    "rows": [
+     {
+      "item": "Jif Creamy, 16 oz",
+      "prices": [
+       "$2.98",
+       "$2.98",
+       "$2.98"
+      ]
+     },
+     {
+      "item": "Vital Farms pasture-raised eggs, 12",
+      "prices": [
+       "$6.57",
+       "$6.57",
+       "$7.46"
+      ]
+     },
+     {
+      "item": "Horizon Organic whole milk, 1/2 gal",
+      "prices": [
+       "$5.98",
+       "$5.96",
+       "$5.98"
+      ]
+     },
+     {
+      "item": "Store-brand whole milk, 1 gal",
+      "prices": [
+       "$3.99",
+       "$3.74",
+       "$3.89"
+      ]
+     },
+     {
+      "item": "Bananas, 1 lb",
+      "prices": [
+       "$0.50",
+       "$0.50",
+       "$0.55"
+      ]
+     }
+    ],
+    "totals": [
+     "$20.02",
+     "$19.75",
+     "$20.86"
+    ],
+    "source": "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.",
+    "show": 5,
+    "show_totals": false
+   },
+   "say": "Walmart wins milk by a few cents. Bananas are fifty cents a pound at both big stores."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "cart",
+    "title": "Same cart, 3 Austin stores",
+    "stores": [
+     "H-E-B SoCo",
+     "Walmart Ben White",
+     "Central Market N Lamar"
+    ],
+    "rows": [
+     {
+      "item": "Jif Creamy, 16 oz",
+      "prices": [
+       "$2.98",
+       "$2.98",
+       "$2.98"
+      ]
+     },
+     {
+      "item": "Vital Farms pasture-raised eggs, 12",
+      "prices": [
+       "$6.57",
+       "$6.57",
+       "$7.46"
+      ]
+     },
+     {
+      "item": "Horizon Organic whole milk, 1/2 gal",
+      "prices": [
+       "$5.98",
+       "$5.96",
+       "$5.98"
+      ]
+     },
+     {
+      "item": "Store-brand whole milk, 1 gal",
+      "prices": [
+       "$3.99",
+       "$3.74",
+       "$3.89"
+      ]
+     },
+     {
+      "item": "Bananas, 1 lb",
+      "prices": [
+       "$0.50",
+       "$0.50",
+       "$0.55"
+      ]
+     }
+    ],
+    "totals": [
+     "$20.02",
+     "$19.75",
+     "$20.86"
+    ],
+    "source": "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.",
+    "show": 5,
+    "show_totals": true
+   },
+   "say": "Walmart $19.75. H-E-B $20.02. Central Market $20.86. A $1.11 spread."
+  },
+  {
+   "visual": "slide",
+   "slide": {
+    "type": "text",
+    "title": "H-E-B milk, cheaper at Central Market",
+    "body": "The same H-E-B gallon was $3.89 at Central Market North Lamar and $3.99 at H-E-B SoCo.",
+    "source": "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change."
+   },
+   "say": "And the H-E-B gallon of milk was ten cents cheaper at Central Market than at H-E-B."
+  },
+  {
+   "visual": "cta",
+   "screen": "Comment your store and what to add",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Comment your store and what we should add to the cart."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "cart",
+   "text": "Five-item cart prices at three Austin stores",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/jif-creamy-peanut-butter-16-oz/116561",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, store SoCo H-E-B (Austin), Dec 4 2026 ~9:40 PM CT: Jif Creamy 16 oz $2.98; Vital Farms Pasture Raised Large Brown Eggs 12 ct $6.57 price cut (reg $7.46) [/2091628]; Horizon Organic Whole Milk 1/2 gal $5.98 [/946515]; H-E-B Whole Milk 1 gal $3.99 [/314130]; Fresh Bunch of Bananas $0.50/lb [/377497]"
+    },
+    {
+     "url": "https://www.walmart.com/ip/Jif-Creamy-Peanut-Butter-16-Ounce-Jar/777839120",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "walmart.com, store Austin E Ben White Blvd Supercenter (78741), Dec 4 2026 ~9:45 PM CT, online price: Jif Creamy 16 oz $2.98; Vital Farms Pasture Raised Large Brown 12 ct $6.57 [/115864065]; Horizon Organic Whole Milk 64 fl oz $5.96 [/10309701]; Great Value Whole Milk 1 gal $3.74 [/10450114]; Fresh Banana $0.50/lb [/44390948]"
+    },
+    {
+     "url": "https://www.centralmarket.com/search?q=jif",
+     "checked": "2026-12-04",
+     "kind": "retailer_listing",
+     "evidence": "centralmarket.com, pickup store Austin North Lamar, Dec 4 2026 ~9:40 PM CT: Jif Creamy 16 oz $2.98; Vital Farms Pasture Raised Large Brown 12 ct $7.46; Horizon Organic Whole Milk 1/2 gal $5.98; H-E-B Whole Milk 1 gal $3.89; Fresh Bunch of Bananas $0.55/lb"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-08T21:00:00.000Z",
+ "content_hash": "a583238331a91e2a",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/cover.jpg",
+  "seconds": 51.5,
+  "thumbnail_offset_ms": 500,
+  "length_ok": false,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {},
+  "photo_search": true,
+  "music": "bed-01.mp3",
+  "style": "m2"
+ }
+}
