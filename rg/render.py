@@ -1104,26 +1104,25 @@ def slide_cuts(spec, idx, n, post):
     tw = (W - 120 - gap) // cols
     bottom = H - (96 if spec.get("source") else 50)
     th = (bottom - y - gap * (rows - 1)) // rows
-    any_stock = False
+    # Stock search can't tell chicken cuts apart, so tiles are price cards: big price, cut name, cheapest in butter.
+    vals = [float(t["price"].strip("$¢")) / (100 if t["price"].endswith("¢") else 1) for t in tiles]
+    lo = min(vals)
     for k, t in enumerate(tiles):
         x0 = 60 + (k % cols) * (tw + gap)
         y0 = y + (k // cols) * (th + gap)
-        ph = _slide_photo(t.get("photo_query"), (tw, th), f"{post['id']}-{idx}-{k}", strict=True)
-        tile = ph or Image.new("RGB", (tw, th), hexrgb(PALETTE["sage"]))
-        any_stock = any_stock or ph is not None
-        mask = Image.new("L", (tw, th), 0)
-        ImageDraw.Draw(mask).rounded_rectangle((0, 0, tw, th), radius=22, fill=255)
-        img.paste(tile, (x0, y0), mask)
-        fl = font("xbold", 34)
-        lw = d.textlength(t["label"], font=fl) + 32
-        d.rounded_rectangle((x0 + 12, y0 + th - 62, x0 + 12 + lw, y0 + th - 12), radius=25, fill=hexrgb("#FFFFFF"))
-        d.text((x0 + 28, y0 + th - 57), t["label"], font=fl, fill=PALETTE["ink"])
-        if t.get("price"):
-            fp = font("black", 36)
-            pw = d.textlength(t["price"], font=fp) + 32
-            d.rounded_rectangle((x0 + tw - 12 - pw, y0 + 12, x0 + tw - 12, y0 + 64), radius=26,
-                                fill=hexrgb(PALETTE["tomato"]))
-            d.text((x0 + tw - 12 - pw + 16, y0 + 17), t["price"], font=fp, fill="#FFFFFF")
+        best = vals[k] == lo
+        d.rounded_rectangle((x0, y0, x0 + tw, y0 + th), radius=22,
+                            fill=hexrgb(PALETTE["butter"] if best else PALETTE["sage"]))
+        fp = font("black", min(96, int(th * 0.5)))
+        pw = d.textlength(t["price"], font=fp)
+        d.text((x0 + (tw - pw) / 2, y0 + th * 0.12), t["price"], font=fp, fill=PALETTE["tomato"])
+        fl = font("xbold", 36)
+        lw = d.textlength(t["label"], font=fl)
+        d.text((x0 + (tw - lw) / 2, y0 + th * 0.12 + fp.size + 14), t["label"], font=fl, fill=PALETTE["ink"])
+        fu = font("semi", 24)
+        u = "cheapest / lb" if best else "per lb"
+        uw = d.textlength(u, font=fu)
+        d.text((x0 + (tw - uw) / 2, y0 + th * 0.12 + fp.size + 58), u, font=fu, fill=PALETTE["field"])
     if spec.get("source"):
         sf = font("regular", 23)
         lines = wrap(d, spec["source"], sf, W - 120)
@@ -1131,9 +1130,6 @@ def slide_cuts(spec, idx, n, post):
         for ln in lines:
             d.text((60, yy), ln, font=sf, fill=PALETTE["ink"])
             yy += 27
-    if any_stock:
-        f = font("semi", 22)
-        d.text((W - 60 - d.textlength("Stock photos", font=f), 46), "Stock photos", font=f, fill=PALETTE["ink"])
     return img
 
 

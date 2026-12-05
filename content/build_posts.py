@@ -1702,7 +1702,7 @@ def tile(label, q, price):
     return {"label": label, "photo_query": q, "price": price}
 
 
-post(id="v11-chicken-cuts-guide", day=8, slot="B", format="carousel", series="smart_tip",
+post(id="v11-chicken-cuts-prices", day=8, slot="B", format="carousel", series="smart_tip",
      topic="Complete chicken cuts guide with the average advertised price per lb in Texas-region grocery ads",
      hooks=[H("number", "Thighs 99¢/lb. Boneless thighs $4.99. Same bird."),
             H("question", "Which chicken cut is the cheapest per pound?"),
