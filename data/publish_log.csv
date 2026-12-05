@@ -475,3 +475,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T10:45:01+00:00,live,2026-12-12,A,e05-pack-date-reel,,,tiktok_scheduled,6b13eb2d87057e4ad9c8d3d4,2026-12-12T23:00:00.000Z,,,,
 2026-12-05T10:45:02+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,carousel,label_breakdown,scheduled,6b13eb2eef6176db34eb7ed4,2026-12-13T03:30:00.000Z,,Kraft Singles: 15 ingredients,b8570b110f1be4f8,
 2026-12-05T10:45:02+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,tiktok_scheduled,6b13eb2e67dfba605a883d73,2026-12-13T03:30:00.000Z,,,,
+2026-12-05T13:46:19+00:00,live,2026-12-05,S2,story-myth:d17b-label-myths,,,published,6b1380f6553e4aa09ce2cde1,,https://www.instagram.com/stories/realgroceries/4045468354517187486,,,
