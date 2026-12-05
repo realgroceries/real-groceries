@@ -429,3 +429,49 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T05:49:16+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b138db6440ea314295c36f3,,,,,already in Buffer
 2026-12-05T05:49:16+00:00,live,2026-12-11,B,v12-bowls-roast-beef,,,skip_duplicate,6b13a2b2791eaf0af25541e8,,,,,already in Buffer
 2026-12-05T05:49:16+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b138db8791eaf0af24d23f1,,,,,already in Buffer
+2026-12-05T10:44:01+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:01+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:01+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:01+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:01+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:01+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-09,B,d07b-austin-markets,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-11,B,v12-bowls-roast-beef,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:02+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-05T10:44:33+00:00,live,2026-12-12,A,e05-pack-date-reel,reel,evergreen,prepared,,2026-12-13T02:00:00.000Z,,That 3-digit number is a date,facbef51028c0dae,swapped_from=d10a-farm-veg-sweet-potato
+2026-12-05T10:44:34+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,carousel,label_breakdown,prepared,,2026-12-13T03:30:00.000Z,,Kraft Singles: 15 ingredients,b8570b110f1be4f8,
+2026-12-05T10:44:34+00:00,live,2026-12-12,C,,,,no_post,,,,,,no calendar post for TikTok slot C
+2026-12-05T10:44:34+00:00,live,2026-12-12,S1,story-reel:e05-pack-date-reel,story,,prepared,,2026-12-13T02:20:00.000Z,,,,
+2026-12-05T10:44:34+00:00,live,2026-12-12,S2,story-teaser:v13-bowls-kraft-singles,story,,prepared,,2026-12-12T13:30:00.000Z,,,,
+2026-12-05T10:44:34+00:00,live,2026-12-12,S3,story-new:v13-bowls-kraft-singles,story,,prepared,,2026-12-13T03:40:00.000Z,,,,
+2026-12-05T10:44:58+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,skip_duplicate,6b1381d5eaa13026b634f79b,,,,,already in Buffer
+2026-12-05T10:44:58+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-05T10:44:58+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T10:44:58+00:00,live,2026-12-07,A,v07-protein-tier-list,,,skip_duplicate,6b138da77dfe7571aa285778,,,,,already in Buffer
+2026-12-05T10:44:58+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_duplicate,6b139892440ea3142960028a,,,,,already in Buffer
+2026-12-05T10:44:58+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,skip_duplicate,6b138da9791eaf0af24d1eea,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_duplicate,6b138dab440ea314295c327c,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_duplicate,6b139895440ea314296003dc,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_duplicate,6b138dad553e4aa09ce7bc48,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_duplicate,6b138dafa9e9f3efc0fcf90c,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-09,B,d07b-austin-markets,,,skip_duplicate,6b138db0791eaf0af24d21d8,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_duplicate,6b138db1553e4aa09ce7bdb1,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_duplicate,6b138db3440ea314295c35f2,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_duplicate,6b13a5d9791eaf0af256444d,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_duplicate,6b138db5a9e9f3efc0fcfb7f,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b138db6440ea314295c36f3,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-11,B,v12-bowls-roast-beef,,,skip_duplicate,6b13a2b2791eaf0af25541e8,,,,,already in Buffer
+2026-12-05T10:44:59+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b138db8791eaf0af24d23f1,,,,,already in Buffer
+2026-12-05T10:45:01+00:00,live,2026-12-12,A,e05-pack-date-reel,reel,evergreen,scheduled,6b13eb2c87057e4ad9c8d27c,2026-12-13T02:00:00.000Z,,That 3-digit number is a date,facbef51028c0dae,
+2026-12-05T10:45:01+00:00,live,2026-12-12,A,e05-pack-date-reel,,,tiktok_scheduled,6b13eb2d87057e4ad9c8d3d4,2026-12-12T23:00:00.000Z,,,,
+2026-12-05T10:45:02+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,carousel,label_breakdown,scheduled,6b13eb2eef6176db34eb7ed4,2026-12-13T03:30:00.000Z,,Kraft Singles: 15 ingredients,b8570b110f1be4f8,
+2026-12-05T10:45:02+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,tiktok_scheduled,6b13eb2e67dfba605a883d73,2026-12-13T03:30:00.000Z,,,,

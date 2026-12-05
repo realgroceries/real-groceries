@@ -520,5 +520,62 @@
   "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-v12-bowls-roast-beef.jpg",
   "updated_at_utc": "2026-12-05T05:35:48+00:00"
+ },
+ "2026-12-12:A": {
+  "buffer_id": "6b13eb2c87057e4ad9c8d27c",
+  "channel": "instagram",
+  "content_hash": "facbef51028c0dae",
+  "due_at_utc": "2026-12-13T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-12-A.json",
+  "post_id": "e05-pack-date-reel",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-12T23:00:00.000Z",
+  "tiktok_id": "6b13eb2d87057e4ad9c8d3d4",
+  "updated_at_utc": "2026-12-05T10:45:01+00:00"
+ },
+ "2026-12-12:B": {
+  "buffer_id": "6b13eb2eef6176db34eb7ed4",
+  "channel": "instagram",
+  "content_hash": "b8570b110f1be4f8",
+  "due_at_utc": "2026-12-13T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-12-B.json",
+  "post_id": "v13-bowls-kraft-singles",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-13T03:30:00.000Z",
+  "tiktok_id": "6b13eb2e67dfba605a883d73",
+  "updated_at_utc": "2026-12-05T10:45:02+00:00"
+ },
+ "2026-12-12:S1": {
+  "alt": "New Reel: That 3-digit number is a date",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-13T02:20:00.000Z",
+  "kind": "story",
+  "post_id": "story-reel:e05-pack-date-reel",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S1/story-reel-e05-pack-date-reel.jpg",
+  "updated_at_utc": "2026-12-05T10:44:34+00:00"
+ },
+ "2026-12-12:S2": {
+  "alt": "Tonight at 9:30 PM: Kraft Singles: 15 ingredients",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-12T13:30:00.000Z",
+  "kind": "story",
+  "post_id": "story-teaser:v13-bowls-kraft-singles",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S2/story-teaser-v13-bowls-kraft-singles.jpg",
+  "updated_at_utc": "2026-12-05T10:44:34+00:00"
+ },
+ "2026-12-12:S3": {
+  "alt": "New post: Kraft Singles: 15 ingredients",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-13T03:40:00.000Z",
+  "kind": "story",
+  "post_id": "story-new:v13-bowls-kraft-singles",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
+  "updated_at_utc": "2026-12-05T10:44:34+00:00"
  }
 }

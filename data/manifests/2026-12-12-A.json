@@ -1,0 +1,121 @@
+{
+ "key": "2026-12-12:A",
+ "date": "2026-12-12",
+ "slot": "A",
+ "post_id": "e05-pack-date-reel",
+ "format": "reel",
+ "series": "evergreen",
+ "topic": "Pack date in 20 seconds",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "That 3-digit number on your egg carton is a date.",
+  "screen": "That 3-digit number is a date"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "That 3-digit number on your egg carton is a date.",
+   "screen": "That 3-digit number is a date"
+  },
+  {
+   "style": "question",
+   "say": "How old are the eggs you just bought?",
+   "screen": "How old are your eggs?"
+  },
+  {
+   "style": "warning",
+   "say": "Check this before you buy eggs.",
+   "screen": "Check this before you buy eggs"
+  }
+ ],
+ "caption": "The pack date is the day of the year the eggs were packed (USDA AMS). Sell-by dates are optional; if present, max 30 days after packing (USDA FSIS).\n\nCheck your fridge and follow for more.\n\nNarration: AI voice.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": null,
+ "cta": "Check your fridge and follow for more.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "Read the pack date",
+   "eggs": [
+    "cream",
+    "cream",
+    "butter"
+   ]
+  },
+  {
+   "visual": "fact",
+   "screen": "001 = January 1. 365 = December 31.",
+   "say": "On USDA-graded cartons, the three-digit code is the day of the year the eggs were packed."
+  },
+  {
+   "visual": "fact",
+   "screen": "Sell-by: optional, max 30 days after packing",
+   "say": "Sell-by dates are optional. When there is one, it can't be more than thirty days after packing."
+  },
+  {
+   "visual": "cta",
+   "screen": "Check your fridge",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Go check your fridge, and follow for more."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "pack",
+   "text": "pack date",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    }
+   ]
+  },
+  {
+   "id": "sell",
+   "text": "sell-by",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m2.mp4"
+ ],
+ "due_at_utc": "2026-12-13T02:00:00.000Z",
+ "content_hash": "facbef51028c0dae",
+ "swapped_from": "d10a-farm-veg-sweet-potato",
+ "swap_reason": "open verification gap: Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront; open verification gap: Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post); prices: no source",
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m2.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/cover.jpg",
+  "seconds": 19.0,
+  "thumbnail_offset_ms": 500,
+  "length_ok": false,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:5180900",
+   "1": "pixabay:7394920",
+   "2": "pixabay:379406"
+  },
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m2"
+ }
+}
