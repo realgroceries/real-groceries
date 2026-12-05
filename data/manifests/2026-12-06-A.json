@@ -2,7 +2,7 @@
  "key": "2026-12-06:A",
  "date": "2026-12-06",
  "slot": "A",
- "post_id": "v02-wtf-free-range",
+ "post_id": "v02-wtf-is-free-range",
  "format": "reel",
  "series": "label_breakdown",
  "topic": "wtf is free-range (USDA definition)",
@@ -53,7 +53,7 @@
     "type": "myth_fact",
     "myth": "Free-range hens live outside",
     "fact": "USDA: cage-free hens with access to the outdoors",
-    "myth_query": "chickens on grass",
+    "myth_query": "hens farm",
     "fact_query": "chicken barn",
     "source": "USDA AMS shell egg Q&A"
    },
@@ -127,16 +127,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-free-range-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m2.mp4"
  ],
  "due_at_utc": "2026-12-07T02:00:00.000Z",
- "content_hash": "e8e2dcb07046aa4d",
+ "content_hash": "8e4ca776669dbdca",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-free-range-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m2.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/cover.jpg",
-  "seconds": 20.9,
+  "seconds": 20.6,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",

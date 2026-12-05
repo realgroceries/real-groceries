@@ -45,16 +45,16 @@
   "updated_at_utc": "2026-12-03T04:05:47+00:00"
  },
  "2026-12-05:A": {
-  "buffer_id": "6b1380f2440ea31429571f3f",
+  "buffer_id": "6b1381d1eaa13026b634f474",
   "channel": "instagram",
-  "content_hash": "91612cf9c3b6e72c",
+  "content_hash": "8629918be51dc1e4",
   "due_at_utc": "2026-12-06T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-05-A.json",
-  "post_id": "v01-guess-peanut-butter",
+  "post_id": "v01-guess-pb-jar",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_id": "6b1380f3eaa13026b6349ec8",
-  "updated_at_utc": "2026-12-05T03:11:47+00:00"
+  "tiktok_id": "6b1381d2553e4aa09ce32900",
+  "updated_at_utc": "2026-12-05T03:15:30+00:00"
  },
  "2026-12-05:B": {
   "buffer_id": "6b1380f47dfe7571aa235c67",
@@ -80,14 +80,14 @@
  },
  "2026-12-05:S1": {
   "alt": "New Reel: Guess which jar costs $1 more",
-  "buffer_id": "6b1380f6791eaf0af2484b6d",
+  "buffer_id": "6b1381d3791eaf0af248a390",
   "due_at_utc": "2026-12-06T02:20:00.000Z",
   "kind": "story",
-  "post_id": "story-reel:v01-guess-peanut-butter",
+  "post_id": "story-reel:v01-guess-pb-jar",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/S1/story-reel-v01-guess-peanut-butter.jpg",
-  "updated_at_utc": "2026-12-05T03:11:50+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/S1/story-reel-v01-guess-pb-jar.jpg",
+  "updated_at_utc": "2026-12-05T03:15:31+00:00"
  },
  "2026-12-05:S2": {
   "alt": "Myth or fact: Brown eggs are healthier",
@@ -112,16 +112,16 @@
   "updated_at_utc": "2026-12-05T03:11:51+00:00"
  },
  "2026-12-06:A": {
-  "buffer_id": "6b1380f8440ea31429572220",
+  "buffer_id": "6b1381d5eaa13026b634f79b",
   "channel": "instagram",
-  "content_hash": "e8e2dcb07046aa4d",
+  "content_hash": "8e4ca776669dbdca",
   "due_at_utc": "2026-12-07T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-06-A.json",
-  "post_id": "v02-wtf-free-range",
+  "post_id": "v02-wtf-is-free-range",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_id": "6b1380f9791eaf0af2484c49",
-  "updated_at_utc": "2026-12-05T03:11:53+00:00"
+  "tiktok_id": "6b1381d5791eaf0af248a480",
+  "updated_at_utc": "2026-12-05T03:15:33+00:00"
  },
  "2026-12-06:B": {
   "buffer_id": "6b1380fa553e4aa09ce2cf3f",
@@ -150,11 +150,11 @@
   "buffer_id": null,
   "due_at_utc": "2026-12-07T02:20:00.000Z",
   "kind": "story",
-  "post_id": "story-reel:v02-wtf-free-range",
+  "post_id": "story-reel:v02-wtf-is-free-range",
   "replaces": null,
   "state": "prepared",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/S1/story-reel-v02-wtf-free-range.jpg",
-  "updated_at_utc": "2026-12-05T03:11:23+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/S1/story-reel-v02-wtf-is-free-range.jpg",
+  "updated_at_utc": "2026-12-05T03:15:06+00:00"
  },
  "2026-12-06:S2": {
   "alt": "Guess the price: H-E-B Sweet Cream Salted Butter or I Can't Believe It's Not Butter! Original",

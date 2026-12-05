@@ -124,3 +124,24 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T03:11:55+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,tiktok_scheduled,6b1380fb440ea314295723d3,2026-12-07T03:30:00.000Z,,,,
 2026-12-05T03:11:55+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
 2026-12-05T03:11:55+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,story,,scheduled,6b1380fb440ea31429572403,,,,,
+2026-12-05T03:14:33+00:00,live,2026-12-05,A,v01-guess-peanut-butter,,,revoice_marked,6b1380f2440ea31429571f3f,,,,,calendar now has v01-guess-pb-jar
+2026-12-05T03:14:34+00:00,live,2026-12-06,A,v02-wtf-free-range,,,revoice_marked,6b1380f8440ea31429572220,,,,,calendar now has v02-wtf-is-free-range
+2026-12-05T03:14:52+00:00,live,2026-12-05,A,v01-guess-pb-jar,reel,smart_tip,prepared,,2026-12-06T02:00:00.000Z,,Guess which jar costs $1 more,8629918be51dc1e4,
+2026-12-05T03:14:52+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-05T03:14:52+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T03:14:52+00:00,live,2026-12-05,S1,story-reel:v01-guess-pb-jar,story,,prepared,,2026-12-06T02:20:00.000Z,,,,replaces=6b1380f6791eaf0af2484b6d
+2026-12-05T03:15:06+00:00,live,2026-12-06,A,v02-wtf-is-free-range,reel,label_breakdown,prepared,,2026-12-07T02:00:00.000Z,,wtf is free-range,8e4ca776669dbdca,
+2026-12-05T03:15:06+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-05T03:15:06+00:00,live,2026-12-06,C,c04-sell-by,,,skip_already_handled,,,,,,scheduled
+2026-12-05T03:15:06+00:00,live,2026-12-06,S1,story-reel:v02-wtf-is-free-range,story,,prepared,,2026-12-07T02:20:00.000Z,,,,
+2026-12-05T03:15:29+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,revoice_replaced,6b1380f2440ea31429571f3f,,,,,old-voice post removed; new render queued next
+2026-12-05T03:15:29+00:00,live,2026-12-05,A,v01-guess-pb-jar,reel,smart_tip,scheduled,6b1381d1eaa13026b634f474,2026-12-06T02:00:00.000Z,,Guess which jar costs $1 more,8629918be51dc1e4,
+2026-12-05T03:15:30+00:00,live,2026-12-05,A,v01-guess-pb-jar,,,tiktok_scheduled,6b1381d2553e4aa09ce32900,2026-12-06T02:00:00.000Z,,,,
+2026-12-05T03:15:30+00:00,live,2026-12-05,B,d17b-label-myths,,,skip_duplicate,6b1380f47dfe7571aa235c67,,,,,already in Buffer
+2026-12-05T03:15:30+00:00,live,2026-12-05,C,c03-best-if-used-by,,,skip_duplicate,6b129a45ab1784d881614f58,,,,,already in Buffer
+2026-12-05T03:15:31+00:00,live,2026-12-05,S1,story-reel:v01-guess-pb-jar,story,,scheduled,6b1381d3791eaf0af248a390,,,,,
+2026-12-05T03:15:32+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,revoice_replaced,6b1380f8440ea31429572220,,,,,old-voice post removed; new render queued next
+2026-12-05T03:15:33+00:00,live,2026-12-06,A,v02-wtf-is-free-range,reel,label_breakdown,scheduled,6b1381d5eaa13026b634f79b,2026-12-07T02:00:00.000Z,,wtf is free-range,8e4ca776669dbdca,
+2026-12-05T03:15:33+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,tiktok_scheduled,6b1381d5791eaf0af248a480,2026-12-07T02:00:00.000Z,,,,
+2026-12-05T03:15:33+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-05T03:15:33+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
