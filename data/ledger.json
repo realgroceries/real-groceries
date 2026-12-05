@@ -40,9 +40,11 @@
   "content_hash": "81fb2bfd788f2104",
   "due_at_utc": "2026-12-05T03:00:00.000Z",
   "manifest": "data/manifests/2026-12-04-B.json",
+  "permalink": "https://www.instagram.com/p/DgjRHjAFpxj/",
   "post_id": "d02b-ask-which-store",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-03T04:05:47+00:00"
+  "sent_at": "2026-12-05T03:02:32.775Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-05T03:40:15+00:00"
  },
  "2026-12-05:A": {
   "buffer_id": "6b1381d1eaa13026b634f474",

@@ -145,3 +145,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-05T03:15:33+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,tiktok_scheduled,6b1381d5791eaf0af248a480,2026-12-07T02:00:00.000Z,,,,
 2026-12-05T03:15:33+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
 2026-12-05T03:15:33+00:00,live,2026-12-06,C,c04-sell-by,,,skip_duplicate,6b129a4712ffb28ae13cf5b0,,,,,already in Buffer
+2026-12-05T03:40:15+00:00,live,2026-12-04,B,d02b-ask-which-store,,,published,6b10ea9bf0f85dd52c532b71,,https://www.instagram.com/p/DgjRHjAFpxj/,,,
