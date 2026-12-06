@@ -180,12 +180,13 @@
   "alt": "Guess the price: H-E-B Sweet Cream Salted Butter or I Can't Believe It's Not Butter! Original",
   "buffer_id": "6b1380fb440ea31429572403",
   "due_at_utc": "2026-12-06T13:30:00.000Z",
+  "error": "An unknown error has occurred. Please retry the post again, and get in touch if this persists.",
   "kind": "story",
   "post_id": "story-guess:d16b-butter-vs-spread",
   "replaces": null,
-  "state": "scheduled",
+  "state": "failed",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/S2/story-guess-d16b-butter-vs-spread.jpg",
-  "updated_at_utc": "2026-12-05T03:11:55+00:00"
+  "updated_at_utc": "2026-12-06T13:44:56+00:00"
  },
  "2026-12-06:S3": {
   "alt": "Answer: H-E-B Sweet Cream Salted Butter costs less per ounce. $3.58 ($0.22 / oz) vs $3.97 ($0.26 / oz)",
