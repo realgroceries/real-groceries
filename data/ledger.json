@@ -625,5 +625,68 @@
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
   "updated_at_utc": "2026-12-06T05:12:40+00:00"
+ },
+ "2026-12-13:A": {
+  "buffer_id": "6b153ce0b4760ec00e6d4520",
+  "channel": "instagram",
+  "content_hash": "7528a82f96e4f380",
+  "due_at_utc": "2026-12-14T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-13-A.json",
+  "post_id": "e06-organic-porch",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-13T15:00:00.000Z",
+  "tiktok_id": "6b153ce06f7991d6c537e47e",
+  "updated_at_utc": "2026-12-06T10:45:52+00:00"
+ },
+ "2026-12-13:B": {
+  "buffer_id": "6b153ce1b4760ec00e6d48c2",
+  "channel": "instagram",
+  "content_hash": "28f86b7d06954552",
+  "due_at_utc": "2026-12-14T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-13-B.json",
+  "post_id": "v14-bowls-white-bread",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-14T03:30:00.000Z",
+  "tiktok_id": "6b153ce18f3fff7d72e2fa85",
+  "updated_at_utc": "2026-12-06T10:45:53+00:00"
+ },
+ "2026-12-13:S1": {
+  "alt": "New Reel: A porch isn't outdoors",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-14T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:e06-organic-porch",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/S1/story-reel-e06-organic-porch.jpg",
+  "updated_at_utc": "2026-12-06T10:44:39+00:00"
+ },
+ "2026-12-13:S2": {
+  "alt": "Tonight at 9:30 PM: Wonder: 15 ingredients. Homemade: 4.",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-13T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:v14-bowls-white-bread",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/S2/story-teaser-v14-bowls-white-bread.jpg",
+  "updated_at_utc": "2026-12-06T10:44:39+00:00"
+ },
+ "2026-12-13:S3": {
+  "alt": "New post: Wonder: 15 ingredients. Homemade: 4.",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-14T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:v14-bowls-white-bread",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/S3/story-new-v14-bowls-white-bread.jpg",
+  "updated_at_utc": "2026-12-06T10:44:39+00:00"
  }
 }

@@ -1,0 +1,150 @@
+{
+ "key": "2026-12-13:B",
+ "date": "2026-12-13",
+ "slot": "B",
+ "post_id": "v14-bowls-white-bread",
+ "format": "carousel",
+ "series": "better_swaps",
+ "topic": "Wonder Classic White vs a basic homemade loaf, every ingredient in its own bowl",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Wonder bread: 15 ingredients. Homemade bread: 4.",
+  "screen": "Wonder: 15 ingredients. Homemade: 4."
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Wonder bread: 15 ingredients. Homemade bread: 4.",
+   "screen": "Wonder: 15 ingredients. Homemade: 4."
+  },
+  {
+   "style": "question",
+   "say": "What's in a loaf of Wonder bread?",
+   "screen": "What's in a loaf of Wonder bread?"
+  },
+  {
+   "style": "local",
+   "say": "Sandwich bread, one bowl per ingredient",
+   "screen": "Sandwich bread, one bowl per ingredient"
+  }
+ ],
+ "caption": "Wonder Classic White lists 15 ingredients (counting \"dough conditioners\" as one, though it can mean any of 11): enriched flour, water, sugar, yeast, then 2% or less of calcium carbonate, wheat gluten, soybean oil, salt, dough conditioners, vinegar, monocalcium phosphate, citric acid, vitamin D3, soy lecithin, calcium propionate.\nA basic homemade loaf is flour, water, yeast and salt.\n\nBowls are drawn illustrations, one per ingredient, in label order.\n\nComment what we should put in bowls next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Source: Wonder Classic White 20 oz ingredient list as shown on a grocery listing (Wegmans), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
+ "cta": "Comment what we should put in bowls next.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "photo_title",
+   "title": "",
+   "sub": "Every ingredient in its own bowl",
+   "photo_query": "white bread loaf"
+  },
+  {
+   "type": "bowls",
+   "title": "Store loaf vs homemade",
+   "sides": [
+    {
+     "tag": "STORE LOAF",
+     "name": "Wonder Classic White, 20 oz",
+     "items": [
+      "Enriched flour",
+      "Water",
+      "Sugar",
+      "Yeast",
+      "Calcium carbonate",
+      "Wheat gluten",
+      "Soybean oil",
+      "Salt",
+      "Dough conditioners",
+      "Vinegar",
+      "Monocalcium phosphate",
+      "Citric acid",
+      "Vitamin D3",
+      "Soy lecithin",
+      "Calcium propionate"
+     ]
+    },
+    {
+     "tag": "HOMEMADE",
+     "name": "Basic bread recipe",
+     "items": [
+      "Flour",
+      "Water",
+      "Yeast",
+      "Salt"
+     ]
+    }
+   ],
+   "source": "Ingredients in label order from a grocery listing, Dec 5, 2026. Homemade = a basic recipe."
+  },
+  {
+   "type": "text",
+   "title": "One bowl hides 11",
+   "body": "\"Dough conditioners\" on the label means one or more of 11 listed options, like DATEM, sodium stearoyl lactylate and ascorbic acid.",
+   "source": "Product label as listed online, Dec 5, 2026"
+  },
+  {
+   "type": "text",
+   "title": "Why the calcium propionate?",
+   "body": "The label says it's there \"to retard spoilage.\" Homemade bread skips it and goes stale sooner.",
+   "source": "Product label as listed online, Dec 5, 2026"
+  },
+  {
+   "type": "cta",
+   "title": "What should we put in bowls next?",
+   "body": "Comment a product. Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "wb_ingr",
+   "text": "Ingredient list in label order",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.wegmans.com/shop/product/935104",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "Wonder Classic White 20 oz ingredients: unbleached enriched flour (wheat flour, malted barley flour, niacin, reduced iron, thiamin mononitrate, riboflavin, folic acid), water, sugar, yeast, contains 2% or less of each: calcium carbonate, wheat gluten, soybean oil, salt, dough conditioners (one or more of 11 listed), vinegar, monocalcium phosphate, citric acid, cholecalciferol (vitamin D3), soy lecithin, calcium propionate (to retard spoilage). Product also listed on heb.com (/2197279)"
+    }
+   ]
+  },
+  {
+   "id": "order",
+   "text": "Ingredients listed by weight; 2% or less statement",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-A/section-101.4",
+     "checked": "2026-12-04",
+     "kind": "standard",
+     "evidence": "21 CFR 101.4(a)(1): ingredients listed in descending order of predominance by weight; (a)(2): ingredients at 2% or less may follow a 'Contains 2 percent or less of' statement"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-05.jpg"
+ ],
+ "due_at_utc": "2026-12-14T03:30:00.000Z",
+ "content_hash": "28f86b7d06954552",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-05.jpg"
+  ]
+ }
+}

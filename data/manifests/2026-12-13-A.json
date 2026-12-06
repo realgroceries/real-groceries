@@ -1,0 +1,109 @@
+{
+ "key": "2026-12-13:A",
+ "date": "2026-12-13",
+ "slot": "A",
+ "post_id": "e06-organic-porch",
+ "format": "reel",
+ "series": "evergreen",
+ "topic": "Organic eggs and outdoor access",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "A porch doesn't count as outdoors for organic hens.",
+  "screen": "A porch isn't outdoors"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "A porch doesn't count as outdoors for organic hens.",
+   "screen": "A porch isn't outdoors"
+  },
+  {
+   "style": "question",
+   "say": "Do organic hens actually go outside?",
+   "screen": "Do organic hens go outside?"
+  },
+  {
+   "style": "number",
+   "say": "Organic eggs: one rule that changed.",
+   "screen": "One organic rule changed"
+  }
+ ],
+ "caption": "USDA organic hens: year-round outdoor access; porches don't count as outdoor space (OLPS).\n\nFollow for more label breakdowns.\n\nNarration: AI voice.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": null,
+ "cta": "Follow for more label breakdowns.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "USDA organic rule for hens"
+  },
+  {
+   "visual": "fact",
+   "screen": "Year-round outdoor access",
+   "say": "USDA organic hens must have outdoor access all year."
+  },
+  {
+   "visual": "fact",
+   "screen": "Porches don't count",
+   "sub": "Farms certified before 2025: space rules by Jan 2029",
+   "say": "Under the newer rule, a covered porch doesn't count. Older farms have until 2029 for the space rules."
+  },
+  {
+   "visual": "cta",
+   "screen": "Follow for more label breakdowns",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Follow for more label breakdowns."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "olps",
+   "text": "OLPS",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-02/html/2023-23726.htm",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "OLPS final rule published 2023-11-02, effective 2024-01-02; layer operations certified before 2025 have until 2029-01-02 for outdoor space rules"
+    },
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/e06-organic-porch-el8DzKSP-m3.mp4"
+ ],
+ "due_at_utc": "2026-12-14T02:00:00.000Z",
+ "content_hash": "7528a82f96e4f380",
+ "swapped_from": "d11a-sale-tag",
+ "swap_reason": "prices: price evidence is 11 days old (max 7)",
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/e06-organic-porch-el8DzKSP-m3.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/cover.jpg",
+  "seconds": 18.8,
+  "thumbnail_offset_ms": 500,
+  "length_ok": false,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:6059452",
+   "1": "pixabay:10478889"
+  },
+  "photo_search": true,
+  "music": "bed-04.mp3",
+  "style": "m3"
+ }
+}
