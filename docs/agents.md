@@ -123,9 +123,10 @@ Don't create or change scheduled tasks.
 Ranked Dec 4, 2026 (research doc https://claude.ai/artifact/Ay9inMZgQEyeDr12ceQHid). The trend scout re-ranks it.
 
 1. Guess the price (answer reveal at the end; comment trigger)
-2. Same cart at 3 Austin stores (receipt reveal)
+2. Same cart at 3 Austin stores (receipt reveal; holiday dinner receipt variant)
 3. Cost-per-serving tier list (protein)
 4. Decode the code (milk plant code, USDA EST number, egg plant number)
 5. Label comparison carousel (store brand vs name brand: price, unit price, ingredients)
 6. Myth vs fact carousel
 7. "wtf is ..." grocery-confusion explainer
+8. Grocery Wrapped stat carousel (December only; added by trend scout Dec 6, 2026)
