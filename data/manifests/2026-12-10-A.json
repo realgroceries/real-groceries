@@ -57,7 +57,7 @@
     "fact_query": "chicken barn",
     "source": "USDA AMS shell egg Q&A"
    },
-   "say": "One. Cage-free hens roam inside a barn. Going outside isn't required."
+   "say": "Okay, one. Cage-free hens roam inside a barn. They don't have to go outside."
   },
   {
    "visual": "slide",
@@ -69,7 +69,7 @@
     "fact_query": "thermometer",
     "source": "USDA FSIS, Meat and Poultry Labeling Terms"
    },
-   "say": "Two. Fresh chicken means it was never below twenty-six degrees. It says nothing about when it was packed."
+   "say": "Two. Fresh chicken just means it never went below twenty-six degrees. It says nothing about when it was packed."
   },
   {
    "visual": "slide",
@@ -81,7 +81,7 @@
     "fact_query": "cattle ranch",
     "source": "USDA FSIS final rule, Mar 18, 2024"
    },
-   "say": "Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here."
+   "say": "Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here. All of it."
   },
   {
    "visual": "slide",
@@ -93,7 +93,7 @@
     "fact_query": "refrigerator food",
     "source": "USDA FSIS, Food Product Dating"
    },
-   "say": "Four. Best if used by is about flavor and quality, not safety."
+   "say": "And four. Best if used by? That's about flavor and quality, not safety."
   },
   {
    "visual": "cta",
@@ -158,16 +158,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m3.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m4.mp4"
  ],
  "due_at_utc": "2026-12-10T15:00:00.000Z",
- "content_hash": "82572ab91ed5b50b",
+ "content_hash": "96e0536043b8c6c8",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m3.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/cover.jpg",
-  "seconds": 32.6,
+  "seconds": 33.4,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -176,6 +176,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-04.mp3",
-  "style": "m3"
+  "style": "m4"
  }
 }

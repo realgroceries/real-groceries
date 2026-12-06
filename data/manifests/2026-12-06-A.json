@@ -127,24 +127,24 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m3.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m4.mp4"
  ],
  "due_at_utc": "2026-12-07T02:00:00.000Z",
  "content_hash": "8e4ca776669dbdca",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m3.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/cover.jpg",
-  "seconds": 20.8,
+  "seconds": 19.4,
   "thumbnail_offset_ms": 500,
-  "length_ok": true,
+  "length_ok": false,
   "voice_engine": "elevenlabs",
   "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
   "voice_model": "eleven_v4",
   "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
-  "style": "m3"
+  "style": "m4"
  }
 }

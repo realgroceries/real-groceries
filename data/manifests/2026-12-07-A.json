@@ -115,7 +115,7 @@
     "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
     "show": 0
    },
-   "say": "We priced eight protein foods at the South Congress H-E-B and used each label's protein."
+   "say": "Okay, so we priced eight protein foods at the South Congress H-E-B, using each label's protein."
   },
   {
    "visual": "slide",
@@ -185,7 +185,7 @@
     "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
     "show": 1
    },
-   "say": "S tier: dry pinto beans. Twenty grams of protein for twenty-five cents."
+   "say": "S tier? Dry pinto beans. Twenty grams of protein for... twenty-five cents."
   },
   {
    "visual": "slide",
@@ -395,13 +395,13 @@
     "source": "H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.",
     "show": 5
    },
-   "say": "Chicken breast lands in C at $1.04. Greek yogurt is D at $1.49."
+   "say": "And chicken breast? It lands in C, at $1.04. Greek yogurt's down in D at $1.49."
   },
   {
    "visual": "cta",
    "screen": "Price only. Comment what to rank next",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "This ranks price, not health. Comment what we should rank next."
+   "say": "Heads up, this ranks price, not health. Comment what we should rank next."
   }
  ],
  "slides": null,
@@ -421,16 +421,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m3.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m4.mp4"
  ],
  "due_at_utc": "2026-12-08T00:00:00.000Z",
- "content_hash": "3d4e74ae3b8ded85",
+ "content_hash": "8df3b660a66e7250",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m3.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/cover.jpg",
-  "seconds": 38.6,
+  "seconds": 40.9,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -439,6 +439,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-02.mp3",
-  "style": "m3"
+  "style": "m4"
  }
 }

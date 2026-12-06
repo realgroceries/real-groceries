@@ -694,3 +694,91 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-06T13:44:57+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,,,failed,6b1380fb440ea31429572403,,,,,
 2026-12-06T15:25:14+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,tiktok_published,6b14eeb56f7991d6c514b8cf,,https://tiktok.com/@realgroceries/video/7716206149292330254,,,
 2026-12-06T15:25:14+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,,,published,6b157412ea578d0eb9a52d80,,https://www.instagram.com/stories/realgroceries/4046238221264664491,,,
+2026-12-06T20:07:10+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,revoice_marked,6b14eeb51835e1e9e91a9bcf,,,,,new look
+2026-12-06T20:07:11+00:00,live,2026-12-06,C,c04-sell-by,,,revoice_marked,6b14eeb6b4760ec00e49bbea,,,,,new look
+2026-12-06T20:07:12+00:00,live,2026-12-07,A,v07-protein-tier-list,,,revoice_marked,6b14eeb81835e1e9e91a9e33,,,,,new look
+2026-12-06T20:07:13+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,revoice_marked,6b14eeba917a597feb8dc2b2,,,,,new look
+2026-12-06T20:07:13+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,revoice_marked,6b14eebb8f3fff7d72bf627d,,,,,new look
+2026-12-06T20:07:14+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,revoice_marked,6b14eebd1835e1e9e91a9f84,,,,,new look
+2026-12-06T20:07:15+00:00,live,2026-12-09,A,v05-guess-butter,,,revoice_marked,6b14eebeb4760ec00e49bd84,,,,,new look
+2026-12-06T20:07:16+00:00,live,2026-12-09,C,c07-product-of-usa,,,revoice_marked,6b14eebf917a597feb8dc3c3,,,,,new look
+2026-12-06T20:07:17+00:00,live,2026-12-10,A,v03-four-label-myths,,,revoice_marked,6b14eec1917a597feb8dc406,,,,,new look
+2026-12-06T20:07:18+00:00,live,2026-12-10,C,c08-fresh-chicken,,,revoice_marked,6b14eec28f3fff7d72bf63ca,,,,,new look
+2026-12-06T20:07:18+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,revoice_marked,6b14eec4b4760ec00e49be75,,,,,new look
+2026-12-06T20:07:19+00:00,live,2026-12-11,C,c09-no-antibiotics,,,revoice_marked,6b14eec58f3fff7d72bf676b,,,,,new look
+2026-12-06T20:07:20+00:00,live,2026-12-12,A,e05-pack-date-reel,,,revoice_marked,6b14eec6b4760ec00e49bf38,,,,,calendar now has v20-guess-dinner-cost
+2026-12-06T20:07:21+00:00,live,2026-12-13,A,e06-organic-porch,,,revoice_marked,6b153ce0b4760ec00e6d4520,,,,,calendar now has v21-dinner-receipt
+2026-12-06T20:07:35+00:00,live,2026-12-06,A,v02-wtf-is-free-range,reel,label_breakdown,prepared,,2026-12-07T02:00:00.000Z,,wtf is free-range,8e4ca776669dbdca,
+2026-12-06T20:07:35+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:08:15+00:00,live,2026-12-06,C,c04-sell-by,reel,smart_tip,prepared,,2026-12-07T02:00:00.000Z,,Sell-By is for the store,7561612db118285d,
+2026-12-06T20:08:39+00:00,live,2026-12-07,A,v07-protein-tier-list,reel,smart_tip,prepared,,2026-12-08T00:00:00.000Z,,Cheapest protein at H-E-B,8df3b660a66e7250,
+2026-12-06T20:08:39+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:09:14+00:00,live,2026-12-07,C,c05-no-hormones-chicken,reel,label_breakdown,prepared,,2026-12-08T00:00:00.000Z,,All chicken: no added hormones,2bd9cb48dad651e6,
+2026-12-06T20:09:45+00:00,live,2026-12-08,A,v06-same-cart-3-stores,reel,smart_tip,prepared,,2026-12-08T21:00:00.000Z,,"Same cart, 3 Austin stores",34233b339b2e9a85,
+2026-12-06T20:09:45+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:10:16+00:00,live,2026-12-08,C,c06-eggs-fridge-door,reel,smart_tip,prepared,,2026-12-08T21:00:00.000Z,,Stop keeping eggs in the door,b0a739db3c35cd38,
+2026-12-06T20:10:34+00:00,live,2026-12-09,A,v05-guess-butter,reel,smart_tip,prepared,,2026-12-09T18:00:00.000Z,,Guess which costs less,31f3bc75644956c8,
+2026-12-06T20:10:34+00:00,live,2026-12-09,B,v18-plates-under-2,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:11:19+00:00,live,2026-12-09,C,c07-product-of-usa,reel,label_breakdown,prepared,,2026-12-09T18:00:00.000Z,,'Product of USA' used to mean less,4985d11fd9b98504,
+2026-12-06T20:11:43+00:00,live,2026-12-10,A,v03-four-label-myths,reel,label_breakdown,prepared,,2026-12-10T15:00:00.000Z,,4 label myths in 30 seconds,96e0536043b8c6c8,
+2026-12-06T20:11:43+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:12:13+00:00,live,2026-12-10,C,c08-fresh-chicken,reel,label_breakdown,prepared,,2026-12-10T15:00:00.000Z,,'Fresh' chicken: the 26° rule,7c21250e0f40c665,
+2026-12-06T20:12:29+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,reel,label_breakdown,prepared,,2026-12-11T12:00:00.000Z,,wtf is organic,9a04f79ac6e37530,
+2026-12-06T20:12:29+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:13:10+00:00,live,2026-12-11,C,c09-no-antibiotics,reel,label_breakdown,prepared,,2026-12-11T12:00:00.000Z,,Who checks 'no antibiotics'?,0d59ad2fc5b5e40f,
+2026-12-06T20:14:01+00:00,live,2026-12-12,A,v20-guess-dinner-cost,reel,smart_tip,prepared,,2026-12-13T02:00:00.000Z,,Guess what dinner for 10 cost,b733633e96d9b114,
+2026-12-06T20:14:01+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:14:29+00:00,live,2026-12-12,C,c10-dont-wash-turkey,reel,smart_tip,prepared,,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,c2bb04010cc5d53e,
+2026-12-06T20:14:29+00:00,live,2026-12-12,S1,story-reel:v20-guess-dinner-cost,story,,prepared,,2026-12-13T02:20:00.000Z,,,,replaces=6b14eec71c202fc1dc56cad9
+2026-12-06T20:15:01+00:00,live,2026-12-13,A,v21-dinner-receipt,reel,smart_tip,prepared,,2026-12-14T02:00:00.000Z,,The $58.63 dinner receipt,da993d506ba61bf9,
+2026-12-06T20:15:01+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_already_handled,,,,,,scheduled
+2026-12-06T20:15:32+00:00,live,2026-12-13,C,c11-cold-water-thaw,reel,smart_tip,prepared,,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,dd98f432a407ca38,
+2026-12-06T20:15:32+00:00,live,2026-12-13,S1,story-reel:v21-dinner-receipt,story,,prepared,,2026-12-14T02:20:00.000Z,,,,
+2026-12-06T20:16:26+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,revoice_replaced,6b14eeb51835e1e9e91a9bcf,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:27+00:00,live,2026-12-06,A,v02-wtf-is-free-range,reel,label_breakdown,scheduled,6b15c29ad2f760b733a160d6,2026-12-07T02:00:00.000Z,,wtf is free-range,8e4ca776669dbdca,
+2026-12-06T20:16:27+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,tiktok_scheduled,6b15c29bb623788d98d74ef5,2026-12-07T02:00:00.000Z,,,,
+2026-12-06T20:16:27+00:00,live,2026-12-06,B,d16b-butter-vs-spread,,,skip_duplicate,6b1380fa553e4aa09ce2cf3f,,,,,already in Buffer
+2026-12-06T20:16:28+00:00,live,2026-12-06,C,c04-sell-by,,,revoice_replaced,6b14eeb6b4760ec00e49bbea,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:28+00:00,live,2026-12-06,C,c04-sell-by,reel,smart_tip,scheduled,6b15c29c53f3e69d92eae837,2026-12-07T02:00:00.000Z,,Sell-By is for the store,7561612db118285d,
+2026-12-06T20:16:30+00:00,live,2026-12-07,A,v07-protein-tier-list,,,revoice_replaced,6b14eeb81835e1e9e91a9e33,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:30+00:00,live,2026-12-07,A,v07-protein-tier-list,reel,smart_tip,scheduled,6b15c29e584d9bf481f72f3e,2026-12-08T00:00:00.000Z,,Cheapest protein at H-E-B,8df3b660a66e7250,
+2026-12-06T20:16:31+00:00,live,2026-12-07,A,v07-protein-tier-list,,,tiktok_scheduled,6b15c29fd2f760b733a1639b,2026-12-07T19:00:00.000Z,,,,
+2026-12-06T20:16:31+00:00,live,2026-12-07,B,v09-egg-label-expose,,,skip_duplicate,6b139892440ea3142960028a,,,,,already in Buffer
+2026-12-06T20:16:32+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,revoice_replaced,6b14eeba917a597feb8dc2b2,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:32+00:00,live,2026-12-07,C,c05-no-hormones-chicken,reel,label_breakdown,scheduled,6b15c2a0b623788d98d755cc,2026-12-08T00:00:00.000Z,,All chicken: no added hormones,2bd9cb48dad651e6,
+2026-12-06T20:16:33+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,revoice_replaced,6b14eebb8f3fff7d72bf627d,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:34+00:00,live,2026-12-08,A,v06-same-cart-3-stores,reel,smart_tip,scheduled,6b15c2a20b3f568c37da9f86,2026-12-08T21:00:00.000Z,,"Same cart, 3 Austin stores",34233b339b2e9a85,
+2026-12-06T20:16:34+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,tiktok_scheduled,6b15c2a253f3e69d92eaed4b,2026-12-08T12:00:00.000Z,,,,
+2026-12-06T20:16:34+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_duplicate,6b139895440ea314296003dc,,,,,already in Buffer
+2026-12-06T20:16:35+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,revoice_replaced,6b14eebd1835e1e9e91a9f84,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:35+00:00,live,2026-12-08,C,c06-eggs-fridge-door,reel,smart_tip,scheduled,6b15c2a3584d9bf481f73307,2026-12-08T21:00:00.000Z,,Stop keeping eggs in the door,b0a739db3c35cd38,
+2026-12-06T20:16:36+00:00,live,2026-12-09,A,v05-guess-butter,,,revoice_replaced,6b14eebeb4760ec00e49bd84,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:37+00:00,live,2026-12-09,A,v05-guess-butter,reel,smart_tip,scheduled,6b15c2a5d2f760b733a165db,2026-12-09T18:00:00.000Z,,Guess which costs less,31f3bc75644956c8,
+2026-12-06T20:16:37+00:00,live,2026-12-09,A,v05-guess-butter,,,tiktok_scheduled,6b15c2a5584d9bf481f7350e,2026-12-10T04:00:00.000Z,,,,
+2026-12-06T20:16:37+00:00,live,2026-12-09,B,v18-plates-under-2,,,skip_duplicate,6b1472b46f7991d6c5dd3bae,,,,,already in Buffer
+2026-12-06T20:16:38+00:00,live,2026-12-09,C,c07-product-of-usa,,,revoice_replaced,6b14eebf917a597feb8dc3c3,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:38+00:00,live,2026-12-09,C,c07-product-of-usa,reel,label_breakdown,scheduled,6b15c2a6584d9bf481f7356e,2026-12-09T18:00:00.000Z,,'Product of USA' used to mean less,4985d11fd9b98504,
+2026-12-06T20:16:40+00:00,live,2026-12-10,A,v03-four-label-myths,,,revoice_replaced,6b14eec1917a597feb8dc406,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:40+00:00,live,2026-12-10,A,v03-four-label-myths,reel,label_breakdown,scheduled,6b15c2a853f3e69d92eaf0d5,2026-12-10T15:00:00.000Z,,4 label myths in 30 seconds,96e0536043b8c6c8,
+2026-12-06T20:16:41+00:00,live,2026-12-10,A,v03-four-label-myths,,,tiktok_scheduled,6b15c2a953f3e69d92eaf112,2026-12-10T19:00:00.000Z,,,,
+2026-12-06T20:16:41+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_duplicate,6b13a5d9791eaf0af256444d,,,,,already in Buffer
+2026-12-06T20:16:42+00:00,live,2026-12-10,C,c08-fresh-chicken,,,revoice_replaced,6b14eec28f3fff7d72bf63ca,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:42+00:00,live,2026-12-10,C,c08-fresh-chicken,reel,label_breakdown,scheduled,6b15c2aa584d9bf481f73789,2026-12-10T15:00:00.000Z,,'Fresh' chicken: the 26° rule,7c21250e0f40c665,
+2026-12-06T20:16:43+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,revoice_replaced,6b14eec4b4760ec00e49be75,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:44+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,reel,label_breakdown,scheduled,6b15c2acd2f760b733a16e75,2026-12-11T12:00:00.000Z,,wtf is organic,9a04f79ac6e37530,
+2026-12-06T20:16:44+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,tiktok_scheduled,6b15c2acb623788d98d7595d,2026-12-12T00:00:00.000Z,,,,
+2026-12-06T20:16:44+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_duplicate,6b1472b81c202fc1dc1e995d,,,,,already in Buffer
+2026-12-06T20:16:45+00:00,live,2026-12-11,C,c09-no-antibiotics,,,revoice_replaced,6b14eec58f3fff7d72bf676b,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:45+00:00,live,2026-12-11,C,c09-no-antibiotics,reel,label_breakdown,scheduled,6b15c2ad53f3e69d92eaf1c8,2026-12-11T12:00:00.000Z,,Who checks 'no antibiotics'?,0d59ad2fc5b5e40f,
+2026-12-06T20:16:46+00:00,live,2026-12-12,A,v20-guess-dinner-cost,,,revoice_replaced,6b14eec6b4760ec00e49bf38,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:47+00:00,live,2026-12-12,A,v20-guess-dinner-cost,reel,smart_tip,scheduled,6b15c2af0b3f568c37daa690,2026-12-13T02:00:00.000Z,,Guess what dinner for 10 cost,b733633e96d9b114,
+2026-12-06T20:16:47+00:00,live,2026-12-12,A,v20-guess-dinner-cost,,,tiktok_scheduled,6b15c2afd2f760b733a16f14,2026-12-12T23:00:00.000Z,,,,
+2026-12-06T20:16:47+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_duplicate,6b13eb2eef6176db34eb7ed4,,,,,already in Buffer
+2026-12-06T20:16:48+00:00,live,2026-12-12,C,c10-dont-wash-turkey,reel,smart_tip,scheduled,6b15c2b0584d9bf481f7391a,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,c2bb04010cc5d53e,
+2026-12-06T20:16:49+00:00,live,2026-12-12,S1,story-reel:v20-guess-dinner-cost,story,,scheduled,6b15c2b1d2f760b733a16f5c,,,,,
+2026-12-06T20:16:50+00:00,live,2026-12-13,A,v21-dinner-receipt,,,revoice_replaced,6b153ce0b4760ec00e6d4520,,,,,old-voice post removed; new render queued next
+2026-12-06T20:16:50+00:00,live,2026-12-13,A,v21-dinner-receipt,reel,smart_tip,scheduled,6b15c2b2b623788d98d75e76,2026-12-14T02:00:00.000Z,,The $58.63 dinner receipt,da993d506ba61bf9,
+2026-12-06T20:16:51+00:00,live,2026-12-13,A,v21-dinner-receipt,,,tiktok_scheduled,6b15c2b353f3e69d92eaf565,2026-12-13T15:00:00.000Z,,,,
+2026-12-06T20:16:51+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_duplicate,6b153ce1b4760ec00e6d48c2,,,,,already in Buffer
+2026-12-06T20:16:52+00:00,live,2026-12-13,C,c11-cold-water-thaw,reel,smart_tip,scheduled,6b15c2b41c3199c0f2cce298,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,dd98f432a407ca38,
+2026-12-06T20:16:53+00:00,live,2026-12-13,S2,story-teaser:v14-bowls-white-bread,story,,scheduled,6b15c2b5584d9bf481f73a34,,,,,

@@ -84,7 +84,7 @@
     ],
     "source": "H-E-B SoCo online prices, Dec 4, 2026"
    },
-   "say": "A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Guess which costs less."
+   "say": "Okay. A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Which one costs less?"
   },
   {
    "visual": "slide",
@@ -125,7 +125,7 @@
     ],
     "source": "H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98."
    },
-   "say": "The butter is $3.58 on a price cut. The spread is $3.97 for fifteen ounces. Butter wins per ounce."
+   "say": "So the butter's $3.58 on a price cut. The spread's $3.97 for fifteen ounces. Butter wins, per ounce."
   },
   {
    "visual": "slide",
@@ -135,7 +135,7 @@
     "body": "The butter starts with cream. The spread starts with water, then oils.",
     "source": "Ingredients in label order, by weight (21 CFR 101.4)"
    },
-   "say": "And read the first ingredient. Butter starts with cream. The spread starts with water."
+   "say": "And look at the first ingredient. Butter starts with cream. The spread? Water."
   },
   {
    "visual": "cta",
@@ -199,16 +199,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-el8DzKSP-m3.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-el8DzKSP-m4.mp4"
  ],
  "due_at_utc": "2026-12-09T18:00:00.000Z",
- "content_hash": "1fbaf5c2b489296f",
+ "content_hash": "31f3bc75644956c8",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-el8DzKSP-m3.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-el8DzKSP-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/cover.jpg",
-  "seconds": 31.3,
+  "seconds": 30.8,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -217,6 +217,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
-  "style": "m3"
+  "style": "m4"
  }
 }

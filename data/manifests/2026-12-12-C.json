@@ -1,0 +1,112 @@
+{
+ "key": "2026-12-12:C",
+ "date": "2026-12-12",
+ "slot": "C",
+ "post_id": "c10-dont-wash-turkey",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Should you rinse a raw turkey?",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "Rinsing the turkey doesn't make it cleaner.",
+  "screen": "Rinsing doesn't make it cleaner"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "Rinsing the turkey doesn't make it cleaner.",
+   "screen": "Rinsing doesn't make it cleaner"
+  },
+  {
+   "style": "question",
+   "say": "Do you rinse the turkey before it goes in?",
+   "screen": "Do you rinse the turkey?"
+  },
+  {
+   "style": "warning",
+   "say": "Stop rinsing raw turkey in the sink.",
+   "screen": "Stop rinsing raw turkey"
+  }
+ ],
+ "caption": "USDA FSIS: it's safest not to wash raw turkey. Rinsing can spread bacteria around the kitchen. Cooking to 165\u00b0F is what makes it safe.\n\nFollow for more grocery tips.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "Should you rinse a raw turkey?"
+  },
+  {
+   "visual": "fact",
+   "kicker": "USDA says",
+   "screen": "Safest not to wash it",
+   "say": "USDA says it's safest not to wash raw turkey."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Why",
+   "screen": "Bacteria splash around the kitchen",
+   "say": "Washing it can spread bacteria around your sink and counters."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Instead",
+   "screen": "Cook it to 165\u00b0F",
+   "say": "Cooking it to one sixty-five is what makes it safe."
+  },
+  {
+   "visual": "cta",
+   "screen": "Send this to whoever's cooking",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Send this to whoever's cooking."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fsis",
+   "text": "Safest not to wash raw turkey; cook to 165F",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+     "checked": "2026-12-06",
+     "kind": "standard",
+     "evidence": "USDA FSIS: thaw in the fridge about 24 hours per 4 to 5 lb; after thawing safe in the fridge 1 to 2 days. Cold water: 30 minutes per pound, in original wrapping, change water every 30 minutes, cook immediately. Counter or hot-water thawing is not safe. Cook to 165\u00b0F; check thickest part of the breast, innermost wing and innermost thigh, not touching bone. Leftovers up to four days in the fridge, freezer 2 to 6 months for best quality; reheat to 165\u00b0F. Don't leave perishables out more than two hours (one hour above 90\u00b0F). USDA does not recommend stuffing a whole turkey; stuffing center must reach 165\u00b0F; don't stuff the night before. Safest not to wash raw turkey; bacteria can spread around the kitchen. Fresh turkeys should not be purchased until one or two days before the holiday unless the tag gives a date. Microwave thawing is OK if cooked immediately."
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/c10-dont-wash-turkey-el8DzKSP-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-13T02:00:00.000Z",
+ "content_hash": "c2bb04010cc5d53e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/c10-dont-wash-turkey-el8DzKSP-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/cover.jpg",
+  "seconds": 15.6,
+  "thumbnail_offset_ms": 500,
+  "length_ok": false,
+  "voice_engine": "elevenlabs",
+  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:1850464",
+   "1": "pixabay:9992621",
+   "2": "pixabay:19648",
+   "3": "pixabay:839602"
+  },
+  "photo_search": true,
+  "music": "bed-04.mp3",
+  "style": "m4"
+ }
+}

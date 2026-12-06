@@ -2,120 +2,136 @@
  "key": "2026-12-12:A",
  "date": "2026-12-12",
  "slot": "A",
- "post_id": "e05-pack-date-reel",
+ "post_id": "v20-guess-dinner-cost",
  "format": "reel",
- "series": "evergreen",
- "topic": "Pack date in 20 seconds",
+ "series": "smart_tip",
+ "topic": "Guess the price: holiday dinner for 10 (AFBF survey)",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "That 3-digit number on your egg carton is a date.",
-  "screen": "That 3-digit number is a date"
+  "style": "question",
+  "say": "Turkey dinner for 10. Guess what it cost this year.",
+  "screen": "Guess what dinner for 10 cost"
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "That 3-digit number on your egg carton is a date.",
-   "screen": "That 3-digit number is a date"
-  },
-  {
    "style": "question",
-   "say": "How old are the eggs you just bought?",
-   "screen": "How old are your eggs?"
+   "say": "Turkey dinner for 10. Guess what it cost this year.",
+   "screen": "Guess what dinner for 10 cost"
   },
   {
-   "style": "warning",
-   "say": "Check this before you buy eggs.",
-   "screen": "Check this before you buy eggs"
+   "style": "number",
+   "say": "$5.86 a person for the whole turkey dinner.",
+   "screen": "$5.86 a person"
+  },
+  {
+   "style": "local",
+   "say": "Texas is in the cheapest region for turkey dinner.",
+   "screen": "The cheapest region for turkey dinner"
   }
  ],
- "caption": "The pack date is the day of the year the eggs were packed (USDA AMS). Sell-by dates are optional; if present, max 30 days after packing (USDA FSIS).\n\nCheck your fridge and follow for more.\n\nNarration: AI voice.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Farm Bureau's classic holiday dinner for 10: $58.63, about $5.86 a person, up more than 6% from 2025. South $54.33, Midwest $56.89, West $58.74, Northeast $61.57. 16-lb turkey $23.68.\n\nNational volunteer survey from the first week of November, not Austin shelf prices.\n\nComment what you guessed.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": null,
- "cta": "Check your fridge and follow for more.",
+ "first_comment": "Source: American Farm Bureau Federation news release, Nov 18, 2026. Checked Dec 6, 2026.",
+ "cta": "Comment what you guessed.",
  "beats": [
   {
    "visual": "title",
    "say": "",
    "screen": "",
-   "sub": "Read the pack date",
-   "eggs": [
-    "cream",
-    "cream",
-    "butter"
-   ]
+   "sub": "Farm Bureau's holiday dinner survey"
   },
   {
    "visual": "fact",
-   "screen": "001 = January 1. 365 = December 31.",
-   "say": "On USDA-graded cartons, the three-digit code is the day of the year the eggs were packed."
+   "kicker": "Guess",
+   "screen": "$45? $60? $75?",
+   "say": "Okay. Turkey, stuffing, rolls, sweet potatoes, cranberries and pie, for ten people. Guess the total."
   },
   {
    "visual": "fact",
-   "screen": "Sell-by: optional, max 30 days after packing",
-   "say": "Sell-by dates are optional. When there is one, it can't be more than thirty days after packing."
+   "kicker": "The answer",
+   "screen": "$58.63 for 10 people",
+   "say": "Farm Bureau's survey says... fifty-eight sixty-three. That's about five eighty-six a person."
+  },
+  {
+   "visual": "bars",
+   "screen": "Same dinner by region",
+   "data": [
+    {
+     "label": "South",
+     "value": 54.33,
+     "hi": true
+    },
+    {
+     "label": "Midwest",
+     "value": 56.89
+    },
+    {
+     "label": "West",
+     "value": 58.74
+    },
+    {
+     "label": "Northeast",
+     "value": 61.57
+    }
+   ],
+   "source": "AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)",
+   "say": "And the South, where Texas sits, was the cheapest region, at fifty-four thirty-three."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Biggest line",
+   "screen": "16-lb turkey: $23.68",
+   "say": "The turkey is the biggest line. Sixteen pounds was twenty-three sixty-eight, up about ten percent."
   },
   {
    "visual": "cta",
-   "screen": "Check your fridge",
+   "screen": "Comment your guess before the answer",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Go check your fridge, and follow for more."
+   "say": "Comment what you guessed. Follow for Austin grocery prices."
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "pack",
-   "text": "pack date",
-   "type": "definition",
+   "id": "afbf",
+   "text": "AFBF dinner for 10 $58.63, regions, turkey $23.68",
+   "type": "statistic",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
-    }
-   ]
-  },
-  {
-   "id": "sell",
-   "text": "sell-by",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+     "url": "https://www.fb.org/news-release/cost-of-thanksgiving-dinner-increases-remains-below-2022-record-high",
+     "checked": "2026-12-06",
+     "kind": "survey",
+     "evidence": "AFBF news release Nov 18, 2026: classic Thanksgiving dinner for 10 costs $58.63, about $5.86 per person, more than 6% up from 2025, $5.42 below the 2022 record $64.05. South $54.33, Midwest $56.89, West $58.74, Northeast $61.57. 16-lb turkey $23.68 ($1.48/lb, up 10.1%). Pumpkin pie mix 30 oz $4.24, milk gal $4.05, veggie tray $1.31, misc $3.84, rolls $3.81, pie crusts $3.28, peas 1 lb $1.99, cranberries 12 oz $2.48, whipping cream $1.84, sweet potatoes 3 lb $4.20, stuffing 14 oz $3.91. Volunteer shoppers checked prices the first week of November. Expanded menu with boneless ham, russet potatoes and frozen green beans: $81.72."
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m3.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/v20-guess-dinner-cost-el8DzKSP-m4.mp4"
  ],
  "due_at_utc": "2026-12-13T02:00:00.000Z",
- "content_hash": "facbef51028c0dae",
+ "content_hash": "b733633e96d9b114",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m3.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/v20-guess-dinner-cost-el8DzKSP-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/cover.jpg",
-  "seconds": 19.2,
+  "seconds": 34.2,
   "thumbnail_offset_ms": 500,
-  "length_ok": false,
+  "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
   "voice_model": "eleven_v4",
   "photos": {
-   "0": "pixabay:5180900",
-   "1": "pixabay:7394920",
-   "2": "pixabay:379406"
+   "0": "pixabay:1836411",
+   "1": "pixabay:5582640",
+   "2": "pixabay:839602",
+   "4": "pixabay:7024550"
   },
   "photo_search": true,
   "music": "bed-02.mp3",
-  "style": "m3"
+  "style": "m4"
  }
 }
