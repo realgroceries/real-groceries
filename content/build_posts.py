@@ -294,7 +294,8 @@ post(id="d03b-egg-cheat-sheet", day=27, slot="B", format="carousel", series="lab
              claim("org", "organic layer rules", "definition", S["org_req"], S["olps_fact"]),
              claim("color", "shell color from breed; nutrients not significantly different", "health", S["fsis_eggs"])])
 
-post(id="d04a-egg-price-range", day=17, slot="A", format="reel", series="smart_tip",
+post(id="d04a-egg-price-range", day=17, slot="A",
+     verification_gaps=["Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)"], format="reel", series="smart_tip",
      topic="Twelve eggs, one Austin store: $1.67 to $9.49",
      hooks=[H("number", "Twelve eggs at one Austin store: $1.67 to $9.49.", "12 eggs: $1.67 to $9.49"),
             H("question", "Why do a dozen eggs cost $1.67 or $9.49?", "$1.67 or $9.49?"),
@@ -420,7 +421,8 @@ post(id="d06b-unit-tag-anatomy", day=19, slot="B", format="carousel", series="sm
      claims=[claim("unit", "unit price definition", "definition", S["nist"]),
              claim("vital", "Vital Farms sale 12ct $0.55/ct, 18ct $0.54/ct", "price", HEB_PASTURE)])
 
-post(id="d07a-store-vs-name-brand", day=18, slot="A", format="reel", series="smart_tip",
+post(id="d07a-store-vs-name-brand", day=18, slot="A",
+     verification_gaps=["Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)"], format="reel", series="smart_tip",
      topic="Store brand vs name brand pasture-raised eggs",
      hooks=[H("number", "Same label, $1.48 apart per dozen.", "Same label. $1.48 apart."),
             H("question", "Store-brand pasture-raised eggs or Vital Farms?", "Store brand or Vital Farms?"),
@@ -596,7 +598,8 @@ post(id="d10b-ask-find-locally", day=30, slot="B", format="carousel", series="as
      cta="Get the free guide from the link in bio.",
      claims=[claim("markets", "markets exist and have published schedules", "general", S["sfc"], S["tfm_mueller"])])
 
-post(id="d11a-sale-tag", day=11, slot="A", format="reel", series="smart_tip",
+post(id="d11a-sale-tag", day=31, slot="A",
+     verification_gaps=["Re-check the H-E-B SoCo egg prices and price cut within 7 days of posting"], format="reel", series="smart_tip",
      topic="Price cuts: compare against the regular price",
      hooks=[H("warning", "That price-cut tag can still be the pricier carton.", "A price cut isn't always the deal"),
             H("number", "Price cut: 89 cents off. Still check the unit price.", "89¢ off. Still check."),
@@ -1094,7 +1097,7 @@ SB25 = {
     "cov": src("https://www.cov.com/en/news-and-insights/insights/2026/02/court-enjoins-texas-sb-25-food-label-warning-requirement",
                "news", "Covington, Feb 12, 2026: injunction covers only the four plaintiff trade associations and members", C4),
 }
-post(id="d19b-texas-warning-labels", day=15, slot="B", format="carousel", series="smart_tip",
+post(id="d19b-texas-warning-labels", day=32, slot="B", format="carousel", series="smart_tip",
      topic="Texas food warning labels (SB 25): where things stand",
      hooks=[H("local", "Texas wants warning labels on some foods. A court hit pause."),
             H("question", "Will Texas groceries get warning labels in 2027?"),
@@ -1864,7 +1867,8 @@ S8 = {
 }
 CM = ["Water", "Corn syrup solids", "Soybean oil", "Micellar casein (milk derivative)", "Mono- and diglycerides",
       "Dipotassium phosphate", "Natural flavor", "Carrageenan"]
-post(id="v15-swap-coffee-creamer", day=17, slot="B", format="carousel", series="better_swaps",
+post(id="v15-swap-coffee-creamer", day=17, slot="B",
+     verification_gaps=["Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)"], format="carousel", series="better_swaps",
      topic="Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo",
      hooks=[H("number", "8 ingredients vs 2. The 2-ingredient one is cheaper.", "8 ingredients vs 2, and cheaper"),
             H("question", "What's actually in coffee creamer?"),
@@ -1913,7 +1917,7 @@ S9 = {
 }
 GI = ["Water", "Sugar", "Dextrose", "Citric acid", "Salt", "Sodium citrate", "Monopotassium phosphate",
       "Modified food starch", "Natural flavor", "Glycerol ester of rosin", "Red 40", "Caramel color"]
-post(id="v16-inside-gatorade", day=16, slot="B", format="carousel", series="label_breakdown",
+post(id="v16-inside-gatorade", day=15, slot="B", format="carousel", series="label_breakdown",
      topic="What's actually inside Gatorade Fruit Punch: 12 ingredients, one layer each, in label order",
      hooks=[H("number", "Gatorade Fruit Punch: 12 ingredients, one layer each", "12 ingredients, one layer each"),
             H("question", "What's actually inside a Gatorade?"),
@@ -2163,6 +2167,258 @@ post(id="e07-store-it-right", evergreen=True, priority=2, format="carousel", ser
      cta=KEYWORD_CTA,
      first_comment="Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
      claims=[claim("store", "Fridge and freezer times", "definition", S10["cold"])])
+
+
+# =========================================================== WEEKLY RUN DEC 6: HOLIDAY TREND PICKS + TIKTOK FOOD SAFETY
+# Sources fetched Dec 6, 2026. No H-E-B prices this run (the device browser wasn't reachable), so these posts use
+# published survey and federal numbers, labelled with their source and date.
+C11 = "2026-12-06"
+S11 = {
+    "afbf": src("https://www.fb.org/news-release/cost-of-thanksgiving-dinner-increases-remains-below-2022-record-high",
+                "survey", "AFBF news release Nov 18, 2026: classic Thanksgiving dinner for 10 costs $58.63, about $5.86 per "
+                "person, more than 6% up from 2025, $5.42 below the 2022 record $64.05. South $54.33, Midwest $56.89, West "
+                "$58.74, Northeast $61.57. 16-lb turkey $23.68 ($1.48/lb, up 10.1%). Pumpkin pie mix 30 oz $4.24, milk gal "
+                "$4.05, veggie tray $1.31, misc $3.84, rolls $3.81, pie crusts $3.28, peas 1 lb $1.99, cranberries 12 oz "
+                "$2.48, whipping cream $1.84, sweet potatoes 3 lb $4.20, stuffing 14 oz $3.91. Volunteer shoppers checked "
+                "prices the first week of November.", C11),
+    "ers": src("https://ers.usda.gov/data-products/food-price-outlook/summary-findings", "government_data",
+               "USDA ERS Food Price Outlook, updated 11/24/2026: 2026 all food +2.9%, food at home +2.4%, food away from "
+               "home +3.6%. Food at home in October 2026 was 2.2% higher than September 2025 (October 2025 CPI missing, "
+               "shutdown). Eggs forecast -29.5% in 2026; beef and veal +9.0%.", C11),
+    "turkey": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+                  "standard", "USDA FSIS: thaw in the fridge about 24 hours per 4 to 5 lb; after thawing safe in the fridge 1 "
+                  "to 2 days. Cold water: 30 minutes per pound, in original wrapping, change water every 30 minutes, cook "
+                  "immediately. Counter or hot-water thawing is not safe. Cook to 165°F; check thickest part of the breast, "
+                  "innermost wing and innermost thigh, not touching bone. Leftovers up to four days in the fridge, freezer 2 "
+                  "to 6 months for best quality; reheat to 165°F. Don't leave perishables out more than two hours (one hour "
+                  "above 90°F). USDA does not recommend stuffing a whole turkey; stuffing center must reach 165°F; don't stuff "
+                  "the night before. Safest not to wash raw turkey; bacteria can spread around the kitchen.", C11),
+}
+SRC_AFBF = "AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)"
+SRC_FSIS = "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026."
+
+post(id="v20-guess-dinner-cost", day=10, slot="A", format="reel", series="smart_tip",
+     topic="Guess the price: holiday dinner for 10 (AFBF survey)",
+     hooks=[H("question", "Turkey dinner for 10. Guess what it cost this year.", "Guess what dinner for 10 cost"),
+            H("number", "$5.86 a person for the whole turkey dinner.", "$5.86 a person"),
+            H("local", "Texas is in the cheapest region for turkey dinner.", "The cheapest region for turkey dinner")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Farm Bureau's holiday dinner survey"},
+         {"visual": "fact", "kicker": "Guess", "screen": "$45? $60? $75?",
+          "say": "Turkey, stuffing, rolls, sweet potatoes, cranberries and pie for ten people. Guess the total."},
+         {"visual": "fact", "kicker": "The answer", "screen": "$58.63 for 10 people",
+          "say": "Farm Bureau's survey came in at fifty-eight sixty-three. That's about five eighty-six a person."},
+         {"visual": "bars", "screen": "Same dinner by region",
+          "data": [{"label": "South", "value": 54.33, "hi": True}, {"label": "Midwest", "value": 56.89},
+                   {"label": "West", "value": 58.74}, {"label": "Northeast", "value": 61.57}],
+          "source": SRC_AFBF,
+          "say": "And the South, where Texas sits, was the cheapest region, at fifty-four thirty-three."},
+         {"visual": "fact", "kicker": "Biggest line", "screen": "16-lb turkey: $23.68",
+          "say": "The turkey is the biggest line. Sixteen pounds was twenty-three sixty-eight, up about ten percent."},
+         {"visual": "cta", "screen": "Comment your guess before the answer", "sub": FOLLOW,
+          "say": "Comment what you guessed. Follow for Austin grocery prices."}],
+     caption="Farm Bureau's classic holiday dinner for 10: $58.63, about $5.86 a person, up more than 6% from 2025. "
+             "South $54.33, Midwest $56.89, West $58.74, Northeast $61.57. 16-lb turkey $23.68.\n\n"
+             "National volunteer survey from the first week of November, not Austin shelf prices.",
+     cta="Comment what you guessed.",
+     first_comment="Source: American Farm Bureau Federation news release, Nov 18, 2026. Checked Dec 6, 2026.",
+     claims=[claim("afbf", "AFBF dinner for 10 $58.63, regions, turkey $23.68", "statistic", S11["afbf"])])
+
+post(id="v21-dinner-receipt", day=11, slot="A", format="reel", series="smart_tip",
+     topic="The holiday dinner receipt, line by line (AFBF survey)",
+     hooks=[H("number", "Here's the $58.63 holiday dinner receipt, line by line.", "The $58.63 dinner receipt"),
+            H("question", "Which item on the holiday dinner receipt costs the most after turkey?", "What costs most after turkey?"),
+            H("myth", "Cranberries aren't the cheap part of the dinner anymore.", "Cranberries went up 8.8%")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Dinner for 10, Farm Bureau survey"},
+         {"visual": "bars", "screen": "The sides",
+          "data": [{"label": "Pumpkin pie mix", "value": 4.24}, {"label": "Sweet potatoes 3 lb", "value": 4.20},
+                   {"label": "Milk, 1 gal", "value": 4.05}, {"label": "Stuffing mix", "value": 3.91},
+                   {"label": "Dinner rolls", "value": 3.81}],
+          "source": SRC_AFBF,
+          "say": "After the turkey, pumpkin pie mix and sweet potatoes cost the most, both a little over four dollars."},
+         {"visual": "bars", "screen": "The small stuff",
+          "data": [{"label": "Pie crusts", "value": 3.28}, {"label": "Cranberries", "value": 2.48, "hi": True},
+                   {"label": "Frozen peas", "value": 1.99}, {"label": "Whipping cream", "value": 1.84},
+                   {"label": "Veggie tray", "value": 1.31}],
+          "source": SRC_AFBF,
+          "say": "Cranberries were up almost nine percent. Pie crusts, peas and whipping cream went down a bit."},
+         {"visual": "fact", "kicker": "Add a ham", "screen": "$81.72 with ham, potatoes, green beans",
+          "say": "Add a ham, potatoes and green beans and the bill goes to eighty-one seventy-two."},
+         {"visual": "cta", "screen": "Comment: should we price this in Austin?", "sub": FOLLOW,
+          "say": "Want us to price this exact list at Austin stores? Comment yes."}],
+     caption="Farm Bureau's holiday dinner for 10, line by line: 16-lb turkey $23.68, pumpkin pie mix $4.24, sweet "
+             "potatoes $4.20, milk $4.05, stuffing $3.91, rolls $3.81, misc $3.84, pie crusts $3.28, cranberries $2.48, "
+             "peas $1.99, whipping cream $1.84, veggie tray $1.31. Total $58.63.\n\nNational survey, first week of November.",
+     cta="Comment yes if we should price this list in Austin.",
+     first_comment="Source: American Farm Bureau Federation news release, Nov 18, 2026. Checked Dec 6, 2026.",
+     claims=[claim("afbf_items", "AFBF item prices and $81.72 expanded menu", "statistic", S11["afbf"])])
+
+S11["afbf"]["evidence"] += " Expanded menu with boneless ham, russet potatoes and frozen green beans: $81.72."
+
+post(id="v22-thaw-turkey-math", day=15, slot="A", format="reel", series="smart_tip",
+     topic="How long to thaw a turkey in the fridge (USDA)",
+     hooks=[H("number", "A 16-pound turkey needs about 4 days in the fridge to thaw.", "16 lb turkey = about 4 days"),
+            H("warning", "Thawing the turkey on the counter isn't safe.", "Don't thaw it on the counter"),
+            H("question", "When do you move the turkey to the fridge?", "When does the turkey go in the fridge?")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA's thawing math"},
+         {"visual": "fact", "kicker": "The rule", "screen": "24 hours per 4 to 5 lb",
+          "say": "USDA says to allow about twenty-four hours in the fridge for every four to five pounds."},
+         {"visual": "fact", "kicker": "16 lb turkey", "screen": "About 3 to 4 days",
+          "say": "So a sixteen-pound turkey needs roughly three to four days. Move it to the fridge early."},
+         {"visual": "fact", "kicker": "After it thaws", "screen": "Good for 1 to 2 more days",
+          "say": "Once it's thawed, it keeps in the fridge one to two more days."},
+         {"visual": "fact", "kicker": "Not safe", "screen": "Counter or hot water",
+          "say": "Thawing on the counter or in hot water isn't safe, says USDA."},
+         {"visual": "cta", "screen": "Send this to whoever's cooking", "sub": FOLLOW,
+          "say": "Send this to whoever's cooking this year."}],
+     caption="USDA: thaw a turkey in the fridge about 24 hours per 4 to 5 pounds. A 16-lb bird needs about 3 to 4 days. "
+             "Once thawed it keeps 1 to 2 days. Counter and hot-water thawing aren't safe.",
+     cta="Send this to whoever's cooking.",
+     first_comment=SRC_FSIS,
+     claims=[claim("thaw", "Fridge thaw 24 h per 4-5 lb, 1-2 days after, counter unsafe", "definition", S11["turkey"])])
+
+post(id="v23-grocery-wrapped", day=16, slot="B", format="carousel", series="smart_tip",
+     topic="Grocery prices in 2026, wrapped (USDA ERS and AFBF)",
+     hooks=[H("number", "Your 2026 grocery bill, wrapped"),
+            H("question", "Did groceries get cheaper in 2026? Some did."),
+            H("myth", "Eggs got cheaper this year. Beef didn't.")],
+     chosen_hook=0,
+     slideshow=False,
+     slides=[
+         ex("Your 2026 grocery bill, wrapped", "grocery cart", big=True),
+         ex("Eggs: forecast to fall 29.5% in 2026.", "eggs carton", "Biggest drop", "USDA ERS Food Price Outlook, Nov 24, 2026"),
+         ex("Beef and veal: forecast to rise 9.0% in 2026.", "beef steak", "Biggest jump", "USDA ERS Food Price Outlook, Nov 24, 2026"),
+         ex("Groceries overall: forecast up 2.4% for 2026. Eating out: up 3.6%.", "grocery store aisle", "The whole cart",
+            "USDA ERS Food Price Outlook, Nov 24, 2026"),
+         ex("October groceries cost 2.2% more than in September 2025.", "shopping basket", "Latest month",
+            "USDA ERS (October 2025 CPI is missing because of the shutdown)"),
+         ex("Holiday dinner for 10: $58.63 nationally, $54.33 in the South.", "thanksgiving dinner", "Dinner for 10",
+            SRC_AFBF),
+         ex("What should we track for Austin in 2027? Comment it.", "farmers market", "Your turn"),
+     ],
+     caption="Grocery prices in 2026, from USDA's November Food Price Outlook: eggs forecast -29.5%, beef and veal +9.0%, "
+             "groceries overall +2.4%, eating out +3.6%. October groceries were 2.2% above September 2025. Farm Bureau's "
+             "dinner for 10: $58.63, South $54.33.\n\nNational numbers. Comment what we should track in Austin next year.",
+     cta="Comment what we should track in 2027.",
+     first_comment="Sources: USDA ERS Food Price Outlook summary findings, updated Nov 24, 2026; AFBF news release, "
+                   "Nov 18, 2026. Checked Dec 6, 2026.",
+     claims=[claim("ers", "ERS 2026 forecasts and October change", "statistic", S11["ers"]),
+             claim("afbf", "AFBF dinner $58.63, South $54.33", "statistic", S11["afbf"])])
+
+
+def safety_c(pid, day, topic, hooks, beats, caption, claim_text, cta="Follow for more grocery tips."):
+    post(id=pid, day=day, slot="C", format="reel", series="smart_tip", topic=topic, hashtags=TT_TAGS,
+         hooks=[H(*h) for h in hooks],
+         beats=[{"visual": "title", "say": "", "screen": "", "sub": topic}]
+               + [{"visual": "fact", "kicker": k, "screen": sc, "say": sa} for k, sc, sa in beats]
+               + [{"visual": "cta", "screen": "Send this to whoever's cooking", "sub": FOLLOW,
+                   "say": "Send this to whoever's cooking."}],
+         caption=caption, cta=cta, first_comment=SRC_FSIS,
+         claims=[claim("fsis", claim_text, "definition", S11["turkey"])])
+
+
+safety_c("c10-dont-wash-turkey", 10, "Should you rinse a raw turkey?",
+         [("myth", "Rinsing the turkey doesn't make it cleaner.", "Rinsing doesn't make it cleaner"),
+          ("question", "Do you rinse the turkey before it goes in?", "Do you rinse the turkey?"),
+          ("warning", "Stop rinsing raw turkey in the sink.", "Stop rinsing raw turkey")],
+         [("USDA says", "Safest not to wash it", "USDA says it's safest not to wash raw turkey."),
+          ("Why", "Bacteria splash around the kitchen", "Washing it can spread bacteria around your sink and counters."),
+          ("Instead", "Cook it to 165°F", "Cooking it to one sixty-five is what makes it safe.")],
+         "USDA FSIS: it's safest not to wash raw turkey. Rinsing can spread bacteria around the kitchen. Cooking to "
+         "165°F is what makes it safe.", "Safest not to wash raw turkey; cook to 165F")
+safety_c("c11-cold-water-thaw", 11, "Forgot to thaw the turkey? The cold water method",
+         [("question", "Forgot to thaw the turkey? Here's the fast way.", "Forgot to thaw the turkey?"),
+          ("number", "30 minutes per pound. That's the cold-water thaw.", "30 minutes per pound"),
+          ("warning", "Don't use hot water to thaw a turkey.", "Don't use hot water")],
+         [("Keep it wrapped", "Cold water, original wrapping", "Keep the turkey in its wrapping and sink it in cold water."),
+          ("Timing", "30 minutes per pound", "Allow about thirty minutes per pound."),
+          ("Change it", "New cold water every 30 minutes", "Swap in fresh cold water every thirty minutes."),
+          ("Then", "Cook it right away", "Once it's thawed this way, cook it right away.")],
+         "USDA FSIS cold-water thaw: keep the turkey wrapped, allow 30 minutes per pound, change the water every 30 "
+         "minutes, and cook it right after. Hot water and the counter aren't safe.", "Cold water thaw rules")
+safety_c("c12-two-hour-rule", 12, "How long food can sit out at a holiday party",
+         [("number", "Two hours. That's how long the food can sit out.", "2 hours on the table"),
+          ("question", "How long has that dip been sitting out?", "How long has it been out?"),
+          ("warning", "Outside in the heat? The clock is one hour.", "Hot day? 1 hour")],
+         [("USDA rule", "2 hours at room temperature", "USDA says don't leave perishable food out more than two hours."),
+          ("Hot weather", "1 hour above 90°F", "Above ninety degrees, it's one hour."),
+          ("Then", "Fridge it or toss it", "After that, get it in the fridge or toss it.")],
+         "USDA FSIS: don't leave perishable food at room temperature more than 2 hours, or 1 hour above 90°F.",
+         "2-hour rule, 1 hour above 90F")
+safety_c("c13-leftovers-four-days", 13, "How long holiday leftovers last",
+         [("number", "Turkey leftovers: four days in the fridge.", "Leftovers: 4 days"),
+          ("question", "How many days are leftovers good for?", "How long are leftovers good?"),
+          ("myth", "A week in the fridge is too long for leftovers.", "A week is too long")],
+         [("Fridge", "Up to 4 days", "USDA says cooked leftovers are good in the fridge up to four days."),
+          ("Freezer", "2 to 6 months for best quality", "Frozen, they keep their best quality two to six months."),
+          ("Reheat", "To 165°F", "Reheat leftovers to one sixty-five.")],
+         "USDA FSIS: leftovers keep up to 4 days in the fridge, 2 to 6 months frozen for best quality. Reheat to 165°F.",
+         "Leftovers 4 days fridge, 2-6 months freezer quality, reheat 165F")
+safety_c("c14-thermometer-spots", 14, "Where to put the thermometer in a turkey",
+         [("number", "Three spots to check the turkey with a thermometer.", "3 thermometer spots"),
+          ("question", "Where do you stick the thermometer?", "Where does the thermometer go?"),
+          ("myth", "The pop-up timer isn't the only check you need.", "Check 3 spots")],
+         [("Target", "165°F", "USDA's safe temperature for turkey is one sixty-five."),
+          ("Spot 1", "Thickest part of the breast", "Check the thickest part of the breast."),
+          ("Spot 2 and 3", "Innermost wing and thigh", "Then the innermost part of the wing and the thigh."),
+          ("Tip", "Don't touch the bone", "Keep the thermometer off the bone.")],
+         "USDA FSIS: cook turkey to 165°F. Check the thickest part of the breast, the innermost wing and the innermost "
+         "thigh, without touching bone.", "165F and three thermometer spots")
+safety_c("c15-stuffing-inside", 15, "Stuffing inside the turkey: what USDA says",
+         [("myth", "USDA doesn't recommend stuffing the turkey.", "USDA says don't stuff it"),
+          ("question", "Stuffing inside the bird or in a pan?", "Inside the bird or in a pan?"),
+          ("warning", "Never stuff the turkey the night before.", "Not the night before")],
+         [("USDA", "Doesn't recommend stuffing the bird", "USDA doesn't recommend stuffing a whole turkey."),
+          ("If you do", "Stuffing center hits 165°F", "If you do, the center of the stuffing has to reach one sixty-five."),
+          ("Timing", "Stuff right before cooking", "And don't stuff it the night before.")],
+         "USDA FSIS doesn't recommend stuffing a whole turkey. If you do, stuff it right before cooking and get the "
+         "center of the stuffing to 165°F.", "Stuffing guidance")
+safety_c("c16-after-thawing", 16, "How long a thawed turkey keeps",
+         [("number", "A thawed turkey keeps 1 to 2 days in the fridge.", "Thawed: 1 to 2 days"),
+          ("question", "Thawed it too early? Here's your window.", "Thawed it too early?"),
+          ("warning", "Don't buy a fresh turkey a week early.", "Fresh turkey: buy late")],
+         [("Fridge thawed", "Keeps 1 to 2 days", "Once a turkey thaws in the fridge, USDA gives it one to two days."),
+          ("Fresh turkey", "Buy 1 to 2 days before", "Buying fresh? Get it one or two days before you cook."),
+          ("Unless", "The tag gives a date", "Unless the tag gives a date to go by.")],
+         "USDA FSIS: a fridge-thawed turkey keeps 1 to 2 days. Buy a fresh turkey 1 or 2 days before cooking unless the "
+         "tag says otherwise.", "Thawed turkey 1-2 days; buy fresh 1-2 days ahead")
+S11["turkey"]["evidence"] += (" Fresh turkeys should not be purchased until one or two days before the holiday unless "
+                              "the tag gives a date.")
+post(id="c17-egg-prices-2026", day=17, slot="C", format="reel", series="smart_tip",
+     topic="Egg prices in 2026: USDA's forecast", hashtags=TT_TAGS,
+     hooks=[H("number", "Eggs are forecast to drop almost 30% this year.", "Eggs: down 29.5%"),
+            H("question", "Are eggs cheaper this year? USDA says yes.", "Are eggs cheaper this year?"),
+            H("myth", "Not everything at the store went up in 2026.", "Not everything went up")],
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA's 2026 food price forecast"},
+         {"visual": "fact", "kicker": "Eggs", "screen": "Down 29.5% in 2026",
+          "say": "USDA forecasts egg prices to fall about twenty-nine and a half percent this year."},
+         {"visual": "fact", "kicker": "Beef and veal", "screen": "Up 9.0%",
+          "say": "Beef and veal go the other way, up nine percent."},
+         {"visual": "fact", "kicker": "Whole cart", "screen": "Groceries up 2.4%",
+          "say": "Groceries overall are forecast up two point four percent."},
+         {"visual": "cta", "screen": "Follow for Austin grocery prices", "sub": FOLLOW,
+          "say": "Follow for Austin grocery prices."}],
+     caption="USDA ERS November forecast for 2026: eggs -29.5%, beef and veal +9.0%, groceries overall +2.4%. "
+             "National forecasts, not Austin shelf prices.",
+     cta="Follow for Austin grocery prices.",
+     first_comment="Source: USDA ERS Food Price Outlook summary findings, updated Nov 24, 2026. Checked Dec 6, 2026.",
+     claims=[claim("ers", "ERS 2026 forecasts", "statistic", S11["ers"])])
+safety_c("c18-no-counter-thaw", 18, "Why the counter is the wrong place to thaw meat",
+         [("warning", "Thawing the turkey on the counter isn't safe.", "Counter thawing isn't safe"),
+          ("question", "Where does your turkey thaw?", "Where does it thaw?"),
+          ("myth", "Hot water doesn't thaw it safely either.", "Hot water isn't safe either")],
+         [("Not safe", "Counter or hot water", "USDA says thawing on the counter or in hot water isn't safe."),
+          ("Safe", "Fridge, cold water or microwave", "Use the fridge, cold water or the microwave."),
+          ("Fast ways", "Cook right after", "With cold water or the microwave, cook it right after.")],
+         "USDA FSIS: thawing a turkey on the counter or in hot water isn't safe. Use the fridge, cold water or the "
+         "microwave, and cook right after the last two.", "Safe and unsafe thawing methods")
+S11["turkey"]["evidence"] += " Microwave thawing is OK if cooked immediately."
 
 
 def write():

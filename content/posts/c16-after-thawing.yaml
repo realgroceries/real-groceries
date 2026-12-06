@@ -1,0 +1,65 @@
+id: c16-after-thawing
+day: 16
+slot: C
+format: reel
+series: smart_tip
+topic: How long a thawed turkey keeps
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: A thawed turkey keeps 1 to 2 days in the fridge.
+  screen: 'Thawed: 1 to 2 days'
+- style: question
+  say: Thawed it too early? Here's your window.
+  screen: Thawed it too early?
+- style: warning
+  say: Don't buy a fresh turkey a week early.
+  screen: 'Fresh turkey: buy late'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: How long a thawed turkey keeps
+- visual: fact
+  kicker: Fridge thawed
+  screen: Keeps 1 to 2 days
+  say: Once a turkey thaws in the fridge, USDA gives it one to two days.
+- visual: fact
+  kicker: Fresh turkey
+  screen: Buy 1 to 2 days before
+  say: Buying fresh? Get it one or two days before you cook.
+- visual: fact
+  kicker: Unless
+  screen: The tag gives a date
+  say: Unless the tag gives a date to go by.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: a fridge-thawed turkey keeps 1 to 2 days. Buy a fresh turkey 1 or 2 days before cooking unless
+  the tag says otherwise.'
+cta: Follow for more grocery tips.
+first_comment: 'Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.'
+claims:
+- id: fsis
+  text: Thawed turkey 1-2 days; buy fresh 1-2 days ahead
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving
+    checked: '2026-12-06'
+    kind: standard
+    evidence: 'USDA FSIS: thaw in the fridge about 24 hours per 4 to 5 lb; after thawing safe in the fridge 1 to
+      2 days. Cold water: 30 minutes per pound, in original wrapping, change water every 30 minutes, cook immediately.
+      Counter or hot-water thawing is not safe. Cook to 165°F; check thickest part of the breast, innermost wing
+      and innermost thigh, not touching bone. Leftovers up to four days in the fridge, freezer 2 to 6 months for
+      best quality; reheat to 165°F. Don''t leave perishables out more than two hours (one hour above 90°F). USDA
+      does not recommend stuffing a whole turkey; stuffing center must reach 165°F; don''t stuff the night before.
+      Safest not to wash raw turkey; bacteria can spread around the kitchen. Fresh turkeys should not be purchased
+      until one or two days before the holiday unless the tag gives a date. Microwave thawing is OK if cooked immediately.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

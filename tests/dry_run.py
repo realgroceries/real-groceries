@@ -377,7 +377,7 @@ def main():
     #     photo posts); captions keep 5 hashtags; the TikTok-only slot C never burns evergreen posts;
     #     cancelling removes both.
     from rg.publisher import tiktok_caption
-    fb3, d_tt = FakeBuffer(), dt.date(2026, 12, 23)
+    fb3, d_tt = FakeBuffer(), dt.date(2026, 12, 28)  # a day with no written slot-C post
     cfg_tt = dict(cfg, buffer_tiktok_channel_id="tt-channel", tiktok_extra_slot=True)
     ever_before = len(ledger.Ledger(False).used_post_ids())
     pipeline.prepare(cfg_tt, d_tt, False, ENGINE, today=dt.date(2026, 12, 8))

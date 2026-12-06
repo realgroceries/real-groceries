@@ -1,0 +1,60 @@
+id: c17-egg-prices-2026
+day: 17
+slot: C
+format: reel
+series: smart_tip
+topic: 'Egg prices in 2026: USDA''s forecast'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: Eggs are forecast to drop almost 30% this year.
+  screen: 'Eggs: down 29.5%'
+- style: question
+  say: Are eggs cheaper this year? USDA says yes.
+  screen: Are eggs cheaper this year?
+- style: myth
+  say: Not everything at the store went up in 2026.
+  screen: Not everything went up
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: USDA's 2026 food price forecast
+- visual: fact
+  kicker: Eggs
+  screen: Down 29.5% in 2026
+  say: USDA forecasts egg prices to fall about twenty-nine and a half percent this year.
+- visual: fact
+  kicker: Beef and veal
+  screen: Up 9.0%
+  say: Beef and veal go the other way, up nine percent.
+- visual: fact
+  kicker: Whole cart
+  screen: Groceries up 2.4%
+  say: Groceries overall are forecast up two point four percent.
+- visual: cta
+  screen: Follow for Austin grocery prices
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Follow for Austin grocery prices.
+caption: 'USDA ERS November forecast for 2026: eggs -29.5%, beef and veal +9.0%, groceries overall +2.4%. National
+  forecasts, not Austin shelf prices.'
+cta: Follow for Austin grocery prices.
+first_comment: 'Source: USDA ERS Food Price Outlook summary findings, updated Nov 24, 2026. Checked Dec 6, 2026.'
+claims:
+- id: ers
+  text: ERS 2026 forecasts
+  type: statistic
+  sources:
+  - url: https://ers.usda.gov/data-products/food-price-outlook/summary-findings
+    checked: '2026-12-06'
+    kind: government_data
+    evidence: 'USDA ERS Food Price Outlook, updated 11/24/2026: 2026 all food +2.9%, food at home +2.4%, food away
+      from home +3.6%. Food at home in October 2026 was 2.2% higher than September 2025 (October 2025 CPI missing,
+      shutdown). Eggs forecast -29.5% in 2026; beef and veal +9.0%.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

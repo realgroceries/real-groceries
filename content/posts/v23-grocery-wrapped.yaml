@@ -1,0 +1,102 @@
+id: v23-grocery-wrapped
+day: 16
+slot: B
+format: carousel
+series: smart_tip
+topic: Grocery prices in 2026, wrapped (USDA ERS and AFBF)
+hooks:
+- style: number
+  say: Your 2026 grocery bill, wrapped
+  screen: Your 2026 grocery bill, wrapped
+- style: question
+  say: Did groceries get cheaper in 2026? Some did.
+  screen: Did groceries get cheaper in 2026? Some did.
+- style: myth
+  say: Eggs got cheaper this year. Beef didn't.
+  screen: Eggs got cheaper this year. Beef didn't.
+chosen_hook: 0
+slideshow: false
+slides:
+- type: expose
+  text: Your 2026 grocery bill, wrapped
+  kicker: ''
+  photo_query: grocery cart
+  source: ''
+  big: true
+- type: expose
+  text: 'Eggs: forecast to fall 29.5% in 2026.'
+  kicker: Biggest drop
+  photo_query: eggs carton
+  source: USDA ERS Food Price Outlook, Nov 24, 2026
+  big: false
+- type: expose
+  text: 'Beef and veal: forecast to rise 9.0% in 2026.'
+  kicker: Biggest jump
+  photo_query: beef steak
+  source: USDA ERS Food Price Outlook, Nov 24, 2026
+  big: false
+- type: expose
+  text: 'Groceries overall: forecast up 2.4% for 2026. Eating out: up 3.6%.'
+  kicker: The whole cart
+  photo_query: grocery store aisle
+  source: USDA ERS Food Price Outlook, Nov 24, 2026
+  big: false
+- type: expose
+  text: October groceries cost 2.2% more than in September 2025.
+  kicker: Latest month
+  photo_query: shopping basket
+  source: USDA ERS (October 2025 CPI is missing because of the shutdown)
+  big: false
+- type: expose
+  text: 'Holiday dinner for 10: $58.63 nationally, $54.33 in the South.'
+  kicker: Dinner for 10
+  photo_query: thanksgiving dinner
+  source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
+  big: false
+- type: expose
+  text: What should we track for Austin in 2027? Comment it.
+  kicker: Your turn
+  photo_query: farmers market
+  source: ''
+  big: false
+caption: 'Grocery prices in 2026, from USDA''s November Food Price Outlook: eggs forecast -29.5%, beef and veal
+  +9.0%, groceries overall +2.4%, eating out +3.6%. October groceries were 2.2% above September 2025. Farm Bureau''s
+  dinner for 10: $58.63, South $54.33.
+
+
+  National numbers. Comment what we should track in Austin next year.'
+cta: Comment what we should track in 2027.
+first_comment: 'Sources: USDA ERS Food Price Outlook summary findings, updated Nov 24, 2026; AFBF news release,
+  Nov 18, 2026. Checked Dec 6, 2026.'
+claims:
+- id: ers
+  text: ERS 2026 forecasts and October change
+  type: statistic
+  sources:
+  - url: https://ers.usda.gov/data-products/food-price-outlook/summary-findings
+    checked: '2026-12-06'
+    kind: government_data
+    evidence: 'USDA ERS Food Price Outlook, updated 11/24/2026: 2026 all food +2.9%, food at home +2.4%, food away
+      from home +3.6%. Food at home in October 2026 was 2.2% higher than September 2025 (October 2025 CPI missing,
+      shutdown). Eggs forecast -29.5% in 2026; beef and veal +9.0%.'
+- id: afbf
+  text: AFBF dinner $58.63, South $54.33
+  type: statistic
+  sources:
+  - url: https://www.fb.org/news-release/cost-of-thanksgiving-dinner-increases-remains-below-2022-record-high
+    checked: '2026-12-06'
+    kind: survey
+    evidence: 'AFBF news release Nov 18, 2026: classic Thanksgiving dinner for 10 costs $58.63, about $5.86 per
+      person, more than 6% up from 2025, $5.42 below the 2022 record $64.05. South $54.33, Midwest $56.89, West
+      $58.74, Northeast $61.57. 16-lb turkey $23.68 ($1.48/lb, up 10.1%). Pumpkin pie mix 30 oz $4.24, milk gal
+      $4.05, veggie tray $1.31, misc $3.84, rolls $3.81, pie crusts $3.28, peas 1 lb $1.99, cranberries 12 oz $2.48,
+      whipping cream $1.84, sweet potatoes 3 lb $4.20, stuffing 14 oz $3.91. Volunteer shoppers checked prices the
+      first week of November. Expanded menu with boneless ham, russet potatoes and frozen green beans: $81.72.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

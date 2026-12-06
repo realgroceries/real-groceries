@@ -1,6 +1,8 @@
 id: d04a-egg-price-range
 day: 17
 slot: A
+verification_gaps:
+- Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)
 format: reel
 series: smart_tip
 topic: 'Twelve eggs, one Austin store: $1.67 to $9.49'
@@ -68,7 +70,6 @@ claims:
       Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
 series_label: SMART GROCERY TIP
 requires_footage_approval: false
-verification_gaps: []
 hashtags:
 - '#austin'
 - '#atx'

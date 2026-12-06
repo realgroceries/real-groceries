@@ -1,6 +1,8 @@
 id: d11a-sale-tag
-day: 11
+day: 31
 slot: A
+verification_gaps:
+- Re-check the H-E-B SoCo egg prices and price cut within 7 days of posting
 format: reel
 series: smart_tip
 topic: 'Price cuts: compare against the regular price'
@@ -48,7 +50,6 @@ claims:
       Farms Organic Pasture Raised 12ct $9.49; Central Market Organic Pasture Raised 12ct $6.98'
 series_label: SMART GROCERY TIP
 requires_footage_approval: false
-verification_gaps: []
 hashtags:
 - '#austin'
 - '#atx'

@@ -1,6 +1,8 @@
 id: v15-swap-coffee-creamer
 day: 17
 slot: B
+verification_gaps:
+- Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)
 format: carousel
 series: better_swaps
 topic: 'Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo'
@@ -103,7 +105,6 @@ claims:
       at 2% or less may follow a ''Contains 2 percent or less of'' statement'
 series_label: BETTER SWAPS
 requires_footage_approval: false
-verification_gaps: []
 hashtags:
 - '#austin'
 - '#atx'

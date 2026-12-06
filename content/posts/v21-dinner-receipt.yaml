@@ -1,0 +1,91 @@
+id: v21-dinner-receipt
+day: 11
+slot: A
+format: reel
+series: smart_tip
+topic: The holiday dinner receipt, line by line (AFBF survey)
+hooks:
+- style: number
+  say: Here's the $58.63 holiday dinner receipt, line by line.
+  screen: The $58.63 dinner receipt
+- style: question
+  say: Which item on the holiday dinner receipt costs the most after turkey?
+  screen: What costs most after turkey?
+- style: myth
+  say: Cranberries aren't the cheap part of the dinner anymore.
+  screen: Cranberries went up 8.8%
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Dinner for 10, Farm Bureau survey
+- visual: bars
+  screen: The sides
+  data:
+  - label: Pumpkin pie mix
+    value: 4.24
+  - label: Sweet potatoes 3 lb
+    value: 4.2
+  - label: Milk, 1 gal
+    value: 4.05
+  - label: Stuffing mix
+    value: 3.91
+  - label: Dinner rolls
+    value: 3.81
+  source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
+  say: After the turkey, pumpkin pie mix and sweet potatoes cost the most, both a little over four dollars.
+- visual: bars
+  screen: The small stuff
+  data:
+  - label: Pie crusts
+    value: 3.28
+  - label: Cranberries
+    value: 2.48
+    hi: true
+  - label: Frozen peas
+    value: 1.99
+  - label: Whipping cream
+    value: 1.84
+  - label: Veggie tray
+    value: 1.31
+  source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
+  say: Cranberries were up almost nine percent. Pie crusts, peas and whipping cream went down a bit.
+- visual: fact
+  kicker: Add a ham
+  screen: $81.72 with ham, potatoes, green beans
+  say: Add a ham, potatoes and green beans and the bill goes to eighty-one seventy-two.
+- visual: cta
+  screen: 'Comment: should we price this in Austin?'
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Want us to price this exact list at Austin stores? Comment yes.
+caption: 'Farm Bureau''s holiday dinner for 10, line by line: 16-lb turkey $23.68, pumpkin pie mix $4.24, sweet
+  potatoes $4.20, milk $4.05, stuffing $3.91, rolls $3.81, misc $3.84, pie crusts $3.28, cranberries $2.48, peas
+  $1.99, whipping cream $1.84, veggie tray $1.31. Total $58.63.
+
+
+  National survey, first week of November.'
+cta: Comment yes if we should price this list in Austin.
+first_comment: 'Source: American Farm Bureau Federation news release, Nov 18, 2026. Checked Dec 6, 2026.'
+claims:
+- id: afbf_items
+  text: AFBF item prices and $81.72 expanded menu
+  type: statistic
+  sources:
+  - url: https://www.fb.org/news-release/cost-of-thanksgiving-dinner-increases-remains-below-2022-record-high
+    checked: '2026-12-06'
+    kind: survey
+    evidence: 'AFBF news release Nov 18, 2026: classic Thanksgiving dinner for 10 costs $58.63, about $5.86 per
+      person, more than 6% up from 2025, $5.42 below the 2022 record $64.05. South $54.33, Midwest $56.89, West
+      $58.74, Northeast $61.57. 16-lb turkey $23.68 ($1.48/lb, up 10.1%). Pumpkin pie mix 30 oz $4.24, milk gal
+      $4.05, veggie tray $1.31, misc $3.84, rolls $3.81, pie crusts $3.28, peas 1 lb $1.99, cranberries 12 oz $2.48,
+      whipping cream $1.84, sweet potatoes 3 lb $4.20, stuffing 14 oz $3.91. Volunteer shoppers checked prices the
+      first week of November. Expanded menu with boneless ham, russet potatoes and frozen green beans: $81.72.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
