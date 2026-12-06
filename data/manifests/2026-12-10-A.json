@@ -30,11 +30,11 @@
    "screen": "How many did you believe?"
   }
  ],
- "caption": "Four label myths, corrected:\n1. Cage-free hens roam inside a barn; outdoor access isn't required (USDA AMS).\n2. 'Fresh' poultry has never been below 26\u00b0F (FSIS).\n3. Since Jan 1, 2026, 'Product of USA' on meat, poultry and eggs means born, raised, slaughtered and processed in the US (FSIS).\n4. 'Best if Used By' is about flavor or quality, not safety (FSIS).\n\nComment the number that got you.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Four label myths, corrected:\n1. Cage-free hens roam inside a barn; outdoor access isn't required (USDA AMS).\n2. 'Fresh' poultry has never been below 26\u00b0F (FSIS).\n3. Since Jan 1, 2026, 'Product of USA' on meat, poultry and eggs means born, raised, slaughtered and processed in the US (FSIS).\n4. 'Best if Used By' is about flavor or quality, not safety (FSIS).\n\nDid you think it was TRUE or FALSE? Comment before you scroll.\nComment the number that got you.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
  "first_comment": "Sources: USDA AMS shell egg Q&A; FSIS Meat and Poultry Labeling Terms; Federal Register Mar 18, 2024; FSIS Food Product Dating. Checked Dec 2 to 3, 2026.",
- "cta": "Comment the number that got you.",
+ "cta": "Did you think it was TRUE or FALSE? Comment before you scroll.\nComment the number that got you.",
  "beats": [
   {
    "visual": "slide",
@@ -158,16 +158,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-10T15:00:00.000Z",
  "content_hash": "82572ab91ed5b50b",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/cover.jpg",
-  "seconds": 32.8,
+  "seconds": 32.6,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -176,6 +176,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-04.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

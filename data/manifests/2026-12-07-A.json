@@ -421,14 +421,14 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-08T00:00:00.000Z",
  "content_hash": "3d4e74ae3b8ded85",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/v07-protein-tier-list-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/A/cover.jpg",
   "seconds": 38.6,
   "thumbnail_offset_ms": 500,
@@ -439,6 +439,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-02.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

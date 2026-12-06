@@ -129,7 +129,7 @@
   "updated_at_utc": "2026-12-06T04:41:04+00:00"
  },
  "2026-12-06:A": {
-  "buffer_id": "6b1381d5eaa13026b634f79b",
+  "buffer_id": "6b14eeb51835e1e9e91a9bcf",
   "channel": "instagram",
   "content_hash": "8e4ca776669dbdca",
   "due_at_utc": "2026-12-07T02:00:00.000Z",
@@ -138,8 +138,8 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-06T15:00:00.000Z",
-  "tiktok_id": "6b1381d5791eaf0af248a480",
-  "updated_at_utc": "2026-12-05T03:15:33+00:00"
+  "tiktok_id": "6b14eeb56f7991d6c514b8cf",
+  "updated_at_utc": "2026-12-06T05:12:21+00:00"
  },
  "2026-12-06:B": {
   "buffer_id": "6b1380fa553e4aa09ce2cf3f",
@@ -154,14 +154,16 @@
   "updated_at_utc": "2026-12-05T03:11:55+00:00"
  },
  "2026-12-06:C": {
-  "buffer_id": "6b129a4712ffb28ae13cf5b0",
+  "buffer_id": "6b14eeb6b4760ec00e49bbea",
   "channel": "tiktok",
   "content_hash": "7561612db118285d",
   "due_at_utc": "2026-12-07T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-06-C.json",
   "post_id": "c04-sell-by",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-04T10:47:35+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-06T05:12:22+00:00"
  },
  "2026-12-06:S1": {
   "alt": "New Reel: wtf is free-range",
@@ -197,16 +199,17 @@
   "updated_at_utc": "2026-12-05T04:05:58+00:00"
  },
  "2026-12-07:A": {
-  "buffer_id": "6b138da77dfe7571aa285778",
+  "buffer_id": "6b14eeb81835e1e9e91a9e33",
   "channel": "instagram",
   "content_hash": "3d4e74ae3b8ded85",
   "due_at_utc": "2026-12-08T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-07-A.json",
   "post_id": "v07-protein-tier-list",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-07T19:00:00.000Z",
-  "tiktok_id": "6b138da7440ea314295c3135",
-  "updated_at_utc": "2026-12-05T04:05:59+00:00"
+  "tiktok_id": "6b14eeb86f7991d6c514b985",
+  "updated_at_utc": "2026-12-06T05:12:24+00:00"
  },
  "2026-12-07:B": {
   "buffer_id": "6b139892440ea3142960028a",
@@ -222,14 +225,16 @@
   "updated_at_utc": "2026-12-05T04:52:35+00:00"
  },
  "2026-12-07:C": {
-  "buffer_id": "6b138da9791eaf0af24d1eea",
+  "buffer_id": "6b14eeba917a597feb8dc2b2",
   "channel": "tiktok",
   "content_hash": "2bd9cb48dad651e6",
   "due_at_utc": "2026-12-08T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-07-C.json",
   "post_id": "c05-no-hormones-chicken",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-05T04:06:01+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-06T05:12:26+00:00"
  },
  "2026-12-07:S1": {
   "alt": "New Reel: Cheapest protein at H-E-B",
@@ -265,16 +270,17 @@
   "updated_at_utc": "2026-12-05T04:52:36+00:00"
  },
  "2026-12-08:A": {
-  "buffer_id": "6b138dab440ea314295c327c",
+  "buffer_id": "6b14eebb8f3fff7d72bf627d",
   "channel": "instagram",
   "content_hash": "a583238331a91e2a",
   "due_at_utc": "2026-12-08T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-08-A.json",
   "post_id": "v06-same-cart-3-stores",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-08T12:00:00.000Z",
-  "tiktok_id": "6b138daca9e9f3efc0fcf71e",
-  "updated_at_utc": "2026-12-05T04:06:04+00:00"
+  "tiktok_id": "6b14eebc8f3fff7d72bf62c7",
+  "updated_at_utc": "2026-12-06T05:12:28+00:00"
  },
  "2026-12-08:B": {
   "buffer_id": "6b139895440ea314296003dc",
@@ -290,14 +296,16 @@
   "updated_at_utc": "2026-12-05T04:52:37+00:00"
  },
  "2026-12-08:C": {
-  "buffer_id": "6b138dad553e4aa09ce7bc48",
+  "buffer_id": "6b14eebd1835e1e9e91a9f84",
   "channel": "tiktok",
   "content_hash": "b0a739db3c35cd38",
   "due_at_utc": "2026-12-08T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-08-C.json",
   "post_id": "c06-eggs-fridge-door",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-05T04:06:05+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-06T05:12:29+00:00"
  },
  "2026-12-08:S1": {
   "alt": "New Reel: Same cart, 3 Austin stores",
@@ -333,16 +341,17 @@
   "updated_at_utc": "2026-12-05T04:52:38+00:00"
  },
  "2026-12-09:A": {
-  "buffer_id": "6b138dafa9e9f3efc0fcf90c",
+  "buffer_id": "6b14eebeb4760ec00e49bd84",
   "channel": "instagram",
   "content_hash": "1fbaf5c2b489296f",
   "due_at_utc": "2026-12-09T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-09-A.json",
   "post_id": "v05-guess-butter",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-10T04:00:00.000Z",
-  "tiktok_id": "6b138db0a9e9f3efc0fcf93b",
-  "updated_at_utc": "2026-12-05T04:06:08+00:00"
+  "tiktok_id": "6b14eebe1835e1e9e91a9fdb",
+  "updated_at_utc": "2026-12-06T05:12:30+00:00"
  },
  "2026-12-09:B": {
   "buffer_id": "6b1472b46f7991d6c5dd3bae",
@@ -358,14 +367,16 @@
   "updated_at_utc": "2026-12-05T20:23:17+00:00"
  },
  "2026-12-09:C": {
-  "buffer_id": "6b138db1553e4aa09ce7bdb1",
+  "buffer_id": "6b14eebf917a597feb8dc3c3",
   "channel": "tiktok",
   "content_hash": "4985d11fd9b98504",
   "due_at_utc": "2026-12-09T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-09-C.json",
   "post_id": "c07-product-of-usa",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-05T04:06:10+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-06T05:12:31+00:00"
  },
  "2026-12-09:S1": {
   "alt": "New Reel: Guess which costs less",
@@ -407,16 +418,17 @@
   "updated_at_utc": "2026-12-05T20:23:18+00:00"
  },
  "2026-12-10:A": {
-  "buffer_id": "6b138db3440ea314295c35f2",
+  "buffer_id": "6b14eec1917a597feb8dc406",
   "channel": "instagram",
   "content_hash": "82572ab91ed5b50b",
   "due_at_utc": "2026-12-10T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-10-A.json",
   "post_id": "v03-four-label-myths",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-10T19:00:00.000Z",
-  "tiktok_id": "6b138db4eaa13026b6399511",
-  "updated_at_utc": "2026-12-05T04:06:12+00:00"
+  "tiktok_id": "6b14eec11c202fc1dc56c6d9",
+  "updated_at_utc": "2026-12-06T05:12:33+00:00"
  },
  "2026-12-10:B": {
   "buffer_id": "6b13a5d9791eaf0af256444d",
@@ -432,14 +444,16 @@
   "updated_at_utc": "2026-12-05T05:49:14+00:00"
  },
  "2026-12-10:C": {
-  "buffer_id": "6b138db5a9e9f3efc0fcfb7f",
+  "buffer_id": "6b14eec28f3fff7d72bf63ca",
   "channel": "tiktok",
   "content_hash": "7c21250e0f40c665",
   "due_at_utc": "2026-12-10T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-10-C.json",
   "post_id": "c08-fresh-chicken",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-05T04:06:13+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-06T05:12:34+00:00"
  },
  "2026-12-10:S1": {
   "alt": "New Reel: 4 label myths in 30 seconds",
@@ -475,16 +489,17 @@
   "updated_at_utc": "2026-12-05T05:49:16+00:00"
  },
  "2026-12-11:A": {
-  "buffer_id": "6b138db6440ea314295c36f3",
+  "buffer_id": "6b14eec4b4760ec00e49be75",
   "channel": "instagram",
   "content_hash": "4ef31138a47ffcb5",
   "due_at_utc": "2026-12-11T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-A.json",
   "post_id": "v04-wtf-organic-eggs",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-12T00:00:00.000Z",
-  "tiktok_id": "6b138db7eaa13026b63995c5",
-  "updated_at_utc": "2026-12-05T04:06:15+00:00"
+  "tiktok_id": "6b14eec4b4760ec00e49beaf",
+  "updated_at_utc": "2026-12-06T05:12:36+00:00"
  },
  "2026-12-11:B": {
   "buffer_id": "6b1472b81c202fc1dc1e995d",
@@ -500,14 +515,16 @@
   "updated_at_utc": "2026-12-05T20:23:21+00:00"
  },
  "2026-12-11:C": {
-  "buffer_id": "6b138db8791eaf0af24d23f1",
+  "buffer_id": "6b14eec58f3fff7d72bf676b",
   "channel": "tiktok",
   "content_hash": "0d59ad2fc5b5e40f",
   "due_at_utc": "2026-12-11T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-C.json",
   "post_id": "c09-no-antibiotics",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-05T04:06:16+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-06T05:12:37+00:00"
  },
  "2026-12-11:S1": {
   "alt": "New Reel: wtf is organic",
@@ -549,16 +566,17 @@
   "updated_at_utc": "2026-12-05T20:23:22+00:00"
  },
  "2026-12-12:A": {
-  "buffer_id": "6b13eb2c87057e4ad9c8d27c",
+  "buffer_id": "6b14eec6b4760ec00e49bf38",
   "channel": "instagram",
   "content_hash": "facbef51028c0dae",
   "due_at_utc": "2026-12-13T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-12-A.json",
   "post_id": "e05-pack-date-reel",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-12T23:00:00.000Z",
-  "tiktok_id": "6b13eb2d87057e4ad9c8d3d4",
-  "updated_at_utc": "2026-12-05T10:45:01+00:00"
+  "tiktok_id": "6b14eec71835e1e9e91aa11d",
+  "updated_at_utc": "2026-12-06T05:12:39+00:00"
  },
  "2026-12-12:B": {
   "buffer_id": "6b13eb2eef6176db34eb7ed4",
@@ -574,14 +592,15 @@
  },
  "2026-12-12:S1": {
   "alt": "New Reel: That 3-digit number is a date",
-  "buffer_id": null,
+  "buffer_id": "6b14eec71c202fc1dc56cad9",
   "due_at_utc": "2026-12-13T02:20:00.000Z",
   "kind": "story",
   "post_id": "story-reel:e05-pack-date-reel",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S1/story-reel-e05-pack-date-reel.jpg",
-  "updated_at_utc": "2026-12-05T10:44:34+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S1/story-reel-e05-pack-date-reel.jpg",
+  "updated_at_utc": "2026-12-06T05:12:39+00:00"
  },
  "2026-12-12:S2": {
   "alt": "Tonight at 9:30 PM: Kraft Singles: 15 ingredients",
@@ -597,13 +616,14 @@
  },
  "2026-12-12:S3": {
   "alt": "New post: Kraft Singles: 15 ingredients",
-  "buffer_id": null,
+  "buffer_id": "6b14eec76f7991d6c514bc36",
   "due_at_utc": "2026-12-13T03:40:00.000Z",
   "kind": "story",
   "post_id": "story-new:v13-bowls-kraft-singles",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
-  "updated_at_utc": "2026-12-05T10:44:34+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
+  "updated_at_utc": "2026-12-06T05:12:40+00:00"
  }
 }

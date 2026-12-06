@@ -345,16 +345,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-08T21:00:00.000Z",
  "content_hash": "a583238331a91e2a",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/cover.jpg",
-  "seconds": 51.5,
+  "seconds": 51.8,
   "thumbnail_offset_ms": 500,
   "length_ok": false,
   "voice_engine": "elevenlabs",
@@ -363,6 +363,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

@@ -30,10 +30,10 @@
    "screen": "3 food dates, decoded"
   }
  ],
- "caption": "Sell-By = how long the store displays it. Use-By = last date for peak quality. Best if Used By = best flavor or quality. None is a safety date, except Use-By on infant formula (USDA FSIS).\n\nSend this to whoever cleans out your fridge.\n\nNarration: AI voice.\n\nSource: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "caption": "Sell-By = how long the store displays it. Use-By = last date for peak quality. Best if Used By = best flavor or quality. None is a safety date, except Use-By on infant formula (USDA FSIS).\n\nSend this to whoever cleans out your fridge.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": null,
+ "first_comment": "Source: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.",
  "cta": "Send this to whoever cleans out your fridge.",
  "beats": [
   {
@@ -97,16 +97,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/c04-sell-by-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/c04-sell-by-el8DzKSP-m3.mp4"
  ],
- "due_at_utc": "2026-12-07T02:30:00.000Z",
+ "due_at_utc": "2026-12-07T02:00:00.000Z",
  "content_hash": "7561612db118285d",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/c04-sell-by-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/c04-sell-by-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/C/cover.jpg",
-  "seconds": 25.6,
+  "seconds": 26.1,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -120,6 +120,6 @@
   },
   "photo_search": true,
   "music": "bed-02.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

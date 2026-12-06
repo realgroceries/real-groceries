@@ -97,29 +97,29 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/C/c06-eggs-fridge-door-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/C/c06-eggs-fridge-door-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-08T21:00:00.000Z",
  "content_hash": "b0a739db3c35cd38",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/C/c06-eggs-fridge-door-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/C/c06-eggs-fridge-door-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/C/cover.jpg",
-  "seconds": 20.1,
+  "seconds": 19.7,
   "thumbnail_offset_ms": 500,
-  "length_ok": true,
+  "length_ok": false,
   "voice_engine": "elevenlabs",
   "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:7394906",
-   "1": "pixabay:379406",
-   "2": "pixabay:1461299",
-   "3": "pixabay:2580929"
+   "1": "pixabay:5037828",
+   "2": "pixabay:7394899",
+   "3": "pixabay:7394920"
   },
   "photo_search": true,
   "music": "bed-03.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

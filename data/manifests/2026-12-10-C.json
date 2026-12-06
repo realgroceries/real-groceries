@@ -84,16 +84,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-10T15:00:00.000Z",
  "content_hash": "7c21250e0f40c665",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/cover.jpg",
-  "seconds": 22.5,
+  "seconds": 22.3,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -106,6 +106,6 @@
   },
   "photo_search": true,
   "music": "bed-04.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

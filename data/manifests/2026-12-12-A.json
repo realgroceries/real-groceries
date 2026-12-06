@@ -94,16 +94,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-13T02:00:00.000Z",
  "content_hash": "facbef51028c0dae",
- "swapped_from": "d10a-farm-veg-sweet-potato",
- "swap_reason": "open verification gap: Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront; open verification gap: Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post); prices: no source",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/e05-pack-date-reel-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/cover.jpg",
-  "seconds": 19.0,
+  "seconds": 19.2,
   "thumbnail_offset_ms": 500,
   "length_ok": false,
   "voice_engine": "elevenlabs",
@@ -116,6 +116,6 @@
   },
   "photo_search": true,
   "music": "bed-02.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

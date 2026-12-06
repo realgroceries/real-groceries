@@ -30,11 +30,11 @@
    "screen": "Paying extra for free-range?"
   }
  ],
- "caption": "Free-range = cage-free + access to the outdoors during the laying cycle (USDA). USDA sets no minimum outdoor space or time, so a third-party certifier tells you more than the word alone.\n\nSend this to whoever buys the eggs.\n\nNarration: AI voice.\n\nSources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice, Sept 10, 2024. Checked Dec 2, 2026.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Free-range = cage-free + access to the outdoors during the laying cycle (USDA). USDA sets no minimum outdoor space or time, so a third-party certifier tells you more than the word alone.\n\nDid you think it was TRUE or FALSE? Comment before you scroll.\nSend this to whoever buys the eggs.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": null,
- "cta": "Send this to whoever buys the eggs.",
+ "first_comment": "Sources: USDA AMS shell egg Q&A; USDA blog on cage-free and free-range; FSIS Federal Register notice, Sept 10, 2024. Checked Dec 2, 2026.",
+ "cta": "Did you think it was TRUE or FALSE? Comment before you scroll.\nSend this to whoever buys the eggs.",
  "beats": [
   {
    "visual": "slide",
@@ -127,16 +127,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-07T02:00:00.000Z",
  "content_hash": "8e4ca776669dbdca",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/v02-wtf-is-free-range-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/A/cover.jpg",
-  "seconds": 20.6,
+  "seconds": 20.8,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -145,6 +145,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }

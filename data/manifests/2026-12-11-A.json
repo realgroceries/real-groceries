@@ -30,11 +30,11 @@
    "screen": "3 rules behind the seal"
   }
  ],
- "caption": "USDA Organic on eggs: 100% organic feed, no antibiotics, year-round outdoor access. Under the newer rule, porches don't count as outdoors; layer farms certified before 2025 have until Jan 2, 2029 for the space rules.\n\nSave this for your next egg run.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "USDA Organic on eggs: 100% organic feed, no antibiotics, year-round outdoor access. Under the newer rule, porches don't count as outdoors; layer farms certified before 2025 have until Jan 2, 2029 for the space rules.\n\nDid you think it was TRUE or FALSE? Comment before you scroll.\nSave this for your next egg run.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
  "first_comment": "Sources: USDA AMS organic livestock requirements; OLPS fact sheet; Federal Register Nov 2, 2023. Checked Dec 2, 2026.",
- "cta": "Save this for your next egg run.",
+ "cta": "Did you think it was TRUE or FALSE? Comment before you scroll.\nSave this for your next egg run.",
  "beats": [
   {
    "visual": "slide",
@@ -137,16 +137,16 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-el8DzKSP-m2.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-el8DzKSP-m3.mp4"
  ],
  "due_at_utc": "2026-12-11T12:00:00.000Z",
  "content_hash": "4ef31138a47ffcb5",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-el8DzKSP-m2.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-el8DzKSP-m3.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/cover.jpg",
-  "seconds": 23.2,
+  "seconds": 23.3,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
@@ -155,6 +155,6 @@
   "photos": {},
   "photo_search": true,
   "music": "bed-01.mp3",
-  "style": "m2"
+  "style": "m3"
  }
 }
