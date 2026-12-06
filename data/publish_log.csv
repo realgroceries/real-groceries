@@ -692,3 +692,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-06T10:45:53+00:00,live,2026-12-13,B,v14-bowls-white-bread,carousel,better_swaps,scheduled,6b153ce1b4760ec00e6d48c2,2026-12-14T03:30:00.000Z,,Wonder: 15 ingredients. Homemade: 4.,28f86b7d06954552,
 2026-12-06T10:45:53+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,tiktok_scheduled,6b153ce18f3fff7d72e2fa85,2026-12-14T03:30:00.000Z,,,,
 2026-12-06T13:44:57+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,,,failed,6b1380fb440ea31429572403,,,,,
+2026-12-06T15:25:14+00:00,live,2026-12-06,A,v02-wtf-is-free-range,,,tiktok_published,6b14eeb56f7991d6c514b8cf,,https://tiktok.com/@realgroceries/video/7716206149292330254,,,
+2026-12-06T15:25:14+00:00,live,2026-12-06,S2,story-guess:d16b-butter-vs-spread,,,published,6b157412ea578d0eb9a52d80,,https://www.instagram.com/stories/realgroceries/4046238221264664491,,,

@@ -139,7 +139,8 @@
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-06T15:00:00.000Z",
   "tiktok_id": "6b14eeb56f7991d6c514b8cf",
-  "updated_at_utc": "2026-12-06T05:12:21+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7716206149292330254",
+  "updated_at_utc": "2026-12-06T15:25:14+00:00"
  },
  "2026-12-06:B": {
   "buffer_id": "6b1380fa553e4aa09ce2cf3f",
@@ -182,12 +183,14 @@
   "due_at_utc": "2026-12-06T15:00:00.000Z",
   "error": null,
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4046238221264664491",
   "post_id": "story-guess:d16b-butter-vs-spread",
   "replaces": null,
-  "state": "scheduled",
+  "retried_from": "6b1380fb440ea31429572403",
+  "sent_at": "2026-12-06T15:00:21.422Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/S2/story-guess-d16b-butter-vs-spread.jpg",
-  "updated_at_utc": "2026-12-06T14:41:22+00:00",
-  "retried_from": "6b1380fb440ea31429572403"
+  "updated_at_utc": "2026-12-06T15:25:14+00:00"
  },
  "2026-12-06:S3": {
   "alt": "Answer: H-E-B Sweet Cream Salted Butter costs less per ounce. $3.58 ($0.22 / oz) vs $3.97 ($0.26 / oz)",
