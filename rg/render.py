@@ -22,7 +22,7 @@ from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, 
                     handle_tag, hexrgb, new_canvas, price_card, wordmark, wrap)
 
 FPS = 30
-STYLE = "m2"  # bump when the Reel look changes; queued Reels in an older style get re-rendered
+STYLE = "m3"  # bump when the Reel look changes; queued Reels in an older style get re-rendered
 PAD = 0.28  # seconds of breath after each beat
 MUSIC_DIR = Path(__file__).resolve().parent.parent / "brand" / "music"
 
@@ -95,7 +95,7 @@ def _cover(img: Image.Image, size) -> Image.Image:
     return img.crop((l, t, l + size[0], t + size[1]))
 
 
-ZOOM = 1.08
+ZOOM = 1.03  # gentle push-in across a whole beat; John found stronger zooms distracting
 
 
 def photo_layers(beat, post, photo) -> tuple[Image.Image, Image.Image]:
@@ -135,11 +135,11 @@ def photo_layers(beat, post, photo) -> tuple[Image.Image, Image.Image]:
 
 
 def frame_photo_at(base, ov, p: float, drift: int) -> Image.Image:
-    """Slow push-in across the beat (p from 0 to 1), with a slight sideways drift."""
+    """Slow, steady push-in across the beat (p from 0 to 1). No sideways drift."""
     W, H = REEL_SIZE
     z = 1 + (ZOOM - 1) * min(max(p, 0), 1)
     cw, ch = round(base.width / z), round(base.height / z)
-    cx = (base.width - cw) / 2 + drift * (base.width - cw) / 2 * (p - 0.5)
+    cx = (base.width - cw) / 2
     cy = (base.height - ch) / 2
     img = base.crop((round(cx), round(cy), round(cx) + cw, round(cy) + ch)).resize((W, H), Image.BILINEAR)
     img.paste(ov, (0, 0), ov)
@@ -353,7 +353,7 @@ def _caption(img: Image.Image, g: dict, t: float, y: int) -> Image.Image:
     lines.append(cur)
     # Pop in: the phrase starts a little larger and settles over 0.12 s.
     k = min(1.0, max(0.0, (t - g["start"]) / 0.12))
-    scale = 1.18 - 0.18 * (1 - (1 - k) ** 2)
+    scale = 1.05 - 0.05 * (1 - (1 - k) ** 2)
     W = x1 - x0 + 80
     H = len(lines) * 100 + 40
     layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
@@ -379,12 +379,9 @@ PUNCH = 2.1    # seconds between punch-in cuts inside a long beat
 
 
 def _motion(img: Image.Image, local: float, dur: float, bi: int) -> Image.Image:
-    """Cut energy: each beat lands with a quick zoom-settle, and long beats punch in
-    (1.0x / 1.07x) every couple of seconds so no shot holds still too long."""
-    k = min(1.0, local / ENTRY)
-    z = 1 + 0.10 * (1 - k) ** 3
-    if dur > PUNCH * 1.5 and local >= PUNCH:
-        z *= 1.07 if int(local / PUNCH) % 2 else 1.0
+    """Clean cuts between beats. The old zoom-settle and the in/out punch every 2 s were
+    removed in style m3 (John: videos kept zooming in and out). Kept as a hook for later."""
+    z = 1.0
     if z <= 1.0005:
         return img
     W, H = img.size
@@ -500,7 +497,7 @@ def render_reel(post: dict, out_dir: Path, voice_cfg: dict, engine: str | None =
         lay = layers.get(id(b))
         moving = (lay is not None or local < ENTRY + 0.05 or (b["visual"] == "bars" and local < 2.5)
                   or (b["visual"] == "list" and local < 1.6) or (g is not None and t - g["start"] < 0.15))
-        punch = int(local / PUNCH) if dur > PUNCH * 1.5 else 0
+        punch = 0
         key = (id(b), gi if g else None, active, punch, round(local, 3) if moving else None)
         if key != cache_key:
             if lay:
