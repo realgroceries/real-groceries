@@ -23,11 +23,11 @@ beats:
 - visual: fact
   kicker: Guess
   screen: $45? $60? $75?
-  say: Turkey, stuffing, rolls, sweet potatoes, cranberries and pie for ten people. Guess the total.
+  say: Okay. Turkey, stuffing, rolls, sweet potatoes, cranberries and pie, for ten people. Guess the total.
 - visual: fact
   kicker: The answer
   screen: $58.63 for 10 people
-  say: Farm Bureau's survey came in at fifty-eight sixty-three. That's about five eighty-six a person.
+  say: Farm Bureau's survey says... fifty-eight sixty-three. That's about five eighty-six a person.
 - visual: bars
   screen: Same dinner by region
   data:

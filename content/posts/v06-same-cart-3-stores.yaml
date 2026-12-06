@@ -65,7 +65,7 @@ beats:
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
     show: 0
     show_totals: false
-  say: Five items, priced online tonight at the South Congress H-E-B, the Ben White Walmart, and Central Market
+  say: Okay, five items. We priced them online at the South Congress H-E-B, the Ben White Walmart, and Central Market
     on North Lamar.
 - visual: slide
   slide:
@@ -99,14 +99,14 @@ beats:
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
     show: 5
     show_totals: true
-  say: Walmart $19.75. H-E-B $20.02. Central Market $20.86. A $1.11 spread.
+  say: So... Walmart, $19.75. H-E-B, $20.02. Central Market, $20.86. That's a $1.11 spread.
 - visual: slide
   slide:
     type: text
     title: H-E-B milk, cheaper at Central Market
     body: The same H-E-B gallon was $3.89 at Central Market North Lamar and $3.99 at H-E-B SoCo.
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
-  say: And the H-E-B gallon of milk was ten cents cheaper at Central Market than at H-E-B.
+  say: Oh, and the H-E-B gallon of milk? Ten cents cheaper at Central Market than at H-E-B.
 - visual: cta
   screen: Comment your store and what to add
   sub: Follow @realgroceries for Austin grocery prices.

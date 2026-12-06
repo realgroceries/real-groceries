@@ -32,7 +32,7 @@ beats:
     myth_query: hens farm
     fact_query: chicken barn
     source: USDA AMS shell egg Q&A
-  say: One. Cage-free hens roam inside a barn. Going outside isn't required.
+  say: Okay, one. Cage-free hens roam inside a barn. They don't have to go outside.
 - visual: slide
   slide:
     type: myth_fact
@@ -41,7 +41,7 @@ beats:
     myth_query: raw chicken
     fact_query: thermometer
     source: USDA FSIS, Meat and Poultry Labeling Terms
-  say: Two. Fresh chicken means it was never below twenty-six degrees. It says nothing about when it was packed.
+  say: Two. Fresh chicken just means it never went below twenty-six degrees. It says nothing about when it was packed.
 - visual: slide
   slide:
     type: myth_fact
@@ -50,7 +50,7 @@ beats:
     myth_query: meat counter
     fact_query: cattle ranch
     source: USDA FSIS final rule, Mar 18, 2024
-  say: Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here.
+  say: Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here. All of it.
 - visual: slide
   slide:
     type: myth_fact
@@ -59,7 +59,7 @@ beats:
     myth_query: food packaging
     fact_query: refrigerator food
     source: USDA FSIS, Food Product Dating
-  say: Four. Best if used by is about flavor and quality, not safety.
+  say: And four. Best if used by? That's about flavor and quality, not safety.
 - visual: cta
   screen: Which one got you?
   sub: Follow @realgroceries for Austin grocery prices.

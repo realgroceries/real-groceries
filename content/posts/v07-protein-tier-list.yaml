@@ -58,7 +58,7 @@ beats:
         value: $1.49
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 0
-  say: We priced eight protein foods at the South Congress H-E-B and used each label's protein.
+  say: Okay, so we priced eight protein foods at the South Congress H-E-B, using each label's protein.
 - visual: slide
   slide:
     type: tier
@@ -67,7 +67,7 @@ beats:
     rows: *id001
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 1
-  say: 'S tier: dry pinto beans. Twenty grams of protein for twenty-five cents.'
+  say: S tier? Dry pinto beans. Twenty grams of protein for... twenty-five cents.
 - visual: slide
   slide:
     type: tier
@@ -94,11 +94,11 @@ beats:
     rows: *id001
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 5
-  say: Chicken breast lands in C at $1.04. Greek yogurt is D at $1.49.
+  say: And chicken breast? It lands in C, at $1.04. Greek yogurt's down in D at $1.49.
 - visual: cta
   screen: Price only. Comment what to rank next
   sub: Follow @realgroceries for Austin grocery prices.
-  say: This ranks price, not health. Comment what we should rank next.
+  say: Heads up, this ranks price, not health. Comment what we should rank next.
 caption: 'Cost per 20 g of protein at H-E-B SoCo, from each listing''s price and Nutrition Facts (Dec 4, 2026):
 
   S: dry pinto beans 25¢

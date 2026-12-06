@@ -72,6 +72,10 @@ def _settings(vc: dict) -> dict:
             "use_speaker_boost": True}
 
 
+TAG_MODELS = {"eleven_v3", "eleven_v4"}  # models that take inline delivery tags like [casual]
+DELIVERY_TAG = "[casual] "  # John, Dec 6: the voice sounded too AI; a relaxed read sounds more human
+
+
 def _models(vc: dict) -> list[str]:
     first = os.environ.get("RG_ELEVENLABS_MODEL") or vc.get("elevenlabs_model") or "eleven_v4"
     return [first] + [m for m in ("eleven_multilingual_v2",) if m != first]
@@ -82,7 +86,10 @@ def _eleven_tts(path: str, body: dict, vc: dict) -> tuple[bytes, str]:
     models = [m for m in _models(vc) if _model_ok.get(m) is not False]
     for i, m in enumerate(models):
         try:
-            out = _eleven_request(path, dict(body, model_id=m))
+            send = dict(body, model_id=m)
+            if m not in TAG_MODELS and "text" in send:  # older models would read [tags] out loud
+                send["text"] = re.sub(r"\[[^\]]*\]\s*", "", send["text"])
+            out = _eleven_request(path, send)
             _model_ok[m] = True
             return out, m
         except TTSError as e:
@@ -131,6 +138,10 @@ def speak_script_words(says: list[str], voice_cfg: dict):
         offsets.append(len(text))
         text += p + " "
     text = text.rstrip()
+    tag = voice_cfg.get("elevenlabs_delivery_tag", DELIVERY_TAG) if _models(voice_cfg)[0] in TAG_MODELS else ""
+    if tag:
+        text = tag + text
+        offsets = [o + len(tag) for o in offsets]
     raw, model = _eleven_tts(f"/v1/text-to-speech/{current_voice_id(voice_cfg)}/with-timestamps"
                              "?output_format=wav_24000", {"text": text, "voice_settings": _settings(voice_cfg)},
                              voice_cfg)
@@ -140,6 +151,9 @@ def speak_script_words(says: list[str], voice_cfg: dict):
     al = data.get("alignment") or {}
     starts_c = al.get("character_start_times_seconds") or []
     ends_c = al.get("character_end_times_seconds") or []
+    if tag and model not in TAG_MODELS:  # fell back to a model that got the text without the tag
+        text = text[len(tag):]
+        offsets = [o - len(tag) for o in offsets]
     aligned = len(starts_c) == len(text)
     if aligned:
         starts = [float(starts_c[min(o, len(text) - 1)]) for o in offsets]
@@ -148,6 +162,8 @@ def speak_script_words(says: list[str], voice_cfg: dict):
     starts[0] = 0.0
     words = []
     for m in re.finditer(r"\S+", text):
+        if re.fullmatch(r"\[[^\]]*\]", m.group()):  # delivery tags aren't spoken, so no caption
+            continue
         a, b = m.start(), m.end() - 1
         if aligned:
             ws = float(starts_c[a])

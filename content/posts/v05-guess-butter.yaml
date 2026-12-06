@@ -52,7 +52,7 @@ beats:
       - Vitamins (E, D2, A, B12)
       - Beta Carotene (Color)
     source: H-E-B SoCo online prices, Dec 4, 2026
-  say: A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Guess which costs less.
+  say: Okay. A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Which one costs less?
 - visual: slide
   slide:
     type: labels
@@ -73,14 +73,14 @@ beats:
       ingredients: *id002
       hi: false
     source: H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98.
-  say: The butter is $3.58 on a price cut. The spread is $3.97 for fifteen ounces. Butter wins per ounce.
+  say: So the butter's $3.58 on a price cut. The spread's $3.97 for fifteen ounces. Butter wins, per ounce.
 - visual: slide
   slide:
     type: text
     title: Read the first ingredient
     body: The butter starts with cream. The spread starts with water, then oils.
     source: Ingredients in label order, by weight (21 CFR 101.4)
-  say: And read the first ingredient. Butter starts with cream. The spread starts with water.
+  say: And look at the first ingredient. Butter starts with cream. The spread? Water.
 - visual: cta
   screen: Comment what we compare next
   sub: Follow @realgroceries for Austin grocery prices.

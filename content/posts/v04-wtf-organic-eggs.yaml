@@ -32,7 +32,7 @@ beats:
     myth_query: chicken barn
     fact_query: hens farm
     source: USDA AMS organic livestock requirements
-  say: The organic seal on eggs means organic feed, no antibiotics, and outdoor access all year.
+  say: So the organic seal on eggs means organic feed, no antibiotics, and outdoor access all year.
 - visual: slide
   slide:
     type: myth_fact
@@ -41,14 +41,14 @@ beats:
     myth_query: chicken barn
     fact_query: hens farm
     source: USDA OLPS fact sheet
-  say: Under the newer rule, a covered porch doesn't count as outdoors.
+  say: And under the newer rule, a covered porch? Doesn't count as outdoors.
 - visual: slide
   slide:
     type: text
     title: Older farms get time
     body: Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.
     source: Federal Register, Nov 2, 2023 (OLPS final rule)
-  say: Farms certified before 2025 have until 2029 to meet the space rules.
+  say: But farms certified before 2025 get until 2029 to meet the space rules.
 - visual: cta
   screen: Save this for your next egg run
   sub: Follow @realgroceries for Austin grocery prices.

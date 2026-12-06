@@ -34,7 +34,7 @@ beats:
   - label: Dinner rolls
     value: 3.81
   source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
-  say: After the turkey, pumpkin pie mix and sweet potatoes cost the most, both a little over four dollars.
+  say: So after the turkey, pumpkin pie mix and sweet potatoes cost the most. Both a little over four bucks.
 - visual: bars
   screen: The small stuff
   data:
@@ -50,7 +50,7 @@ beats:
   - label: Veggie tray
     value: 1.31
   source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
-  say: Cranberries were up almost nine percent. Pie crusts, peas and whipping cream went down a bit.
+  say: Cranberries? Up almost nine percent. But pie crusts, peas and whipping cream actually went down a bit.
 - visual: fact
   kicker: Add a ham
   screen: $81.72 with ham, potatoes, green beans
