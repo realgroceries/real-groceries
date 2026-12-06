@@ -1,10 +1,27 @@
-# What works
+# What works (week ending 2026-12-06)
 
-No posts have been published yet, so there are no findings. The weekly review rewrites this file every Monday once
-live posts have 48-hour metrics. See `what-works.dryrun-example.md` for the format, built from clearly fake test numbers.
+Compared at 48 h after posting, within format, against the account median. A pattern counts only when 2 or more posts show it.
 
-## Hypotheses to test in weeks 1 and 2
-- Hook styles: myth vs number vs question vs local. Rotation gives each style several posts per format.
-- Posting times: noon and 6 PM Central are starting guesses, not findings.
-- Label Breakdowns may drive saves; price comparisons may drive shares and comments; Ask Austin should drive Austin comments.
-- The free-guide CTA (days 10 and 14) tests demand before any app work.
+## Narrated Reels (1 posts with a 48 h snapshot)
+Not enough data yet (need 3+).
+
+## Slideshow Reels (music) (0 posts with a 48 h snapshot)
+Not enough data yet (need 3+).
+
+## Carousels (1 posts with a 48 h snapshot)
+Not enough data yet (need 3+).
+
+## TikTok (1 posts with a 48 h snapshot)
+Not enough data yet (need 3+).
+
+## Austin demand signals
+- No item has 3+ distinct askers yet.
+
+## Posting times
+- Slot A: not enough posts per hour yet to move times.
+- Slot B: not enough posts per hour yet to move times.
+
+## Next week
+- Reuse hook styles and series with 2+ wins above.
+- Keep at least 2 slots for new experiments (new hook style, new series or new format).
+- Feature formats that send Austin shoppers to the guide or a seller, alongside reach builders.

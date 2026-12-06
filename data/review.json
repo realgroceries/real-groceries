@@ -1,0 +1,48 @@
+{
+ "generated": "2026-12-06",
+ "note": "group_posts < 3 means too little data to call a winner",
+ "posts": [
+  {
+   "post_id": "d01b-carton-size-math",
+   "platform": "instagram",
+   "format": "carousel",
+   "slot": "B",
+   "series": "smart_tip",
+   "hook_style": "question",
+   "published_at": "2026-12-03T18:58:05.429Z",
+   "size": 8.0,
+   "size_ratio": 1.0,
+   "engagement_rate": 0.0,
+   "score": 1.0,
+   "group_posts": 1
+  },
+  {
+   "post_id": "d02a-unit-price-tag",
+   "platform": "instagram",
+   "format": "reel",
+   "slot": "A",
+   "series": "smart_tip",
+   "hook_style": "number",
+   "published_at": "2026-12-04T13:04:38.074Z",
+   "size": 78.0,
+   "size_ratio": 1.0,
+   "engagement_rate": 0.0,
+   "score": 1.0,
+   "group_posts": 1
+  },
+  {
+   "post_id": "d02a-unit-price-tag",
+   "platform": "tiktok",
+   "format": "reel",
+   "slot": "A",
+   "series": "smart_tip",
+   "hook_style": "number",
+   "published_at": "2026-12-04T13:04:38.074Z",
+   "size": 116.0,
+   "size_ratio": 1.0,
+   "engagement_rate": 0.0,
+   "score": 1.0,
+   "group_posts": 1
+  }
+ ]
+}
