@@ -52,13 +52,15 @@
   "content_hash": "8629918be51dc1e4",
   "due_at_utc": "2026-12-06T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-05-A.json",
+  "permalink": "https://www.instagram.com/reel/Dglu3cHvhVi/",
   "post_id": "v01-guess-pb-jar",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-06T02:01:40.687Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-05T23:00:00.000Z",
   "tiktok_id": "6b1381d2553e4aa09ce32900",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7715958788427156750",
-  "updated_at_utc": "2026-12-05T23:22:32+00:00"
+  "updated_at_utc": "2026-12-06T03:34:33+00:00"
  },
  "2026-12-05:B": {
   "buffer_id": "6b1380f47dfe7571aa235c67",
@@ -66,11 +68,14 @@
   "content_hash": "831aa16ea21d4378",
   "due_at_utc": "2026-12-06T03:30:00.000Z",
   "manifest": "data/manifests/2026-12-05-B.json",
+  "permalink": "https://www.instagram.com/p/DgjVJRNjqEz/",
   "post_id": "d17b-label-myths",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-05T03:37:42.018Z",
+  "state": "published",
   "tiktok_id": "6b1380f5440ea31429571ff0",
-  "updated_at_utc": "2026-12-05T03:11:49+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7715658450558110990",
+  "updated_at_utc": "2026-12-06T03:34:33+00:00"
  },
  "2026-12-05:C": {
   "buffer_id": "6b129a45ab1784d881614f58",
@@ -78,20 +83,24 @@
   "content_hash": "2ec948e485b60477",
   "due_at_utc": "2026-12-06T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-05-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7716005207041133838",
   "post_id": "c03-best-if-used-by",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-04T10:47:33+00:00"
+  "sent_at": "2026-12-06T02:02:24.435Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-06T03:34:33+00:00"
  },
  "2026-12-05:S1": {
   "alt": "New Reel: Guess which jar costs $1 more",
   "buffer_id": "6b1381d3791eaf0af248a390",
   "due_at_utc": "2026-12-06T02:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4045855692661009694",
   "post_id": "story-reel:v01-guess-pb-jar",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-06T02:20:10.714Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/S1/story-reel-v01-guess-pb-jar.jpg",
-  "updated_at_utc": "2026-12-05T03:15:31+00:00"
+  "updated_at_utc": "2026-12-06T03:34:33+00:00"
  },
  "2026-12-05:S2": {
   "alt": "Myth or fact: Brown eggs are healthier",
