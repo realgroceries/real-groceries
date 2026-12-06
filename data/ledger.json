@@ -120,11 +120,13 @@
   "buffer_id": "6b1380f77dfe7571aa235d16",
   "due_at_utc": "2026-12-06T03:40:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4045677310733287726",
   "post_id": "story-reveal:d17b-label-myths",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-05T20:25:45.498Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-05/S3/story-reveal-d17b-label-myths.jpg",
-  "updated_at_utc": "2026-12-05T03:11:51+00:00"
+  "updated_at_utc": "2026-12-06T04:41:04+00:00"
  },
  "2026-12-06:A": {
   "buffer_id": "6b1381d5eaa13026b634f79b",
