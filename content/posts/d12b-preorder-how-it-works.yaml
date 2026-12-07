@@ -28,26 +28,27 @@ slides:
 - type: text
   title: 'Example: Richardson Farms'
   body: Order by Friday noon; Saturday pickup at Barton Creek Farmers Market. No minimum or fee listed. $8.00/dozen.
-  source: richardsonfarms.com/order-form, checked Dec 2, 2026
+  source: richardsonfarms.com/order-form, checked Dec 7, 2026
 - type: cta
   title: Want weekly pickup details?
   body: 'Free Austin guide: link in bio.'
 caption: How farm preorders work around Austin. Always confirm the cutoff on the farm's own page.
 cta: Get the free Austin guide from the link in bio.
-verification_gaps:
-- Re-check Richardson Farms price, cutoff and pickup within 7 days of posting
 claims:
 - id: rich
   text: Richardson details
   type: price
   sources:
   - url: https://richardsonfarms.com/order-form/
-    checked: '2026-12-02'
+    checked: '2026-12-07'
     kind: farm_storefront
-    evidence: Richardson Farms eggs $8.00/dozen, 1-6 dozen, order by Friday noon, Saturday pickup at Barton Creek
-      market, Wolf Ranch Georgetown, or Rockdale farm store; no minimum or fee listed
+    evidence: 'Live fetch Dec 7, 2026 (page modified 2026-05-14): Free Range Chicken Eggs $8.00/dozen, 1 dozen large
+      brown eggs, 1-6 dozen, not marked sold out. ''All orders MUST be placed by 12 pm (noon) on Friday, for a Saturday
+      pick-up.'' Pickup at Barton Creek Farmer''s Market (Sat 9am-1pm, 2901 S Capital of Texas Hwy), Wolf Ranch
+      Georgetown, or the Rockdale farm store. No minimum, delivery fee or deposit stated.'
 series_label: IS IT CHEAPER FROM THE FARM?
 requires_footage_approval: false
+verification_gaps: []
 hashtags:
 - '#austin'
 - '#atx'

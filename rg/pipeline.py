@@ -553,8 +553,13 @@ def _calendar_moved(cfg, key, e, manifest) -> str | None:
     if not n:
         return None
     cal = posts.for_slot(n, key[11:])
-    if cal is None or cal["id"] == e.get("post_id") or manifest.get("swapped_from") == cal["id"]:
+    if cal is None or cal["id"] == e.get("post_id"):
         return None
+    if manifest.get("swapped_from") == cal["id"]:
+        # The calendar post failed checks earlier. Swap it back in once its evidence is fixed.
+        day = dt.date.fromisoformat(key[:10])
+        if not verify.check(cal, cfg, day).ok:
+            return None
     return cal["id"]
 
 

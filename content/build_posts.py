@@ -659,6 +659,11 @@ post(id="d12a-brown-vs-white", day=12, slot="A", format="reel", series="label_br
      cta="Send this to the brown-egg person you know.",
      claims=[claim("color", "color from breed, nutrients same", "health", S["fsis_eggs"])])
 
+RICH_DEC7 = src("https://richardsonfarms.com/order-form/", "farm_storefront",
+                "Live fetch Dec 7, 2026 (page modified 2026-05-14): Free Range Chicken Eggs $8.00/dozen, 1 dozen large brown "
+                "eggs, 1-6 dozen, not marked sold out. 'All orders MUST be placed by 12 pm (noon) on Friday, for a Saturday "
+                "pick-up.' Pickup at Barton Creek Farmer's Market (Sat 9am-1pm, 2901 S Capital of Texas Hwy), Wolf Ranch "
+                "Georgetown, or the Rockdale farm store. No minimum, delivery fee or deposit stated.", "2026-12-07")
 post(id="d12b-preorder-how-it-works", day=12, slot="B", format="carousel", series="farm_price",
      topic="How farm preorders work near Austin: cutoffs, pickup, fees",
      hooks=[H("question", "How do farm preorders work in Austin?"),
@@ -671,12 +676,11 @@ post(id="d12b-preorder-how-it-works", day=12, slot="B", format="carousel", serie
              {"text": "Minimum order or delivery fee"}, {"text": "Price per dozen or per pound"}]},
          {"type": "text", "title": "Example: Richardson Farms",
           "body": "Order by Friday noon; Saturday pickup at Barton Creek Farmers Market. No minimum or fee listed. $8.00/dozen.",
-          "source": "richardsonfarms.com/order-form, checked Dec 2, 2026"},
+          "source": "richardsonfarms.com/order-form, checked Dec 7, 2026"},
          {"type": "cta", "title": "Want weekly pickup details?", "body": "Free Austin guide: link in bio."}],
      caption="How farm preorders work around Austin. Always confirm the cutoff on the farm's own page.",
      cta="Get the free Austin guide from the link in bio.",
-     verification_gaps=["Re-check Richardson Farms price, cutoff and pickup within 7 days of posting"],
-     claims=[claim("rich", "Richardson details", "price", S["richardson"])])
+     claims=[claim("rich", "Richardson details", "price", RICH_DEC7)])
 
 post(id="d13a-preorder-real-cost", day=13, slot="A", format="reel", series="farm_price",
      topic="Farm preorder: the real cost including minimums and fees",

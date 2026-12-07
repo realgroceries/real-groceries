@@ -31,7 +31,7 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 11,B,18:00,carousel,better_swaps,v14-bowls-white-bread,"Wonder Classic White vs a basic homemade loaf, every ingredient in its own bowl",sourced,
 11,C,20:30,reel,smart_tip,c11-cold-water-thaw,Forgot to thaw the turkey? The cold water method,sourced,
 12,A,12:00,reel,label_breakdown,d12a-brown-vs-white,Brown vs white eggs,sourced,
-12,B,18:00,carousel,farm_price,d12b-preorder-how-it-works,"How farm preorders work near Austin: cutoffs, pickup, fees",verification gap,"Re-check Richardson Farms price, cutoff and pickup within 7 days of posting"
+12,B,18:00,carousel,farm_price,d12b-preorder-how-it-works,"How farm preorders work near Austin: cutoffs, pickup, fees",sourced,
 12,C,20:30,reel,smart_tip,c12-two-hour-rule,How long food can sit out at a holiday party,sourced,
 13,A,12:00,reel,farm_price,d13a-preorder-real-cost,Farm preorder: the real cost including minimums and fees,verification gap,"Collect dated minimums, fees and cutoffs from three farm storefronts"
 13,B,18:00,carousel,ask_austin,d13b-ask-sold-out,What sold out at your market? (availability-report test),sourced,
