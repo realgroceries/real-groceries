@@ -10,7 +10,7 @@ Pick a day, see which Austin-area farmers markets, farm stands and preorder pick
   It stays off until `GC_CODE` is set to the GoatCounter site code.
 - Re-check hours every 2 weeks and before holidays (Christmas, New Year).
 
-## Swept Dec 7, 2026 and left off the map (recheck later)
+## Swept Dec 7, 2026 (two passes, 60+ candidates) and left off the map (recheck later)
 
 | Market | Why it's not on the map |
 |---|---|
@@ -27,3 +27,10 @@ Pick a day, see which Austin-area farmers markets, farm stands and preorder pick
 | Free Range Farmers Market, San Marcos (Fri/Sat at breweries) | Venue addresses not published |
 | Amber Oaks pickups (Taylor, Pflugerville, Domain) | No street addresses on the ranch's page |
 | Craft/market days (Round Rock, Cedar Park, Kyle, Wimberley) | Mostly crafts, not food |
+| Always Fun Markets (Cedar Park Sat, Georgetown Sun) | Set dates only, none left in 2026; mostly crafts |
+| WilCo Farmers Market, Georgetown square (Thu) | do512 lists it; WilCo's own site says Thursday is closed |
+| Lago Vista Farmers Market | Sources disagree (Fri vs Sun); own site gives no schedule |
+| Savory Farmers Market (traveling, HOA amenity centers) | No public schedule; many are residents-only |
+| Isle Acre Farms, Leander (Wed farm stand) | Its site's security certificate is broken; couldn't read it |
+| Market at Indian Mound Ranch / The Market LHTX, Liberty Hill | Seasonal (spring to fall) |
+| New Braunfels, Kerrville, Florence | Outside the Austin area |
