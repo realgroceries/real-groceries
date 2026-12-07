@@ -103,6 +103,8 @@ TT_BASE_TAGS = ["#austin", "#atx", "#groceryshopping"]
 def tiktok_text(manifest: dict) -> str:
     """TikTok's own caption: hook first, a plain keyword line for TikTok search, short body,
     the CTA, sources, AI-voice note and up to 5 hashtags. Not a copy of the Instagram caption."""
+    if manifest.get("tiktok_text"):  # posts that write their own (weekend post: no Instagram @handles)
+        return manifest["tiktok_text"][:2200]
     ai = bool(manifest.get("ai_voice", manifest.get("format") == "reel"))
     cap = manifest.get("caption", "")
     tags = [w for w in re.findall(r"#\w+", cap)]

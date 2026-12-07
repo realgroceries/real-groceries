@@ -14,7 +14,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, budget, hooks, posts, render, stories, tts, verify
+from . import alerts, budget, hooks, posts, render, stories, tts, verify, weekend
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
 from .publisher import PublishError, assets_for, ig_metadata, slide_alts, tiktok_caption, tiktok_text
@@ -32,9 +32,11 @@ def load_manifest(ref: str) -> dict:
     return json.loads((p if p.is_absolute() else ROOT / p).read_text())
 
 
-def slots_for(cfg) -> list[str]:
+def slots_for(cfg, date: dt.date | None = None) -> list[str]:
     extra = cfg.get("third_post_enabled") or (cfg.get("tiktok_extra_slot") and cfg.get("buffer_tiktok_channel_id"))
-    return ["A", "B"] + (["C"] if extra else [])
+    # W: the Friday "Open this weekend" carousel built from the market-day map (rg/weekend.py)
+    wk = date is not None and date.weekday() == 4 and (cfg.get("weekend") or {}).get("enabled")
+    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else [])
 
 
 def tiktok_only(cfg, slot: str) -> bool:
@@ -176,7 +178,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         return manifests
     n = day_number(cfg, date)
     used_today: set[str] = set()
-    for slot in slots_for(cfg):
+    for slot in slots_for(cfg, date):
         key = f"{date}:{slot}"
         existing = ledger.get(key)
         if existing and existing.get("state") in ("prepared", "pending", "scheduled", "published"):
@@ -184,7 +186,11 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
                        detail=existing["state"])
             manifests.append(existing)
             continue
-        post = posts.for_slot(n, slot) if n else None
+        post = posts.for_slot(n, slot) if n and slot != "W" else None
+        if slot == "W":
+            post = _weekend_post(cfg, date, live, key)
+            if post is None:
+                continue
         if slot == "C" and post is None and tiktok_only(cfg, slot):
             # Keep evergreen posts as the safety net for A and B; the TikTok-only slot
             # only runs when the calendar has a post written for it.
@@ -228,7 +234,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         mcfg = cfg.get("music", {})
         track = render.pick_track(f"{date}:{slot}") if mcfg.get("enabled", True) else None
         kind = post["format"]
-        if kind == "carousel" and track and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
+        if kind == "carousel" and slot != "W" and track and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
             kind = "slideshow"
         if kind == "reel":
             media = _render_narrated(cfg, post, out_dir, engine, track if mcfg.get("under_voice", True) else None,
@@ -252,6 +258,10 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             "files": files, "due_at_utc": due_at_utc(cfg, date, slot), "content_hash": posts.content_hash(post),
             "swapped_from": swapped_from, "swap_reason": swap_reason, "media": media,
         }
+        if post.get("tiktok_text"):
+            manifest["tiktok_text"] = post["tiktok_text"]
+        if slot == "W" and kind == "carousel":
+            manifest["user_tags"] = weekend.user_tags(post)
         (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=1, default=str))
         mdir = (DATA if live else DATA / "dryrun") / "manifests"
         mdir.mkdir(parents=True, exist_ok=True)
@@ -265,6 +275,52 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         manifests.append(manifest)
     stories.prepare(cfg, date, live, OUT / ("live" if live else "dryrun"))
     return manifests
+
+
+def with_user_tags(assets: list[dict], tags: list[list[dict]] | None) -> list[dict]:
+    """Add Instagram user tags (handle, x, y) to each image asset; Buffer passes them to Instagram."""
+    if not tags or not any(tags):
+        return assets
+    out = []
+    for i, a in enumerate(assets):
+        t = tags[i] if i < len(tags) else []
+        if t and "image" in a:
+            img = dict(a["image"])
+            img["metadata"] = dict(img.get("metadata") or {}, altText=(img.get("metadata") or {}).get("altText", ""),
+                                   userTags=t)
+            a = {"image": img}
+        out.append(a)
+    return out
+
+
+def _weekend_post(cfg, date: dt.date, live: bool, key: str) -> dict | None:
+    """Build the Friday 'Open this weekend' post, or log + alert why there is none this week."""
+    ledger = Ledger(live)
+    try:
+        post = weekend.build(cfg, date)
+    except Exception as err:  # bad map data must not stop the other slots
+        alerts.send("Weekend post failed", f"{key}: could not build the 'Open this weekend' post: {err}", live)
+        ledger.log(date=str(date), slot="W", event="no_post", detail=f"weekend build error: {err}")
+        return None
+    sat = date + dt.timedelta(days=1)
+    stale = [s["id"] for s in weekend.pick(cfg, date)["stale"]]
+    # The daily run looks 7 days ahead and the map gets re-checked midweek, so only alert when the
+    # Friday is close; earlier runs just log and try again the next day (no ledger entry is written).
+    close = (date - dt.date.today()).days <= 2
+    if post is None:
+        if close:
+            alerts.send("No weekend post this Friday",
+                        f"{key}: fewer than {(cfg.get('weekend') or {}).get('min_spots', 4)} market-map spots open "
+                        f"{sat} were checked within {weekend.max_age(cfg, sat)} days. Re-check site/map/spots.js"
+                        + (f" (stale: {', '.join(stale)})" if stale else "") + ".", live)
+        ledger.log(date=str(date), slot="W", event="no_post", detail="not enough fresh market-map spots")
+        return None
+    if stale and close:
+        alerts.send("Weekend post left out stale spots",
+                    f"{key}: {', '.join(stale)} are open {sat} weekend but were last checked more than "
+                    f"{weekend.max_age(cfg, sat)} days before it, so the post skips them. Re-check them in "
+                    "site/map/spots.js.", live, "info")
+    return post
 
 
 def media_urls(cfg, manifest, live) -> list[str]:
@@ -358,7 +414,7 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
     if cfg.get("paused"):
         ledger.log(date=str(date), event="paused", detail="schedule skipped")
         return
-    for slot in slots_for(cfg):
+    for slot in slots_for(cfg, date):
         key = f"{date}:{slot}"
         e = ledger.get(key)
         if not e or e.get("state") in (None, "skipped", "cancelled"):
@@ -410,10 +466,20 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                     _, tt_assets, tt_meta = _tiktok_payload(manifest, urls)
                     res = client.create(channel, text, manifest["due_at_utc"], tt_assets, tt_meta)
                 else:
-                    res = client.create(channel, manifest["caption"], manifest["due_at_utc"],
-                                        assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500),
-                                                   alts=slide_alts(manifest)),
-                                        ig_metadata(post, cfg.get("ai_disclosure", True)))
+                    assets = assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500),
+                                        alts=slide_alts(manifest))
+                    tags = manifest.get("user_tags") if attempt == 0 else None
+                    try:
+                        res = client.create(channel, manifest["caption"], manifest["due_at_utc"],
+                                            with_user_tags(assets, tags), ig_metadata(post, cfg.get("ai_disclosure", True)))
+                    except PublishError as err:
+                        if not any(tags or []):
+                            raise
+                        # A tag Instagram or Buffer refuses must not cost the post: queue it untagged.
+                        ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="user_tags_dropped",
+                                   detail=str(err)[:300])
+                        res = client.create(channel, manifest["caption"], manifest["due_at_utc"], assets,
+                                            ig_metadata(post, cfg.get("ai_disclosure", True)))
                 break
             except PublishError as err:
                 last_err = err
@@ -512,7 +578,7 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         if e["state"] == "prepared" and not e.get("replaces"):
             continue
         manifest = load_manifest(e["manifest"])
-        moved = _calendar_moved(cfg, key, e, manifest)
+        moved = _weekend_changed(cfg, key, manifest) if key.endswith(":W") else _calendar_moved(cfg, key, e, manifest)
         if not moved:
             if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
                 continue
@@ -538,6 +604,17 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                            else "add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
         dates.add(key[:10])
     return sorted(dates)
+
+
+def _weekend_changed(cfg, key, manifest) -> str | None:
+    """A queued weekend post whose map data changed since (a closure, new hours) gets rebuilt."""
+    try:
+        post = weekend.build(cfg, dt.date.fromisoformat(key[:10]))
+    except Exception:
+        return None
+    if post is None or posts.content_hash(post) == manifest.get("content_hash"):
+        return None
+    return post["id"] + " (map data changed)"
 
 
 def _calendar_moved(cfg, key, e, manifest) -> str | None:

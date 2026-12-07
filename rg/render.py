@@ -1208,6 +1208,42 @@ def slide_store(spec, idx, n, post):
     return img
 
 
+def slide_spots(spec, idx, n, post):
+    """'Open this weekend' list: day pill, area title, one row per market with its hours on the right.
+    Row positions come from weekend.row_y so Instagram user tags land on their rows."""
+    from .weekend import ROW_H, row_y
+    W, H = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    d.text((60, 30), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    pill = f"{spec['day']} · {spec['date'].upper()}"
+    fp = font("black", 40)
+    pw = d.textlength(pill, font=fp) + 56
+    d.rounded_rectangle((80, 100, 80 + pw, 166), radius=33, fill=hexrgb(PALETTE["field"]))
+    d.text((108, 110), pill, font=fp, fill=PALETTE["butter"])
+    d.text((80, 190), spec["title"], font=font("black", 84), fill=PALETTE["field"])
+    right = W - 80
+    for i, r in enumerate(spec["rows"]):
+        y = row_y(i, len(spec["rows"]))
+        d.rounded_rectangle((60, y, W - 60, y + ROW_H - 18), radius=24, fill=hexrgb(PALETTE["sage"]))
+        fh = font("black", 44)
+        hw = d.textlength(r["hours"], font=fh)
+        d.text((right - 20 - hw, y + 38), r["hours"], font=fh, fill=PALETTE["tomato"])
+        name_w = right - 20 - hw - 40 - 90
+        size = 46
+        while size > 32 and d.textlength(r["name"], font=font("xbold", size)) > name_w:
+            size -= 2
+        d.text((90, y + 22), r["name"], font=font("xbold", size), fill=PALETTE["ink"])
+        sub = " · ".join(x for x in (r.get("tag"), r.get("where")) if x)
+        fs = font("medium", 30)
+        while sub and d.textlength(sub, font=fs) > name_w:
+            sub = sub[: sub.rfind(" ")].rstrip(" ·,") + "…" if " " in sub else ""
+        d.text((90, y + 22 + size + 14), sub, font=fs, fill="#44504A")
+    if spec.get("source"):
+        _centered(d, spec["source"], font("regular", 24), 24, W, H - 70, PALETTE["ink"], max_w=W - 120)
+    return img
+
+
 def badge(img: Image.Image, cover: bool = False) -> Image.Image:
     """Small round RG badge top right on every carousel slide; '<<< SWIPE' beside it on the cover."""
     W, _ = img.size
@@ -1400,6 +1436,8 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_expose(spec, idx, n, post, swipe)
     if kind == "cart":
         return slide_cart(spec, idx, n, post)
+    if kind == "spots":
+        return slide_spots(spec, idx, n, post)
     bg = "field" if kind in ("cover", "cta") else "cream"
     img = new_canvas(SLIDE_SIZE, bg)
     d = ImageDraw.Draw(img)

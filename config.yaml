@@ -17,6 +17,7 @@ slots:                  # fallback times; slots_by_weekday wins, and data/slot_t
   A: "12:00"            # weekly review from our own reach data) wins over both
   B: "18:00"
   C: "20:30"
+  W: "09:00"            # Fridays only: "Open this weekend" carousel (see weekend: below)
 # Dec 4, 2026 starting schedule (Central time). A = Reel, B = carousel, C = TikTok-only Reel.
 # IG: Buffer's 2026 study of 9.6M posts (audience local time), top times per weekday.
 # TikTok: Buffer's 2026 study of 7.1M TikTok posts. Since Dec 5 the TikTok copy of the day's Reel (A)
@@ -29,7 +30,7 @@ slots_by_weekday:
   tue: {A: "15:00", B: "19:00", C: "15:00"}
   wed: {A: "12:00", B: "18:00", C: "12:00"}
   thu: {A: "09:00", B: "13:00", C: "09:00"}
-  fri: {A: "06:00", B: "21:00", C: "06:00"}
+  fri: {A: "06:00", B: "21:00", C: "06:00", W: "09:00"}
   sat: {A: "20:00", B: "21:30", C: "20:00"}
   sun: {A: "20:00", B: "21:30", C: "20:00"}
 tiktok_times_by_weekday:   # TikTok copies of the Instagram Reel (A) and carousel (B)
@@ -37,9 +38,14 @@ tiktok_times_by_weekday:   # TikTok copies of the Instagram Reel (A) and carouse
   tue: {A: "06:00", B: "19:00"}
   wed: {A: "22:00", B: "18:00"}
   thu: {A: "13:00", B: "22:00"}
-  fri: {A: "18:00", B: "21:00"}
+  fri: {A: "18:00", B: "21:00", W: "10:00"}
   sat: {A: "17:00", B: "21:30"}
   sun: {A: "09:00", B: "21:30"}
+weekend:                # Friday "Open this weekend" post from the market-day map (rg/weekend.py, Dec 7 2026)
+  enabled: true         # adds slot W on Fridays: Instagram carousel at 9 AM + TikTok photo post at 10 AM (John, Dec 7: Friday morning)
+  max_age_days: 14      # a spot's hours must have been checked within this many days of the Sunday
+  holiday_max_age_days: 7   # weekends touching Dec 24 - Jan 1
+  min_spots: 4          # fewer fresh spots than this: no post that week, and an alert
 time_tuning:
   min_posts_per_hour: 2   # an hour needs this many 48 h snapshots before it counts
   min_lift: 1.2           # best hour must beat the slot's median reach by 20%...
