@@ -957,3 +957,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-07T13:04:13+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,reel,farm_price,scheduled,6b16aecd4f61affd2002709c,2026-12-15T02:00:00.000Z,,How do farm preorders work in Austin?,bf37a409f554cca8,
 2026-12-07T13:04:14+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,tiktok_scheduled,6b16aecd0fbab4e7e1bb5cc5,2026-12-15T02:00:00.000Z,,,,
 2026-12-07T13:04:14+00:00,live,2026-12-14,C,c12-two-hour-rule,,,skip_duplicate,6b16918b84562ca6f2e8c9a9,,,,,already in Buffer
+2026-12-07T14:02:36+00:00,live,2026-12-07,S2,story-teaser:v09-egg-label-expose,,,published,6b139893eaa13026b63d920b,,https://www.instagram.com/stories/realgroceries/4046918402711036967,,,
