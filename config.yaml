@@ -94,10 +94,33 @@ buffer_channel_id: null   # filled from repository variable RG_BUFFER_CHANNEL_ID
 buffer_tiktok_channel_id: 6b11bbaa8541f09ecb34b8e0   # TikTok @realgroceries in Buffer; RG_BUFFER_TIKTOK_CHANNEL_ID overrides; null turns TikTok off
 media_base_url: null      # public URL where rendered media is served (GitHub Pages)
 
+# ---- Link CTA (John, Dec 7 2026: every IG post pushes the bio link or a comment keyword) ----
+link_cta:
+  enabled: true
+  text: "Want our free Austin market-day map? Comment MAP and we'll DM you the link. It's in our bio too."
+  # A post can override with its own link_cta: "..." or turn it off with link_cta: false.
+  # Skipped automatically when the post's CTA already asks for GUIDE/MAP or the bio link.
+
 # ---- Comments --------------------------------------------------------------
 comments:
   auto_thank: true                  # thank plain praise automatically (no facts in those replies)
   ig_user_id: "17841464952305553"   # @realgroceries; needed with a Facebook/unified-login (EAA) token
+  # Comment keywords (whole word, comment of 6 words or fewer). The commenter gets a private DM
+  # (Instagram private reply, one per comment, within 7 days) plus a short public reply.
+  # If the DM is refused, the public reply carries the link instead.
+  keywords:
+    MAP:
+      dm: "Here's the free Austin market-day map: pick a day and see which farmers markets and farm stands are open. https://realgroceries.github.io/real-groceries/map/  Our free grocery guide (prices, picks, no signup) is here: https://realgroceries.github.io/real-groceries/"
+      public: "Sent you a DM with the map! It's also the link in our bio."
+      fallback: "Here's the map: realgroceries.github.io/real-groceries/map (also the link in our bio)."
+    GUIDE:
+      dm: "Here's our free Austin grocery guide, no signup: https://realgroceries.github.io/real-groceries/  The market-day map (which markets are open each day) is here: https://realgroceries.github.io/real-groceries/map/"
+      public: "Sent you a DM with the guide! It's also the link in our bio."
+      fallback: "Here you go: our free Austin grocery guide, no signup. It's the link in our bio: realgroceries.github.io/real-groceries"
+    LINK:
+      same_as: MAP
+  # Published posts whose caption has no link CTA get one comment from us with link_cta.text.
+  cta_comment_old_posts: true
 
 # ---- Budget ----------------------------------------------------------------
 budget:

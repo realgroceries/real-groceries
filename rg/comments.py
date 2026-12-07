@@ -176,22 +176,70 @@ class IG:
     def reply(self, comment_id: str, message: str) -> dict:
         return self._req("POST", f"{comment_id}/replies", {"message": message})
 
+    def private_reply(self, comment_id: str, text: str) -> dict:
+        """Instagram private reply: one DM to the commenter, within 7 days of the comment. Needs only
+        the comment permissions (instagram_business_manage_comments / instagram_manage_comments)."""
+        self.me()
+        return self._req("POST", f"{self.user_id}/messages",
+                         {"recipient": json.dumps({"comment_id": comment_id}),
+                          "message": json.dumps({"text": text})})
+
+    def comment(self, media_id: str, message: str) -> dict:
+        return self._req("POST", f"{media_id}/comments", {"message": message})
+
     def refresh(self) -> dict:
         return self._req("GET", "https://graph.instagram.com/refresh_access_token", {"grant_type": "ig_refresh_token"})
 
 
 # ---- rules ---------------------------------------------------------------------
 
-KEYWORD = re.compile(r"^\W*guide\W*$", re.I)
 GUIDE_REPLY = ("Here you go: our free Austin grocery guide, no signup. It's the link in our bio: "
                "realgroceries.github.io/real-groceries")
+SITE = "https://realgroceries.github.io/real-groceries/"
+DEFAULT_KEYWORDS = {
+    "MAP": {"dm": f"Here's the free Austin market-day map: {SITE}map/  Our free grocery guide: {SITE}",
+            "public": "Sent you a DM with the map! It's also the link in our bio.",
+            "fallback": "Here's the map: realgroceries.github.io/real-groceries/map (also the link in our bio)."},
+    "GUIDE": {"dm": f"Here's our free Austin grocery guide, no signup: {SITE}  Market-day map: {SITE}map/",
+              "public": "Sent you a DM with the guide! It's also the link in our bio.", "fallback": GUIDE_REPLY},
+}
+MAX_KEYWORD_WORDS = 6
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP)\b", re.I)
 
 
-def classify(text: str) -> str:
-    """keyword (GUIDE: auto-reply with the guide link) | praise (safe to auto-thank) | spam (ignore) |
+def _cfg_comments() -> dict:
+    try:
+        from .config import load
+        return load().get("comments") or {}
+    except Exception:
+        return {}
+
+
+def keywords(cfg: dict | None = None) -> dict:
+    """{KEYWORD: {dm, public, fallback}} from config comments.keywords (same_as aliases resolved)."""
+    raw = (cfg if cfg is not None else _cfg_comments()).get("keywords") or DEFAULT_KEYWORDS
+    out = {}
+    for k, v in raw.items():
+        v = raw.get(v["same_as"], {}) if isinstance(v, dict) and v.get("same_as") else v
+        if isinstance(v, dict) and v.get("fallback"):
+            out[k.upper()] = v
+    return out or DEFAULT_KEYWORDS
+
+
+def keyword_of(text: str, kws: dict | None = None) -> str | None:
+    """The keyword a short comment asks for ("MAP", "map please!", "Map 🙏"), or None."""
+    kws = kws if kws is not None else keywords()
+    words = re.findall(r"[\w']+", text.upper())
+    if not words or len(words) > MAX_KEYWORD_WORDS:
+        return None
+    return next((w for w in words if w in kws), None)
+
+
+def classify(text: str, kws: dict | None = None) -> str:
+    """keyword (MAP/GUIDE: DM the link) | praise (safe to auto-thank) | spam (ignore) |
     needs_draft (Claude drafts, John sends)."""
     t = text.strip()
-    if KEYWORD.match(t):
+    if keyword_of(t, kws):
         return "keyword"
     if SPAM.search(t):
         return "spam"
@@ -215,14 +263,31 @@ def _post_ids_by_shortcode() -> dict:
 
 # ---- commands ------------------------------------------------------------------
 
-def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto_reply: bool = True) -> dict:
-    """Pull new comments on our recent posts; auto-thank plain praise; queue the rest for drafts."""
+def send_keyword(ig, comment_id: str, kw: dict, live: bool) -> dict:
+    """DM the link (private reply), then a short public reply. If the DM is refused, the public
+    reply carries the link. Returns what was sent, for the inbox record."""
+    if not live:
+        return {"dm": "dry_run", "reply": kw["public"]}
+    try:
+        ig.private_reply(comment_id, kw["dm"])
+    except IGError as err:
+        ig.reply(comment_id, kw["fallback"])
+        return {"dm": f"failed: {err.kind}: {err.msg}"[:300], "reply": kw["fallback"]}
+    ig.reply(comment_id, kw["public"])
+    return {"dm": "sent", "reply": kw["public"]}
+
+
+def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto_reply: bool = True,
+          kws: dict | None = None) -> dict:
+    """Pull new comments on our recent posts; DM links for keywords; auto-thank plain praise;
+    queue the rest for drafts."""
     now = now or dt.datetime.now(dt.timezone.utc)
     ig = ig or IG()
+    kws = kws if kws is not None else keywords()
     me = ig.me().get("username", "")
     inbox = _load("comments.json")
     posts = _post_ids_by_shortcode()
-    stats = {"new": 0, "auto_replied": 0, "needs_draft": 0, "ignored": 0}
+    stats = {"new": 0, "auto_replied": 0, "needs_draft": 0, "ignored": 0, "dm_sent": 0, "dm_failed": 0}
     auto_sent = 0
     for m in ig.media(now - dt.timedelta(days=LOOKBACK_DAYS)):
         if not m.get("comments_count"):
@@ -231,7 +296,7 @@ def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto
             if c.get("username", "").lower() == me.lower() or c["id"] in inbox:
                 continue
             ours = any(r.get("username", "").lower() == me.lower() for r in (c.get("replies") or {}).get("data", []))
-            kind = classify(c.get("text", ""))
+            kind = classify(c.get("text", ""), kws)
             rec = {"media_id": m["id"], "permalink": m.get("permalink"),
                    "post_id": posts.get(_shortcode(m.get("permalink"))), "text": c.get("text", ""),
                    "at": c.get("timestamp"), "asker": asker_hash(c.get("username", "?")), "state": "new"}
@@ -241,12 +306,15 @@ def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto
             elif kind == "spam":
                 rec["state"] = "ignored"
                 stats["ignored"] += 1
-            elif kind == "keyword" and auto_reply and auto_sent < MAX_AUTO_PER_RUN:
-                if live:
-                    ig.reply(c["id"], GUIDE_REPLY)
-                rec.update(state="auto_replied", reply=GUIDE_REPLY, replied_at=now.isoformat(timespec="seconds"))
-                auto_sent += 1
+            elif kind == "keyword":
+                # Keyword asks are the point of every caption's CTA, so they skip the per-run cap
+                # (the cap guards the generic thank-yous) and send even when auto_thank is off.
+                word = keyword_of(c.get("text", ""), kws)
+                sent = send_keyword(ig, c["id"], kws[word], live)
+                rec.update(state="auto_replied", keyword=word, dm=sent["dm"], reply=sent["reply"],
+                           replied_at=now.isoformat(timespec="seconds"))
                 stats["auto_replied"] += 1
+                stats["dm_sent" if sent["dm"] in ("sent", "dry_run") else "dm_failed"] += 1
             elif kind == "praise" and auto_reply and auto_sent < MAX_AUTO_PER_RUN:
                 msg = THANKS[int(hashlib.sha256(c["id"].encode()).hexdigest(), 16) % len(THANKS)]
                 if live:
@@ -260,6 +328,37 @@ def fetch(live: bool, ig: IG | None = None, now: dt.datetime | None = None, auto
             inbox[c["id"]] = rec
     _save("comments.json", inbox)
     return stats
+
+
+def cta_old_posts(live: bool, ig: IG | None = None, text: str | None = None,
+                  now: dt.datetime | None = None, days: int = 60) -> list[str]:
+    """Leave one comment with the link CTA on each published post whose caption has none.
+
+    Instagram's API can't edit a published caption (IG Media updates only comment_enabled), so
+    posts from before Dec 8, 2026 get the CTA as our own comment. Recorded in
+    data/inbox/cta_comments.json so a post never gets two."""
+    if not text:
+        try:
+            from .config import load
+            text = ((load().get("link_cta") or {}).get("text") or "").strip()
+        except Exception:
+            text = ""
+    if not text:
+        return []
+    now = now or dt.datetime.now(dt.timezone.utc)
+    ig = ig or IG()
+    done = _load("cta_comments.json")
+    posted = []
+    for m in ig.media(now - dt.timedelta(days=days)):
+        if m["id"] in done or LINK_CTA_RE.search(m.get("caption") or ""):
+            continue
+        cid = ig.comment(m["id"], text).get("id") if live else "dry_run"
+        done[m["id"]] = {"permalink": m.get("permalink"), "comment_id": cid,
+                         "at": now.isoformat(timespec="seconds")}
+        posted.append(m["id"])
+    if posted and live:
+        _save("cta_comments.json", done)
+    return posted
 
 
 ITEM = re.compile(r"^- \[(?P<x>[ xX])\] \*\*#(?P<n>\d+)\*\*.*?<!-- cid:(?P<cid>[\w-]+) -->\s*$", re.M)

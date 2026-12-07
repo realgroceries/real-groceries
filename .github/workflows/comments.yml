@@ -1,5 +1,6 @@
 name: comments
 # Instagram comments every 3 hours: fetch new ones, auto-thank plain praise,
+# DM the link to MAP/GUIDE commenters, comment the link CTA on older posts,
 # refresh the "Reply drafts" issue. A push of new drafts (from the Claude
 # drafting task) refreshes the issue and pings John's phone. Ticking a box in
 # that issue sends the reply. Needs secret IG_ACCESS_TOKEN (docs/agents.md);
@@ -38,6 +39,9 @@ jobs:
       - name: Fetch new comments
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python -m rg comments fetch
+      - name: CTA comment on posts published without one
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python -m rg comments cta
       - name: Refresh drafts issue
         if: github.event_name != 'issues'
         run: python -m rg comments sync
