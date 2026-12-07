@@ -97,20 +97,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/C/c07-product-of-usa-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/C/c07-product-of-usa-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-09T18:00:00.000Z",
  "content_hash": "4985d11fd9b98504",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/C/c07-product-of-usa-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/C/c07-product-of-usa-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/C/cover.jpg",
-  "seconds": 27.9,
+  "seconds": 25.6,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:5455962",

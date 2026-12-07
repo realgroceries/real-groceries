@@ -84,20 +84,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/c10-dont-wash-turkey-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/c10-dont-wash-turkey-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-13T02:00:00.000Z",
  "content_hash": "c2bb04010cc5d53e",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/c10-dont-wash-turkey-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/c10-dont-wash-turkey-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/C/cover.jpg",
-  "seconds": 15.6,
+  "seconds": 14.7,
   "thumbnail_offset_ms": 500,
   "length_ok": false,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:1850464",

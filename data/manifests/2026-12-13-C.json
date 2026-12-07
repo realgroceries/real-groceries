@@ -90,20 +90,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/C/c11-cold-water-thaw-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/C/c11-cold-water-thaw-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-14T02:00:00.000Z",
  "content_hash": "dd98f432a407ca38",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/C/c11-cold-water-thaw-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/C/c11-cold-water-thaw-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/C/cover.jpg",
-  "seconds": 17.0,
+  "seconds": 15.8,
   "thumbnail_offset_ms": 500,
   "length_ok": false,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:7761505",

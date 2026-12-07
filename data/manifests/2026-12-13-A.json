@@ -10,13 +10,13 @@
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "Here's the $58.63 holiday dinner receipt, line by line.",
+  "say": "I went through the whole holiday dinner receipt, line by line.",
   "screen": "The $58.63 dinner receipt"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "Here's the $58.63 holiday dinner receipt, line by line.",
+   "say": "I went through the whole holiday dinner receipt, line by line.",
    "screen": "The $58.63 dinner receipt"
   },
   {
@@ -68,7 +68,7 @@
     }
    ],
    "source": "AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)",
-   "say": "So after the turkey, pumpkin pie mix and sweet potatoes cost the most. Both a little over four bucks."
+   "say": "After the turkey? Pumpkin pie mix and sweet potatoes. Both a little over four bucks."
   },
   {
    "visual": "bars",
@@ -97,19 +97,19 @@
     }
    ],
    "source": "AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)",
-   "say": "Cranberries? Up almost nine percent. But pie crusts, peas and whipping cream actually went down a bit."
+   "say": "Cranberries jumped almost nine percent. But pie crusts, peas, whipping cream... actually went down."
   },
   {
    "visual": "fact",
    "kicker": "Add a ham",
    "screen": "$81.72 with ham, potatoes, green beans",
-   "say": "Add a ham, potatoes and green beans and the bill goes to eighty-one seventy-two."
+   "say": "Now add a ham, potatoes and green beans, and you're at eighty-one seventy-two."
   },
   {
    "visual": "cta",
    "screen": "Comment: should we price this in Austin?",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Want us to price this exact list at Austin stores? Comment yes."
+   "say": "Want me to price this exact list at Austin stores? Comment yes."
   }
  ],
  "slides": null,
@@ -129,20 +129,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/v21-dinner-receipt-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/v21-dinner-receipt-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-14T02:00:00.000Z",
- "content_hash": "da993d506ba61bf9",
+ "content_hash": "3dae1b496ae4d990",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/v21-dinner-receipt-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/v21-dinner-receipt-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/A/cover.jpg",
-  "seconds": 29.0,
+  "seconds": 23.8,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:6594694",

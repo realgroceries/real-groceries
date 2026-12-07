@@ -10,13 +10,13 @@
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "question",
-  "say": "Turkey dinner for 10. Guess what it cost this year.",
+  "say": "Okay, guess what a turkey dinner for ten cost this year.",
   "screen": "Guess what dinner for 10 cost"
  },
  "hook_options": [
   {
    "style": "question",
-   "say": "Turkey dinner for 10. Guess what it cost this year.",
+   "say": "Okay, guess what a turkey dinner for ten cost this year.",
    "screen": "Guess what dinner for 10 cost"
   },
   {
@@ -46,13 +46,13 @@
    "visual": "fact",
    "kicker": "Guess",
    "screen": "$45? $60? $75?",
-   "say": "Okay. Turkey, stuffing, rolls, sweet potatoes, cranberries and pie, for ten people. Guess the total."
+   "say": "Turkey, stuffing, rolls, sweet potatoes, cranberries, pie. Ten people. Lock in your guess."
   },
   {
    "visual": "fact",
    "kicker": "The answer",
    "screen": "$58.63 for 10 people",
-   "say": "Farm Bureau's survey says... fifty-eight sixty-three. That's about five eighty-six a person."
+   "say": "Farm Bureau says... fifty-eight sixty-three. That's like five eighty-six a person."
   },
   {
    "visual": "bars",
@@ -77,19 +77,19 @@
     }
    ],
    "source": "AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)",
-   "say": "And the South, where Texas sits, was the cheapest region, at fifty-four thirty-three."
+   "say": "And the South, so us, was the cheapest region. Fifty-four thirty-three."
   },
   {
    "visual": "fact",
    "kicker": "Biggest line",
    "screen": "16-lb turkey: $23.68",
-   "say": "The turkey is the biggest line. Sixteen pounds was twenty-three sixty-eight, up about ten percent."
+   "say": "The turkey's the big one. Sixteen pounds, twenty-three sixty-eight. Up about ten percent."
   },
   {
    "visual": "cta",
    "screen": "Comment your guess before the answer",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Comment what you guessed. Follow for Austin grocery prices."
+   "say": "Be honest, what did you guess?"
   }
  ],
  "slides": null,
@@ -109,20 +109,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/v20-guess-dinner-cost-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/v20-guess-dinner-cost-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-13T02:00:00.000Z",
- "content_hash": "b733633e96d9b114",
+ "content_hash": "a35d93125cb8a545",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/v20-guess-dinner-cost-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/v20-guess-dinner-cost-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/A/cover.jpg",
-  "seconds": 34.2,
+  "seconds": 30.0,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:1836411",

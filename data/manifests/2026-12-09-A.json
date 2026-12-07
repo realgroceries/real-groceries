@@ -10,13 +10,13 @@
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "question",
-  "say": "Real butter or the spread. Guess which costs less.",
+  "say": "Okay, I need to talk about butter.",
   "screen": "Guess which costs less"
  },
  "hook_options": [
   {
    "style": "question",
-   "say": "Real butter or the spread. Guess which costs less.",
+   "say": "Okay, I need to talk about butter.",
    "screen": "Guess which costs less"
   },
   {
@@ -84,7 +84,7 @@
     ],
     "source": "H-E-B SoCo online prices, Dec 4, 2026"
    },
-   "say": "Okay. A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Which one costs less?"
+   "say": "So I looked up the South Congress H-E-B, and... the tub of I Can't Believe It's Not Butter? It's the pricier one."
   },
   {
    "visual": "slide",
@@ -125,7 +125,7 @@
     ],
     "source": "H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98."
    },
-   "say": "So the butter's $3.58 on a price cut. The spread's $3.97 for fifteen ounces. Butter wins, per ounce."
+   "say": "Three ninety-seven, for fifteen ounces. A whole pound of real H-E-B butter? Three fifty-eight. Okay, it's on a price cut, but still."
   },
   {
    "visual": "slide",
@@ -135,13 +135,13 @@
     "body": "The butter starts with cream. The spread starts with water, then oils.",
     "source": "Ingredients in label order, by weight (21 CFR 101.4)"
    },
-   "say": "And look at the first ingredient. Butter starts with cream. The spread? Water."
+   "say": "And flip them over. The butter starts with cream. The spread starts with... water."
   },
   {
    "visual": "cta",
    "screen": "Comment what we compare next",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Comment what we should compare next."
+   "say": "So which one's in your fridge right now?"
   }
  ],
  "slides": null,
@@ -199,20 +199,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-09T18:00:00.000Z",
- "content_hash": "31f3bc75644956c8",
+ "content_hash": "642a8a95aae13229",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/v05-guess-butter-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-09/A/cover.jpg",
-  "seconds": 30.8,
+  "seconds": 28.2,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {},
   "photo_search": true,

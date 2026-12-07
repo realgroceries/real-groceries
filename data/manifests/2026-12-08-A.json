@@ -10,13 +10,13 @@
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "question",
-  "say": "Same cart. Three Austin stores. Guess the cheapest.",
+  "say": "I put the same five groceries in three Austin carts. Guess who won.",
   "screen": "Same cart, 3 Austin stores"
  },
  "hook_options": [
   {
    "style": "question",
-   "say": "Same cart. Three Austin stores. Guess the cheapest.",
+   "say": "I put the same five groceries in three Austin carts. Guess who won.",
    "screen": "Same cart, 3 Austin stores"
   },
   {
@@ -108,7 +108,7 @@
     "show": 0,
     "show_totals": false
    },
-   "say": "Okay, five items. We priced them online at the South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar."
+   "say": "South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar. Same five items, online prices."
   },
   {
    "visual": "slide",
@@ -171,7 +171,7 @@
     "show": 2,
     "show_totals": false
    },
-   "say": "Jif is $2.98 everywhere. Vital Farms eggs are $6.57 at H-E-B and Walmart, and $7.46 at Central Market."
+   "say": "Jif? Two ninety-eight everywhere. Vital Farms eggs, six fifty-seven at H-E-B and Walmart... seven forty-six at Central Market."
   },
   {
    "visual": "slide",
@@ -234,7 +234,7 @@
     "show": 5,
     "show_totals": false
    },
-   "say": "Walmart wins milk by a few cents. Bananas are fifty cents a pound at both big stores."
+   "say": "Walmart wins milk by a few cents. Bananas, fifty cents a pound at both big stores."
   },
   {
    "visual": "slide",
@@ -297,7 +297,7 @@
     "show": 5,
     "show_totals": true
    },
-   "say": "So... Walmart, $19.75. H-E-B, $20.02. Central Market, $20.86. That's a $1.11 spread."
+   "say": "So the totals. Walmart, nineteen seventy-five. H-E-B, twenty oh two. Central Market, twenty eighty-six. Honestly? A dollar eleven apart."
   },
   {
    "visual": "slide",
@@ -307,13 +307,13 @@
     "body": "The same H-E-B gallon was $3.89 at Central Market North Lamar and $3.99 at H-E-B SoCo.",
     "source": "Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change."
    },
-   "say": "Oh, and the H-E-B gallon of milk? Ten cents cheaper at Central Market than at H-E-B."
+   "say": "Oh, and the funny part. H-E-B's own gallon of milk was ten cents cheaper at Central Market than at H-E-B."
   },
   {
    "visual": "cta",
    "screen": "Comment your store and what to add",
    "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Comment your store and what we should add to the cart."
+   "say": "Where do you shop? Tell me what to add to the cart."
   }
  ],
  "slides": null,
@@ -345,20 +345,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-08T21:00:00.000Z",
- "content_hash": "34233b339b2e9a85",
+ "content_hash": "157dac79ed410308",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/v06-same-cart-3-stores-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-08/A/cover.jpg",
-  "seconds": 53.8,
+  "seconds": 46.0,
   "thumbnail_offset_ms": 500,
   "length_ok": false,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {},
   "photo_search": true,

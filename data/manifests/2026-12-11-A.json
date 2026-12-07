@@ -10,13 +10,13 @@
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "question",
-  "say": "wtf does organic mean on eggs?",
+  "say": "Okay, wtf does organic actually mean on eggs?",
   "screen": "wtf is organic"
  },
  "hook_options": [
   {
    "style": "question",
-   "say": "wtf does organic mean on eggs?",
+   "say": "Okay, wtf does organic actually mean on eggs?",
    "screen": "wtf is organic"
   },
   {
@@ -57,7 +57,7 @@
     "fact_query": "hens farm",
     "source": "USDA AMS organic livestock requirements"
    },
-   "say": "So the organic seal on eggs means organic feed, no antibiotics, and outdoor access all year."
+   "say": "So that organic seal means three things. Organic feed, no antibiotics, and outdoor access, all year."
   },
   {
    "visual": "slide",
@@ -69,7 +69,7 @@
     "fact_query": "hens farm",
     "source": "USDA OLPS fact sheet"
    },
-   "say": "And under the newer rule, a covered porch? Doesn't count as outdoors."
+   "say": "And here's the part most people miss. Under the newer rule, a covered porch doesn't count as outdoors."
   },
   {
    "visual": "slide",
@@ -79,7 +79,7 @@
     "body": "Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.",
     "source": "Federal Register, Nov 2, 2023 (OLPS final rule)"
    },
-   "say": "But farms certified before 2025 get until 2029 to meet the space rules."
+   "say": "But farms certified before 2025? They get until 2029 to catch up on space."
   },
   {
    "visual": "cta",
@@ -137,20 +137,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-11T12:00:00.000Z",
- "content_hash": "9a04f79ac6e37530",
+ "content_hash": "0bed7d8b7764376d",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/cover.jpg",
-  "seconds": 22.4,
+  "seconds": 25.7,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {},
   "photo_search": true,

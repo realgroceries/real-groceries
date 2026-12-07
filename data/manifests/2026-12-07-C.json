@@ -97,20 +97,20 @@
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/c05-no-hormones-chicken-el8DzKSP-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/c05-no-hormones-chicken-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-08T00:00:00.000Z",
  "content_hash": "2bd9cb48dad651e6",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/c05-no-hormones-chicken-el8DzKSP-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/c05-no-hormones-chicken-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/C/cover.jpg",
-  "seconds": 25.8,
+  "seconds": 23.4,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "8DzKSPdgEQPaK5vKG0Rs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
    "0": "pixabay:10589914",
