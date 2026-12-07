@@ -723,15 +723,63 @@
  },
  "2026-12-13:S3": {
   "alt": "New post: Wonder: 15 ingredients. Homemade: 4.",
-  "buffer_id": null,
+  "buffer_id": "6b16918984562ca6f2e8c904",
   "due_at_utc": "2026-12-14T03:40:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:v14-bowls-white-bread",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/S3/story-new-v14-bowls-white-bread.jpg",
-  "updated_at_utc": "2026-12-06T10:44:39+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-13/S3/story-new-v14-bowls-white-bread.jpg",
+  "updated_at_utc": "2026-12-07T10:59:21+00:00"
+ },
+ "2026-12-14:A": {
+  "buffer_id": "6b16918a3564661f451cd651",
+  "channel": "instagram",
+  "content_hash": "fa6c2eab33544e70",
+  "due_at_utc": "2026-12-15T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-14-A.json",
+  "post_id": "d12a-brown-vs-white",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-14T19:00:00.000Z",
+  "tiktok_id": "6b16918a7efd394917f3b6df",
+  "updated_at_utc": "2026-12-07T10:59:22+00:00"
+ },
+ "2026-12-14:B": {
+  "buffer_id": "6b16918aab59367380108189",
+  "channel": "instagram",
+  "content_hash": "fa9bbaebde1358b1",
+  "due_at_utc": "2026-12-15T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-14-B.json",
+  "post_id": "e01-pack-date",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-15T02:00:00.000Z",
+  "tiktok_id": "6b16918b7efd394917f3b711",
+  "updated_at_utc": "2026-12-07T10:59:23+00:00"
+ },
+ "2026-12-14:C": {
+  "buffer_id": "6b16918b84562ca6f2e8c9a9",
+  "channel": "tiktok",
+  "content_hash": "dee662a93710b29a",
+  "due_at_utc": "2026-12-15T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-14-C.json",
+  "post_id": "c12-two-hour-rule",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-07T10:59:23+00:00"
+ },
+ "2026-12-14:S1": {
+  "alt": "New Reel: Brown isn't healthier",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-15T00:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:d12a-brown-vs-white",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/S1/story-reel-d12a-brown-vs-white.jpg",
+  "updated_at_utc": "2026-12-07T10:58:37+00:00"
  }
 }

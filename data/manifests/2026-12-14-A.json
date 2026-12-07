@@ -1,0 +1,109 @@
+{
+ "key": "2026-12-14:A",
+ "date": "2026-12-14",
+ "slot": "A",
+ "post_id": "d12a-brown-vs-white",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Brown vs white eggs",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "Brown eggs aren't healthier than white eggs.",
+  "screen": "Brown isn't healthier"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "Brown eggs aren't healthier than white eggs.",
+   "screen": "Brown isn't healthier"
+  },
+  {
+   "style": "question",
+   "say": "Why do brown eggs cost more?",
+   "screen": "Why do brown eggs cost more?"
+  },
+  {
+   "style": "number",
+   "say": "One egg myth, settled in 20 seconds.",
+   "screen": "One egg myth, 20 seconds"
+  }
+ ],
+ "caption": "USDA FSIS: the breed of the hen determines shell color, and nutrient levels are not significantly different between white and brown eggs.\n\nSend this to the brown-egg person you know.\n\nNarration: AI voice.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": null,
+ "cta": "Send this to the brown-egg person you know.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "",
+   "eggs": [
+    "cream",
+    "butter",
+    "cream"
+   ]
+  },
+  {
+   "visual": "fact",
+   "kicker": "USDA",
+   "screen": "The hen's breed sets the shell color",
+   "say": "Shell color comes from the hen's breed."
+  },
+  {
+   "visual": "fact",
+   "screen": "Nutrients: not significantly different",
+   "say": "USDA says nutrient levels aren't significantly different between brown and white eggs."
+  },
+  {
+   "visual": "cta",
+   "screen": "Send this to the brown-egg person you know",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Send this to the brown egg person you know."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "color",
+   "text": "color from breed, nutrients same",
+   "type": "health",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+    }
+   ]
+  }
+ ],
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/A/d12a-brown-vs-white-elkdnRe2-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-15T00:00:00.000Z",
+ "content_hash": "fa6c2eab33544e70",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/A/d12a-brown-vs-white-elkdnRe2-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/A/cover.jpg",
+  "seconds": 12.6,
+  "thumbnail_offset_ms": 500,
+  "length_ok": false,
+  "voice_engine": "elevenlabs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:379406",
+   "1": "pixabay:3070851",
+   "2": "pixabay:5037826"
+  },
+  "photo_search": true,
+  "music": "bed-03.mp3",
+  "style": "m4"
+ }
+}
