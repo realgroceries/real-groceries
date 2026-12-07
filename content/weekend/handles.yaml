@@ -1,0 +1,24 @@
+# Instagram handles for spots on the market-day map (ids match site/map/spots.js).
+# Only handles linked from the market's or farm's own website count. Re-check when the map is re-swept.
+# Used for @mentions and user tags on the Friday "Open this weekend" post (rg/weekend.py).
+# Checked Dec 7, 2026 in a browser; no handle found on the own site for: wolf, dripping (city account only),
+# arboretum, beecave, triangle (Penny V Productions site has none), sanmarcos (tourism account only),
+# suncity, elgin, zilker (site links vendors, not the market), lakeway, wildfire.
+sfc:        {ig: sfcfarmersmarket,              source: https://sustainablefoodcenter.org/farmers-market, checked: 2026-12-07}
+barton:     {ig: bartoncreekfarmersmarket,      source: https://bartoncreekfarmersmarket.org, checked: 2026-12-07}
+bell:       {ig: texasfarmersmarket,            source: https://texasfarmersmarket.org/bell/, checked: 2026-12-07}
+mueller:    {ig: texasfarmersmarket,            source: https://texasfarmersmarket.org/mueller, checked: 2026-12-07}
+springdale: {ig: lonestarfarmersmarket,         source: https://lonestarfarmersmarket.com, checked: 2026-12-07}
+steiner:    {ig: lonestarfarmersmarket,         source: https://lonestarfarmersmarket.com, checked: 2026-12-07}
+lakeline:   {ig: lakelinefarmersmarket,         source: https://lakelinefarmersmarket.com, checked: 2026-12-07}
+domain:     {ig: domainfarmersmarket,           source: https://lakelinefarmersmarket.com, checked: 2026-12-07, note: "linked as a sister market from the Lakeline site; domainfarmersmarket.com has no social links"}
+roundrock:  {ig: farmergeorge.market,           source: https://farmergeorge.market, checked: 2026-12-07}
+bastrop:    {ig: bastropfarmersmarket,          source: https://bastrop1832farmersmarket.com, checked: 2026-12-07}
+greengate:  {ig: greengatefarms,                source: https://greengatefarms.net, checked: 2026-12-07}
+buda:       {ig: budaful_farmers_market,        source: https://budafulfarmersmarket.com, checked: 2026-12-07}
+pedernales: {ig: pedernalesfarmersmarket,       source: https://pedernalesfarmersmarket.com, checked: 2026-12-07}
+taylor:     {ig: taylor_heritage_square_market, source: https://hsfm-market.duckdns.org/, checked: 2026-12-07}
+boggy:      {ig: boggycreekfarm_atx,            source: https://www.boggycreekfarm.com, checked: 2026-12-07}
+leona:      {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-07}
+goodnight:  {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-07}
+richardson: {ig: richardson_farms,              source: https://www.richardsonfarms.com/, checked: 2026-12-07}
