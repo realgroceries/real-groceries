@@ -134,13 +134,15 @@
   "content_hash": "8e4ca776669dbdca",
   "due_at_utc": "2026-12-07T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-06-A.json",
+  "permalink": "https://www.instagram.com/reel/DgoTrT-A7dr/",
   "post_id": "v02-wtf-is-free-range",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-07T02:01:38.030Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-07T02:00:00.000Z",
   "tiktok_id": "6b15c29bb623788d98d74ef5",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7716206149292330254",
-  "updated_at_utc": "2026-12-06T20:16:27+00:00"
+  "updated_at_utc": "2026-12-07T03:41:52+00:00"
  },
  "2026-12-06:B": {
   "buffer_id": "6b1380fa553e4aa09ce2cf3f",
@@ -148,11 +150,14 @@
   "content_hash": "0dae7d6b4ca2c32d",
   "due_at_utc": "2026-12-07T03:30:00.000Z",
   "manifest": "data/manifests/2026-12-06-B.json",
+  "permalink": "https://www.instagram.com/p/Dgod_KvF28k/",
   "post_id": "d16b-butter-vs-spread",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-07T03:31:18.772Z",
+  "state": "published",
   "tiktok_id": "6b1380fb440ea314295723d3",
-  "updated_at_utc": "2026-12-05T03:11:55+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7716399333427481870",
+  "updated_at_utc": "2026-12-07T03:41:52+00:00"
  },
  "2026-12-06:C": {
   "buffer_id": "6b15c29c53f3e69d92eae837",
@@ -160,22 +165,26 @@
   "content_hash": "7561612db118285d",
   "due_at_utc": "2026-12-07T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-06-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7716376081330097421",
   "post_id": "c04-sell-by",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-07T02:02:09.403Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-06T20:16:28+00:00"
+  "updated_at_utc": "2026-12-07T03:41:52+00:00"
  },
  "2026-12-06:S1": {
   "alt": "New Reel: wtf is free-range",
   "buffer_id": "6b138da5a9e9f3efc0fcf5a1",
   "due_at_utc": "2026-12-07T02:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4046580444627866675",
   "post_id": "story-reel:v02-wtf-is-free-range",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-07T02:20:05.805Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/S1/story-reel-v02-wtf-is-free-range.jpg",
-  "updated_at_utc": "2026-12-05T04:05:57+00:00"
+  "updated_at_utc": "2026-12-07T03:41:52+00:00"
  },
  "2026-12-06:S2": {
   "alt": "Guess the price: H-E-B Sweet Cream Salted Butter or I Can't Believe It's Not Butter! Original",
@@ -197,11 +206,13 @@
   "buffer_id": "6b138da67dfe7571aa285739",
   "due_at_utc": "2026-12-07T03:40:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4046620729826955373",
   "post_id": "story-reveal:d16b-butter-vs-spread",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-07T03:40:10.283Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-06/S3/story-reveal-d16b-butter-vs-spread.jpg",
-  "updated_at_utc": "2026-12-05T04:05:58+00:00"
+  "updated_at_utc": "2026-12-07T03:41:52+00:00"
  },
  "2026-12-07:A": {
   "buffer_id": "6b162207214dac0209325fa4",
