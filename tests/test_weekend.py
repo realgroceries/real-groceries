@@ -87,8 +87,8 @@ def test_pipeline_friday_slot(tmp_path):
     e = ledger.Ledger(False).get(f"{FRI}:W")
     assert e["state"] == "scheduled" and e.get("tiktok_id")
     ig, tt = fb.queue[e["buffer_id"]], fb.queue[e["tiktok_id"]]
-    assert ig["dueAt"] == "2026-12-11T18:00:00.000Z"            # noon CST
-    assert tt["dueAt"] == "2026-12-11T21:00:00.000Z"            # 3 PM CST
+    assert ig["dueAt"] == "2026-12-11T15:00:00.000Z"            # 9 AM CST
+    assert tt["dueAt"] == "2026-12-11T16:00:00.000Z"            # 10 AM CST
     assert ig["metadata"]["instagram"]["type"] == "post" and len(ig["assets"]) >= 3
     assert any(a["image"].get("metadata", {}).get("userTags") for a in ig["assets"])
     assert "Comment MAP" in ig["text"] and "@" in ig["text"] and "@" not in tt["text"]

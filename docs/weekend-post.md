@@ -1,7 +1,7 @@
 # Friday "Open this weekend" post (slot W)
 
-Every Friday the daily run adds slot **W**: an Instagram carousel at noon CT, copied to TikTok as a photo
-post at 3 PM CT. It lists the farmers markets, farm stands and farm pickups open that Saturday and Sunday,
+Every Friday the daily run adds slot **W**: an Instagram carousel at 9 AM CT, copied to TikTok as a photo
+post at 10 AM CT (John wants it out Friday morning). It lists the farmers markets, farm stands and farm pickups open that Saturday and Sunday,
 with hours, split into "In Austin" (within 12 miles of downtown) and "Worth the drive". The last slide and the
 caption point to the free market-day map (Comment MAP, or the bio link).
 
