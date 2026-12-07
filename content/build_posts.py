@@ -99,6 +99,7 @@ def claim(cid, text, ctype, *sources):
 
 POSTS: list[dict] = []
 EVERGREEN: list[dict] = []
+RETIRED: list[dict] = []  # kept for tests in content/retired/, never scheduled
 
 
 def post(**kw):
@@ -106,7 +107,7 @@ def post(**kw):
     kw.setdefault("requires_footage_approval", False)
     kw.setdefault("verification_gaps", [])
     kw.setdefault("hashtags", ["#austin", "#atx", "#austinfood", "#groceryshopping"])
-    (EVERGREEN if kw.get("evergreen") else POSTS).append(kw)
+    (RETIRED if kw.pop("retired", False) else EVERGREEN if kw.get("evergreen") else POSTS).append(kw)
 
 
 # =========================================================== WEEK 1
@@ -549,7 +550,8 @@ post(id="d09a-grass-fed", day=20, slot="A", format="reel", series="label_breakdo
      verification_gaps=["Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)"],
      claims=[claim("gf", "grass-fed definition", "definition", S["fsis_grass"])])
 
-post(id="d09b-how-raised-outdoor-access", day=23, slot="B", format="reel", series="how_raised",
+post(id="d09b-how-raised-outdoor-access", day=23, slot="B", retired=True,  # John, Dec 6: take it off (no farm footage)
+     format="reel", series="how_raised",
      topic="Outdoor access: what two egg farms actually show (real footage)",
      requires_footage_approval=True,
      hooks=[H("question", "What does 'outdoor access' look like on a real farm?", "What outdoor access looks like"),
@@ -1329,7 +1331,7 @@ post(id="v02-wtf-is-free-range", day=4, slot="A", format="reel", series="label_b
 
 post(id="v03-four-label-myths", day=8, slot="A", format="reel", series="label_breakdown",
      topic="Four more grocery label myths, corrected with USDA sources",
-     hooks=[H("number", "Four grocery label myths, busted in 30 seconds.", "4 label myths in 30 seconds"),
+     hooks=[H("number", "Four grocery labels that fool a lot of people. Number two is sneaky.", "4 label myths in 30 seconds"),
             H("myth", "'Fresh' chicken doesn't mean what you think.", "'Fresh' isn't what you think"),
             H("question", "How many of these did you believe?", "How many did you believe?")],
      chosen_hook=0,
@@ -1340,24 +1342,24 @@ post(id="v03-four-label-myths", day=8, slot="A", format="reel", series="label_br
                                        "fact": "Cage-free hens roam inside the barn. Outdoor access isn't required.",
                                        "myth_query": "hens farm", "fact_query": "chicken barn",
                                        "source": "USDA AMS shell egg Q&A"},
-          "say": "Okay, one. Cage-free hens roam inside a barn. They don't have to go outside."},
+          "say": "One. Cage-free? Inside a barn. They never have to go outside."},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "\"Fresh\" chicken was packed today",
                                        "fact": "\"Fresh\" means it was never below 26°F.",
                                        "myth_query": "raw chicken", "fact_query": "thermometer",
                                        "source": "USDA FSIS, Meat and Poultry Labeling Terms"},
-          "say": "Two. Fresh chicken just means it never went below twenty-six degrees. It says nothing about when it was packed."},
+          "say": "Two. Fresh chicken. It just means it never went below twenty-six degrees. Nothing about when it was packed."},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "\"Product of USA\" just means packed here",
                                        "fact": "Since 2026: born, raised, slaughtered and processed in the US.",
                                        "myth_query": "meat counter", "fact_query": "cattle ranch",
                                        "source": "USDA FSIS final rule, Mar 18, 2024"},
-          "say": "Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here. All of it."},
+          "say": "Three. Product of USA on meat? As of 2026, it means born, raised, slaughtered and processed here. All of it."},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "Best if Used By is a safety date",
                                        "fact": "It's about best flavor or quality, not safety.",
                                        "myth_query": "food packaging", "fact_query": "refrigerator food",
                                        "source": "USDA FSIS, Food Product Dating"},
-          "say": "And four. Best if used by? That's about flavor and quality, not safety."},
+          "say": "And four. Best if used by. That's flavor and quality... not safety."},
          {"visual": "cta", "screen": "Which one got you?", "sub": FOLLOW,
-          "say": "Comment the number that got you."}],
+          "say": "Okay, which number got you?"}],
      caption="Four label myths, corrected:\n1. Cage-free hens roam inside a barn; outdoor access isn't required (USDA AMS).\n"
              "2. 'Fresh' poultry has never been below 26°F (FSIS).\n3. Since Jan 1, 2026, 'Product of USA' on meat, poultry "
              "and eggs means born, raised, slaughtered and processed in the US (FSIS).\n4. 'Best if Used By' is about "
@@ -1372,7 +1374,7 @@ post(id="v03-four-label-myths", day=8, slot="A", format="reel", series="label_br
 
 post(id="v04-wtf-organic-eggs", day=9, slot="A", format="reel", series="label_breakdown",
      topic="wtf is USDA Organic on eggs",
-     hooks=[H("question", "wtf does organic mean on eggs?", "wtf is organic"),
+     hooks=[H("question", "Okay, wtf does organic actually mean on eggs?", "wtf is organic"),
             H("myth", "Organic eggs aren't only about the feed.", "Organic isn't only the feed"),
             H("number", "Three rules behind the organic seal on eggs.", "3 rules behind the seal")],
      chosen_hook=0,
@@ -1383,16 +1385,16 @@ post(id="v04-wtf-organic-eggs", day=9, slot="A", format="reel", series="label_br
                                        "fact": "Organic feed, no antibiotics, and outdoor access all year",
                                        "myth_query": "chicken barn", "fact_query": "hens farm",
                                        "source": "USDA AMS organic livestock requirements"},
-          "say": "So the organic seal on eggs means organic feed, no antibiotics, and outdoor access all year."},
+          "say": "So that organic seal means three things. Organic feed, no antibiotics, and outdoor access, all year."},
          {"visual": "slide", "slide": {"type": "myth_fact", "myth": "A covered porch counts as outdoors",
                                        "fact": "Under the newer USDA rule, porches don't count.",
                                        "myth_query": "chicken barn", "fact_query": "hens farm",
                                        "source": "USDA OLPS fact sheet"},
-          "say": "And under the newer rule, a covered porch? Doesn't count as outdoors."},
+          "say": "And here's the part most people miss. Under the newer rule, a covered porch doesn't count as outdoors."},
          {"visual": "slide", "slide": {"type": "text", "title": "Older farms get time",
                                        "body": "Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.",
                                        "source": "Federal Register, Nov 2, 2023 (OLPS final rule)"},
-          "say": "But farms certified before 2025 get until 2029 to meet the space rules."},
+          "say": "But farms certified before 2025? They get until 2029 to catch up on space."},
          {"visual": "cta", "screen": "Save this for your next egg run", "sub": FOLLOW,
           "say": "Save this for your next egg run."}],
      caption="USDA Organic on eggs: 100% organic feed, no antibiotics, year-round outdoor access. Under the newer rule, "
@@ -1406,7 +1408,7 @@ post(id="v04-wtf-organic-eggs", day=9, slot="A", format="reel", series="label_br
 
 post(id="v05-guess-butter", day=7, slot="A", format="reel", series="smart_tip",
      topic="Guess the price: H-E-B butter vs I Can't Believe It's Not Butter",
-     hooks=[H("question", "Real butter or the spread. Guess which costs less.", "Guess which costs less"),
+     hooks=[H("question", "Okay, I need to talk about butter.", "Guess which costs less"),
             H("myth", "The spread isn't the cheap option right now.", "The spread isn't cheaper"),
             H("number", "2 ingredients vs 8. Guess the price.", "2 ingredients vs 8")],
      chosen_hook=0,
@@ -1416,16 +1418,16 @@ post(id="v05-guess-butter", day=7, slot="A", format="reel", series="smart_tip",
                     "photo_query": "butter"}},
          {"visual": "slide", "slide": {"type": "labels", "title": "Guess the price", "products": hidden(BU_COLS),
                                        "source": "H-E-B SoCo online prices, Dec 4, 2026"},
-          "say": "Okay. A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Which one costs less?"},
+          "say": "So I looked up the South Congress H-E-B, and... the tub of I Can't Believe It's Not Butter? It's the pricier one."},
          {"visual": "slide", "slide": {"type": "labels", "title": "22¢ vs 26¢ an ounce", "products": winner(BU_COLS, 0),
                                        "source": "H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98."},
-          "say": "So the butter's $3.58 on a price cut. The spread's $3.97 for fifteen ounces. Butter wins, per ounce."},
+          "say": "Three ninety-seven, for fifteen ounces. A whole pound of real H-E-B butter? Three fifty-eight. Okay, it's on a price cut, but still."},
          {"visual": "slide", "slide": {"type": "text", "title": "Read the first ingredient",
                                        "body": "The butter starts with cream. The spread starts with water, then oils.",
                                        "source": "Ingredients in label order, by weight (21 CFR 101.4)"},
-          "say": "And look at the first ingredient. Butter starts with cream. The spread? Water."},
+          "say": "And flip them over. The butter starts with cream. The spread starts with... water."},
          {"visual": "cta", "screen": "Comment what we compare next", "sub": FOLLOW,
-          "say": "Comment what we should compare next."}],
+          "say": "So which one's in your fridge right now?"}],
      caption="H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22¢ an ounce, 2 ingredients. "
              "I Can't Believe It's Not Butter! Original: $3.97, 26¢ an ounce, 8 ingredients.\n\n"
              "Online prices for H-E-B SoCo, checked Dec 4, 2026. They change and vary by store.",
@@ -1481,7 +1483,7 @@ def cart(show, totals=False, title=None):
 
 post(id="v06-same-cart-3-stores", day=6, slot="A", format="reel", series="smart_tip",
      topic="Same 5-item cart at H-E-B SoCo, Walmart Ben White and Central Market North Lamar",
-     hooks=[H("question", "Same cart. Three Austin stores. Guess the cheapest.", "Same cart, 3 Austin stores"),
+     hooks=[H("question", "I put the same five groceries in three Austin carts. Guess who won.", "Same cart, 3 Austin stores"),
             H("number", "Five groceries, three stores, $1.11 apart.", "5 items, 3 stores, $1.11 apart"),
             H("local", "H-E-B, Walmart or Central Market: who wins this cart?", "H-E-B vs Walmart vs Central Market")],
      chosen_hook=0,
@@ -1489,19 +1491,19 @@ post(id="v06-same-cart-3-stores", day=6, slot="A", format="reel", series="smart_
          {"visual": "slide", "say": "", "screen": "",
           "slide": {"type": "photo_title", "title": "", "sub": "H-E-B vs Walmart vs Central Market", "photo_query": "grocery cart"}},
          {"visual": "slide", "slide": cart(0, title="Guess the cheapest store"),
-          "say": "Okay, five items. We priced them online at the South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar."},
+          "say": "South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar. Same five items, online prices."},
          {"visual": "slide", "slide": cart(2),
-          "say": "Jif is $2.98 everywhere. Vital Farms eggs are $6.57 at H-E-B and Walmart, and $7.46 at Central Market."},
+          "say": "Jif? Two ninety-eight everywhere. Vital Farms eggs, six fifty-seven at H-E-B and Walmart... seven forty-six at Central Market."},
          {"visual": "slide", "slide": cart(5),
-          "say": "Walmart wins milk by a few cents. Bananas are fifty cents a pound at both big stores."},
+          "say": "Walmart wins milk by a few cents. Bananas, fifty cents a pound at both big stores."},
          {"visual": "slide", "slide": cart(5, totals=True),
-          "say": "So... Walmart, $19.75. H-E-B, $20.02. Central Market, $20.86. That's a $1.11 spread."},
+          "say": "So the totals. Walmart, nineteen seventy-five. H-E-B, twenty oh two. Central Market, twenty eighty-six. Honestly? A dollar eleven apart."},
          {"visual": "slide", "slide": {"type": "text", "title": "H-E-B milk, cheaper at Central Market",
                                        "body": "The same H-E-B gallon was $3.89 at Central Market North Lamar and $3.99 at H-E-B SoCo.",
                                        "source": CART_SRC},
-          "say": "Oh, and the H-E-B gallon of milk? Ten cents cheaper at Central Market than at H-E-B."},
+          "say": "Oh, and the funny part. H-E-B's own gallon of milk was ten cents cheaper at Central Market than at H-E-B."},
          {"visual": "cta", "screen": "Comment your store and what to add", "sub": FOLLOW,
-          "say": "Comment your store and what we should add to the cart."}],
+          "say": "Where do you shop? Tell me what to add to the cart."}],
      caption="Same 5 items, online prices with an Austin store picked on each site (Dec 4, 2026, about 9:40 PM):\n"
              "Jif Creamy 16 oz: $2.98 / $2.98 / $2.98\nVital Farms pasture-raised eggs 12: $6.57 / $6.57 / $7.46\n"
              "Horizon Organic whole milk 1/2 gal: $5.98 / $5.96 / $5.98\nStore-brand whole milk gal: $3.99 / $3.74 / $3.89\n"
@@ -1528,7 +1530,7 @@ def tier(show):
 
 post(id="v07-protein-tier-list", day=5, slot="A", format="reel", series="smart_tip",
      topic="Cost per 20 g of protein at H-E-B SoCo, tier list",
-     hooks=[H("question", "Ranking H-E-B protein by price. Chicken isn't the cheapest.", "Cheapest protein at H-E-B"),
+     hooks=[H("question", "Okay, chicken breast is not the cheap protein I thought it was.", "Cheapest protein at H-E-B"),
             H("number", "25 cents vs $1.49 for the same 20 grams of protein.", "25¢ vs $1.49, same protein"),
             H("myth", "Chicken breast lands in C tier on price.", "Chicken lands in C tier")],
      chosen_hook=0,
@@ -1536,17 +1538,17 @@ post(id="v07-protein-tier-list", day=5, slot="A", format="reel", series="smart_t
          {"visual": "slide", "say": "", "screen": "",
           "slide": {"type": "photo_title", "title": "", "sub": "Cost per 20 g of protein, H-E-B SoCo", "photo_query": "beans lentils"}},
          {"visual": "slide", "slide": tier(0),
-          "say": "Okay, so we priced eight protein foods at the South Congress H-E-B, using each label's protein."},
+          "say": "I looked up eight protein foods at the South Congress H-E-B and did the math on twenty grams each."},
          {"visual": "slide", "slide": tier(1),
-          "say": "S tier? Dry pinto beans. Twenty grams of protein for... twenty-five cents."},
+          "say": "Top tier? Dry pinto beans. Twenty grams of protein for... twenty-five cents. Like, what."},
          {"visual": "slide", "slide": tier(2),
-          "say": "A tier: lentils at thirty-seven cents and peanut butter at forty."},
+          "say": "Lentils and peanut butter right behind, thirty-seven and forty cents."},
          {"visual": "slide", "slide": tier(3),
-          "say": "B tier: milk, eggs and canned tuna, all under ninety cents."},
+          "say": "Milk, eggs, canned tuna? All under ninety cents."},
          {"visual": "slide", "slide": tier(5),
-          "say": "And chicken breast? It lands in C, at $1.04. Greek yogurt's down in D at $1.49."},
+          "say": "And chicken breast... a dollar four. C tier. Greek yogurt's down at a dollar forty-nine."},
          {"visual": "cta", "screen": "Price only. Comment what to rank next", "sub": FOLLOW,
-          "say": "Heads up, this ranks price, not health. Comment what we should rank next."}],
+          "say": "This is just price, not health. So what should I rank next?"}],
      caption="Cost per 20 g of protein at H-E-B SoCo, from each listing's price and Nutrition Facts (Dec 4, 2026):\n"
              "S: dry pinto beans 25¢\nA: dry lentils 37¢, peanut butter 40¢\nB: whole milk 62¢, eggs 79¢, canned tuna 87¢\n"
              "C: chicken breast $1.04\nD: plain Greek yogurt $1.49\n\nH-E-B brands except Chobani yogurt. Beans and lentils "
@@ -2199,25 +2201,25 @@ SRC_FSIS = "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 20
 
 post(id="v20-guess-dinner-cost", day=10, slot="A", format="reel", series="smart_tip",
      topic="Guess the price: holiday dinner for 10 (AFBF survey)",
-     hooks=[H("question", "Turkey dinner for 10. Guess what it cost this year.", "Guess what dinner for 10 cost"),
+     hooks=[H("question", "Okay, guess what a turkey dinner for ten cost this year.", "Guess what dinner for 10 cost"),
             H("number", "$5.86 a person for the whole turkey dinner.", "$5.86 a person"),
             H("local", "Texas is in the cheapest region for turkey dinner.", "The cheapest region for turkey dinner")],
      chosen_hook=0,
      beats=[
          {"visual": "title", "say": "", "screen": "", "sub": "Farm Bureau's holiday dinner survey"},
          {"visual": "fact", "kicker": "Guess", "screen": "$45? $60? $75?",
-          "say": "Okay. Turkey, stuffing, rolls, sweet potatoes, cranberries and pie, for ten people. Guess the total."},
+          "say": "Turkey, stuffing, rolls, sweet potatoes, cranberries, pie. Ten people. Lock in your guess."},
          {"visual": "fact", "kicker": "The answer", "screen": "$58.63 for 10 people",
-          "say": "Farm Bureau's survey says... fifty-eight sixty-three. That's about five eighty-six a person."},
+          "say": "Farm Bureau says... fifty-eight sixty-three. That's like five eighty-six a person."},
          {"visual": "bars", "screen": "Same dinner by region",
           "data": [{"label": "South", "value": 54.33, "hi": True}, {"label": "Midwest", "value": 56.89},
                    {"label": "West", "value": 58.74}, {"label": "Northeast", "value": 61.57}],
           "source": SRC_AFBF,
-          "say": "And the South, where Texas sits, was the cheapest region, at fifty-four thirty-three."},
+          "say": "And the South, so us, was the cheapest region. Fifty-four thirty-three."},
          {"visual": "fact", "kicker": "Biggest line", "screen": "16-lb turkey: $23.68",
-          "say": "The turkey is the biggest line. Sixteen pounds was twenty-three sixty-eight, up about ten percent."},
+          "say": "The turkey's the big one. Sixteen pounds, twenty-three sixty-eight. Up about ten percent."},
          {"visual": "cta", "screen": "Comment your guess before the answer", "sub": FOLLOW,
-          "say": "Comment what you guessed. Follow for Austin grocery prices."}],
+          "say": "Be honest, what did you guess?"}],
      caption="Farm Bureau's classic holiday dinner for 10: $58.63, about $5.86 a person, up more than 6% from 2025. "
              "South $54.33, Midwest $56.89, West $58.74, Northeast $61.57. 16-lb turkey $23.68.\n\n"
              "National volunteer survey from the first week of November, not Austin shelf prices.",
@@ -2227,7 +2229,7 @@ post(id="v20-guess-dinner-cost", day=10, slot="A", format="reel", series="smart_
 
 post(id="v21-dinner-receipt", day=11, slot="A", format="reel", series="smart_tip",
      topic="The holiday dinner receipt, line by line (AFBF survey)",
-     hooks=[H("number", "Here's the $58.63 holiday dinner receipt, line by line.", "The $58.63 dinner receipt"),
+     hooks=[H("number", "I went through the whole holiday dinner receipt, line by line.", "The $58.63 dinner receipt"),
             H("question", "Which item on the holiday dinner receipt costs the most after turkey?", "What costs most after turkey?"),
             H("myth", "Cranberries aren't the cheap part of the dinner anymore.", "Cranberries went up 8.8%")],
      chosen_hook=0,
@@ -2238,17 +2240,17 @@ post(id="v21-dinner-receipt", day=11, slot="A", format="reel", series="smart_tip
                    {"label": "Milk, 1 gal", "value": 4.05}, {"label": "Stuffing mix", "value": 3.91},
                    {"label": "Dinner rolls", "value": 3.81}],
           "source": SRC_AFBF,
-          "say": "So after the turkey, pumpkin pie mix and sweet potatoes cost the most. Both a little over four bucks."},
+          "say": "After the turkey? Pumpkin pie mix and sweet potatoes. Both a little over four bucks."},
          {"visual": "bars", "screen": "The small stuff",
           "data": [{"label": "Pie crusts", "value": 3.28}, {"label": "Cranberries", "value": 2.48, "hi": True},
                    {"label": "Frozen peas", "value": 1.99}, {"label": "Whipping cream", "value": 1.84},
                    {"label": "Veggie tray", "value": 1.31}],
           "source": SRC_AFBF,
-          "say": "Cranberries? Up almost nine percent. But pie crusts, peas and whipping cream actually went down a bit."},
+          "say": "Cranberries jumped almost nine percent. But pie crusts, peas, whipping cream... actually went down."},
          {"visual": "fact", "kicker": "Add a ham", "screen": "$81.72 with ham, potatoes, green beans",
-          "say": "Add a ham, potatoes and green beans and the bill goes to eighty-one seventy-two."},
+          "say": "Now add a ham, potatoes and green beans, and you're at eighty-one seventy-two."},
          {"visual": "cta", "screen": "Comment: should we price this in Austin?", "sub": FOLLOW,
-          "say": "Want us to price this exact list at Austin stores? Comment yes."}],
+          "say": "Want me to price this exact list at Austin stores? Comment yes."}],
      caption="Farm Bureau's holiday dinner for 10, line by line: 16-lb turkey $23.68, pumpkin pie mix $4.24, sweet "
              "potatoes $4.20, milk $4.05, stuffing $3.91, rolls $3.81, misc $3.84, pie crusts $3.28, cranberries $2.48, "
              "peas $1.99, whipping cream $1.84, veggie tray $1.31. Total $58.63.\n\nNational survey, first week of November.",
@@ -2422,11 +2424,14 @@ S11["turkey"]["evidence"] += " Microwave thawing is OK if cooked immediately."
 
 
 def write():
-    for d in ("posts", "evergreen"):
+    (HERE / "retired").mkdir(exist_ok=True)
+    for d in ("posts", "evergreen", "retired"):
         for p in (HERE / d).glob("*.yaml"):
             p.unlink()
     for p in POSTS:
         (HERE / "posts" / f"{p['id']}.yaml").write_text(yaml.safe_dump(p, sort_keys=False, allow_unicode=True, width=110))
+    for p in RETIRED:
+        (HERE / "retired" / f"{p['id']}.yaml").write_text(yaml.safe_dump(p, sort_keys=False, allow_unicode=True, width=110))
     for p in EVERGREEN:
         (HERE / "evergreen" / f"{p['id']}.yaml").write_text(yaml.safe_dump(p, sort_keys=False, allow_unicode=True, width=110))
     with (HERE / "calendar.csv").open("w", newline="") as f:

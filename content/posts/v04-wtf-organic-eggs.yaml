@@ -6,7 +6,7 @@ series: label_breakdown
 topic: wtf is USDA Organic on eggs
 hooks:
 - style: question
-  say: wtf does organic mean on eggs?
+  say: Okay, wtf does organic actually mean on eggs?
   screen: wtf is organic
 - style: myth
   say: Organic eggs aren't only about the feed.
@@ -32,7 +32,7 @@ beats:
     myth_query: chicken barn
     fact_query: hens farm
     source: USDA AMS organic livestock requirements
-  say: So the organic seal on eggs means organic feed, no antibiotics, and outdoor access all year.
+  say: So that organic seal means three things. Organic feed, no antibiotics, and outdoor access, all year.
 - visual: slide
   slide:
     type: myth_fact
@@ -41,14 +41,14 @@ beats:
     myth_query: chicken barn
     fact_query: hens farm
     source: USDA OLPS fact sheet
-  say: And under the newer rule, a covered porch? Doesn't count as outdoors.
+  say: And here's the part most people miss. Under the newer rule, a covered porch doesn't count as outdoors.
 - visual: slide
   slide:
     type: text
     title: Older farms get time
     body: Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.
     source: Federal Register, Nov 2, 2023 (OLPS final rule)
-  say: But farms certified before 2025 get until 2029 to meet the space rules.
+  say: But farms certified before 2025? They get until 2029 to catch up on space.
 - visual: cta
   screen: Save this for your next egg run
   sub: Follow @realgroceries for Austin grocery prices.

@@ -6,7 +6,7 @@ series: label_breakdown
 topic: Four more grocery label myths, corrected with USDA sources
 hooks:
 - style: number
-  say: Four grocery label myths, busted in 30 seconds.
+  say: Four grocery labels that fool a lot of people. Number two is sneaky.
   screen: 4 label myths in 30 seconds
 - style: myth
   say: '''Fresh'' chicken doesn''t mean what you think.'
@@ -32,7 +32,7 @@ beats:
     myth_query: hens farm
     fact_query: chicken barn
     source: USDA AMS shell egg Q&A
-  say: Okay, one. Cage-free hens roam inside a barn. They don't have to go outside.
+  say: One. Cage-free? Inside a barn. They never have to go outside.
 - visual: slide
   slide:
     type: myth_fact
@@ -41,7 +41,7 @@ beats:
     myth_query: raw chicken
     fact_query: thermometer
     source: USDA FSIS, Meat and Poultry Labeling Terms
-  say: Two. Fresh chicken just means it never went below twenty-six degrees. It says nothing about when it was packed.
+  say: Two. Fresh chicken. It just means it never went below twenty-six degrees. Nothing about when it was packed.
 - visual: slide
   slide:
     type: myth_fact
@@ -50,7 +50,8 @@ beats:
     myth_query: meat counter
     fact_query: cattle ranch
     source: USDA FSIS final rule, Mar 18, 2024
-  say: Three. Since 2026, Product of USA on meat means born, raised, slaughtered and processed here. All of it.
+  say: Three. Product of USA on meat? As of 2026, it means born, raised, slaughtered and processed here. All of
+    it.
 - visual: slide
   slide:
     type: myth_fact
@@ -59,11 +60,11 @@ beats:
     myth_query: food packaging
     fact_query: refrigerator food
     source: USDA FSIS, Food Product Dating
-  say: And four. Best if used by? That's about flavor and quality, not safety.
+  say: And four. Best if used by. That's flavor and quality... not safety.
 - visual: cta
   screen: Which one got you?
   sub: Follow @realgroceries for Austin grocery prices.
-  say: Comment the number that got you.
+  say: Okay, which number got you?
 caption: 'Four label myths, corrected:
 
   1. Cage-free hens roam inside a barn; outdoor access isn''t required (USDA AMS).

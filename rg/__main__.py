@@ -127,7 +127,7 @@ def main(argv=None):
         for v in picks:
             os.environ["RG_ELEVENLABS_VOICE_ID"] = v["voice_id"]
             name = f"{v['name']}-{v['voice_id']}".replace(" ", "_").replace("/", "_")
-            res = render.render_reel(p, OUT / "voice-samples" / name, cfg["voice"], "elevenlabs",
+            res = render.render_reel(p, OUT / "voice-samples" / name, dict(cfg["voice"], elevenlabs_voice_id=v["voice_id"]), "elevenlabs",
                                      render.pick_track(p["id"]), cfg["music"]["under_voice_db"])
             print(f"{v['name']:<30} {v['voice_id']}  {res['seconds']}s  {res.get('voice_model')}  {v.get('labels')}")
     elif a.cmd == "make-music":

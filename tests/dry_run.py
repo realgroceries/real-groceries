@@ -76,6 +76,10 @@ def alerts_logged(data):
 
 
 def main():
+    # How It Was Raised was retired from the calendar (Dec 6) but its hold logic still needs testing:
+    # put the retired post back on the calendar for this dry run only.
+    real_cal = posts.calendar_posts
+    posts.calendar_posts = lambda: real_cal() + posts._load_dir(posts.ROOT / "content" / "retired")
     real_data = ROOT / "data"
     live_files_before = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     cfg = config.load()
@@ -302,6 +306,7 @@ def main():
     os.environ.update(RG_VOICE_ENGINE="elevenlabs", RG_ELEVENLABS_VOICE_ID="testvoice123")
     real_req = tts._eleven_request
     tts._eleven_request = _fake_eleven  # stand-in for the ElevenLabs API, no network
+    cfg_saved, cfg = cfg, dict(cfg, voice=dict(cfg["voice"], elevenlabs_voice_id="testvoice123"))  # config wins over env
     try:
         dates = pipeline.revoice(cfg, False, fb2, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
         still_queued = old_id in fb2.queue  # old post stays until the new render is ready
@@ -318,6 +323,7 @@ def main():
               f"{reel_key}: {old_id} -> {e_new['buffer_id']}")
     finally:
         tts._eleven_request = real_req
+        cfg = cfg_saved
         for k, v in env_before.items():
             os.environ.pop(k, None) if v is None else os.environ.__setitem__(k, v)
 

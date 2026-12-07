@@ -6,7 +6,7 @@ series: smart_tip
 topic: The holiday dinner receipt, line by line (AFBF survey)
 hooks:
 - style: number
-  say: Here's the $58.63 holiday dinner receipt, line by line.
+  say: I went through the whole holiday dinner receipt, line by line.
   screen: The $58.63 dinner receipt
 - style: question
   say: Which item on the holiday dinner receipt costs the most after turkey?
@@ -34,7 +34,7 @@ beats:
   - label: Dinner rolls
     value: 3.81
   source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
-  say: So after the turkey, pumpkin pie mix and sweet potatoes cost the most. Both a little over four bucks.
+  say: After the turkey? Pumpkin pie mix and sweet potatoes. Both a little over four bucks.
 - visual: bars
   screen: The small stuff
   data:
@@ -50,15 +50,15 @@ beats:
   - label: Veggie tray
     value: 1.31
   source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
-  say: Cranberries? Up almost nine percent. But pie crusts, peas and whipping cream actually went down a bit.
+  say: Cranberries jumped almost nine percent. But pie crusts, peas, whipping cream... actually went down.
 - visual: fact
   kicker: Add a ham
   screen: $81.72 with ham, potatoes, green beans
-  say: Add a ham, potatoes and green beans and the bill goes to eighty-one seventy-two.
+  say: Now add a ham, potatoes and green beans, and you're at eighty-one seventy-two.
 - visual: cta
   screen: 'Comment: should we price this in Austin?'
   sub: Follow @realgroceries for Austin grocery prices.
-  say: Want us to price this exact list at Austin stores? Comment yes.
+  say: Want me to price this exact list at Austin stores? Comment yes.
 caption: 'Farm Bureau''s holiday dinner for 10, line by line: 16-lb turkey $23.68, pumpkin pie mix $4.24, sweet
   potatoes $4.20, milk $4.05, stuffing $3.91, rolls $3.81, misc $3.84, pie crusts $3.28, cranberries $2.48, peas
   $1.99, whipping cream $1.84, veggie tray $1.31. Total $58.63.

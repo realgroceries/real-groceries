@@ -6,7 +6,7 @@ series: smart_tip
 topic: Cost per 20 g of protein at H-E-B SoCo, tier list
 hooks:
 - style: question
-  say: Ranking H-E-B protein by price. Chicken isn't the cheapest.
+  say: Okay, chicken breast is not the cheap protein I thought it was.
   screen: Cheapest protein at H-E-B
 - style: number
   say: 25 cents vs $1.49 for the same 20 grams of protein.
@@ -58,7 +58,7 @@ beats:
         value: $1.49
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 0
-  say: Okay, so we priced eight protein foods at the South Congress H-E-B, using each label's protein.
+  say: I looked up eight protein foods at the South Congress H-E-B and did the math on twenty grams each.
 - visual: slide
   slide:
     type: tier
@@ -67,7 +67,7 @@ beats:
     rows: *id001
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 1
-  say: S tier? Dry pinto beans. Twenty grams of protein for... twenty-five cents.
+  say: Top tier? Dry pinto beans. Twenty grams of protein for... twenty-five cents. Like, what.
 - visual: slide
   slide:
     type: tier
@@ -76,7 +76,7 @@ beats:
     rows: *id001
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 2
-  say: 'A tier: lentils at thirty-seven cents and peanut butter at forty.'
+  say: Lentils and peanut butter right behind, thirty-seven and forty cents.
 - visual: slide
   slide:
     type: tier
@@ -85,7 +85,7 @@ beats:
     rows: *id001
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 3
-  say: 'B tier: milk, eggs and canned tuna, all under ninety cents.'
+  say: Milk, eggs, canned tuna? All under ninety cents.
 - visual: slide
   slide:
     type: tier
@@ -94,11 +94,11 @@ beats:
     rows: *id001
     source: H-E-B SoCo online prices and Nutrition Facts, Dec 4, 2026. Price only, not a health ranking.
     show: 5
-  say: And chicken breast? It lands in C, at $1.04. Greek yogurt's down in D at $1.49.
+  say: And chicken breast... a dollar four. C tier. Greek yogurt's down at a dollar forty-nine.
 - visual: cta
   screen: Price only. Comment what to rank next
   sub: Follow @realgroceries for Austin grocery prices.
-  say: Heads up, this ranks price, not health. Comment what we should rank next.
+  say: This is just price, not health. So what should I rank next?
 caption: 'Cost per 20 g of protein at H-E-B SoCo, from each listing''s price and Nutrition Facts (Dec 4, 2026):
 
   S: dry pinto beans 25¢

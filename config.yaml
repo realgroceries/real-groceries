@@ -73,7 +73,7 @@ voice:
   engine: kokoro          # RG_VOICE_ENGINE. kokoro = free; elevenlabs = human-sounding, paid (John approves)
   voice: af_heart         # Kokoro voice
   speed: 1.05
-  elevenlabs_voice_id: null    # RG_ELEVENLABS_VOICE_ID; list choices with controls > voices
+  elevenlabs_voice_id: kdnRe2koJdOK4Ovxn2DI  # Eryn, Hyper Real (John, Dec 6). Overrides repo var RG_ELEVENLABS_VOICE_ID
   elevenlabs_model: eleven_v4  # falls back to eleven_multilingual_v2 if the API rejects it
   elevenlabs_speed: 1.0
   elevenlabs_stability: 0.35   # lower = more expressive

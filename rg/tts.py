@@ -59,7 +59,8 @@ def _eleven_request(path: str, body: dict | None = None, method: str = "POST") -
 
 
 def current_voice_id(voice_cfg: dict) -> str:
-    return os.environ.get("RG_ELEVENLABS_VOICE_ID") or voice_cfg.get("elevenlabs_voice_id") or DEFAULT_ELEVEN_VOICE
+    # config.yaml wins over the repo variable so a voice change ships with a commit (John picked Eryn, Dec 6).
+    return voice_cfg.get("elevenlabs_voice_id") or os.environ.get("RG_ELEVENLABS_VOICE_ID") or DEFAULT_ELEVEN_VOICE
 
 
 _model_ok: dict[str, bool] = {}
@@ -73,7 +74,7 @@ def _settings(vc: dict) -> dict:
 
 
 TAG_MODELS = {"eleven_v3", "eleven_v4"}  # models that take inline delivery tags like [casual]
-DELIVERY_TAG = "[casual] "  # John, Dec 6: the voice sounded too AI; a relaxed read sounds more human
+DELIVERY_TAG = "[conversational] "  # John, Dec 6: the voice sounded too AI; a conversational read sounds human
 
 
 def _models(vc: dict) -> list[str]:

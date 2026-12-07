@@ -6,7 +6,7 @@ series: smart_tip
 topic: 'Guess the price: H-E-B butter vs I Can''t Believe It''s Not Butter'
 hooks:
 - style: question
-  say: Real butter or the spread. Guess which costs less.
+  say: Okay, I need to talk about butter.
   screen: Guess which costs less
 - style: myth
   say: The spread isn't the cheap option right now.
@@ -52,7 +52,8 @@ beats:
       - Vitamins (E, D2, A, B12)
       - Beta Carotene (Color)
     source: H-E-B SoCo online prices, Dec 4, 2026
-  say: Okay. A pound of H-E-B salted butter, or a tub of I Can't Believe It's Not Butter. Which one costs less?
+  say: So I looked up the South Congress H-E-B, and... the tub of I Can't Believe It's Not Butter? It's the pricier
+    one.
 - visual: slide
   slide:
     type: labels
@@ -73,18 +74,19 @@ beats:
       ingredients: *id002
       hi: false
     source: H-E-B SoCo online prices, Dec 4, 2026; butter on a price cut, was $3.98.
-  say: So the butter's $3.58 on a price cut. The spread's $3.97 for fifteen ounces. Butter wins, per ounce.
+  say: Three ninety-seven, for fifteen ounces. A whole pound of real H-E-B butter? Three fifty-eight. Okay, it's
+    on a price cut, but still.
 - visual: slide
   slide:
     type: text
     title: Read the first ingredient
     body: The butter starts with cream. The spread starts with water, then oils.
     source: Ingredients in label order, by weight (21 CFR 101.4)
-  say: And look at the first ingredient. Butter starts with cream. The spread? Water.
+  say: And flip them over. The butter starts with cream. The spread starts with... water.
 - visual: cta
   screen: Comment what we compare next
   sub: Follow @realgroceries for Austin grocery prices.
-  say: Comment what we should compare next.
+  say: So which one's in your fridge right now?
 caption: 'H-E-B Sweet Cream Salted Butter: $3.58 on a price cut (was $3.98), 22¢ an ounce, 2 ingredients. I Can''t
   Believe It''s Not Butter! Original: $3.97, 26¢ an ounce, 8 ingredients.
 

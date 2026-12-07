@@ -6,7 +6,7 @@ series: smart_tip
 topic: Same 5-item cart at H-E-B SoCo, Walmart Ben White and Central Market North Lamar
 hooks:
 - style: question
-  say: Same cart. Three Austin stores. Guess the cheapest.
+  say: I put the same five groceries in three Austin carts. Guess who won.
   screen: Same cart, 3 Austin stores
 - style: number
   say: Five groceries, three stores, $1.11 apart.
@@ -65,8 +65,7 @@ beats:
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
     show: 0
     show_totals: false
-  say: Okay, five items. We priced them online at the South Congress H-E-B, the Ben White Walmart, and Central Market
-    on North Lamar.
+  say: South Congress H-E-B, the Ben White Walmart, and Central Market on North Lamar. Same five items, online prices.
 - visual: slide
   slide:
     type: cart
@@ -77,7 +76,8 @@ beats:
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
     show: 2
     show_totals: false
-  say: Jif is $2.98 everywhere. Vital Farms eggs are $6.57 at H-E-B and Walmart, and $7.46 at Central Market.
+  say: Jif? Two ninety-eight everywhere. Vital Farms eggs, six fifty-seven at H-E-B and Walmart... seven forty-six
+    at Central Market.
 - visual: slide
   slide:
     type: cart
@@ -88,7 +88,7 @@ beats:
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
     show: 5
     show_totals: false
-  say: Walmart wins milk by a few cents. Bananas are fifty cents a pound at both big stores.
+  say: Walmart wins milk by a few cents. Bananas, fifty cents a pound at both big stores.
 - visual: slide
   slide:
     type: cart
@@ -99,18 +99,19 @@ beats:
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
     show: 5
     show_totals: true
-  say: So... Walmart, $19.75. H-E-B, $20.02. Central Market, $20.86. That's a $1.11 spread.
+  say: So the totals. Walmart, nineteen seventy-five. H-E-B, twenty oh two. Central Market, twenty eighty-six. Honestly?
+    A dollar eleven apart.
 - visual: slide
   slide:
     type: text
     title: H-E-B milk, cheaper at Central Market
     body: The same H-E-B gallon was $3.89 at Central Market North Lamar and $3.99 at H-E-B SoCo.
     source: 'Online prices, Dec 4, 2026: H-E-B SoCo, Walmart E Ben White, Central Market N Lamar. Prices change.'
-  say: Oh, and the H-E-B gallon of milk? Ten cents cheaper at Central Market than at H-E-B.
+  say: Oh, and the funny part. H-E-B's own gallon of milk was ten cents cheaper at Central Market than at H-E-B.
 - visual: cta
   screen: Comment your store and what to add
   sub: Follow @realgroceries for Austin grocery prices.
-  say: Comment your store and what we should add to the cart.
+  say: Where do you shop? Tell me what to add to the cart.
 caption: 'Same 5 items, online prices with an Austin store picked on each site (Dec 4, 2026, about 9:40 PM):
 
   Jif Creamy 16 oz: $2.98 / $2.98 / $2.98

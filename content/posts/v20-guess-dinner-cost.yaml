@@ -6,7 +6,7 @@ series: smart_tip
 topic: 'Guess the price: holiday dinner for 10 (AFBF survey)'
 hooks:
 - style: question
-  say: Turkey dinner for 10. Guess what it cost this year.
+  say: Okay, guess what a turkey dinner for ten cost this year.
   screen: Guess what dinner for 10 cost
 - style: number
   say: $5.86 a person for the whole turkey dinner.
@@ -23,11 +23,11 @@ beats:
 - visual: fact
   kicker: Guess
   screen: $45? $60? $75?
-  say: Okay. Turkey, stuffing, rolls, sweet potatoes, cranberries and pie, for ten people. Guess the total.
+  say: Turkey, stuffing, rolls, sweet potatoes, cranberries, pie. Ten people. Lock in your guess.
 - visual: fact
   kicker: The answer
   screen: $58.63 for 10 people
-  say: Farm Bureau's survey says... fifty-eight sixty-three. That's about five eighty-six a person.
+  say: Farm Bureau says... fifty-eight sixty-three. That's like five eighty-six a person.
 - visual: bars
   screen: Same dinner by region
   data:
@@ -41,15 +41,15 @@ beats:
   - label: Northeast
     value: 61.57
   source: AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)
-  say: And the South, where Texas sits, was the cheapest region, at fifty-four thirty-three.
+  say: And the South, so us, was the cheapest region. Fifty-four thirty-three.
 - visual: fact
   kicker: Biggest line
   screen: '16-lb turkey: $23.68'
-  say: The turkey is the biggest line. Sixteen pounds was twenty-three sixty-eight, up about ten percent.
+  say: The turkey's the big one. Sixteen pounds, twenty-three sixty-eight. Up about ten percent.
 - visual: cta
   screen: Comment your guess before the answer
   sub: Follow @realgroceries for Austin grocery prices.
-  say: Comment what you guessed. Follow for Austin grocery prices.
+  say: Be honest, what did you guess?
 caption: 'Farm Bureau''s classic holiday dinner for 10: $58.63, about $5.86 a person, up more than 6% from 2025.
   South $54.33, Midwest $56.89, West $58.74, Northeast $61.57. 16-lb turkey $23.68.
 
