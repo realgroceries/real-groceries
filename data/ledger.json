@@ -748,16 +748,17 @@
   "updated_at_utc": "2026-12-07T10:59:22+00:00"
  },
  "2026-12-14:B": {
-  "buffer_id": "6b16918aab59367380108189",
+  "buffer_id": "6b16aecd4f61affd2002709c",
   "channel": "instagram",
-  "content_hash": "fa9bbaebde1358b1",
+  "content_hash": "bf37a409f554cca8",
   "due_at_utc": "2026-12-15T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-14-B.json",
-  "post_id": "e01-pack-date",
+  "post_id": "d12b-preorder-how-it-works",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-15T02:00:00.000Z",
-  "tiktok_id": "6b16918b7efd394917f3b711",
-  "updated_at_utc": "2026-12-07T10:59:23+00:00"
+  "tiktok_id": "6b16aecd0fbab4e7e1bb5cc5",
+  "updated_at_utc": "2026-12-07T13:04:14+00:00"
  },
  "2026-12-14:C": {
   "buffer_id": "6b16918b84562ca6f2e8c9a9",

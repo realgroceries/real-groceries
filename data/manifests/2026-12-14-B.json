@@ -2,120 +2,102 @@
  "key": "2026-12-14:B",
  "date": "2026-12-14",
  "slot": "B",
- "post_id": "e01-pack-date",
+ "post_id": "d12b-preorder-how-it-works",
  "format": "reel",
- "series": "evergreen",
- "topic": "Read the pack date on an egg carton",
+ "series": "farm_price",
+ "topic": "How farm preorders work near Austin: cutoffs, pickup, fees",
  "hook_index": 0,
- "hook_reason": "fixed in post file",
+ "hook_reason": "rotating styles until there is enough data",
  "hook": {
-  "style": "number",
-  "say": "The 3-digit code on your egg carton is a date",
-  "screen": "The 3-digit code on your egg carton is a date"
+  "style": "question",
+  "say": "How do farm preorders work in Austin?",
+  "screen": "How do farm preorders work in Austin?"
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "The 3-digit code on your egg carton is a date",
-   "screen": "The 3-digit code on your egg carton is a date"
+   "style": "question",
+   "say": "How do farm preorders work in Austin?",
+   "screen": "How do farm preorders work in Austin?"
   },
   {
-   "style": "question",
-   "say": "How old are the eggs in your fridge?",
-   "screen": "How old are the eggs in your fridge?"
+   "style": "number",
+   "say": "Order by Friday. Pick up Saturday. Here's how.",
+   "screen": "Order by Friday. Pick up Saturday. Here's how."
   },
   {
    "style": "warning",
-   "say": "Check this number before you buy eggs",
-   "screen": "Check this number before you buy eggs"
+   "say": "Miss the cutoff, miss the eggs",
+   "screen": "Miss the cutoff, miss the eggs"
   }
  ],
- "caption": "The 3-digit number on a USDA-graded egg carton is the pack date: the day of the year the eggs were packed (001 = Jan 1). Sell-by/exp dates are optional; if present, they can't be more than 30 days after packing.\n\nSave this and check your fridge.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "How farm preorders work around Austin. Always confirm the cutoff on the farm's own page.\n\nGet the free Austin guide from the link in bio.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "slideshow",
  "ai_voice": false,
  "first_comment": null,
- "cta": "Save this and check your fridge.",
+ "cta": "Get the free Austin guide from the link in bio.",
  "beats": null,
  "slides": [
   {
    "type": "cover",
    "title": "",
-   "sub": "How to read the pack date"
+   "sub": "Cutoffs, pickup spots and fees"
   },
   {
-   "type": "text",
-   "title": "Find the 3-digit number",
-   "body": "On USDA-graded cartons, it's the day of the year the eggs were packed. 001 is January 1. 365 is December 31.",
-   "source": "USDA AMS shell egg Q&A"
-  },
-  {
-   "type": "compare",
-   "title": "Examples",
-   "cards": [
+   "type": "list",
+   "title": "What to check before you order",
+   "items": [
     {
-     "label": "Code 032",
-     "price": "Feb 1",
-     "unit": "packed"
+     "text": "Order cutoff day and time"
     },
     {
-     "label": "Code 336",
-     "price": "Dec 2",
-     "unit": "packed (2026)",
-     "hi": true
+     "text": "Pickup location and window"
+    },
+    {
+     "text": "Minimum order or delivery fee"
+    },
+    {
+     "text": "Price per dozen or per pound"
     }
    ]
   },
   {
    "type": "text",
-   "title": "Sell-by and exp dates",
-   "body": "They're optional. When a carton has one, it can be no more than 30 days after the pack date.",
-   "source": "USDA FSIS, shell eggs from farm to table"
+   "title": "Example: Richardson Farms",
+   "body": "Order by Friday noon; Saturday pickup at Barton Creek Farmers Market. No minimum or fee listed. $8.00/dozen.",
+   "source": "richardsonfarms.com/order-form, checked Dec 7, 2026"
   },
   {
    "type": "cta",
-   "title": "Save this and check your fridge",
-   "body": "Follow @realgroceries for Austin grocery prices."
+   "title": "Want weekly pickup details?",
+   "body": "Free Austin guide: link in bio."
   }
  ],
  "sources": [
   {
-   "id": "pack",
-   "text": "pack date day-of-year",
-   "type": "definition",
+   "id": "rich",
+   "text": "Richardson details",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
-    }
-   ]
-  },
-  {
-   "id": "sellby",
-   "text": "sell-by max 30 days after pack",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+     "url": "https://richardsonfarms.com/order-form/",
+     "checked": "2026-12-07",
+     "kind": "farm_storefront",
+     "evidence": "Live fetch Dec 7, 2026 (page modified 2026-05-14): Free Range Chicken Eggs $8.00/dozen, 1 dozen large brown eggs, 1-6 dozen, not marked sold out. 'All orders MUST be placed by 12 pm (noon) on Friday, for a Saturday pick-up.' Pickup at Barton Creek Farmer's Market (Sat 9am-1pm, 2901 S Capital of Texas Hwy), Wolf Ranch Georgetown, or the Rockdale farm store. No minimum, delivery fee or deposit stated."
     }
    ]
   }
  ],
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/e01-pack-date.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works.mp4"
  ],
  "due_at_utc": "2026-12-15T02:00:00.000Z",
- "content_hash": "fa9bbaebde1358b1",
- "swapped_from": "d12b-preorder-how-it-works",
- "swap_reason": "open verification gap: Re-check Richardson Farms price, cutoff and pickup within 7 days of posting; rich: price evidence is 12 days old (max 7)",
+ "content_hash": "bf37a409f554cca8",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/e01-pack-date.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/cover.jpg",
-  "seconds": 25.3,
+  "seconds": 18.6,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "music": "bed-01.mp3"

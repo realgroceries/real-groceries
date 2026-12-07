@@ -912,3 +912,48 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-07T10:59:22+00:00,live,2026-12-14,B,e01-pack-date,reel,evergreen,scheduled,6b16918aab59367380108189,2026-12-15T02:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,
 2026-12-07T10:59:23+00:00,live,2026-12-14,B,e01-pack-date,,,tiktok_scheduled,6b16918b7efd394917f3b711,2026-12-15T02:00:00.000Z,,,,
 2026-12-07T10:59:23+00:00,live,2026-12-14,C,c12-two-hour-rule,reel,smart_tip,scheduled,6b16918b84562ca6f2e8c9a9,2026-12-15T00:00:00.000Z,,2 hours on the table,dee662a93710b29a,
+2026-12-07T13:03:12+00:00,live,2026-12-14,B,e01-pack-date,,,revoice_marked,6b16918aab59367380108189,,,,,calendar now has d12b-preorder-how-it-works
+2026-12-07T13:03:12+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-09,B,v18-plates-under-2,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:12+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-12,A,v20-guess-dinner-cost,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:13+00:00,live,2026-12-14,A,d12a-brown-vs-white,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:03:18+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,slideshow,farm_price,prepared,,2026-12-15T02:00:00.000Z,,How do farm preorders work in Austin?,bf37a409f554cca8,
+2026-12-07T13:03:18+00:00,live,2026-12-14,C,c12-two-hour-rule,,,skip_already_handled,,,,,,scheduled
+2026-12-07T13:04:09+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,skip_duplicate,6b16220ae32eb2caf20a7975,,,,,already in Buffer
+2026-12-07T13:04:09+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,skip_duplicate,6b139895440ea314296003dc,,,,,already in Buffer
+2026-12-07T13:04:09+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,skip_duplicate,6b16220bc54b0ff2c97ad761,,,,,already in Buffer
+2026-12-07T13:04:09+00:00,live,2026-12-09,A,v05-guess-butter,,,skip_duplicate,6b16220dc54b0ff2c97ad7f4,,,,,already in Buffer
+2026-12-07T13:04:09+00:00,live,2026-12-09,B,v18-plates-under-2,,,skip_duplicate,6b1472b46f7991d6c5dd3bae,,,,,already in Buffer
+2026-12-07T13:04:09+00:00,live,2026-12-09,C,c07-product-of-usa,,,skip_duplicate,6b16220ec54b0ff2c97ad8a5,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-10,A,v03-four-label-myths,,,skip_duplicate,6b162210214dac0209326361,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,skip_duplicate,6b13a5d9791eaf0af256444d,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-10,C,c08-fresh-chicken,,,skip_duplicate,6b162211e32eb2caf20a7ccf,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,skip_duplicate,6b1622131a952c2c3843a635,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_duplicate,6b1472b81c202fc1dc1e995d,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b162214214dac02093266b7,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-12,A,v20-guess-dinner-cost,,,skip_duplicate,6b162216e32eb2caf20a8249,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_duplicate,6b13eb2eef6176db34eb7ed4,,,,,already in Buffer
+2026-12-07T13:04:10+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,skip_duplicate,6b162218c54b0ff2c97add79,,,,,already in Buffer
+2026-12-07T13:04:11+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_duplicate,6b16221933eb5c4cdc676141,,,,,already in Buffer
+2026-12-07T13:04:11+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_duplicate,6b153ce1b4760ec00e6d48c2,,,,,already in Buffer
+2026-12-07T13:04:11+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,skip_duplicate,6b16221b214dac020932691f,,,,,already in Buffer
+2026-12-07T13:04:11+00:00,live,2026-12-14,A,d12a-brown-vs-white,,,skip_duplicate,6b16918a3564661f451cd651,,,,,already in Buffer
+2026-12-07T13:04:12+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,revoice_replaced,6b16918aab59367380108189,,,,,old-voice post removed; new render queued next
+2026-12-07T13:04:13+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,reel,farm_price,scheduled,6b16aecd4f61affd2002709c,2026-12-15T02:00:00.000Z,,How do farm preorders work in Austin?,bf37a409f554cca8,
+2026-12-07T13:04:14+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,tiktok_scheduled,6b16aecd0fbab4e7e1bb5cc5,2026-12-15T02:00:00.000Z,,,,
+2026-12-07T13:04:14+00:00,live,2026-12-14,C,c12-two-hour-rule,,,skip_duplicate,6b16918b84562ca6f2e8c9a9,,,,,already in Buffer
