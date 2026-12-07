@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Market-day map | Real Groceries Austin</title>
+<meta name="description" content="Pick a day and see which Austin farmers markets, farm stands and farm pickup spots are open. Days, hours and addresses checked with each organizer.">
+<meta name="theme-color" content="#1F5E3B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="What's open today? Austin market-day map">
+<meta property="og:description" content="Austin farmers markets, farm stands and pickup spots by day of the week. Free, no signup.">
+<meta property="og:image" content="https://realgroceries.github.io/real-groceries/avatar.png">
+<link rel="icon" href="../avatar.png">
+<link rel="apple-touch-icon" href="../avatar.png">
+<link rel="preload" href="../fonts/InterDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="leaflet/leaflet.css">
+<style>
+  @font-face { font-family: "Inter Display"; font-weight: 900; font-display: swap; src: url(../fonts/InterDisplay-Black.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(../fonts/Inter-Regular.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 600 700; font-display: swap; src: url(../fonts/Inter-SemiBold.woff2) format("woff2"); }
+  :root {
+    --field: #1F5E3B; --cream: #FFF6E5; --tomato: #E2482D; --butter: #F6C94C;
+    --ink: #1B1B1B; --sage: #DCE8D2; --muted: #5a5a52; --line: rgba(27,27,27,.1);
+    --display: "Inter Display", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --r: 20px;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--cream); color: var(--ink); overflow-x: clip;
+         font: 400 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+         padding-bottom: env(safe-area-inset-bottom); }
+  a { color: inherit; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 18px; }
+
+  .top { position: sticky; top: 0; z-index: 1000; background: var(--field); color: var(--cream); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .brand img { width: 34px; height: 34px; border-radius: 50%; }
+  .brand small { display: block; font-weight: 400; font-size: 12px; opacity: .75; line-height: 1.1; }
+  .pill-btn { display: inline-flex; align-items: center; min-height: 36px; background: var(--butter); color: var(--ink);
+              font-weight: 700; font-size: 14px; text-decoration: none; padding: 8px 14px; border-radius: 999px; }
+
+  .hero { background: var(--field); color: var(--cream); padding: 14px 0 18px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; width: 200px; height: 200px; border-radius: 50%;
+                 background: var(--tomato); right: -90px; top: -110px; }
+  .tag { display: inline-block; background: var(--butter); color: var(--ink); font: 900 12px/1 var(--display);
+         letter-spacing: .06em; text-transform: uppercase; padding: 8px 12px; border-radius: 999px; position: relative; z-index: 1; }
+  h1 { font: 900 clamp(30px, 9vw, 46px)/1.02 var(--display); letter-spacing: -.02em; margin: 12px 0 8px; position: relative; z-index: 1; }
+  h1 em { font-style: normal; color: var(--butter); }
+  .lede { margin: 0 0 14px; opacity: .92; position: relative; z-index: 1; }
+
+  .days { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 6px; position: relative; z-index: 1; }
+  .days button { appearance: none; border: 1.5px solid rgba(255,246,229,.35); background: rgba(255,246,229,.08); color: var(--cream);
+                 border-radius: 14px; min-height: 58px; padding: 6px 0 5px; font: 900 15px/1 var(--display); cursor: pointer;
+                 display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; }
+  .days button small { font: 600 11px/1 Inter, sans-serif; opacity: .8; }
+  .days button[aria-pressed="true"] { background: var(--butter); color: var(--ink); border-color: var(--butter); }
+  .days button:focus-visible { outline: 3px solid var(--cream); outline-offset: 2px; }
+  .days button .dot { width: 6px; height: 6px; border-radius: 50%; background: currentColor; opacity: 0; }
+  .days button.today .dot { opacity: 1; }
+
+  .mapcard { margin: 14px auto 0; max-width: 560px; padding: 0 18px; }
+  #map { height: clamp(280px, 46vh, 420px); border-radius: var(--r); border: 1px solid var(--line); background: var(--sage);
+         box-shadow: 0 8px 24px rgba(0,0,0,.08); z-index: 1; }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: 13px; color: var(--muted); margin: 10px 2px 0; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .sw { width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; box-shadow: 0 0 0 1px rgba(0,0,0,.25); }
+  .t-market { background: var(--field); } .t-stand { background: var(--tomato); } .t-pickup { background: var(--butter); }
+
+  .count { font: 900 22px/1.15 var(--display); margin: 20px 0 4px; }
+  .countsub { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .list { display: grid; gap: 10px; }
+  .spot { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px 14px 12px; scroll-margin-top: 70px;
+          transition: box-shadow .2s, border-color .2s; }
+  .spot.sel { border-color: var(--field); box-shadow: 0 0 0 2px var(--field); }
+  .spot .hd { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; cursor: pointer; }
+  .spot b { display: block; font-size: 17px; line-height: 1.25; }
+  .spot .where { display: block; font-size: 14px; color: var(--muted); }
+  .badge { flex: none; font: 900 11px/1 var(--display); letter-spacing: .05em; text-transform: uppercase; padding: 6px 8px; border-radius: 999px; }
+  .badge.market { background: var(--field); color: var(--cream); } .badge.stand { background: var(--tomato); color: #fff; }
+  .badge.pickup { background: var(--butter); color: var(--ink); }
+  .hours { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 10px 0 6px; font-weight: 700; white-space: nowrap; }
+  .live { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 999px; background: var(--sage); color: var(--field); }
+  .live.shut { background: #eee; color: var(--muted); }
+  .note { margin: 0 0 8px; font-size: 14px; color: #33332e; }
+  .addr { margin: 0 0 10px; font-size: 14px; }
+  .acts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .acts a { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; text-decoration: none;
+            font-weight: 700; font-size: 14px; }
+  .acts .go { background: var(--field); color: var(--cream); }
+  .acts .site { background: var(--sage); color: var(--field); }
+  .chk { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+  .chk::before { content: "✓ "; color: var(--field); font-weight: 700; }
+  .approx { color: var(--tomato); }
+
+  .slow { background: #fff; border: 1.5px dashed rgba(27,27,27,.25); border-radius: 18px; padding: 14px; font-size: 15px; }
+  .slow button { appearance: none; border: 0; background: var(--butter); color: var(--ink); font-weight: 700; font-size: 15px;
+                 min-height: 44px; padding: 0 16px; border-radius: 12px; margin-top: 10px; cursor: pointer; }
+
+  .tell { background: var(--field); color: var(--cream); border-radius: var(--r); padding: 18px; margin: 26px 0 8px; }
+  .tell h2 { font: 900 24px/1.1 var(--display); margin: 0 0 6px; }
+  .tell p { margin: 0 0 12px; opacity: .92; }
+  .tell a { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; background: var(--butter);
+            color: var(--ink); text-decoration: none; font-weight: 700; font-size: 16px; }
+  footer { font-size: 13px; color: var(--muted); padding: 8px 0 28px; }
+  footer a { color: var(--field); font-weight: 600; }
+
+  .pin { width: 22px; height: 22px; border-radius: 50%; border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); }
+  .pin.sel { transform: scale(1.35); box-shadow: 0 0 0 3px var(--ink), 0 2px 8px rgba(0,0,0,.4); }
+  .leaflet-container { font: 14px/1.4 Inter, system-ui, sans-serif; }
+  .leaflet-popup-content b { display: block; font-size: 15px; }
+  @media (prefers-reduced-motion: reduce) { .spot { transition: none; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../" data-tap="map-back"><img src="../avatar.png" alt="" width="34" height="34"><span>Real Groceries<small>&larr; Back to the guide</small></span></a>
+    <a class="pill-btn" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="map-follow">Follow</a>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Market-day map</span>
+    <h1>What's open on <em id="dayname">Saturday</em>?</h1>
+    <p class="lede">Austin farmers markets, farm stands and farm pickup spots. Pick a day.</p>
+    <div class="days" id="days" role="group" aria-label="Day of the week"></div>
+  </div>
+</header>
+
+<div class="mapcard">
+  <div id="map" role="region" aria-label="Map of spots open on the chosen day"></div>
+  <div class="legend">
+    <span><i class="sw t-market"></i>Farmers market</span>
+    <span><i class="sw t-stand"></i>Farm stand</span>
+    <span><i class="sw t-pickup"></i>Preorder pickup</span>
+  </div>
+</div>
+
+<main class="wrap">
+  <p class="count" id="count" aria-live="polite"></p>
+  <p class="countsub" id="countsub"></p>
+  <div class="list" id="list"></div>
+
+  <section class="tell">
+    <h2>Know a market or farm stand we missed?</h2>
+    <p>DM us the name. We check the days and hours with the farm or organizer, then add it to the map.</p>
+    <a href="https://ig.me/m/realgroceries" rel="noopener" data-tap="map-dm-missing">DM us on Instagram</a>
+  </section>
+
+  <footer>
+    <p>Days, hours and addresses checked on each organizer's or farm's own site on <b id="checked"></b>. Hours change for holidays and weather, so tap <b>Source</b> before you go. Pins marked &ldquo;approximate&rdquo; were placed by hand; Directions uses the street address.</p>
+    <p>Independent. Not affiliated with any market or farm. Map data &copy; OpenStreetMap contributors.</p>
+  </footer>
+</main>
+
+<script src="spots.js"></script>
+<script src="../tap.js"></script>
+<script src="leaflet/leaflet.js"></script>
+<script>
+{
+  const SPOTS = window.RG_SPOTS || [];
+  const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
+  const SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+  const ORDER = [1, 2, 3, 4, 5, 6, 0];
+  const TYPES = { market: "Market", stand: "Farm stand", pickup: "Pickup" };
+  const COLORS = { market: "#1F5E3B", stand: "#E2482D", pickup: "#F6C94C" };
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  document.getElementById("checked").textContent = window.RG_CHECKED || "";
+
+  // "Now" in Austin, whatever the visitor's own time zone.
+  const austinNow = () => {
+    const p = {};
+    new Intl.DateTimeFormat("en-US", { timeZone: "America/Chicago", year: "numeric", month: "numeric", day: "numeric",
+      hour: "numeric", minute: "numeric", hourCycle: "h23" }).formatToParts(new Date()).forEach((x) => { p[x.type] = x.value; });
+    const d = new Date(+p.year, +p.month - 1, +p.day);
+    return { date: d, dow: d.getDay(), mins: (+p.hour % 24) * 60 + +p.minute };
+  };
+  const now = austinNow();
+  const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
+  const fmt = (t) => { let [h, m] = t.split(":").map(Number); const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return h + (m ? ":" + String(m).padStart(2, "0") : "") + ap; };
+  const hoursText = (s) => fmt(s.open) + "–" + fmt(s.close);
+
+  // Next date (from today, Austin time) that falls on day `dow`.
+  const nextDate = (dow) => { const d = new Date(now.date); d.setDate(d.getDate() + ((dow - now.dow + 7) % 7)); return d; };
+  const nthOfMonth = (d) => Math.ceil(d.getDate() / 7);
+  const monthDay = (d) => d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  // Next date the nth-weekday spot runs, on or after `from`.
+  const nextNth = (s, from) => { const d = new Date(from); for (let i = 0; i < 70; i++) { if (d.getDay() === s.nth.day && nthOfMonth(d) === s.nth.n) return d; d.setDate(d.getDate() + 1); } return null; };
+
+  const opensOn = (s, dow) => s.days ? s.days.includes(dow) : s.nth.day === dow;
+  const spotsFor = (dow) => SPOTS.filter((s) => opensOn(s, dow));
+
+  let day = now.dow, sel = null;
+  const h = (location.hash || "").slice(1).toLowerCase();
+  const hi = SHORT.findIndex((x) => x.toLowerCase() === h);
+  if (hi >= 0) day = hi;
+
+  // Day buttons
+  const daysEl = document.getElementById("days");
+  daysEl.innerHTML = ORDER.map((d) => '<button type="button" data-d="' + d + '" class="' + (d === now.dow ? "today" : "") + '" aria-label="' + DAYS[d] + (d === now.dow ? ", today" : "") + '">' +
+    SHORT[d] + "<small>" + spotsFor(d).length + "</small><i class=\"dot\"></i></button>").join("");
+  daysEl.addEventListener("click", (e) => { const b = e.target.closest("button"); if (!b) return; setDay(+b.dataset.d, true); });
+
+  // Map
+  let map = null, layer = null;
+  const markers = {};
+  if (window.L) {
+    map = L.map("map", { zoomControl: true, scrollWheelZoom: false, tap: true }).setView([30.30, -97.76], 10);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>' }).addTo(map);
+    layer = L.layerGroup().addTo(map);
+  } else {
+    document.getElementById("map").style.display = "none";
+  }
+
+  function card(s) {
+    let when = hoursText(s), live = "";
+    const isToday = day === now.dow;
+    if (s.nth) {
+      const nd = nextNth(s, nextDate(day));
+      when += " · " + (s.nth.n === 1 ? "1st" : s.nth.n === 2 ? "2nd" : s.nth.n === 3 ? "3rd" : s.nth.n + "th") + " " + SHORT[s.nth.day];
+      live = nd ? '<span class="live">Next: ' + esc(monthDay(nd)) + "</span>" : "";
+    } else if (isToday) {
+      const o = toMin(s.open), c = toMin(s.close);
+      if (now.mins < o) live = '<span class="live">Opens ' + fmt(s.open) + " today</span>";
+      else if (now.mins < c) live = '<span class="live">Open now</span>';
+      else live = '<span class="live shut">Closed for today</span>';
+    }
+    const dir = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(s.name + ", " + s.addr);
+    const host = s.src.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+    return '<article class="spot" id="s-' + esc(s.id) + '" data-id="' + esc(s.id) + '">' +
+      '<div class="hd" data-pick="' + esc(s.id) + '"><span><b>' + esc(s.name) + '</b><span class="where">' + esc(s.where) + "</span></span>" +
+      '<span class="badge ' + esc(s.type) + '">' + esc(TYPES[s.type]) + "</span></div>" +
+      '<div class="hours"><span>' + esc(DAYS[day]) + " " + esc(when) + "</span>" + live + "</div>" +
+      (s.note ? '<p class="note">' + esc(s.note) + "</p>" : "") +
+      '<p class="addr">' + esc(s.addr) + (s.approx ? ' <span class="approx">(pin approximate)</span>' : "") + "</p>" +
+      '<div class="acts"><a class="go" href="' + esc(dir) + '" rel="noopener" data-tap="map-dir-' + esc(s.id) + '">Directions</a>' +
+      '<a class="site" href="' + esc(s.src) + '" rel="noopener" data-tap="map-src-' + esc(s.id) + '">Source</a></div>' +
+      '<p class="chk">Checked ' + esc(window.RG_CHECKED) + " on " + esc(host) + "</p></article>";
+  }
+
+  function pinIcon(s, on) {
+    return L.divIcon({ className: "", iconSize: [22, 22], iconAnchor: [11, 11],
+      html: '<div class="pin' + (on ? " sel" : "") + '" style="background:' + COLORS[s.type] + '"></div>' });
+  }
+
+  function pick(id, fromMap) {
+    sel = id;
+    document.querySelectorAll(".spot").forEach((el) => el.classList.toggle("sel", el.dataset.id === id));
+    Object.keys(markers).forEach((k) => { const s = SPOTS.find((x) => x.id === k); markers[k].setIcon(pinIcon(s, k === id)); markers[k].setZIndexOffset(k === id ? 1000 : 0); });
+    const s = SPOTS.find((x) => x.id === id);
+    if (fromMap) {
+      const el = document.getElementById("s-" + id);
+      if (el) el.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "nearest" });
+    } else if (map && s) {
+      map.setView([s.lat, s.lng], Math.max(map.getZoom(), 13));
+      document.getElementById("map").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+    window.rgTap && window.rgTap((fromMap ? "map-pin-" : "map-card-") + id);
+  }
+
+  function setDay(d, user) {
+    day = d; sel = null;
+    document.getElementById("dayname").textContent = d === now.dow ? "today" : DAYS[d];
+    daysEl.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.d === d)));
+    const list = spotsFor(d).sort((a, b) => (a.type === "pickup") - (b.type === "pickup") || toMin(a.open) - toMin(b.open) || a.name.localeCompare(b.name));
+    const near = list.filter((s) => s.id !== "richardson");
+    document.getElementById("count").textContent = list.length + (list.length === 1 ? " spot" : " spots") + " open " + (d === now.dow ? "today (" + DAYS[d] + ")" : "on " + DAYS[d]);
+    const m = list.filter((s) => s.type === "market").length, st = list.filter((s) => s.type === "stand").length, p = list.filter((s) => s.type === "pickup").length;
+    document.getElementById("countsub").textContent = [m && m + " farmers market" + (m > 1 ? "s" : ""), st && st + " farm stand" + (st > 1 ? "s" : ""), p && p + " preorder pickup" + (p > 1 ? "s" : "")].filter(Boolean).join(" · ");
+    let html = list.map(card).join("");
+    if (near.length === 0) {
+      const busiest = ORDER.slice().sort((a, b) => spotsFor(b).length - spotsFor(a).length)[0];
+      html = '<div class="slow">Nothing in Austin itself is open on ' + DAYS[d] + 's yet. ' + DAYS[busiest] + ' has the most: ' + spotsFor(busiest).length + ' spots.' +
+        '<br><button type="button" data-go="' + busiest + '">Show ' + DAYS[busiest] + "</button></div>" + html;
+    }
+    document.getElementById("list").innerHTML = html;
+    if (map) {
+      layer.clearLayers();
+      Object.keys(markers).forEach((k) => delete markers[k]);
+      list.forEach((s) => {
+        const mk = L.marker([s.lat, s.lng], { icon: pinIcon(s, false), title: s.name, keyboard: true })
+          .bindPopup("<b>" + esc(s.name) + "</b>" + esc(s.where) + "<br>" + esc(hoursText(s)), { closeButton: false });
+        mk.on("click", () => pick(s.id, true));
+        mk.addTo(layer); markers[s.id] = mk;
+      });
+      const pts = (near.length ? near : list).map((s) => [s.lat, s.lng]);
+      if (!near.length) pts.push([30.2672, -97.7431]);
+      if (pts.length > 1) map.fitBounds(pts, { padding: [28, 28], maxZoom: 13 });
+      else if (pts.length === 1) map.setView(pts[0], 11);
+    }
+    if (user) {
+      try { history.replaceState(null, "", "#" + SHORT[d].toLowerCase()); } catch (e) {}
+      window.rgTap && window.rgTap("map-day-" + SHORT[d].toLowerCase());
+    }
+  }
+
+  document.getElementById("list").addEventListener("click", (e) => {
+    const g = e.target.closest("[data-go]"); if (g) { setDay(+g.dataset.go, true); return; }
+    const h = e.target.closest("[data-pick]"); if (h) pick(h.dataset.pick, false);
+  });
+  window.addEventListener("hashchange", () => { const i = SHORT.findIndex((x) => x.toLowerCase() === location.hash.slice(1).toLowerCase()); if (i >= 0 && i !== day) setDay(i, false); });
+  setDay(day, false);
+}
+</script>
+</body>
+</html>
