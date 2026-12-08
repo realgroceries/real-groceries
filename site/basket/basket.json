@@ -1,0 +1,160 @@
+{
+ "about": "Weekly Austin grocery basket. Same 15 items every week, read off each store's own website with that Austin store selected. Each price keeps its product, size, link and the date it was read. Costco bulk packs are scaled to the basket amount by unit price. Rules: docs/basket.md.",
+ "stores": [
+  {
+   "id": "heb",
+   "name": "H-E-B",
+   "short": "H-E-B",
+   "where": "South Congress",
+   "site": "heb.com",
+   "price_kind": "online price, SoCo store selected"
+  },
+  {
+   "id": "walmart",
+   "name": "Walmart",
+   "short": "Walmart",
+   "where": "E Ben White",
+   "site": "walmart.com",
+   "price_kind": "online price, Austin E Ben White Supercenter"
+  },
+  {
+   "id": "costco",
+   "name": "Costco",
+   "short": "Costco",
+   "where": "South Austin",
+   "site": "costco.com",
+   "price_kind": "Online Price, ZIP 78741; bulk sizes scaled by unit price"
+  },
+  {
+   "id": "cm",
+   "name": "Central Market",
+   "short": "Central Mkt",
+   "where": "North Lamar",
+   "site": "centralmarket.com",
+   "price_kind": "online price, North Lamar store selected"
+  }
+ ],
+ "items": [
+  {
+   "id": "eggs",
+   "label": "Eggs, large, 12",
+   "short": "Eggs",
+   "qty": 12,
+   "unit": "ct",
+   "spec": "Grade A large white eggs, 12 ct, store brand"
+  },
+  {
+   "id": "milk",
+   "label": "Whole milk, 1 gal",
+   "short": "Milk",
+   "qty": 1,
+   "unit": "gal",
+   "spec": "Whole milk, 1 gallon, store brand"
+  },
+  {
+   "id": "butter",
+   "label": "Butter, 1 lb",
+   "short": "Butter",
+   "qty": 1,
+   "unit": "lb",
+   "spec": "Salted butter, 1 lb (4 sticks), store brand"
+  },
+  {
+   "id": "bread",
+   "label": "White bread, 20 oz",
+   "short": "Bread",
+   "qty": 20,
+   "unit": "oz",
+   "spec": "White sandwich bread, about 20 oz loaf, store brand"
+  },
+  {
+   "id": "bananas",
+   "label": "Bananas, 1 lb",
+   "short": "Bananas",
+   "qty": 1,
+   "unit": "lb",
+   "spec": "Bananas, sold by the pound (Costco: per-lb price of the bag)"
+  },
+  {
+   "id": "chicken",
+   "label": "Chicken breast, 1 lb",
+   "short": "Chicken breast",
+   "qty": 1,
+   "unit": "lb",
+   "spec": "Boneless skinless chicken breast, standard pack, cheapest per lb"
+  },
+  {
+   "id": "beef",
+   "label": "Ground beef 80/20, 1 lb",
+   "short": "Ground beef",
+   "qty": 1,
+   "unit": "lb",
+   "spec": "80% lean ground beef, cheapest per lb"
+  },
+  {
+   "id": "rice",
+   "label": "White rice, 2 lb",
+   "short": "Rice",
+   "qty": 2,
+   "unit": "lb",
+   "spec": "Long-grain white rice, 2 lb bag, store brand"
+  },
+  {
+   "id": "beans",
+   "label": "Pinto beans, dry, 1 lb",
+   "short": "Pinto beans",
+   "qty": 1,
+   "unit": "lb",
+   "spec": "Dried pinto beans, 1-2 lb bag, store brand"
+  },
+  {
+   "id": "potatoes",
+   "label": "Russet potatoes, 5 lb",
+   "short": "Potatoes",
+   "qty": 5,
+   "unit": "lb",
+   "spec": "Russet potatoes, 5 lb bag"
+  },
+  {
+   "id": "onions",
+   "label": "Yellow onions, 1 lb",
+   "short": "Onions",
+   "qty": 1,
+   "unit": "lb",
+   "spec": "Yellow onions, loose by the pound or a bag's per-lb price"
+  },
+  {
+   "id": "cheese",
+   "label": "Shredded cheddar, 8 oz",
+   "short": "Shredded cheddar",
+   "qty": 8,
+   "unit": "oz",
+   "spec": "Shredded mild or sharp cheddar, 8 oz, store brand"
+  },
+  {
+   "id": "pb",
+   "label": "Peanut butter, 16 oz",
+   "short": "Peanut butter",
+   "qty": 16,
+   "unit": "oz",
+   "spec": "Creamy peanut butter, 16 oz, store brand"
+  },
+  {
+   "id": "tortillas",
+   "label": "Flour tortillas, 10 ct",
+   "short": "Tortillas",
+   "qty": 10,
+   "unit": "ct",
+   "spec": "Flour tortillas, soft taco size, store brand (priced per tortilla)"
+  },
+  {
+   "id": "coffee",
+   "label": "Ground coffee, 12 oz",
+   "short": "Coffee",
+   "qty": 12,
+   "unit": "oz",
+   "spec": "Ground coffee, medium roast, store brand"
+  }
+ ],
+ "weeks": []
+}

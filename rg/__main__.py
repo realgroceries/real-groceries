@@ -17,6 +17,7 @@
   format-samples [--post ID]      render content/samples/*.yaml (new formats) into out/format-samples/
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
   comments fetch|sync|send|cta   Instagram comments: fetch + keyword DMs + auto-thank, drafts issue, ticked replies, CTA comment on old posts
+  basket check                   validate site/basket/basket.json and list prices to double-check (docs/basket.md)
   send-summary                   send reports/weekly-summary.md to John (ntfy push + email + GitHub issue)
 """
 from __future__ import annotations
@@ -63,6 +64,19 @@ def main(argv=None):
                           "cap": cfg["budget"]["monthly_cap_usd"],
                           "evergreen_ready": sum(verify.check(p, cfg).ok for p in posts.evergreen_posts())},
                          indent=1))
+    elif a.cmd == "basket":
+        from . import basket
+        data = basket.load()
+        errs, warns = basket.validate(data), basket.warnings(data)
+        for e in errs:
+            print("ERROR", e)
+        for w in warns:
+            print("CHECK", w)
+        weeks = sorted(data.get("weeks") or [], key=lambda w: w["week"])
+        if weeks and not errs:
+            for sid, t in basket.totals(data, weeks[-1]).items():
+                print(f"{sid:<8} same {t['same_n']} items {basket.money(t['same'])}   own {t['own_n']} items {basket.money(t['own'])}")
+        sys.exit(1 if errs else 0)
     elif a.cmd == "verify":
         bad = 0
         for p in posts.calendar_posts() + posts.evergreen_posts():

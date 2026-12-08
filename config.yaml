@@ -18,6 +18,7 @@ slots:                  # fallback times; slots_by_weekday wins, and data/slot_t
   B: "18:00"
   C: "20:30"
   W: "09:00"            # Fridays only: "Open this weekend" carousel (see weekend: below)
+  K: "11:00"            # Tuesdays only: weekly Austin grocery basket carousel (see basket: below)
 # Dec 4, 2026 starting schedule (Central time). A = Reel, B = carousel, C = TikTok-only Reel.
 # IG: Buffer's 2026 study of 9.6M posts (audience local time), top times per weekday.
 # TikTok: Buffer's 2026 study of 7.1M TikTok posts. Since Dec 5 the TikTok copy of the day's Reel (A)
@@ -27,7 +28,7 @@ slots:                  # fallback times; slots_by_weekday wins, and data/slot_t
 # Instagram times once our own data shows a better hour.
 slots_by_weekday:
   mon: {A: "18:00", B: "20:00", C: "18:00"}
-  tue: {A: "15:00", B: "19:00", C: "15:00"}
+  tue: {A: "15:00", B: "19:00", C: "15:00", K: "11:00"}
   wed: {A: "12:00", B: "18:00", C: "12:00"}
   thu: {A: "09:00", B: "13:00", C: "09:00"}
   fri: {A: "06:00", B: "21:00", C: "06:00", W: "09:00"}
@@ -35,7 +36,7 @@ slots_by_weekday:
   sun: {A: "20:00", B: "21:30", C: "20:00"}
 tiktok_times_by_weekday:   # TikTok copies of the Instagram Reel (A) and carousel (B)
   mon: {A: "13:00", B: "20:00"}
-  tue: {A: "06:00", B: "19:00"}
+  tue: {A: "06:00", B: "19:00", K: "12:00"}
   wed: {A: "22:00", B: "18:00"}
   thu: {A: "13:00", B: "22:00"}
   fri: {A: "18:00", B: "21:00", W: "10:00"}
@@ -46,6 +47,12 @@ weekend:                # Friday "Open this weekend" post from the market-day ma
   max_age_days: 14      # a spot's hours must have been checked within this many days of the Sunday
   holiday_max_age_days: 7   # weekends touching Dec 24 - Jan 1
   min_spots: 4          # fewer fresh spots than this: no post that week, and an alert
+basket:                 # weekly Austin grocery basket (rg/basket.py, site/basket/, docs/basket.md; Dec 8 2026)
+  enabled: true         # adds slot K on basket weekday: Instagram carousel 11 AM + TikTok photo post noon
+  weekday: tue          # prices are checked Sundays (scheduled task); the Monday 4 AM run queues Tuesday's post
+  max_age_days: 4       # newest price check must be this fresh on the post date, or no post that week
+  min_stores: 3         # stores with prices needed for a post
+  min_items: 10         # items priced at every one of those stores needed for a post
 time_tuning:
   min_posts_per_hour: 2   # an hour needs this many 48 h snapshots before it counts
   min_lift: 1.2           # best hour must beat the slot's median reach by 20%...
@@ -115,10 +122,11 @@ link_cta:
     GUIDE: our free Austin grocery guide
     EGGS: our free Austin local egg guide
     MEAT: our free Austin local meat guide
+    BASKET: our free Austin grocery basket tracker
   guide_when: "[$¢]|\\bprices?\\b|\\bcosts?\\b|\\bcheap"   # posts quoting prices offer the GUIDE instead
   ig_suffix: "It's also the link in our bio."
   tiktok_suffix: ""            # TikTok personal accounts get a bio link at 1,000 followers; add "It's the link in our bio." then
-  # A post can pick its keyword with cta_keyword: GUIDE (or EGGS / MEAT for posts about buying local eggs / meat), or turn the line off with link_cta: false.
+  # A post can pick its keyword with cta_keyword: GUIDE (or EGGS / MEAT for posts about buying local eggs / meat, BASKET for basket posts), or turn the line off with link_cta: false.
   # Other "Comment GUIDE/MAP" or "link in bio" CTA lines are dropped so each post asks once.
 
 # ---- Comments --------------------------------------------------------------
@@ -145,6 +153,10 @@ comments:
       dm: "Here's where to buy local beef, chicken and pork around Austin, ranked by price per pound next to H-E-B, with how to buy (market, preorder, delivery): https://realgroceries.github.io/real-groceries/meat/  Every price checked on the farm's own site. Our free grocery guide is here: https://realgroceries.github.io/real-groceries/"
       public: "Sent you a DM with the meat guide! It's also the link in our bio."
       fallback: "Here's the local meat guide: realgroceries.github.io/real-groceries/meat (also the link in our bio)."
+    BASKET:
+      dm: "Here's the free Austin grocery basket tracker: the same 15 groceries priced every week at H-E-B, Walmart, Costco and Central Market, charted week by week. https://realgroceries.github.io/real-groceries/basket/  Our free grocery guide is here: https://realgroceries.github.io/real-groceries/"
+      public: "Sent you a DM with the basket tracker! It's also the link in our bio."
+      fallback: "Here's the basket tracker: realgroceries.github.io/real-groceries/basket (also the link in our bio)."
     LINK:
       same_as: MAP
   # Published posts whose caption has no link CTA get one comment from us with link_cta.text.
