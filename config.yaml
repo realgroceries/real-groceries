@@ -80,6 +80,12 @@ voice:
   voice: af_heart         # Kokoro voice
   speed: 1.05
   elevenlabs_voice_id: kdnRe2koJdOK4Ovxn2DI  # Eryn, Hyper Real (John, Dec 6). Overrides repo var RG_ELEVENLABS_VOICE_ID
+  elevenlabs_voice_pool:   # John, Dec 8 2026: "All voices are good". New Reels rotate through these by date and slot;
+    - kdnRe2koJdOK4Ovxn2DI # Eryn - Hyper Real
+    - OF8aycveTXJGiYWzf5IN # Wyman - Conversational, Relaxed, Podcast
+    - CJwaa6QLx3f9LXu0uBeq # Easton - Calm & Friendly Authentic Male
+    - 1TpbWaJ30f9Hwyf07tsg # Jada - Rich, Warm
+                            # an empty list = always elevenlabs_voice_id. Queued Reels in any pool voice are never re-voiced.
   elevenlabs_model: eleven_v4  # falls back to eleven_multilingual_v2 if the API rejects it
   elevenlabs_speed: 1.0
   elevenlabs_stability: 0.35   # lower = more expressive

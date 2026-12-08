@@ -63,6 +63,25 @@ def current_voice_id(voice_cfg: dict) -> str:
     return voice_cfg.get("elevenlabs_voice_id") or os.environ.get("RG_ELEVENLABS_VOICE_ID") or DEFAULT_ELEVEN_VOICE
 
 
+def voice_pool(voice_cfg: dict) -> list[str]:
+    return [v for v in (voice_cfg.get("elevenlabs_voice_pool") or []) if v]
+
+
+def pick_voice(voice_cfg: dict, key: str) -> str:
+    """Voice for one post: rotate the pool by date and slot ("2026-12-09:A"), so neighbouring Reels differ."""
+    pool = voice_pool(voice_cfg)
+    if not pool:
+        return current_voice_id(voice_cfg)
+    import datetime as _dt
+    import hashlib as _h
+    try:
+        d, slot = key.split(":")[:2]
+        n = _dt.date.fromisoformat(d).toordinal() * 3 + "ABCW".find(slot[:1]) % 4
+    except (ValueError, IndexError):
+        n = int(_h.sha1(key.encode()).hexdigest(), 16)
+    return pool[n % len(pool)]
+
+
 _model_ok: dict[str, bool] = {}
 
 
