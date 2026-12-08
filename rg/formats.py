@@ -34,7 +34,13 @@ def serif(size: int, weight: int = 400, italic: bool = False) -> ImageFont.FreeT
     return f
 
 
-def _photo(q: str | None, size, seed: str) -> Image.Image | None:
+def _photo(q: str | None, size, seed: str, pid=None) -> Image.Image | None:
+    if pid:
+        from . import photos
+        hit = photos.by_id(pid)
+        path = photos._download(hit) if hit else None
+        if path:
+            return render._cover(Image.open(path).convert("RGB"), size)
     if not q:
         return None
     return render._slide_photo(q, size, seed, strict=True) or render._slide_photo(q, size, seed)
@@ -75,7 +81,7 @@ def _dim(img: Image.Image, k: float) -> Image.Image:
 
 # ------------------------------------------------------------------ "just" Reel
 def _just_base(beat, post, i) -> tuple[Image.Image, bool]:
-    ph = _photo(beat.get("photo_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-{i}")
+    ph = _photo(beat.get("photo_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-{i}", beat.get("photo_id"))
     if ph is None:
         return new_canvas((round(W * 1.04), round(H * 1.04)), beat.get("bg", "field")), False
     return _dim(ph, 0.42), True
@@ -167,7 +173,7 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
     y0 = 470
     tiles, stock_used = [], False
     for i, it in enumerate(items[:4]):
-        ph = _photo(it.get("photo_query"), (tile_w, tile_h), f"{post['id']}-tile-{i}")
+        ph = _photo(it.get("photo_query"), (tile_w, tile_h), f"{post['id']}-tile-{i}", it.get("photo_id"))
         stock_used |= ph is not None
         if ph is None:
             ph = new_canvas((tile_w, tile_h), "sage")
@@ -269,7 +275,8 @@ def slide_tiers(spec, idx, n, post) -> Image.Image:
     for i, col in enumerate(spec["columns"][:3]):
         x = x0 + i * (col_w + gap)
         d.text((x + col_w / 2, 205), heads[i], font=font("black", 50), fill=tomato if i == 0 else ink, anchor="mm")
-        ph = _photo(col.get("photo_query") or spec.get("photo_query"), (col_w, 520), f"{post['id']}-{idx}-{i}")
+        ph = _photo(col.get("photo_query") or spec.get("photo_query"), (col_w, 520), f"{post['id']}-{idx}-{i}",
+                    col.get("photo_id"))
         tile = _rounded(ph if ph is not None else new_canvas((col_w, 520), "sage"), 28)
         img.paste(tile, (x, 250), tile)
         d = ImageDraw.Draw(img)
