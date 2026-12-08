@@ -137,9 +137,10 @@ def cta_text(post: dict) -> str:
     return cta
 
 
-LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS|BASKET)\b", re.I)
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS|MEAT|BASKET)\b", re.I)
 DEFAULT_ASSETS = {"MAP": "our free Austin market-day map", "GUIDE": "our free Austin grocery guide",
-                  "EGGS": "our free Austin local egg guide", "BASKET": "our free Austin grocery basket tracker"}
+                  "EGGS": "our free Austin local egg guide", "MEAT": "our free Austin local meat guide",
+                  "BASKET": "our free Austin grocery basket tracker"}
 
 
 def cta_keyword(cfg: dict | None, post: dict) -> str | None:
