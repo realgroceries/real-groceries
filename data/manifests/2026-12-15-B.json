@@ -1,0 +1,125 @@
+{
+ "key": "2026-12-15:B",
+ "date": "2026-12-15",
+ "slot": "B",
+ "post_id": "d13b-ask-sold-out",
+ "format": "carousel",
+ "series": "ask_austin",
+ "topic": "What sold out at your market? (availability-report test)",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "question",
+  "say": "What sold out at your farmers market last weekend?",
+  "screen": "What sold out at your farmers market last weekend?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "What sold out at your farmers market last weekend?",
+   "screen": "What sold out at your farmers market last weekend?"
+  },
+  {
+   "style": "local",
+   "say": "Austin market regulars: what sold out early?",
+   "screen": "Austin market regulars: what sold out early?"
+  },
+  {
+   "style": "number",
+   "say": "Tell us one thing that sold out by 10am",
+   "screen": "Tell us one thing that sold out by 10am"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nHelp other Austin shoppers: what sold out at your market, and when?\n\nComment the market, the item and the time.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Comment the market, the item and the time.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Help other Austin shoppers plan"
+  },
+  {
+   "type": "list",
+   "title": "Reply with",
+   "items": [
+    {
+     "text": "The market"
+    },
+    {
+     "text": "The item"
+    },
+    {
+     "text": "About what time it sold out"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Market days",
+   "body": "SFC: Sat 9 to 1 (Toney Burger Center). Mueller: Sun 10 to 2. Barton Creek: Sat 9 to 1. Bell (Cedar Park): Sat 9 to 1.",
+   "source": "Organizer sites, checked Dec 2, 2026"
+  },
+  {
+   "type": "cta",
+   "title": "Comment: market, item, time",
+   "body": "We'll share the patterns."
+  }
+ ],
+ "sources": [
+  {
+   "id": "days",
+   "text": "market days and hours",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://sustainablefoodcenter.org/farmers-market",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
+    },
+    {
+     "url": "https://texasfarmersmarket.org/mueller",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+    },
+    {
+     "url": "https://bartoncreekfarmersmarket.org",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
+    },
+    {
+     "url": "https://texasfarmersmarket.org/bell/",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-04.jpg"
+ ],
+ "due_at_utc": "2026-12-16T01:00:00.000Z",
+ "content_hash": "4cf6f38d2c49c1d3",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-04.jpg"
+  ]
+ }
+}
