@@ -114,10 +114,11 @@ link_cta:
     MAP: our free Austin market-day map
     GUIDE: our free Austin grocery guide
     EGGS: our free Austin local egg guide
+    MEAT: our free Austin local meat guide
   guide_when: "[$¢]|\\bprices?\\b|\\bcosts?\\b|\\bcheap"   # posts quoting prices offer the GUIDE instead
   ig_suffix: "It's also the link in our bio."
   tiktok_suffix: ""            # TikTok personal accounts get a bio link at 1,000 followers; add "It's the link in our bio." then
-  # A post can pick its keyword with cta_keyword: GUIDE (or EGGS for egg-buying posts), or turn the line off with link_cta: false.
+  # A post can pick its keyword with cta_keyword: GUIDE (or EGGS / MEAT for posts about buying local eggs / meat), or turn the line off with link_cta: false.
   # Other "Comment GUIDE/MAP" or "link in bio" CTA lines are dropped so each post asks once.
 
 # ---- Comments --------------------------------------------------------------
@@ -140,6 +141,10 @@ comments:
       dm: "Here's where to buy local eggs around Austin, with the price per dozen and how to buy (honor store, market, preorder, delivery): https://realgroceries.github.io/real-groceries/eggs/  Every price checked on the farm's own site. Our free grocery guide is here: https://realgroceries.github.io/real-groceries/"
       public: "Sent you a DM with the egg guide! It's also the link in our bio."
       fallback: "Here's the local egg guide: realgroceries.github.io/real-groceries/eggs (also the link in our bio)."
+    MEAT:
+      dm: "Here's where to buy local beef, chicken and pork around Austin, ranked by price per pound next to H-E-B, with how to buy (market, preorder, delivery): https://realgroceries.github.io/real-groceries/meat/  Every price checked on the farm's own site. Our free grocery guide is here: https://realgroceries.github.io/real-groceries/"
+      public: "Sent you a DM with the meat guide! It's also the link in our bio."
+      fallback: "Here's the local meat guide: realgroceries.github.io/real-groceries/meat (also the link in our bio)."
     LINK:
       same_as: MAP
   # Published posts whose caption has no link CTA get one comment from us with link_cta.text.
