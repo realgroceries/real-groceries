@@ -220,13 +220,15 @@
   "content_hash": "5f10f098ad431dc2",
   "due_at_utc": "2026-12-08T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-07-A.json",
+  "permalink": "https://www.instagram.com/reel/Dgqq6v5Be7-/",
   "post_id": "v07-protein-tier-list",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-08T00:03:35.774Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-07T19:00:00.000Z",
   "tiktok_id": "6b162208e32eb2caf20a77a3",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7716639559789841678",
-  "updated_at_utc": "2026-12-07T20:09:43+00:00"
+  "updated_at_utc": "2026-12-08T00:30:27+00:00"
  },
  "2026-12-07:B": {
   "buffer_id": "6b139892440ea3142960028a",
@@ -247,22 +249,26 @@
   "content_hash": "2bd9cb48dad651e6",
   "due_at_utc": "2026-12-08T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-07-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7716716663546072334",
   "post_id": "c05-no-hormones-chicken",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-08T00:04:10.576Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-07T03:03:37+00:00"
+  "updated_at_utc": "2026-12-08T00:30:27+00:00"
  },
  "2026-12-07:S1": {
   "alt": "New Reel: Cheapest protein at H-E-B",
   "buffer_id": "6b138daa7dfe7571aa285941",
   "due_at_utc": "2026-12-08T00:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4047244848755386900",
   "post_id": "story-reel:v07-protein-tier-list",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-08T00:20:12.773Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-07/S1/story-reel-v07-protein-tier-list.jpg",
-  "updated_at_utc": "2026-12-05T04:06:02+00:00"
+  "updated_at_utc": "2026-12-08T00:30:27+00:00"
  },
  "2026-12-07:S2": {
   "alt": "Tonight at 8 PM: Your egg carton promises less than you think",
