@@ -6,6 +6,7 @@ from __future__ import annotations
 
 import datetime as dt
 import os
+import re
 import json
 import shutil
 import urllib.request
@@ -131,8 +132,24 @@ def cta_text(post: dict) -> str:
     return cta
 
 
-def caption_text(post: dict, plan: str = "free") -> str:
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP)\b", re.I)
+
+
+def link_cta(cfg: dict | None, post: dict) -> str:
+    """The line that sends people to the bio link or a comment keyword (John, Dec 7 2026).
+    Skipped when the post's own CTA already asks for GUIDE/MAP or the bio link."""
+    lc = (cfg or {}).get("link_cta") or {}
+    if not lc.get("enabled") or post.get("link_cta") is False:
+        return ""
+    if LINK_CTA_RE.search(post.get("cta") or ""):
+        return ""
+    return (post.get("link_cta") or lc.get("text") or "").strip()
+
+
+def caption_text(post: dict, plan: str = "free", link: str = "") -> str:
     parts = [post["caption"].strip(), "", cta_text(post)]
+    if link:
+        parts += ["", link]
     if post.get("format") == "reel" and post.get("ai_voice", True):
         parts += ["", "Narration: AI voice."]
     if post.get("first_comment"):
@@ -251,7 +268,8 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         manifest = {
             "key": key, "date": str(date), "slot": slot, "post_id": post["id"], "format": publish_format,
             "series": post.get("series"), "topic": post.get("topic"), "hook_index": idx, "hook_reason": why,
-            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(dict(post, format=publish_format, ai_voice=ai_voice), cfg.get("buffer_plan", "free")),
+            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(dict(post, format=publish_format, ai_voice=ai_voice), cfg.get("buffer_plan", "free"),
+                                                                           link_cta(cfg, post)),
             "kind": kind, "ai_voice": ai_voice,
             "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": cta_text(dict(post, format=publish_format)),
             "beats": post.get("beats"), "slides": post.get("slides"), "sources": post.get("claims"),

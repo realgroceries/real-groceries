@@ -15,7 +15,7 @@
   voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
   voice-samples [--post ID] [--all]  render one Reel in 4 library voices (--all: premade) into out/voice-samples/
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
-  comments fetch|sync|send       Instagram comments: fetch + auto-thank, update the drafts issue, send ticked replies
+  comments fetch|sync|send|cta   Instagram comments: fetch + keyword DMs + auto-thank, drafts issue, ticked replies, CTA comment on old posts
   send-summary                   send reports/weekly-summary.md to John (ntfy push + email + GitHub issue)
 """
 from __future__ import annotations
@@ -164,7 +164,15 @@ def main(argv=None):
                     print("comments readable on newest post:", len(ig.comments(recent[0]["id"])))
                 return 0
             if a.sub == "fetch":
-                print(json.dumps(comments.fetch(live, auto_reply=cfg.get("comments", {}).get("auto_thank", True))))
+                stats = comments.fetch(live, auto_reply=cfg.get("comments", {}).get("auto_thank", True))
+                print(json.dumps(stats))
+                if stats.get("dm_failed"):
+                    alerts.send("Keyword DMs not sending",
+                                f"{stats['dm_failed']} MAP/GUIDE comment(s) got the link as a public reply because "
+                                "Instagram refused the private DM. See data/inbox/comments.json (dm field).", live)
+            elif a.sub == "cta":
+                if (cfg.get("comments") or {}).get("cta_comment_old_posts", True):
+                    print("cta comments on:", comments.cta_old_posts(live))
             elif a.sub == "sync":
                 print(comments.sync(live))
             elif a.sub == "send":
@@ -173,7 +181,7 @@ def main(argv=None):
                 print("sent", comments.send_ticked(live, body, sender))
                 print(comments.sync(live))
             else:
-                ap.error("comments needs fetch, sync or send")
+                ap.error("comments needs fetch, sync, send or cta")
         except RuntimeError as err:  # no token yet: say so once in the log, don't fail the run
             print("comments skipped:", err)
         except comments.IGError as err:

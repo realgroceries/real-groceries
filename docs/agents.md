@@ -25,6 +25,18 @@ plus GitHub Actions for the parts that need secrets. Total added cost: $0.
 - **TikTok:** no API reads or replies to comments on a personal account (the Research API is for academic
   researchers). Replies stay drafts John pastes in the app. Buffer's free Community inbox lists TikTok comments too.
 
+## Link CTA and keyword DMs (Dec 7, 2026)
+
+Every Instagram caption ends with config `link_cta.text` ("Comment MAP and we'll DM you the link. It's in our bio
+too."), after the post's own CTA and after any TRUE/FALSE line. A comment of 6 words or fewer that contains MAP,
+GUIDE or LINK gets an Instagram private reply (one DM with the map and guide links, allowed within 7 days of the
+comment, needs only the comment permission) plus a short public reply. If Instagram refuses the DM, the public
+reply carries the link and John gets an alert. Keywords and wording: config `comments.keywords`.
+
+Instagram's API can't edit a published caption, so the comments run leaves one comment with the CTA on each
+published post whose caption lacks it (`python -m rg comments cta`, recorded in data/inbox/cta_comments.json).
+Pinning that comment is manual in the app.
+
 ## Auto-reply policy
 
 Only comments that are plain praise or emoji (6 words or fewer, no question) get an automatic thank-you that asks a
