@@ -1064,3 +1064,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-08T10:48:19+00:00,live,2026-12-15,B,d13b-ask-sold-out,,,tiktok_scheduled,6b17e0738962363c2500588c,2026-12-16T01:00:00.000Z,,,,
 2026-12-08T10:48:19+00:00,live,2026-12-15,C,c13-leftovers-four-days,reel,smart_tip,scheduled,6b17e0731c781cfeae6e3ec0,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,d6e5b41e8045c593,
 2026-12-08T12:43:16+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,tiktok_published,6b16220bc706e62d5626812a,,https://tiktok.com/@realgroceries/video/7716902425256332558,,,
+2026-12-08T15:20:25+00:00,live,2026-12-08,S2,story-teaser:v10-bowls-peanut-butter,,,published,6b139896791eaf0af25140ff,,https://www.instagram.com/stories/realgroceries/4047643363713149246,,,
