@@ -91,6 +91,7 @@ def main():
     cfg["buffer_queue_cap"] = 1000  # test 25 covers the Buffer Free cap
     cfg["stories"] = dict(cfg.get("stories") or {}, enabled=False)
     cfg["weekend"] = dict(cfg.get("weekend") or {}, enabled=False)  # tests/test_weekend.py covers the Friday post
+    cfg["basket"] = dict(cfg.get("basket") or {}, enabled=False)  # tests/test_basket.py covers the Tuesday basket post
     d1 = dt.date(2026, 12, 8)
     tmp, data = sandbox()
     fb = FakeBuffer()
