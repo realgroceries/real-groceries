@@ -150,8 +150,7 @@ def caption_text(post: dict, plan: str = "free", link: str = "") -> str:
     parts = [post["caption"].strip(), "", cta_text(post)]
     if link:
         parts += ["", link]
-    if post.get("format") == "reel" and post.get("ai_voice", True):
-        parts += ["", "Narration: AI voice."]
+    # No "Narration: AI voice." line (John, Dec 8 2026): Instagram's AI label (isAiGenerated) discloses it.
     if post.get("first_comment"):
         # Buffer Free can't schedule a first comment, so sources go in the caption.
         parts += ["", post["first_comment"].strip() if plan == "free" else "Sources in the first comment."]
