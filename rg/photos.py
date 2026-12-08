@@ -99,6 +99,28 @@ def _search(q: str) -> list[dict]:
     return hits
 
 
+def by_id(pid: int | str) -> dict | None:
+    """One Pixabay photo picked by hand (its id from the pixabay.com page URL)."""
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return None
+    CACHE.mkdir(parents=True, exist_ok=True)
+    cpath = CACHE / f"id-{pid}.json"
+    if cpath.exists() and time.time() - cpath.stat().st_mtime < 24 * 3600:
+        return json.loads(cpath.read_text())
+    try:
+        hits = _get_json(API + "?" + urllib.parse.urlencode({"key": key, "id": pid})).get("hits", [])
+    except Exception as e:  # noqa: BLE001
+        print(f"pixabay id lookup failed for {pid}: {e}")
+        return None
+    if not hits:
+        return None
+    h = hits[0]
+    hit = {"id": h["id"], "url": h["largeImageURL"], "tags": h.get("tags", ""), "page": h.get("pageURL")}
+    cpath.write_text(json.dumps(hit))
+    return hit
+
+
 def _download(hit: dict) -> Path | None:
     p = CACHE / f"img-{hit['id']}.jpg"
     if not p.exists():
