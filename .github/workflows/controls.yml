@@ -8,7 +8,7 @@ on:
         type: choice
         required: true
         default: status
-        options: [status, buffer-ids, cancel-all-queued, cancel-date, dry-run-today, voices, voice-samples, make-music]
+        options: [status, buffer-ids, cancel-all-queued, cancel-date, dry-run-today, voices, voice-samples, make-music, format-samples]
       date:
         description: "YYYY-MM-DD (for cancel-date)"
         required: false
@@ -43,6 +43,7 @@ jobs:
             voices) python -m rg voices ;;
             voice-samples) python -m rg voice-samples ;;
             make-music) python -m rg make-music --count 4 ;;
+            format-samples) python -m rg format-samples ;;
             *) python -m rg status ;;
           esac
       - name: Upload voice samples (download from this run's Summary page)
@@ -58,5 +59,13 @@ jobs:
           git init -q -b voice-samples && git add -A
           git -c user.name=real-groceries-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "voice samples $(date -u +%FT%TZ)"
           git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" voice-samples
+      - name: Save format samples to the format-samples branch (so Claude can share them in chat)
+        if: inputs.action == 'format-samples'
+        run: |
+          cd out/format-samples
+          find . -type f ! -name '*.mp4' ! -name '*.jpg' -delete
+          git init -q -b format-samples && git add -A
+          git -c user.name=real-groceries-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "format samples $(date -u +%FT%TZ)"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" format-samples
       - if: always()
         run: bash scripts/commit_data.sh "controls ${{ inputs.action }}"

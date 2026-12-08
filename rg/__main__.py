@@ -14,6 +14,7 @@
   revoice                        mark queued Reels with an old voice for re-render (prints dates)
   voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
   voice-samples [--post ID] [--all]  render one Reel in 4 library voices (--all: premade) into out/voice-samples/
+  format-samples [--post ID]      render content/samples/*.yaml (new formats) into out/format-samples/
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
   comments fetch|sync|send|cta   Instagram comments: fetch + keyword DMs + auto-thank, drafts issue, ticked replies, CTA comment on old posts
   send-summary                   send reports/weekly-summary.md to John (ntfy push + email + GitHub issue)
@@ -130,6 +131,20 @@ def main(argv=None):
             res = render.render_reel(p, OUT / "voice-samples" / name, dict(cfg["voice"], elevenlabs_voice_id=v["voice_id"]), "elevenlabs",
                                      render.pick_track(p["id"]), cfg["music"]["under_voice_db"])
             print(f"{v['name']:<30} {v['voice_id']}  {res['seconds']}s  {res.get('voice_model')}  {v.get('labels')}")
+    elif a.cmd == "format-samples":
+        import yaml
+        from . import formats
+        root = Path(__file__).resolve().parent.parent / "content" / "samples"
+        for f in sorted(root.glob("*.yaml")):
+            p = yaml.safe_load(f.read_text())
+            if a.post and p["id"] != a.post:
+                continue
+            out = OUT / "format-samples" / p["id"]
+            if p.get("style") == "tiers":
+                print(p["id"], formats.render_tiers_carousel(p, out))
+            else:
+                fn = formats.render_just if p.get("style") == "just" else formats.render_tags
+                print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]))))
     elif a.cmd == "make-music":
         prompts = [
             "Warm upbeat acoustic guitar and soft hand percussion, friendly farmers-market morning, light and"
