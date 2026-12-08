@@ -1008,3 +1008,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-08T00:30:27+00:00,live,2026-12-07,A,v07-protein-tier-list,,,published,6b162207214dac0209325fa4,,https://www.instagram.com/reel/Dgqq6v5Be7-/,,,
 2026-12-08T00:30:27+00:00,live,2026-12-07,C,c05-no-hormones-chicken,,,published,6b162209c54b0ff2c97ad653,,https://tiktok.com/@realgroceries/video/7716716663546072334,,,
 2026-12-08T00:30:27+00:00,live,2026-12-07,S1,story-reel:v07-protein-tier-list,,,published,6b138daa7dfe7571aa285941,,https://www.instagram.com/stories/realgroceries/4047244848755386900,,,
+2026-12-08T03:39:30+00:00,live,2026-12-07,B,v09-egg-label-expose,,,tiktok_published,6b139893791eaf0af2513fee,,https://tiktok.com/@realgroceries/video/7716747583607016718,,,
+2026-12-08T03:39:30+00:00,live,2026-12-07,B,v09-egg-label-expose,,,published,6b139892440ea3142960028a,,https://www.instagram.com/p/Dgq4ql1kSgC/,,,
+2026-12-08T03:39:30+00:00,live,2026-12-07,S3,story-new:v09-egg-label-expose,,,published,6b139894791eaf0af2514088,,https://www.instagram.com/stories/realgroceries/4047300192017737421,,,
