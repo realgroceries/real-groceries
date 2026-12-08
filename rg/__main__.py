@@ -148,8 +148,11 @@ def main(argv=None):
     elif a.cmd == "format-samples":
         import yaml
         from . import formats
-        root = Path(__file__).resolve().parent.parent / "content" / "samples"
-        for f in sorted(root.glob("*.yaml")):
+        root = Path(__file__).resolve().parent.parent / "content"
+        # samples, plus calendar posts in the new formats (rendered music-only here, so no voice credits)
+        files = sorted((root / "samples").glob("*.yaml")) + [
+            f for f in sorted((root / "posts").glob("*.yaml")) if "\nstyle:" in f.read_text()]
+        for f in files:
             p = yaml.safe_load(f.read_text())
             if a.post and p["id"] not in a.post.split(","):
                 continue

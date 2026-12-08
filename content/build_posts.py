@@ -682,7 +682,7 @@ post(id="d12b-preorder-how-it-works", day=12, slot="B", format="carousel", serie
      cta="Get the free Austin guide from the link in bio.",
      claims=[claim("rich", "Richardson details", "price", RICH_DEC7)])
 
-post(id="d13a-preorder-real-cost", day=13, slot="A", format="reel", series="farm_price",
+post(id="d13a-preorder-real-cost", day=21, slot="A", format="reel", series="farm_price",
      topic="Farm preorder: the real cost including minimums and fees",
      hooks=[H("number", "The real price of farm eggs includes the drive.", "Farm eggs: the real cost"),
             H("question", "Do farm preorders have hidden fees?", "Hidden fees on farm preorders?"),
@@ -713,7 +713,7 @@ post(id="d13b-ask-sold-out", day=13, slot="B", format="carousel", series="ask_au
      cta="Comment the market, the item and the time.",
      claims=[claim("days", "market days and hours", "general", S["sfc"], S["tfm_mueller"], S["barton"], S["tfm_bell"])])
 
-post(id="d14a-two-week-recap", day=14, slot="A", format="reel", series="smart_tip",
+post(id="d14a-two-week-recap", day=25, slot="A", format="reel", series="smart_tip",
      topic="Two weeks of Austin egg prices: what we learned",
      hooks=[H("number", "Two weeks of Austin egg prices in 30 seconds.", "2 weeks of Austin egg prices"),
             H("question", "Where were eggs cheapest in Austin this month?", "Where were eggs cheapest?"),
@@ -1873,7 +1873,7 @@ S8 = {
 }
 CM = ["Water", "Corn syrup solids", "Soybean oil", "Micellar casein (milk derivative)", "Mono- and diglycerides",
       "Dipotassium phosphate", "Natural flavor", "Carrageenan"]
-post(id="v15-swap-coffee-creamer", day=17, slot="B",
+post(id="v15-swap-coffee-creamer", day=31, slot="B",
      verification_gaps=["Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)"], format="carousel", series="better_swaps",
      topic="Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo",
      hooks=[H("number", "8 ingredients vs 2. The 2-ingredient one is cheaper.", "8 ingredients vs 2, and cheaper"),
@@ -2264,7 +2264,7 @@ post(id="v21-dinner-receipt", day=11, slot="A", format="reel", series="smart_tip
 
 S11["afbf"]["evidence"] += " Expanded menu with boneless ham, russet potatoes and frozen green beans: $81.72."
 
-post(id="v22-thaw-turkey-math", day=15, slot="A", format="reel", series="smart_tip",
+post(id="v22-thaw-turkey-math", day=14, slot="A", format="reel", series="smart_tip",
      topic="How long to thaw a turkey in the fridge (USDA)",
      hooks=[H("number", "A 16-pound turkey needs about 4 days in the fridge to thaw.", "16 lb turkey = about 4 days"),
             H("warning", "Thawing the turkey on the counter isn't safe.", "Don't thaw it on the counter"),
@@ -2425,6 +2425,187 @@ safety_c("c18-no-counter-thaw", 18, "Why the counter is the wrong place to thaw 
          "USDA FSIS: thawing a turkey on the counter or in hot water isn't safe. Use the fridge, cold water or the "
          "microwave, and cook right after the last two.", "Safe and unsafe thawing methods")
 S11["turkey"]["evidence"] += " Microwave thawing is OK if cooked immediately."
+
+
+# =========================================================== NEW FORMATS (John's favorite Reels/posts, Dec 8 2026)
+# Weekly rotation: Tuesday A = "tags" price-tag Reel, Thursday A = "just" label Reel, Saturday B = "tiers"
+# carousel. Rendered by rg/formats.py; voice rotates through the pool and every video ends on
+# "Comment KEYWORD to receive ...". Pin photos with photo_id (Pixabay auto-search picks badly).
+D7 = "2026-12-07"
+
+
+def heb7(q, evidence):
+    return src("https://www.heb.com/search?q=" + q, "retailer_listing",
+               "H-E-B SoCo (Austin) online listing, logged out, " + D7 + ": " + evidence, D7)
+
+
+HEB7 = {
+    "eggs": heb7("eggs", "Hill Country Fare Grade A Large White Eggs 12 ct $1.67; H-E-B Grade AA Cage Free Large "
+                 "Brown 12 ct $2.66; Central Market Pasture Raised Large Brown 12 ct $5.98"),
+    "avocado": heb7("avocado", "Fresh Small Hass Avocado $0.56 each; Fresh Large Hass Avocado $1.47 each (sale, "
+                    "reg $1.78); H-E-B Organics Hass Avocados 3 ct bag $4.86"),
+    "bread": heb7("100%25%20whole%20wheat%20bread", "H-E-B 100% Whole Wheat Sliced Bread 20 oz $2.38 (price cut, "
+                  "reg $2.68), about 20 slices of 28 g; Nature's Own 100% Whole Wheat 20 oz $3.76; Dave's Killer "
+                  "Bread 100% Whole Wheat Organic 25 oz $6.42"),
+    "berries": heb7("strawberries", "Fresh Strawberries 1 lb $4.65; H-E-B Frozen Whole Strawberries 16 oz $2.86; "
+                    "H-E-B Fresh Cut Strawberries avg 1.2 lb $5.98 ($4.98/lb)"),
+}
+FDA_GF = src("https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-gluten-free-food-labeling-final-rule",
+             "standard", "FDA gluten-free rule Q&A: gluten-containing grains are wheat, rye, barley and their "
+             "crossbred hybrids; inherently gluten-free foods (e.g., bottled spring water, fresh fruits and "
+             "vegetables, and fresh seafood) may bear a gluten-free claim", D7)
+FSIS_HORMONES = src("https://www.fsis.usda.gov/es/node/3311", "standard",
+                    "FSIS labeling terms: hormones are not allowed in raising hogs or poultry; 'no hormones added' "
+                    "on pork or poultry must be followed by 'Federal regulations prohibit the use of hormones'", D7)
+
+post(id="f01-tags-heb-breakfast", day=13, slot="A", format="reel", style="tags", series="smart_tip",
+     series_label="AUSTIN PRICES",
+     topic="Price-tag Reel: a real-food breakfast priced item by item at H-E-B SoCo ($2.24)",
+     hooks=[H("number", "A real-food breakfast for $2.24 at H-E-B.", "Real-food breakfast: $2.24"),
+            H("question", "What does a real-food breakfast cost in Austin?", "What does breakfast cost?"),
+            H("local", "Breakfast priced at the South Congress H-E-B.", "Breakfast at SoCo H-E-B")], chosen_hook=0,
+     header="Real-food breakfast", subheader="Priced at the SoCo H-E-B",
+     items=[
+         {"short": "2 eggs", "cost": "$0.28", "name": "Hill Country Fare Grade A Large White Eggs, 12 ct, $1.67",
+          "photo_query": "eggs carton", "photo_id": 379406, "say": "Two eggs... twenty-eight cents."},
+         {"short": "2 slices toast", "cost": "$0.24",
+          "name": "H-E-B 100% Whole Wheat Sliced Bread 20 oz, $2.38 sale (about 20 slices)",
+          "photo_query": "toast bread", "photo_id": 6774157, "say": "Two slices of whole wheat toast, twenty-four cents."},
+         {"short": "1 small avocado", "cost": "$0.56", "name": "Fresh Small Hass Avocado, $0.56 each",
+          "photo_query": "avocado cut", "photo_id": 6999388, "say": "One small avocado, fifty-six cents."},
+         {"short": "4 oz strawberries", "cost": "$1.16", "name": "Fresh Strawberries 1 lb, $4.65",
+          "photo_query": "strawberries bowl", "photo_id": 3431119,
+          "say": "And four ounces of strawberries... a dollar sixteen."}],
+     plate_query="breakfast eggs avocado", plate_line="The whole plate", total="$2.24",
+     total_sub="per person, at H-E-B prices", question="Cheaper than you guessed?",
+     source="Prices: heb.com, SoCo H-E-B, Dec 7, 2026. Cost = price ÷ count, slices or weight.",
+     say_intro="I looked up a real-food breakfast at the South Congress H-E-B...",
+     say_plate="The whole plate? Two twenty-four. Is that cheaper than you guessed?",
+     caption="2 eggs $0.28 + 2 slices whole wheat toast $0.24 + 1 small avocado $0.56 + 4 oz strawberries $1.16 "
+             "= $2.24.\n\nPrices from heb.com for the SoCo H-E-B on Dec 7, 2026. Bread was on a price cut "
+             "($2.38, about 20 slices).",
+     cta="What's your go-to breakfast and what does it cost you?",
+     first_comment="Sources: heb.com listings for the South Congress H-E-B, checked Dec 7, 2026. Per-item cost = "
+                   "package price ÷ count, slices or ounces.",
+     claims=[claim("eggs", "Hill Country Fare Grade A Large White 12 ct is $1.67 at H-E-B SoCo, $0.14 an egg",
+                   "price", HEB7["eggs"]),
+             claim("bread", "H-E-B 100% Whole Wheat 20 oz is $2.38 on a price cut, about 20 slices, $0.12 a slice",
+                   "price", HEB7["bread"]),
+             claim("avocado", "Fresh Small Hass Avocado is $0.56 at H-E-B SoCo", "price", HEB7["avocado"]),
+             claim("berries", "Fresh Strawberries 1 lb are $4.65 at H-E-B SoCo, $1.16 for 4 oz", "price",
+                   HEB7["berries"])])
+
+post(id="f02-just-labels-hormones-gluten", day=15, slot="A", format="reel", style="just", series="label_breakdown",
+     cta_keyword="GUIDE",
+     topic='Label Reel: "no hormones added" chicken and pork, "gluten-free" water (FSIS, FDA)',
+     hooks=[H("myth", '"No hormones added" chicken? That\'s just chicken.', "That's just CHICKEN"),
+            H("question", "Paying extra for no hormones on chicken?", "Paying extra for no hormones?"),
+            H("number", "Two labels every package already earns.", "2 labels every package earns")], chosen_hook=0,
+     beats=[
+         {"photo_query": "raw chicken", "photo_id": 7168569, "small": '"No hormones added" chicken?', "big": "CHICKEN",
+          "after": "Hormones aren't allowed in any of it.", "source": "USDA FSIS labeling terms", "secs": 3.4,
+          "say": 'Okay... "no hormones added" chicken? That\'s just... chicken. Hormones aren\'t allowed in any of it.'},
+         {"photo_query": "raw pork chops", "photo_id": 6961797, "small": '"No hormones added" pork?', "big": "PORK",
+          "after": "Same rule for every hog.", "source": "USDA FSIS labeling terms", "secs": 3.0,
+          "say": "Same deal with pork. No hog in the country gets them either."},
+         {"photo_query": "water bottle", "small": '"Gluten-free" water?', "big": "WATER",
+          "after": "Gluten comes from wheat, barley and rye.", "source": "FDA gluten-free labeling rule", "secs": 3.0,
+          "say": 'And "gluten-free" water? Gluten comes from wheat, barley and rye... water never had any.'},
+         {"bg": "field", "small": "Pay for what's in it.", "big": "NOT LABELS", "after": "Which label got you?",
+          "wordmark": True, "secs": 3.2, "say": "So pay for what's in it... not labels. Which one got you?"}],
+     caption='"No hormones added" on chicken or pork costs you nothing extra to get: federal rules don\'t allow '
+             "hormones in raising poultry or hogs, so every package qualifies. USDA makes the label add that line too."
+             '\n\nBottled water can say "gluten-free" because gluten comes from wheat, barley and rye. Water never had any.',
+     cta="Which label have you paid extra for? Tell us below.",
+     first_comment="Sources: USDA FSIS meat and poultry labeling terms (fsis.usda.gov); FDA Q&A on the gluten-free "
+                   "labeling rule (fda.gov).",
+     claims=[claim("hormones", "Hormones are not allowed in raising hogs or poultry; 'no hormones added' must say "
+                   "federal rules prohibit them", "general", FSIS_HORMONES),
+             claim("gluten", "Gluten grains are wheat, rye, barley and crossbreeds; naturally gluten-free foods like "
+                   "bottled water may carry the claim", "general", FDA_GF)])
+
+post(id="f03-tiers-heb-breakfast", day=17, slot="B", format="carousel", style="tiers", series="smart_tip",
+     series_label="AUSTIN PRICES",
+     topic="Budget, middle or splurge: eggs, avocados, bread and strawberries at H-E-B SoCo by unit price",
+     hooks=[H("number", "Budget, middle or splurge at H-E-B?", "Budget, middle or splurge?"),
+            H("question", "Where is the splurge worth it?", "Is the splurge worth it?"),
+            H("local", "Four breakfast staples, three prices, one Austin H-E-B.", "3 prices, 1 Austin H-E-B")], chosen_hook=0,
+     source="heb.com, SoCo H-E-B, Dec 7, 2026",
+     slides=[
+         {"type": "photo_title", "title": "Budget, middle or splurge?",
+          "sub": "4 breakfast staples at the SoCo H-E-B, by unit price", "photo_query": "grocery shelves",
+          "photo_id": 949913},
+         {"type": "tiers", "title": "Eggs", "photo_query": "brown eggs carton", "columns": [
+             {"photo_id": 379406, "photo_query": "white eggs", "price": "$0.14", "unit": "per egg",
+              "name": "Hill Country Fare Grade A Large White, 12 ct, $1.67"},
+             {"photo_query": "brown eggs", "price": "$0.22", "unit": "per egg",
+              "name": "H-E-B Grade AA Cage Free Large Brown, 12 ct, $2.66"},
+             {"photo_query": "brown eggs basket", "price": "$0.50", "unit": "per egg",
+              "name": "Central Market Pasture Raised Large Brown, 12 ct, $5.98"}],
+          "takeaway": "1 pasture-raised dozen costs the same as 3.6 budget dozens"},
+         {"type": "tiers", "title": "Avocados", "photo_query": "avocado", "columns": [
+             {"photo_id": 6999388, "photo_query": "avocado", "price": "$0.56", "unit": "each",
+              "name": "Fresh Small Hass Avocado"},
+             {"photo_id": 5153260, "photo_query": "avocado halves", "price": "$1.47", "unit": "each",
+              "name": "Fresh Large Hass Avocado", "note": "Sale, reg. $1.78"},
+             {"photo_id": 2454367, "photo_query": "avocados", "price": "$1.62", "unit": "each",
+              "name": "H-E-B Organics Hass, 3 ct bag, $4.86"}],
+          "takeaway": "Small vs large is the real price gap"},
+         {"type": "tiers", "title": "Bread", "photo_query": "sliced bread", "columns": [
+             {"photo_id": 2190244, "photo_query": "bread slices", "price": "$0.12", "unit": "per oz",
+              "name": "H-E-B 100% Whole Wheat, 20 oz, $2.38", "note": "Price cut, reg. $2.68"},
+             {"photo_query": "sliced bread", "price": "$0.19", "unit": "per oz",
+              "name": "Nature's Own 100% Whole Wheat, 20 oz, $3.76"},
+             {"photo_id": 6774157, "photo_query": "whole wheat bread", "price": "$0.26", "unit": "per oz",
+              "name": "Dave's Killer Bread 100% Whole Wheat Organic, 25 oz, $6.42"}],
+          "takeaway": "Same 100% whole wheat label, over 2x per oz"},
+         {"type": "tiers", "title": "Strawberries", "photo_query": "strawberries", "columns": [
+             {"photo_id": 4463296, "photo_query": "frozen strawberries", "price": "$0.18", "unit": "per oz",
+              "name": "H-E-B Frozen Whole Strawberries, 16 oz, $2.86"},
+             {"photo_id": 3431119, "photo_query": "strawberries", "price": "$0.29", "unit": "per oz",
+              "name": "Fresh Strawberries, 1 lb, $4.65"},
+             {"photo_id": 6014361, "photo_query": "strawberries bowl", "price": "$0.31", "unit": "per oz",
+              "name": "H-E-B Fresh Cut Strawberries, avg. 1.2 lb, $5.98 ($4.98/lb)"}],
+          "takeaway": "Frozen costs 38% less per oz than fresh"}],
+     caption="Same breakfast staples, three price tiers, all from heb.com for the SoCo H-E-B on Dec 7, 2026. "
+             "We rank by unit price only. Pick the tier that fits your week.",
+     cta="Which one do you always splurge on?",
+     first_comment="Sources: heb.com listings for the South Congress H-E-B, checked Dec 7, 2026. Unit price = "
+                   "package price ÷ count or ounces.",
+     claims=[claim("eggs", "Egg unit prices $0.14 / $0.22 / $0.50 at H-E-B SoCo", "price", HEB7["eggs"]),
+             claim("avocado", "Avocados $0.56 / $1.47 sale / $1.62 each at H-E-B SoCo", "price", HEB7["avocado"]),
+             claim("bread", "Bread $0.12 / $0.19 / $0.26 per oz at H-E-B SoCo", "price", HEB7["bread"]),
+             claim("berries", "Strawberries $0.18 / $0.29 / $0.31 per oz at H-E-B SoCo", "price", HEB7["berries"])])
+
+post(id="f04-just-labels-turkey-apples-salmon", day=22, slot="A", format="reel", style="just", cta_keyword="GUIDE",
+     series="label_breakdown",
+     topic='Label Reel: "no hormones added" turkey, "gluten-free" apples and salmon (FSIS, FDA)',
+     hooks=[H("myth", '"No hormones added" turkey? That\'s just turkey.', "That's just TURKEY"),
+            H("question", "Paying extra for a no-hormone turkey?", "Paying extra for no hormones?"),
+            H("number", "Three labels that were always true.", "3 labels that were always true")], chosen_hook=0,
+     beats=[
+         {"photo_query": "raw turkey meat", "photo_id": 4734514, "small": '"No hormones added" turkey?', "big": "TURKEY",
+          "after": "No poultry gets hormones. Any of it.", "source": "USDA FSIS labeling terms", "secs": 3.4,
+          "say": 'Holiday turkey says "no hormones added"? That\'s just... turkey. Hormones aren\'t allowed in any poultry.'},
+         {"photo_query": "red apples", "photo_id": 8212695, "small": '"Gluten-free" apples?', "big": "APPLES",
+          "after": "Gluten comes from wheat, barley and rye.", "source": "FDA gluten-free labeling rule", "secs": 3.0,
+          "say": '"Gluten-free" apples? Gluten comes from wheat, barley and rye... fresh fruit never had any.'},
+         {"photo_query": "raw salmon fillet", "photo_id": 2326479, "small": '"Gluten-free" salmon?', "big": "SALMON",
+          "after": "Fresh seafood never had any either.", "source": "FDA gluten-free labeling rule", "secs": 3.0,
+          "say": "Same with fresh salmon. The sticker is true... it was always true."},
+         {"bg": "field", "small": "Pay for what's in it.", "big": "NOT LABELS", "after": "Seen one this week?",
+          "wordmark": True, "secs": 3.2, "say": "So pay for what's in it... not labels. Seen one this week?"}],
+     caption='"No hormones added" on a turkey is true of every turkey: federal rules don\'t allow hormones in '
+             "raising poultry, and USDA makes the label say so.\n\n"
+             '"Gluten-free" on fresh apples or fresh salmon is true too. Gluten comes from wheat, barley and rye, '
+             "and FDA lists fresh fruits, vegetables and seafood as foods that are gluten-free by nature.",
+     cta="Which label have you seen on something that never had it?",
+     first_comment="Sources: USDA FSIS meat and poultry labeling terms (fsis.usda.gov); FDA Q&A on the gluten-free "
+                   "labeling rule (fda.gov).",
+     claims=[claim("hormones", "Hormones are not allowed in raising poultry; 'no hormones added' on poultry must say "
+                   "federal rules prohibit them", "general", FSIS_HORMONES),
+             claim("gluten", "Gluten grains are wheat, rye, barley; fresh fruits, vegetables and fresh seafood are "
+                   "inherently gluten-free and may carry the claim", "general", FDA_GF)])
 
 
 def write():

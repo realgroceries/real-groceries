@@ -99,11 +99,39 @@ def _slideshow_day(cfg, n, slot) -> bool:
     return False
 
 
+FORMAT_STYLES = ("just", "tags")  # Reel formats from John's favorite Reels (rg/formats.py, Dec 8 2026)
+
+
+def _render_format(cfg, post, out_dir, vcfg, chosen, track) -> dict:
+    """A "just" or "tags" Reel. ElevenLabs narrates it; without a paid voice it runs music-only,
+    the way the original format works, and the next daily run tries the voice again."""
+    from . import formats
+    p = dict(post, end=keyword_end(cfg, post), voice=chosen in tts.PAID_ENGINES)
+    fn = formats.render_just if post["style"] == "just" else formats.render_tags
+    db = float(cfg.get("music", {}).get("under_voice_db", -20)) if p["voice"] else -4.0
+    music = track or render.pick_track(post["id"])
+    media = fn(p, out_dir, music, db, voice_cfg=vcfg if p["voice"] else None)
+    media.update(voice_engine=chosen if p["voice"] else "none",
+                 voice_id=tts.current_voice_id(vcfg) if p["voice"] else None,
+                 style=render.STYLE, format_style=post["style"], photo_search=True)
+    return media
+
+
 def _render_narrated(cfg, post, out_dir, engine, track, live, today, key) -> dict:
     """Narrated Reel. A paid voice that fails falls back to the free voice, with an alert."""
     vcfg = dict(cfg["voice"])
     if tts.voice_pool(vcfg):  # rotate Eryn, Wyman, Easton, Jada (John, Dec 8 2026)
         vcfg["elevenlabs_voice_id"] = tts.pick_voice(vcfg, key)
+    if post.get("style") in FORMAT_STYLES:
+        chosen = tts.resolve_engine(vcfg, engine)
+        if chosen in tts.PAID_ENGINES:
+            try:
+                budget.permission(cfg, "paid_tts_reel", live, today)
+                return _render_format(cfg, post, out_dir, vcfg, chosen, track)
+            except (tts.TTSError, budget.OverBudget) as err:
+                alerts.send("Voice fell back to music-only", f"{key}: {chosen} failed ({err}). Rendered "
+                            f"{post['id']} with music and on-screen text only.", live, "info")
+        return _render_format(cfg, post, out_dir, vcfg, "none", track)
     chosen = tts.resolve_engine(vcfg, engine)
     db = float(cfg.get("music", {}).get("under_voice_db", -20))
     if chosen in tts.PAID_ENGINES:
@@ -313,10 +341,10 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         mcfg = cfg.get("music", {})
         track = render.pick_track(f"{date}:{slot}") if mcfg.get("enabled", True) else None
         kind = post["format"]
-        if kind == "carousel" and slot not in ("W", "K") and track and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
+        if kind == "carousel" and slot not in ("W", "K") and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
             kind = "slideshow"
         if kind == "reel":
-            media = _render_narrated(cfg, with_keyword_end(cfg, post), out_dir, engine, track if mcfg.get("under_voice", True) else None,
+            media = _render_narrated(cfg, post if post.get("style") in FORMAT_STYLES else with_keyword_end(cfg, post), out_dir, engine, track if mcfg.get("under_voice", True) else None,
                                      live, today, key)
             files = [media["video"]]
         elif kind == "slideshow":

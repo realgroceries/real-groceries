@@ -1,0 +1,107 @@
+id: f01-tags-heb-breakfast
+day: 13
+slot: A
+format: reel
+style: tags
+series: smart_tip
+series_label: AUSTIN PRICES
+topic: 'Price-tag Reel: a real-food breakfast priced item by item at H-E-B SoCo ($2.24)'
+hooks:
+- style: number
+  say: A real-food breakfast for $2.24 at H-E-B.
+  screen: 'Real-food breakfast: $2.24'
+- style: question
+  say: What does a real-food breakfast cost in Austin?
+  screen: What does breakfast cost?
+- style: local
+  say: Breakfast priced at the South Congress H-E-B.
+  screen: Breakfast at SoCo H-E-B
+chosen_hook: 0
+header: Real-food breakfast
+subheader: Priced at the SoCo H-E-B
+items:
+- short: 2 eggs
+  cost: $0.28
+  name: Hill Country Fare Grade A Large White Eggs, 12 ct, $1.67
+  photo_query: eggs carton
+  photo_id: 379406
+  say: Two eggs... twenty-eight cents.
+- short: 2 slices toast
+  cost: $0.24
+  name: H-E-B 100% Whole Wheat Sliced Bread 20 oz, $2.38 sale (about 20 slices)
+  photo_query: toast bread
+  photo_id: 6774157
+  say: Two slices of whole wheat toast, twenty-four cents.
+- short: 1 small avocado
+  cost: $0.56
+  name: Fresh Small Hass Avocado, $0.56 each
+  photo_query: avocado cut
+  photo_id: 6999388
+  say: One small avocado, fifty-six cents.
+- short: 4 oz strawberries
+  cost: $1.16
+  name: Fresh Strawberries 1 lb, $4.65
+  photo_query: strawberries bowl
+  photo_id: 3431119
+  say: And four ounces of strawberries... a dollar sixteen.
+plate_query: breakfast eggs avocado
+plate_line: The whole plate
+total: $2.24
+total_sub: per person, at H-E-B prices
+question: Cheaper than you guessed?
+source: 'Prices: heb.com, SoCo H-E-B, Dec 7, 2026. Cost = price ÷ count, slices or weight.'
+say_intro: I looked up a real-food breakfast at the South Congress H-E-B...
+say_plate: The whole plate? Two twenty-four. Is that cheaper than you guessed?
+caption: '2 eggs $0.28 + 2 slices whole wheat toast $0.24 + 1 small avocado $0.56 + 4 oz strawberries $1.16 = $2.24.
+
+
+  Prices from heb.com for the SoCo H-E-B on Dec 7, 2026. Bread was on a price cut ($2.38, about 20 slices).'
+cta: What's your go-to breakfast and what does it cost you?
+first_comment: 'Sources: heb.com listings for the South Congress H-E-B, checked Dec 7, 2026. Per-item cost = package
+  price ÷ count, slices or ounces.'
+claims:
+- id: eggs
+  text: Hill Country Fare Grade A Large White 12 ct is $1.67 at H-E-B SoCo, $0.14 an egg
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=eggs
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: Hill Country Fare Grade A Large White
+      Eggs 12 ct $1.67; H-E-B Grade AA Cage Free Large Brown 12 ct $2.66; Central Market Pasture Raised Large Brown
+      12 ct $5.98'
+- id: bread
+  text: H-E-B 100% Whole Wheat 20 oz is $2.38 on a price cut, about 20 slices, $0.12 a slice
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=100%25%20whole%20wheat%20bread
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: H-E-B 100% Whole Wheat Sliced Bread 20
+      oz $2.38 (price cut, reg $2.68), about 20 slices of 28 g; Nature''s Own 100% Whole Wheat 20 oz $3.76; Dave''s
+      Killer Bread 100% Whole Wheat Organic 25 oz $6.42'
+- id: avocado
+  text: Fresh Small Hass Avocado is $0.56 at H-E-B SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=avocado
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: Fresh Small Hass Avocado $0.56 each;
+      Fresh Large Hass Avocado $1.47 each (sale, reg $1.78); H-E-B Organics Hass Avocados 3 ct bag $4.86'
+- id: berries
+  text: Fresh Strawberries 1 lb are $4.65 at H-E-B SoCo, $1.16 for 4 oz
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=strawberries
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: Fresh Strawberries 1 lb $4.65; H-E-B
+      Frozen Whole Strawberries 16 oz $2.86; H-E-B Fresh Cut Strawberries avg 1.2 lb $5.98 ($4.98/lb)'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
