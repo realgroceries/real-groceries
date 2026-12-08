@@ -1,0 +1,88 @@
+id: f02-just-labels-hormones-gluten
+day: 15
+slot: A
+format: reel
+style: just
+series: label_breakdown
+cta_keyword: GUIDE
+topic: 'Label Reel: "no hormones added" chicken and pork, "gluten-free" water (FSIS, FDA)'
+hooks:
+- style: myth
+  say: '"No hormones added" chicken? That''s just chicken.'
+  screen: That's just CHICKEN
+- style: question
+  say: Paying extra for no hormones on chicken?
+  screen: Paying extra for no hormones?
+- style: number
+  say: Two labels every package already earns.
+  screen: 2 labels every package earns
+chosen_hook: 0
+beats:
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: '"No hormones added" chicken?'
+  big: CHICKEN
+  after: Hormones aren't allowed in any of it.
+  source: USDA FSIS labeling terms
+  secs: 3.4
+  say: Okay... "no hormones added" chicken? That's just... chicken. Hormones aren't allowed in any of it.
+- photo_query: raw pork chops
+  photo_id: 6961797
+  small: '"No hormones added" pork?'
+  big: PORK
+  after: Same rule for every hog.
+  source: USDA FSIS labeling terms
+  secs: 3.0
+  say: Same deal with pork. No hog in the country gets them either.
+- photo_query: water bottle
+  small: '"Gluten-free" water?'
+  big: WATER
+  after: Gluten comes from wheat, barley and rye.
+  source: FDA gluten-free labeling rule
+  secs: 3.0
+  say: And "gluten-free" water? Gluten comes from wheat, barley and rye... water never had any.
+- bg: field
+  small: Pay for what's in it.
+  big: NOT LABELS
+  after: Which label got you?
+  wordmark: true
+  secs: 3.2
+  say: So pay for what's in it... not labels. Which one got you?
+caption: '"No hormones added" on chicken or pork costs you nothing extra to get: federal rules don''t allow hormones
+  in raising poultry or hogs, so every package qualifies. USDA makes the label add that line too.
+
+
+  Bottled water can say "gluten-free" because gluten comes from wheat, barley and rye. Water never had any.'
+cta: Which label have you paid extra for? Tell us below.
+first_comment: 'Sources: USDA FSIS meat and poultry labeling terms (fsis.usda.gov); FDA Q&A on the gluten-free labeling
+  rule (fda.gov).'
+claims:
+- id: hormones
+  text: Hormones are not allowed in raising hogs or poultry; 'no hormones added' must say federal rules prohibit
+    them
+  type: general
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-07'
+    kind: standard
+    evidence: 'FSIS labeling terms: hormones are not allowed in raising hogs or poultry; ''no hormones added'' on
+      pork or poultry must be followed by ''Federal regulations prohibit the use of hormones'''
+- id: gluten
+  text: Gluten grains are wheat, rye, barley and crossbreeds; naturally gluten-free foods like bottled water may
+    carry the claim
+  type: general
+  sources:
+  - url: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-gluten-free-food-labeling-final-rule
+    checked: '2026-12-07'
+    kind: standard
+    evidence: 'FDA gluten-free rule Q&A: gluten-containing grains are wheat, rye, barley and their crossbred hybrids;
+      inherently gluten-free foods (e.g., bottled spring water, fresh fruits and vegetables, and fresh seafood)
+      may bear a gluten-free claim'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

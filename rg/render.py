@@ -593,9 +593,18 @@ def render_slideshow(post: dict, out_dir: Path, music: Path, music_db: float = -
 
 
 # ------------------------------------------------------------- Carousel slides
-def _slide_photo(q: str | None, size, seed: str, strict: bool = False) -> Image.Image | None:
+def _slide_photo(q: str | None, size, seed: str, strict: bool = False, pid=None) -> Image.Image | None:
     """One relevant Pixabay photo cropped to size, or None (no key, no hit, network down).
+    pid: a hand-picked Pixabay photo id, tried first.
     strict: every word of the query (4+ letters) must appear in the photo's tags."""
+    if pid:
+        hit = photos.by_id(pid)
+        path = photos._download(hit) if hit else None
+        if path:
+            try:
+                return _cover(Image.open(path).convert("RGB"), size)
+            except Exception as e:  # noqa: BLE001
+                print(f"could not open stock photo {path}: {e}")
     if not q:
         return None
     hits = [h for h in photos._search(q) if photos._relevant(h, q)]
@@ -635,7 +644,7 @@ def slide_photo_title(spec, idx, n, post, swipe=True):
     """Big outlined headline centered over an overhead food photo."""
     W, H = SLIDE_SIZE
     ph = None if post.get("series") in photos.NO_STOCK_SERIES else \
-        _slide_photo(spec.get("photo_query"), SLIDE_SIZE, f"{post['id']}-{idx}")
+        _slide_photo(spec.get("photo_query"), SLIDE_SIZE, f"{post['id']}-{idx}", pid=spec.get("photo_id"))
     img = _shade(ph) if ph else new_canvas(SLIDE_SIZE, "field")
     d = ImageDraw.Draw(img)
     if idx == 1:
@@ -1489,6 +1498,9 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_headline(spec, idx, n, post)
     if kind == "tier":
         return slide_tier(spec, idx, n, post)
+    if kind == "tiers":  # budget / middle / splurge columns (rg/formats.py)
+        from .formats import slide_tiers
+        return slide_tiers(spec, idx, n, post)
     if kind == "cuts":
         return slide_cuts(spec, idx, n, post)
     if kind == "bowls":
