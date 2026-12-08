@@ -91,6 +91,7 @@ def main():
     cfg["buffer_queue_cap"] = 1000  # test 25 covers the Buffer Free cap
     cfg["stories"] = dict(cfg.get("stories") or {}, enabled=False)
     cfg["weekend"] = dict(cfg.get("weekend") or {}, enabled=False)  # tests/test_weekend.py covers the Friday post
+    cfg["basket"] = dict(cfg.get("basket") or {}, enabled=False)  # tests/test_basket.py covers the Tuesday basket post
     d1 = dt.date(2026, 12, 8)
     tmp, data = sandbox()
     fb = FakeBuffer()
@@ -307,7 +308,8 @@ def main():
     os.environ.update(RG_VOICE_ENGINE="elevenlabs", RG_ELEVENLABS_VOICE_ID="testvoice123")
     real_req = tts._eleven_request
     tts._eleven_request = _fake_eleven  # stand-in for the ElevenLabs API, no network
-    cfg_saved, cfg = cfg, dict(cfg, voice=dict(cfg["voice"], elevenlabs_voice_id="testvoice123"))  # config wins over env
+    cfg_saved, cfg = cfg, dict(cfg, voice=dict(cfg["voice"], elevenlabs_voice_id="testvoice123",
+                                                elevenlabs_voice_pool=[]))  # config wins over env; no rotation pool
     try:
         dates = pipeline.revoice(cfg, False, fb2, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
         still_queued = old_id in fb2.queue  # old post stays until the new render is ready
