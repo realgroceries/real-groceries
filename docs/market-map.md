@@ -7,7 +7,7 @@ Pick a day, see which Austin-area farmers markets, farm stands and preorder pick
 - Map: Leaflet 1.9.4 (self-hosted in `site/map/leaflet/`, BSD-2) on OpenStreetMap tiles. No API key, no cost.
   Pins come from OpenStreetMap Nominatim or the US Census geocoder; `approx: true` marks street-level pins.
 - Taps: `site/tap.js` counts page views and every `data-tap` element with GoatCounter (free, no cookies).
-  It stays off until `GC_CODE` is set to the GoatCounter site code.
+  Site code: `realgroceries` (dashboard: https://realgroceries.goatcounter.com, John's account).
 - Re-check hours every 2 weeks and before holidays (Christmas, New Year).
 
 ## Swept Dec 7, 2026 (two passes, 60+ candidates) and left off the map (recheck later)

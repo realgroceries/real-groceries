@@ -2,7 +2,7 @@
 // Off until GC_CODE is set to the site code from https://www.goatcounter.com (e.g. "realgroceries").
 // Counts page views plus every element with data-tap="name" as an event; window.rgTap("name") counts one by hand.
 (function () {
-  var GC_CODE = "";
+  var GC_CODE = "realgroceries";
   var queue = [];
   window.rgTap = function (name) {
     if (!name) return;
