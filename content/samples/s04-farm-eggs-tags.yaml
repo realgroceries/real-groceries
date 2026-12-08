@@ -29,15 +29,15 @@ items:
   cost: $1.67
   name: Hill Country Fare Grade A Large White Eggs 12 ct, H-E-B SoCo, $1.67
   photo_query: egg cartons
-  photo_id: 3253299
+  photo_id: 379406
   say: And the cheapest dozen at H-E-B? A dollar sixty-seven.
-plate_query: egg chicken hen nature
-plate_id: 1581947
+plate_query: eggs carton brown market
+plate_id: 10005692
 plate_line: Same farm, two prices
 total: "$3.25"
 total_sub: less on MilkRun than at the farm shop
 question: Worth $9 to you?
-source: 'Prices: shirttailcreekfarm.com + localmilkrun.com Dec 7; heb.com SoCo H-E-B Dec 2-7, 2026'
+source: 'Prices: farm + MilkRun sites Dec 7; heb.com SoCo H-E-B Dec 2-7'
 caption: |-
   Same Brenham farm, two prices:
   Shirttail Creek Farm's own shop: $9.75 a dozen, pickup only (sold out this week)
