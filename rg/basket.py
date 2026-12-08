@@ -19,6 +19,7 @@ from __future__ import annotations
 
 import datetime as dt
 import json
+import math
 from pathlib import Path
 
 from .config import ROOT
@@ -57,7 +58,7 @@ def item_cost(item: dict, p: dict | None) -> float | None:
     k2, have = base(p["size"], p["unit"])
     if k1 != k2:
         raise BasketError(f"{item['id']}: {p['unit']} can't be compared with {item['unit']}")
-    return round(float(p["price"]) / have * want, 2)
+    return math.floor(float(p["price"]) / have * want * 100 + 0.5 + 1e-9) / 100  # half up, as the page does
 
 
 def money(x: float) -> str:
@@ -277,7 +278,7 @@ def build(cfg: dict, date: dt.date, data: dict | None = None) -> dict | None:
                      "change": signed(c["delta"]) if c else "new", "delta": c["delta"] if c else None,
                      "best": s == cheapest})
     src = (f"Online prices with each Austin store selected on its own site, {when}. "
-           "Costco bulk packs scaled to the same amount by unit price. Prices change.")
+           + ("Bulk packs scaled to the same amount by unit price. " if "costco" in order else "") + "Prices change.")
     slides.append({"type": "basket", "title": "This week's basket" if not first else "Week 1: the basket",
                    "sub": f"{same_txt.capitalize()}, cheapest first" + ("" if first else ". Change vs last week"),
                    "rows": rows, "source": src})
@@ -302,8 +303,8 @@ def build(cfg: dict, date: dt.date, data: dict | None = None) -> dict | None:
                                  for m in mv],
                        "source": f"Same product and size both weeks. Checked {when}."})
     slides.append({"type": "cta", "title": "Every week, on one chart",
-                   "body": "Our free basket tracker shows all 4 stores week by week. Comment BASKET and we'll DM it, "
-                           "or tap the link in our bio."})
+                   "body": f"Our free basket tracker shows all {len(order)} stores week by week. Comment BASKET and "
+                           "we'll DM it, or tap the link in our bio."})
 
     # Hooks
     if first:
@@ -339,9 +340,8 @@ def build(cfg: dict, date: dt.date, data: dict | None = None) -> dict | None:
         lines += ["", "Biggest moves: " + "; ".join(
             f"{m['short']} at {m['store_name']} {money(m['was'])} to {money(m['now'])}" for m in mv[:3]) + "."]
     lines += ["", "The basket: " + "; ".join(i["label"] for i in items) + ". "
-              "Cheapest store brand of each, same product every week. Costco bulk sizes are scaled to the same "
-              "amount by unit price (you'd still buy the whole pack). Walmart and Costco show online prices. "
-              "Prices change."]
+              "Cheapest store brand of each, same product every week. Online prices with each Austin store "
+              "selected; sale prices count when everyone gets them. Prices change."]
     caption = "\n".join(lines)
     tt = [f"Austin grocery basket this week: same {n_items} groceries, {len(order)} stores (online prices, {when})."]
     tt += [f"• {name[s]}: {money(tot[s]['same'])}" + (f" ({signed(chg[s]['delta'])})" if s in chg else "")

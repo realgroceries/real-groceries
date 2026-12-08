@@ -154,7 +154,7 @@ comments:
       public: "Sent you a DM with the meat guide! It's also the link in our bio."
       fallback: "Here's the local meat guide: realgroceries.github.io/real-groceries/meat (also the link in our bio)."
     BASKET:
-      dm: "Here's the free Austin grocery basket tracker: the same 15 groceries priced every week at H-E-B, Walmart, Costco and Central Market, charted week by week. https://realgroceries.github.io/real-groceries/basket/  Our free grocery guide is here: https://realgroceries.github.io/real-groceries/"
+      dm: "Here's the free Austin grocery basket tracker: the same 15 groceries priced every week at H-E-B, Walmart and Central Market, charted week by week. https://realgroceries.github.io/real-groceries/basket/  Our free grocery guide is here: https://realgroceries.github.io/real-groceries/"
       public: "Sent you a DM with the basket tracker! It's also the link in our bio."
       fallback: "Here's the basket tracker: realgroceries.github.io/real-groceries/basket (also the link in our bio)."
     LINK:

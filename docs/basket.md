@@ -7,7 +7,7 @@ https://realgroceries.github.io/real-groceries/basket/ and posted every Tuesday.
 |---|---|---|
 | H-E-B | heb.com | South Congress (SoCo) |
 | Walmart | walmart.com | Austin E Ben White Supercenter |
-| Costco | costco.com | ZIP 78741 (South Austin warehouse), "Online Price" |
+| Costco | costco.com | ZIP 78741 (South Austin warehouse). **Not priced yet** (Dec 8, 2026): the site doesn't list fresh eggs, milk, bread, produce or fresh meat, and its pantry items are bulk or other brands. Skip Costco unless John decides otherwise. |
 | Central Market | centralmarket.com | Austin North Lamar |
 
 ## The basket
@@ -36,7 +36,7 @@ Specs per item: `items[].spec` in `site/basket/basket.json`.
 A scheduled task runs **Sundays 10:23 AM CT** in a fresh thread (needs John's Mac with the Claude desktop app open,
 for its built-in browser). It:
 
-1. Adds a week to `site/basket/basket.json`: `{"week": "<Monday of this week>", "stores": {...}}`.
+1. Adds a week to `site/basket/basket.json` (H-E-B, Walmart, Central Market): `{"week": "<Monday of this week>", "stores": {...}}`.
    Start from last week's product URLs; read each page with the store picked.
 2. Runs `python -m rg basket check` (structure + warnings: 40%+ moves, product switches, missing items) and
    `python -m pytest tests/test_basket.py`. Re-checks any flagged price on the page before pushing.
