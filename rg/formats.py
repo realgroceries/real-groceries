@@ -11,6 +11,8 @@ Carousel slide:
 """
 from __future__ import annotations
 
+import os
+import re
 from pathlib import Path
 
 import numpy as np
@@ -79,6 +81,32 @@ def _dim(img: Image.Image, k: float) -> Image.Image:
     return Image.fromarray((arr * (1 - shade)).clip(0, 255).astype(np.uint8))
 
 
+# ------------------------------------------------------------------ voice
+def _voice(says: list[str], voice_cfg: dict | None):
+    """One continuous ElevenLabs take. Returns (audio, starts, words). Without a key: silence with estimated
+    timings, so layouts can be checked locally."""
+    from . import tts
+    if voice_cfg and os.environ.get("ELEVENLABS_API_KEY"):
+        audio, starts, _model, words = tts.speak_script_words(says, voice_cfg)
+        return audio, list(starts), words
+    starts, words, t = [], [], 0.0
+    for s in says:
+        starts.append(t)
+        for w in s.split():
+            words.append((t, t + 0.33, w))
+            t += 0.36
+        t += 0.4
+    return np.zeros(int(t * tts.SR), dtype=np.float32), starts, words
+
+
+def _word_at(words, start, end, target: str) -> float | None:
+    key = re.sub(r"[^a-z0-9]", "", target.lower())
+    for ws, _we, w in words:
+        if start - 0.05 <= ws < end and re.sub(r"[^a-z0-9]", "", w.lower()).startswith(key[:5]):
+            return ws
+    return None
+
+
 # ------------------------------------------------------------------ "just" Reel
 def _just_base(beat, post, i) -> tuple[Image.Image, bool]:
     ph = _photo(beat.get("photo_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-{i}", beat.get("photo_id"))
@@ -121,10 +149,23 @@ def _just_frame(beat, base, stock, local, dur) -> Image.Image:
     return img
 
 
-def render_just(post: dict, out_dir: Path, music: Path | None, music_db: float = -4.0) -> dict:
-    beats = post["beats"]
+def render_just(post: dict, out_dir: Path, music: Path | None, music_db: float = -4.0,
+                voice_cfg: dict | None = None) -> dict:
+    beats = [dict(b) for b in post["beats"]]
     bases = [_just_base(b, post, i) for i, b in enumerate(beats)]
     durs = [float(b.get("secs", 3.0)) for b in beats]
+    audio = None
+    if post.get("voice"):
+        audio, starts, words = _voice([b["say"] for b in beats], voice_cfg)
+        from . import tts
+        end = len(audio) / tts.SR + 0.7
+        bounds = starts + [end]
+        durs = [bounds[i + 1] - bounds[i] for i in range(len(beats))]
+        for i, b in enumerate(beats):
+            at = _word_at(words, bounds[i], bounds[i + 1], b.get("big", "").split()[0]) if b.get("big") else None
+            if at is not None:
+                b["big_at"] = max(0.15, at - bounds[i] - 0.05)
+            b["after_at"] = max(b.get("big_at", 0.7) + 0.6, (bounds[i + 1] - bounds[i]) * 0.55)
 
     def frame(t):
         acc = 0.0
@@ -138,7 +179,7 @@ def render_just(post: dict, out_dir: Path, music: Path | None, music_db: float =
                 return img
             acc += d
     return _encode(post, out_dir, frame, sum(durs), music, music_db,
-                   photos=[s for _, s in bases])
+                   photos=[s for _, s in bases], audio=audio)
 
 
 # ------------------------------------------------------------------ "tags" Reel
@@ -166,7 +207,8 @@ def _tag(d: ImageDraw.ImageDraw, cx, cy, price, label, k: float):
     d.text((cx, cy + 44 * s), label, font=fl, fill=hexrgb(PALETTE["ink"]), anchor="mm")
 
 
-def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float = -4.0) -> dict:
+def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float = -4.0,
+                voice_cfg: dict | None = None) -> dict:
     items = post["items"]
     tile_w, tile_h, gap = 440, 520, 40
     x0 = (W - 2 * tile_w - gap) // 2
@@ -194,16 +236,29 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
     plate = _photo(post.get("plate_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-plate")
     plate_stock = plate is not None
     plate = _dim(plate, 0.35) if plate is not None else new_canvas((round(W * 1.04), round(H * 1.04)), "field")
-    t_first, step = 0.8, 1.1
-    t_plate = t_first + step * len(tiles) + 1.0
+    pops = [0.8 + 1.1 * i for i in range(len(tiles))]
+    t_plate = pops[-1] + 2.1
     total_secs = t_plate + 4.2
+    audio = None
+    if post.get("voice"):
+        from . import tts
+        says = [post["say_intro"]] + [it["say"] for it in items[:4]] + [post["say_plate"]]
+        audio, starts, words = _voice(says, voice_cfg)
+        pops = [starts[1 + i] for i in range(len(tiles))]
+        for i, it in enumerate(items[:4]):  # pop the tag when the price is said, if we can find it
+            nxt = starts[2 + i]
+            digits = [w for w in words if pops[i] <= w[0] < nxt and re.search(r"\d|cent|dollar|twenty|fifty|sixteen", w[2], re.I)]
+            if digits:
+                pops[i] = digits[0][0] - 0.05
+        t_plate = starts[-1] - 0.1
+        total_secs = max(len(audio) / tts.SR + 0.8, t_plate + 3.2)
 
     def frame(t):
         if t < t_plate:
             img = base.copy()
             d = ImageDraw.Draw(img)
             for i, it in enumerate(items[:4]):
-                k = (t - t_first - i * step) / 0.25
+                k = (t - pops[i]) / 0.25
                 cx = x0 + (i % 2) * (tile_w + gap) + tile_w / 2
                 cy = y0 + (i // 2) * (tile_h + gap) + tile_h - 70
                 _tag(d, cx, cy, it["cost"], it["short"], min(k, 1.0) if k > 0 else 0)
@@ -232,13 +287,19 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
             _stock(img)
         return img
 
-    return _encode(post, out_dir, frame, total_secs, music, music_db, photos=[stock_used, plate_stock])
+    return _encode(post, out_dir, frame, total_secs, music, music_db, photos=[stock_used, plate_stock], audio=audio)
 
 
-def _encode(post, out_dir: Path, frame, total: float, music, music_db, photos) -> dict:
+def _encode(post, out_dir: Path, frame, total: float, music, music_db, photos, audio=None) -> dict:
     out_dir.mkdir(parents=True, exist_ok=True)
     mp4 = out_dir / f"{post['id']}.mp4"
-    if music is None:
+    if audio is not None:
+        from . import tts
+        pad = max(0, int(total * tts.SR) + 1 - len(audio))
+        wav = out_dir / "narration.wav"
+        render._write_wav(wav, np.concatenate([audio, np.zeros(pad, dtype=np.float32)]))
+        ins, maps = render._audio_args(total, wav, music, music_db)
+    elif music is None:
         sil = out_dir / "silence.wav"
         render._write_wav(sil, np.zeros(int(total * 24000) + 1, dtype=np.float32))
         ins, maps = render._audio_args(total, sil, None, music_db)

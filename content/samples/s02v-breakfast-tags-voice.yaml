@@ -1,0 +1,50 @@
+id: s02v-breakfast-tags-voice
+format: reel
+style: tags
+series_label: AUSTIN PRICES
+model: John's fave Reels 5 + 8 (ingredients -> plate, price tag on each item, music
+  only). Our wording.
+header: Real-food breakfast
+subheader: Priced at the SoCo H-E-B
+items:
+- short: 2 eggs
+  cost: $0.28
+  name: Hill Country Fare Grade A Large White Eggs, 12 ct, $1.67
+  photo_query: eggs carton
+  photo_id: 379406
+  say: Two eggs... twenty-eight cents.
+- short: 2 slices toast
+  cost: $0.24
+  name: H-E-B 100% Whole Wheat Sliced Bread 20 oz, $2.38 sale (about 20 slices)
+  photo_query: toast bread
+  photo_id: 6774157
+  say: Two slices of whole wheat toast, twenty-four cents.
+- short: 1 small avocado
+  cost: $0.56
+  name: Fresh Small Hass Avocado, $0.56 each
+  photo_query: avocado cut
+  photo_id: 6999388
+  say: One small avocado, fifty-six cents.
+- short: 4 oz strawberries
+  cost: $1.16
+  name: Fresh Strawberries 1 lb, $4.65
+  photo_query: strawberries bowl
+  photo_id: 3431119
+  say: And four ounces of strawberries... a dollar sixteen.
+plate_query: breakfast eggs avocado
+plate_line: The whole plate
+total: $2.24
+total_sub: per person, at H-E-B prices
+question: Cheaper than you guessed?
+source: 'Prices: heb.com, SoCo H-E-B, Dec 7, 2026. Cost = price ÷ count, slices or
+  weight.'
+caption: '2 eggs $0.28 + 2 slices whole wheat toast $0.24 + 1 small avocado $0.56
+  + 4 oz strawberries $1.16 = $2.24.
+
+
+  Prices from heb.com for the SoCo H-E-B on Dec 7, 2026. Bread was on a price cut
+  ($2.38, about 20 slices).'
+cta: What's your go-to breakfast and what does it cost you?
+voice: true
+say_intro: I looked up a real-food breakfast at the South Congress H-E-B...
+say_plate: The whole plate? Two twenty-four. Is that cheaper than you guessed?

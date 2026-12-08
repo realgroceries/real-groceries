@@ -144,7 +144,8 @@ def main(argv=None):
                 print(p["id"], formats.render_tiers_carousel(p, out))
             else:
                 fn = formats.render_just if p.get("style") == "just" else formats.render_tags
-                print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]))))
+                db = cfg["music"]["under_voice_db"] if p.get("voice") else -4.0
+                print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]), db, cfg["voice"])))
     elif a.cmd == "make-music":
         prompts = [
             "Warm upbeat acoustic guitar and soft hand percussion, friendly farmers-market morning, light and"
