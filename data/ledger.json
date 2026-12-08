@@ -584,6 +584,18 @@
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S3/story-new-v17-swaps-heb.jpg",
   "updated_at_utc": "2026-12-05T20:23:22+00:00"
  },
+ "2026-12-11:W": {
+  "buffer_id": "6b174f138a5d2505764a1558",
+  "channel": "instagram",
+  "content_hash": "a7f335dc425b94c9",
+  "due_at_utc": "2026-12-11T15:00:00.000Z",
+  "manifest": "data/manifests/2026-12-11-W.json",
+  "post_id": "wknd-2026-12-12",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-11T16:00:00.000Z",
+  "tiktok_id": "6b174f1400ca2cb88c3d9f24",
+  "updated_at_utc": "2026-12-08T00:28:04+00:00"
+ },
  "2026-12-12:A": {
   "buffer_id": "6b162216e32eb2caf20a8249",
   "channel": "instagram",
@@ -775,15 +787,16 @@
  },
  "2026-12-14:S1": {
   "alt": "New Reel: Brown isn't healthier",
-  "buffer_id": null,
+  "buffer_id": "6b174f15b97aa26dc90bf910",
   "due_at_utc": "2026-12-15T00:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:d12a-brown-vs-white",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/S1/story-reel-d12a-brown-vs-white.jpg",
-  "updated_at_utc": "2026-12-07T10:58:37+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-14/S1/story-reel-d12a-brown-vs-white.jpg",
+  "updated_at_utc": "2026-12-08T00:28:06+00:00"
  }
 }
