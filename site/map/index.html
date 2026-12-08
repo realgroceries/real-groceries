@@ -134,7 +134,7 @@
   <div id="map" role="region" aria-label="Map of spots open on the chosen day"></div>
   <div class="legend">
     <span><i class="sw t-market"></i>Farmers market</span>
-    <span><i class="sw t-stand"></i>Farm stand</span>
+    <span><i class="sw t-stand"></i>Farm stand or store</span>
     <span><i class="sw t-pickup"></i>Preorder pickup</span>
   </div>
 </div>
@@ -165,7 +165,7 @@
   const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
   const SHORT = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
   const ORDER = [1, 2, 3, 4, 5, 6, 0];
-  const TYPES = { market: "Market", stand: "Farm stand", pickup: "Pickup" };
+  const TYPES = { market: "Market", stand: "Farm store", pickup: "Pickup" };
   const COLORS = { market: "#1F5E3B", stand: "#E2482D", pickup: "#F6C94C" };
   const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
   document.getElementById("checked").textContent = window.RG_CHECKED || "";
@@ -181,7 +181,9 @@
   const now = austinNow();
   const toMin = (t) => { const [h, m] = t.split(":").map(Number); return h * 60 + m; };
   const fmt = (t) => { let [h, m] = t.split(":").map(Number); const ap = h >= 12 ? "pm" : "am"; h = h % 12 || 12; return h + (m ? ":" + String(m).padStart(2, "0") : "") + ap; };
-  const hoursText = (s) => fmt(s.open) + "–" + fmt(s.close);
+  // Per-day hours override: hrs: { 6: ["10:00", "16:00"] } (0=Sun).
+  const oc = (s, d) => (s.hrs && s.hrs[d]) || [s.open, s.close];
+  const hoursText = (s, d) => { const h = oc(s, d); return fmt(h[0]) + "–" + fmt(h[1]); };
 
   // Next date (from today, Austin time) that falls on day `dow`.
   const nextDate = (dow) => { const d = new Date(now.date); d.setDate(d.getDate() + ((dow - now.dow + 7) % 7)); return d; };
@@ -217,15 +219,15 @@
   }
 
   function card(s) {
-    let when = hoursText(s), live = "";
+    let when = hoursText(s, day), live = "";
     const isToday = day === now.dow;
     if (s.nth) {
       const nd = nextNth(s, nextDate(day));
       when += " · " + (s.nth.n === 1 ? "1st" : s.nth.n === 2 ? "2nd" : s.nth.n === 3 ? "3rd" : s.nth.n + "th") + " " + SHORT[s.nth.day];
       live = nd ? '<span class="live">Next: ' + esc(monthDay(nd)) + "</span>" : "";
     } else if (isToday) {
-      const o = toMin(s.open), c = toMin(s.close);
-      if (now.mins < o) live = '<span class="live">Opens ' + fmt(s.open) + " today</span>";
+      const [so, sc] = oc(s, day), o = toMin(so), c = toMin(sc);
+      if (now.mins < o) live = '<span class="live">Opens ' + fmt(so) + " today</span>";
       else if (now.mins < c) live = '<span class="live">Open now</span>';
       else live = '<span class="live shut">Closed for today</span>';
     }
@@ -266,7 +268,7 @@
     day = d; sel = null;
     document.getElementById("dayname").textContent = d === now.dow ? "today" : DAYS[d];
     daysEl.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(+b.dataset.d === d)));
-    const list = spotsFor(d).sort((a, b) => (a.type === "pickup") - (b.type === "pickup") || toMin(a.open) - toMin(b.open) || a.name.localeCompare(b.name));
+    const list = spotsFor(d).sort((a, b) => (a.type === "pickup") - (b.type === "pickup") || toMin(oc(a, d)[0]) - toMin(oc(b, d)[0]) || a.name.localeCompare(b.name));
     const near = list.filter((s) => s.id !== "richardson");
     document.getElementById("count").textContent = list.length + (list.length === 1 ? " spot" : " spots") + " open " + (d === now.dow ? "today (" + DAYS[d] + ")" : "on " + DAYS[d]);
     const m = list.filter((s) => s.type === "market").length, st = list.filter((s) => s.type === "stand").length, p = list.filter((s) => s.type === "pickup").length;
@@ -283,7 +285,7 @@
       Object.keys(markers).forEach((k) => delete markers[k]);
       list.forEach((s) => {
         const mk = L.marker([s.lat, s.lng], { icon: pinIcon(s, false), title: s.name, keyboard: true })
-          .bindPopup("<b>" + esc(s.name) + "</b>" + esc(s.where) + "<br>" + esc(hoursText(s)), { closeButton: false });
+          .bindPopup("<b>" + esc(s.name) + "</b>" + esc(s.where) + "<br>" + esc(hoursText(s, d)), { closeButton: false });
         mk.on("click", () => pick(s.id, true));
         mk.addTo(layer); markers[s.id] = mk;
       });
