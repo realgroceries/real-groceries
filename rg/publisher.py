@@ -40,7 +40,7 @@ def tiktok_caption(caption: str, ai_voice: bool, max_tags: int = 5) -> str:
             if kept > max_tags:
                 continue
         out.append(w)
-    # No AI-voice caption line (John, Dec 8 2026): Buffer sets TikTok's own AI label (isAiGenerated).
+    # No AI-voice caption line (John, Dec 8 2026). TikTok's AI label follows config tiktok_ai_label (off).
     return re.sub(r"[ \t]+\n", "\n", " ".join(out)).strip()[:2200]
 
 
