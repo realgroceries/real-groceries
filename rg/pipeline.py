@@ -98,7 +98,9 @@ def _slideshow_day(cfg, n, slot) -> bool:
 
 def _render_narrated(cfg, post, out_dir, engine, track, live, today, key) -> dict:
     """Narrated Reel. A paid voice that fails falls back to the free voice, with an alert."""
-    vcfg = cfg["voice"]
+    vcfg = dict(cfg["voice"])
+    if tts.voice_pool(vcfg):  # rotate Eryn, Wyman, Easton, Jada (John, Dec 8 2026)
+        vcfg["elevenlabs_voice_id"] = tts.pick_voice(vcfg, key)
     chosen = tts.resolve_engine(vcfg, engine)
     db = float(cfg.get("music", {}).get("under_voice_db", -20))
     if chosen in tts.PAID_ENGINES:
@@ -659,7 +661,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                     continue  # slideshows have no voice; only a new look (e.g. the keyword end card) re-renders them
             elif manifest.get("kind", "reel") != "reel":
                 continue
-            same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid
+            ok_ids = set(tts.voice_pool(cfg["voice"])) | {vid}
+            same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") in ok_ids
             wants_photos = bool(os.environ.get("PIXABAY_API_KEY")) and not media.get("photo_search")
             old_style = media.get("style") != render.STYLE
             if same_voice and not wants_photos and not old_style:
