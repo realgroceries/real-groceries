@@ -23,6 +23,7 @@ slides:
   title: Budget, middle or splurge?
   sub: 4 breakfast staples at the SoCo H-E-B, by unit price
   photo_query: grocery shelves
+  photo_id: 949913
 - type: tiers
   title: Eggs
   photo_query: brown eggs carton
@@ -86,7 +87,7 @@ slides:
   title: Strawberries
   photo_query: strawberries
   columns:
-  - photo_id: 6808367
+  - photo_id: 4463296
     photo_query: frozen strawberries
     price: $0.18
     unit: per oz

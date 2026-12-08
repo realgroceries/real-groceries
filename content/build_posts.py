@@ -2533,7 +2533,8 @@ post(id="f03-tiers-heb-breakfast", day=17, slot="B", format="carousel", style="t
      source="heb.com, SoCo H-E-B, Dec 7, 2026",
      slides=[
          {"type": "photo_title", "title": "Budget, middle or splurge?",
-          "sub": "4 breakfast staples at the SoCo H-E-B, by unit price", "photo_query": "grocery shelves"},
+          "sub": "4 breakfast staples at the SoCo H-E-B, by unit price", "photo_query": "grocery shelves",
+          "photo_id": 949913},
          {"type": "tiers", "title": "Eggs", "photo_query": "brown eggs carton", "columns": [
              {"photo_id": 379406, "photo_query": "white eggs", "price": "$0.14", "unit": "per egg",
               "name": "Hill Country Fare Grade A Large White, 12 ct, $1.67"},
@@ -2559,7 +2560,7 @@ post(id="f03-tiers-heb-breakfast", day=17, slot="B", format="carousel", style="t
               "name": "Dave's Killer Bread 100% Whole Wheat Organic, 25 oz, $6.42"}],
           "takeaway": "Same 100% whole wheat label, over 2x per oz"},
          {"type": "tiers", "title": "Strawberries", "photo_query": "strawberries", "columns": [
-             {"photo_id": 6808367, "photo_query": "frozen strawberries", "price": "$0.18", "unit": "per oz",
+             {"photo_id": 4463296, "photo_query": "frozen strawberries", "price": "$0.18", "unit": "per oz",
               "name": "H-E-B Frozen Whole Strawberries, 16 oz, $2.86"},
              {"photo_id": 3431119, "photo_query": "strawberries", "price": "$0.29", "unit": "per oz",
               "name": "Fresh Strawberries, 1 lb, $4.65"},
