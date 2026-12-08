@@ -204,7 +204,7 @@ DEFAULT_KEYWORDS = {
               "public": "Sent you a DM with the guide! It's also the link in our bio.", "fallback": GUIDE_REPLY},
 }
 MAX_KEYWORD_WORDS = 6
-LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS)\b", re.I)
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS|BASKET)\b", re.I)
 
 
 def _cfg_comments() -> dict:
