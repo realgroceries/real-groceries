@@ -10,7 +10,7 @@ on:
         default: status
         options: [status, buffer-ids, cancel-all-queued, cancel-date, dry-run-today, voices, voice-samples, make-music, format-samples]
       date:
-        description: "YYYY-MM-DD (for cancel-date)"
+        description: "YYYY-MM-DD (for cancel-date), or sample ids for format-samples (comma list)"
         required: false
 concurrency: {group: rg-pipeline, cancel-in-progress: false}
 permissions: {contents: write, issues: write}
@@ -43,7 +43,7 @@ jobs:
             voices) python -m rg voices ;;
             voice-samples) python -m rg voice-samples ;;
             make-music) python -m rg make-music --count 4 ;;
-            format-samples) python -m rg format-samples ;;
+            format-samples) python -m rg format-samples ${{ inputs.date && format('--post {0}', inputs.date) || '' }} ;;
             *) python -m rg status ;;
           esac
       - name: Upload voice samples (download from this run's Summary page)

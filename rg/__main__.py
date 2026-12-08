@@ -137,7 +137,7 @@ def main(argv=None):
         root = Path(__file__).resolve().parent.parent / "content" / "samples"
         for f in sorted(root.glob("*.yaml")):
             p = yaml.safe_load(f.read_text())
-            if a.post and p["id"] != a.post:
+            if a.post and p["id"] not in a.post.split(","):
                 continue
             out = OUT / "format-samples" / p["id"]
             if p.get("style") == "tiers":
@@ -145,7 +145,8 @@ def main(argv=None):
             else:
                 fn = formats.render_just if p.get("style") == "just" else formats.render_tags
                 db = cfg["music"]["under_voice_db"] if p.get("voice") else -4.0
-                print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]), db, cfg["voice"])))
+                print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]), db,
+                                                dict(cfg["voice"], **({"elevenlabs_voice_id": p["voice_id"]} if p.get("voice_id") else {})))))
     elif a.cmd == "make-music":
         prompts = [
             "Warm upbeat acoustic guitar and soft hand percussion, friendly farmers-market morning, light and"
