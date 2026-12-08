@@ -221,7 +221,7 @@ def main(argv=None):
         path = Path(__file__).resolve().parent.parent / "reports" / "weekly-summary.md"
         text = path.read_text()
         title = text.splitlines()[0].lstrip("# ").strip() or "Weekly review"
-        alerts.send(title, text, live, level="info")
+        alerts.send(title, text, live, level="info", label="weekly-summary")
         print("sent", title)
     else:
         ap.print_help()

@@ -14,7 +14,7 @@ from urllib.parse import urlparse
 from .config import DATA
 
 
-def send(title: str, body: str, live: bool, level: str = "warning") -> None:
+def send(title: str, body: str, live: bool, level: str = "warning", label: str = "alert") -> None:
     stamp = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     log = (DATA if live else DATA / "dryrun") / "alerts.log"
     log.parent.mkdir(parents=True, exist_ok=True)
@@ -25,7 +25,7 @@ def send(title: str, body: str, live: bool, level: str = "warning") -> None:
         return
     errors = []
     try:
-        _github_issue(title, body, "weekly-summary" if level == "info" else "alert")
+        _github_issue(title, body, label)
     except Exception as e:  # keep going; another channel may work
         errors.append(f"github: {e}")
     try:
