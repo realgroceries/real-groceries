@@ -148,6 +148,10 @@ myth = dict(base, slides=[{"type": "myth_fact"}])
 cap = pipeline.caption_text(myth, "essentials", pipeline.link_cta(cfg, myth))
 check(cap.index("TRUE or FALSE") < cap.index("Comment MAP"), "true/false line stays first")
 
+reel = dict(base, format="reel", ai_voice=True)
+check("AI voice" not in pipeline.caption_text(reel, "essentials"), "no AI-voice line in IG captions")
+check(pipeline.ig_metadata(reel, True)["instagram"]["isAiGenerated"], "IG AI label still set on Reels")
+
 # metrics: old header is upgraded with a platform column
 from rg import metrics  # noqa: E402
 with tempfile.TemporaryDirectory() as tmp:

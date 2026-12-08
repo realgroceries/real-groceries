@@ -91,7 +91,7 @@ music:                    # licensed instrumental beds live in brand/music (see 
   slideshow: alternate    # carousel slot B as music slideshow Reel: off | alternate (even days) | all
   slideshow_db: -6
 reel_seconds: [20, 40]
-ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels
+ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels (the only IG disclosure since Dec 8; no caption line)
 
 # ---- Publishing ------------------------------------------------------------
 publisher: buffer         # buffer | meta (fallback)
