@@ -5,19 +5,19 @@ series_label: LABEL BREAKDOWN
 topic: Labels that charge extra for something every package already has
 model: "John's fave Reel 4 format (setup line + one big word per beat, music only). Our wording."
 beats:
-- photo_query: raw chicken breast
+- photo_query: raw chicken
   small: '"No hormones added" chicken?'
   big: CHICKEN
   after: Hormones aren't allowed in any of it.
   source: USDA FSIS labeling terms
   secs: 3.4
-- photo_query: pork chops raw
+- photo_query: raw pork chops
   small: '"No hormones added" pork?'
   big: PORK
   after: Same rule for every hog.
   source: USDA FSIS labeling terms
   secs: 3.0
-- photo_query: bottled water
+- photo_query: water bottle
   small: '"Gluten-free" water?'
   big: WATER
   after: Gluten comes from wheat, barley and rye.

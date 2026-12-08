@@ -13,38 +13,38 @@ slides:
 - type: photo_title
   title: Budget, middle or splurge?
   sub: 4 breakfast staples at the SoCo H-E-B, by unit price
-  photo_query: grocery store aisle
+  photo_query: grocery shelves
 - type: tiers
   title: Eggs
   photo_query: brown eggs carton
   columns:
-  - {price: $0.14, unit: per egg, name: 'Hill Country Fare Grade A Large White, 12 ct, $1.67'}
-  - {price: $0.22, unit: per egg, name: 'H-E-B Grade AA Cage Free Large Brown, 12 ct, $2.66'}
-  - {price: $0.50, unit: per egg, name: 'Central Market Pasture Raised Large Brown, 12 ct, $5.98'}
+  - {photo_query: 'white eggs', price: $0.14, unit: per egg, name: 'Hill Country Fare Grade A Large White, 12 ct, $1.67'}
+  - {photo_query: 'brown eggs', price: $0.22, unit: per egg, name: 'H-E-B Grade AA Cage Free Large Brown, 12 ct, $2.66'}
+  - {photo_query: 'brown eggs basket', price: $0.50, unit: per egg, name: 'Central Market Pasture Raised Large Brown, 12 ct, $5.98'}
   takeaway: 1 pasture-raised dozen costs the same as 3.6 budget dozens
 - type: tiers
   title: Avocados
   photo_query: avocado
   columns:
-  - {price: $0.56, unit: each, name: 'Fresh Small Hass Avocado'}
-  - {price: $1.47, unit: each, name: 'Fresh Large Hass Avocado', note: 'Sale, reg. $1.78'}
-  - {price: $1.62, unit: each, name: 'H-E-B Organics Hass, 3 ct bag, $4.86'}
+  - {photo_query: 'avocado', price: $0.56, unit: each, name: 'Fresh Small Hass Avocado'}
+  - {photo_query: 'avocado halves', price: $1.47, unit: each, name: 'Fresh Large Hass Avocado', note: 'Sale, reg. $1.78'}
+  - {photo_query: 'avocados', price: $1.62, unit: each, name: 'H-E-B Organics Hass, 3 ct bag, $4.86'}
   takeaway: Small vs large is the real price gap
 - type: tiers
   title: Bread
   photo_query: sliced bread
   columns:
-  - {price: $0.12, unit: per oz, name: 'H-E-B 100% Whole Wheat, 20 oz, $2.38', note: 'Price cut, reg. $2.68'}
-  - {price: $0.19, unit: per oz, name: "Nature's Own 100% Whole Wheat, 20 oz, $3.76"}
-  - {price: $0.26, unit: per oz, name: "Dave's Killer Bread 100% Whole Wheat Organic, 25 oz, $6.42"}
+  - {photo_query: 'bread slices', price: $0.12, unit: per oz, name: 'H-E-B 100% Whole Wheat, 20 oz, $2.38', note: 'Price cut, reg. $2.68'}
+  - {photo_query: 'sliced bread', price: $0.19, unit: per oz, name: "Nature's Own 100% Whole Wheat, 20 oz, $3.76"}
+  - {photo_query: 'whole wheat bread', price: $0.26, unit: per oz, name: "Dave's Killer Bread 100% Whole Wheat Organic, 25 oz, $6.42"}
   takeaway: Same 100% whole wheat label, over 2x per oz
 - type: tiers
   title: Strawberries
   photo_query: strawberries
   columns:
-  - {price: $0.18, unit: per oz, name: 'H-E-B Frozen Whole Strawberries, 16 oz, $2.86'}
-  - {price: $0.29, unit: per oz, name: 'Fresh Strawberries, 1 lb, $4.65'}
-  - {price: $0.31, unit: per oz, name: 'H-E-B Fresh Cut Strawberries, avg. 1.2 lb, $5.98 ($4.98/lb)'}
+  - {photo_query: 'frozen strawberries', price: $0.18, unit: per oz, name: 'H-E-B Frozen Whole Strawberries, 16 oz, $2.86'}
+  - {photo_query: 'strawberries', price: $0.29, unit: per oz, name: 'Fresh Strawberries, 1 lb, $4.65'}
+  - {photo_query: 'strawberries bowl', price: $0.31, unit: per oz, name: 'H-E-B Fresh Cut Strawberries, avg. 1.2 lb, $5.98 ($4.98/lb)'}
   takeaway: Frozen costs 38% less per oz than fresh
 caption: |-
   Same breakfast staples, three price tiers, all from heb.com for the SoCo H-E-B on Dec 7, 2026. We rank by unit price only. Pick the tier that fits your week.

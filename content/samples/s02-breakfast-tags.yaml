@@ -9,20 +9,20 @@ items:
 - short: 2 eggs
   cost: $0.28
   name: Hill Country Fare Grade A Large White Eggs, 12 ct, $1.67
-  photo_query: brown eggs
+  photo_query: eggs carton
 - short: 2 slices toast
   cost: $0.24
   name: H-E-B 100% Whole Wheat Sliced Bread 20 oz, $2.38 sale (about 20 slices)
-  photo_query: whole wheat bread slices
+  photo_query: toast bread
 - short: 1 small avocado
   cost: $0.56
   name: Fresh Small Hass Avocado, $0.56 each
-  photo_query: avocado halves
+  photo_query: avocado cut
 - short: 4 oz strawberries
   cost: $1.16
   name: Fresh Strawberries 1 lb, $4.65
-  photo_query: fresh strawberries
-plate_query: avocado toast eggs breakfast
+  photo_query: strawberries bowl
+plate_query: breakfast eggs avocado
 plate_line: The whole plate
 total: $2.24
 total_sub: per person, at H-E-B prices

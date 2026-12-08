@@ -35,7 +35,9 @@ def serif(size: int, weight: int = 400, italic: bool = False) -> ImageFont.FreeT
 
 
 def _photo(q: str | None, size, seed: str) -> Image.Image | None:
-    return render._slide_photo(q, size, seed) if q else None
+    if not q:
+        return None
+    return render._slide_photo(q, size, seed, strict=True) or render._slide_photo(q, size, seed)
 
 
 def _ease(x: float) -> float:
