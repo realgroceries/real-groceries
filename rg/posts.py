@@ -47,4 +47,6 @@ def for_slot(day: int, slot: str) -> dict | None:
 def content_hash(post: dict) -> str:
     """Stable hash of what would be published, used for duplicate prevention."""
     keep = {k: post.get(k) for k in ("id", "format", "caption", "beats", "slides", "chosen_hook")}
+    if post.get("items"):  # "tags" Reels keep their prices here; other posts hash as before
+        keep["items"] = post["items"]
     return hashlib.sha256(json.dumps(keep, sort_keys=True, default=str).encode()).hexdigest()[:16]

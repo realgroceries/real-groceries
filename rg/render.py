@@ -1427,6 +1427,9 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_headline(spec, idx, n, post)
     if kind == "tier":
         return slide_tier(spec, idx, n, post)
+    if kind == "tiers":  # budget / middle / splurge columns (rg/formats.py)
+        from .formats import slide_tiers
+        return slide_tiers(spec, idx, n, post)
     if kind == "cuts":
         return slide_cuts(spec, idx, n, post)
     if kind == "bowls":

@@ -1,0 +1,87 @@
+id: f04-just-labels-turkey-apples-salmon
+day: 22
+slot: A
+format: reel
+style: just
+cta_keyword: GUIDE
+series: label_breakdown
+topic: 'Label Reel: "no hormones added" turkey, "gluten-free" apples and salmon (FSIS, FDA)'
+hooks:
+- style: myth
+  say: '"No hormones added" turkey? That''s just turkey.'
+  screen: That's just TURKEY
+- style: question
+  say: Paying extra for a no-hormone turkey?
+  screen: Paying extra for no hormones?
+- style: number
+  say: Three labels that were always true.
+  screen: 3 labels that were always true
+chosen_hook: 0
+beats:
+- photo_query: raw turkey meat
+  small: '"No hormones added" turkey?'
+  big: TURKEY
+  after: No poultry gets hormones. Any of it.
+  source: USDA FSIS labeling terms
+  secs: 3.4
+  say: Holiday turkey says "no hormones added"? That's just... turkey. Hormones aren't allowed in any poultry.
+- photo_query: red apples
+  small: '"Gluten-free" apples?'
+  big: APPLES
+  after: Gluten comes from wheat, barley and rye.
+  source: FDA gluten-free labeling rule
+  secs: 3.0
+  say: '"Gluten-free" apples? Gluten comes from wheat, barley and rye... fresh fruit never had any.'
+- photo_query: raw salmon fillet
+  small: '"Gluten-free" salmon?'
+  big: SALMON
+  after: Fresh seafood never had any either.
+  source: FDA gluten-free labeling rule
+  secs: 3.0
+  say: Same with fresh salmon. The sticker is true... it was always true.
+- bg: field
+  small: Pay for what's in it.
+  big: NOT LABELS
+  after: Seen one this week?
+  wordmark: true
+  secs: 3.2
+  say: So pay for what's in it... not labels. Seen one this week?
+caption: '"No hormones added" on a turkey is true of every turkey: federal rules don''t allow hormones in raising
+  poultry, and USDA makes the label say so.
+
+
+  "Gluten-free" on fresh apples or fresh salmon is true too. Gluten comes from wheat, barley and rye, and FDA lists
+  fresh fruits, vegetables and seafood as foods that are gluten-free by nature.'
+cta: Which label have you seen on something that never had it?
+first_comment: 'Sources: USDA FSIS meat and poultry labeling terms (fsis.usda.gov); FDA Q&A on the gluten-free labeling
+  rule (fda.gov).'
+claims:
+- id: hormones
+  text: Hormones are not allowed in raising poultry; 'no hormones added' on poultry must say federal rules prohibit
+    them
+  type: general
+  sources:
+  - url: https://www.fsis.usda.gov/es/node/3311
+    checked: '2026-12-07'
+    kind: standard
+    evidence: 'FSIS labeling terms: hormones are not allowed in raising hogs or poultry; ''no hormones added'' on
+      pork or poultry must be followed by ''Federal regulations prohibit the use of hormones'''
+- id: gluten
+  text: Gluten grains are wheat, rye, barley; fresh fruits, vegetables and fresh seafood are inherently gluten-free
+    and may carry the claim
+  type: general
+  sources:
+  - url: https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/questions-and-answers-gluten-free-food-labeling-final-rule
+    checked: '2026-12-07'
+    kind: standard
+    evidence: 'FDA gluten-free rule Q&A: gluten-containing grains are wheat, rye, barley and their crossbred hybrids;
+      inherently gluten-free foods (e.g., bottled spring water, fresh fruits and vegetables, and fresh seafood)
+      may bear a gluten-free claim'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

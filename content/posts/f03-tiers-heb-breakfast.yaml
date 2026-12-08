@@ -1,0 +1,155 @@
+id: f03-tiers-heb-breakfast
+day: 17
+slot: B
+format: carousel
+style: tiers
+series: smart_tip
+series_label: AUSTIN PRICES
+topic: 'Budget, middle or splurge: eggs, avocados, bread and strawberries at H-E-B SoCo by unit price'
+hooks:
+- style: number
+  say: Budget, middle or splurge at H-E-B?
+  screen: Budget, middle or splurge?
+- style: question
+  say: Where is the splurge worth it?
+  screen: Is the splurge worth it?
+- style: local
+  say: Four breakfast staples, three prices, one Austin H-E-B.
+  screen: 3 prices, 1 Austin H-E-B
+chosen_hook: 0
+source: heb.com, SoCo H-E-B, Dec 7, 2026
+slides:
+- type: photo_title
+  title: Budget, middle or splurge?
+  sub: 4 breakfast staples at the SoCo H-E-B, by unit price
+  photo_query: grocery shelves
+- type: tiers
+  title: Eggs
+  photo_query: brown eggs carton
+  columns:
+  - photo_id: 379406
+    photo_query: white eggs
+    price: $0.14
+    unit: per egg
+    name: Hill Country Fare Grade A Large White, 12 ct, $1.67
+  - photo_query: brown eggs
+    price: $0.22
+    unit: per egg
+    name: H-E-B Grade AA Cage Free Large Brown, 12 ct, $2.66
+  - photo_query: brown eggs basket
+    price: $0.50
+    unit: per egg
+    name: Central Market Pasture Raised Large Brown, 12 ct, $5.98
+  takeaway: 1 pasture-raised dozen costs the same as 3.6 budget dozens
+- type: tiers
+  title: Avocados
+  photo_query: avocado
+  columns:
+  - photo_id: 6999388
+    photo_query: avocado
+    price: $0.56
+    unit: each
+    name: Fresh Small Hass Avocado
+  - photo_id: 5153260
+    photo_query: avocado halves
+    price: $1.47
+    unit: each
+    name: Fresh Large Hass Avocado
+    note: Sale, reg. $1.78
+  - photo_id: 2454367
+    photo_query: avocados
+    price: $1.62
+    unit: each
+    name: H-E-B Organics Hass, 3 ct bag, $4.86
+  takeaway: Small vs large is the real price gap
+- type: tiers
+  title: Bread
+  photo_query: sliced bread
+  columns:
+  - photo_id: 2190244
+    photo_query: bread slices
+    price: $0.12
+    unit: per oz
+    name: H-E-B 100% Whole Wheat, 20 oz, $2.38
+    note: Price cut, reg. $2.68
+  - photo_query: sliced bread
+    price: $0.19
+    unit: per oz
+    name: Nature's Own 100% Whole Wheat, 20 oz, $3.76
+  - photo_id: 6774157
+    photo_query: whole wheat bread
+    price: $0.26
+    unit: per oz
+    name: Dave's Killer Bread 100% Whole Wheat Organic, 25 oz, $6.42
+  takeaway: Same 100% whole wheat label, over 2x per oz
+- type: tiers
+  title: Strawberries
+  photo_query: strawberries
+  columns:
+  - photo_id: 6808367
+    photo_query: frozen strawberries
+    price: $0.18
+    unit: per oz
+    name: H-E-B Frozen Whole Strawberries, 16 oz, $2.86
+  - photo_id: 3431119
+    photo_query: strawberries
+    price: $0.29
+    unit: per oz
+    name: Fresh Strawberries, 1 lb, $4.65
+  - photo_id: 6014361
+    photo_query: strawberries bowl
+    price: $0.31
+    unit: per oz
+    name: H-E-B Fresh Cut Strawberries, avg. 1.2 lb, $5.98 ($4.98/lb)
+  takeaway: Frozen costs 38% less per oz than fresh
+caption: Same breakfast staples, three price tiers, all from heb.com for the SoCo H-E-B on Dec 7, 2026. We rank
+  by unit price only. Pick the tier that fits your week.
+cta: Which one do you always splurge on?
+first_comment: 'Sources: heb.com listings for the South Congress H-E-B, checked Dec 7, 2026. Unit price = package
+  price ÷ count or ounces.'
+claims:
+- id: eggs
+  text: Egg unit prices $0.14 / $0.22 / $0.50 at H-E-B SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=eggs
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: Hill Country Fare Grade A Large White
+      Eggs 12 ct $1.67; H-E-B Grade AA Cage Free Large Brown 12 ct $2.66; Central Market Pasture Raised Large Brown
+      12 ct $5.98'
+- id: avocado
+  text: Avocados $0.56 / $1.47 sale / $1.62 each at H-E-B SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=avocado
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: Fresh Small Hass Avocado $0.56 each;
+      Fresh Large Hass Avocado $1.47 each (sale, reg $1.78); H-E-B Organics Hass Avocados 3 ct bag $4.86'
+- id: bread
+  text: Bread $0.12 / $0.19 / $0.26 per oz at H-E-B SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=100%25%20whole%20wheat%20bread
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: H-E-B 100% Whole Wheat Sliced Bread 20
+      oz $2.38 (price cut, reg $2.68), about 20 slices of 28 g; Nature''s Own 100% Whole Wheat 20 oz $3.76; Dave''s
+      Killer Bread 100% Whole Wheat Organic 25 oz $6.42'
+- id: berries
+  text: Strawberries $0.18 / $0.29 / $0.31 per oz at H-E-B SoCo
+  type: price
+  sources:
+  - url: https://www.heb.com/search?q=strawberries
+    checked: '2026-12-07'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo (Austin) online listing, logged out, 2026-12-07: Fresh Strawberries 1 lb $4.65; H-E-B
+      Frozen Whole Strawberries 16 oz $2.86; H-E-B Fresh Cut Strawberries avg 1.2 lb $5.98 ($4.98/lb)'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

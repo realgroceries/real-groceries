@@ -307,7 +307,8 @@ def main():
     os.environ.update(RG_VOICE_ENGINE="elevenlabs", RG_ELEVENLABS_VOICE_ID="testvoice123")
     real_req = tts._eleven_request
     tts._eleven_request = _fake_eleven  # stand-in for the ElevenLabs API, no network
-    cfg_saved, cfg = cfg, dict(cfg, voice=dict(cfg["voice"], elevenlabs_voice_id="testvoice123"))  # config wins over env
+    cfg_saved, cfg = cfg, dict(cfg, voice=dict(cfg["voice"], elevenlabs_voice_id="testvoice123",
+                                                     elevenlabs_voice_pool=[]))  # config wins over env; no pool rotation here
     try:
         dates = pipeline.revoice(cfg, False, fb2, now=dt.datetime(2026, 12, 20, tzinfo=dt.timezone.utc))
         still_queued = old_id in fb2.queue  # old post stays until the new render is ready
@@ -493,6 +494,22 @@ def main():
           "TRUE or FALSE?" in cap7 and eS2.get("post_id", "").startswith("story-myth:") and eS2.get("poll")
           and s2_post.get("schedulingType") == "notification" and pushed == [f"{d_poll}:S2"],
           f"S2={eS2.get('post_id')} sched={s2_post.get('schedulingType')} pushed={pushed}")
+
+    # 13c. New formats from John's favorite posts (Dec 8 2026): "tags"/"just" Reels and the "tiers" carousel
+    # render through rg/formats.py, end on the comment keyword, and stay out of slideshow conversion.
+    with tempfile.TemporaryDirectory() as tmp:
+        tg = dict(posts.find("f01-tags-heb-breakfast"), chosen_hook=0)
+        mt = pipeline._render_narrated(cfg, tg, Path(tmp) / "tags", "silent", None, False, d1, "2026-12-15:A")
+        js = dict(posts.find("f02-just-labels-hormones-gluten"), chosen_hook=0)
+        mj = pipeline._render_narrated(cfg, js, Path(tmp) / "just", "silent", None, False, d1, "2026-12-17:A")
+        tr = dict(posts.find("f03-tiers-heb-breakfast"), chosen_hook=0)
+        mc = render.render_carousel(tr, Path(tmp) / "tiers")
+        check("New formats render: tags + just Reels with keyword end, tiers carousel stays a carousel",
+              Path(mt["video"]).stat().st_size > 0 and mt["format_style"] == "tags" and mt["style"] == render.STYLE
+              and Path(mj["video"]).stat().st_size > 0 and mj["format_style"] == "just"
+              and pipeline.keyword_end(cfg, tg)["keyword"] == "GUIDE" and pipeline.keyword_end(cfg, js)["keyword"] == "GUIDE"
+              and len(mc["images"]) == 5 and tr.get("style") == "tiers",
+              f"tags {mt['seconds']}s, just {mj['seconds']}s, tiers {len(mc['images'])} slides")
 
     # 14. Dry run never touched live records.
     after = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
