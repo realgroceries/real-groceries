@@ -40,10 +40,8 @@ def tiktok_caption(caption: str, ai_voice: bool, max_tags: int = 5) -> str:
             if kept > max_tags:
                 continue
         out.append(w)
-    text = re.sub(r"[ \t]+\n", "\n", " ".join(out)).strip()
-    if ai_voice and "ai voice" not in text.lower():
-        text += "\n\nNarrated with an AI voice."
-    return text[:2200]
+    # No AI-voice caption line (John, Dec 8 2026): Buffer sets TikTok's own AI label (isAiGenerated).
+    return re.sub(r"[ \t]+\n", "\n", " ".join(out)).strip()[:2200]
 
 
 def assets_for(post: dict, media_urls: list[str], thumb_ms: int = 500, alts: list[str] | None = None) -> list[dict]:
@@ -101,12 +99,17 @@ TT_BASE_TAGS = ["#austin", "#atx", "#groceryshopping"]
 
 
 def tiktok_text(manifest: dict) -> str:
-    """TikTok's own caption: hook first, a plain keyword line for TikTok search, short body,
-    the CTA, sources, AI-voice note and up to 5 hashtags. Not a copy of the Instagram caption."""
+    """TikTok's own caption: the comment-keyword line first (John, Dec 8 2026), then the hook, a plain
+    keyword line for TikTok search, short body, the CTA, sources and up to 5 hashtags. No AI-voice line:
+    Buffer sets TikTok's AI label. Not a copy of the Instagram caption."""
+    first = (manifest.get("keyword_line_tiktok") or "").strip()
     if manifest.get("tiktok_text"):  # posts that write their own (weekend post: no Instagram @handles)
-        return manifest["tiktok_text"][:2200]
-    ai = bool(manifest.get("ai_voice", manifest.get("format") == "reel"))
+        own = manifest["tiktok_text"].strip()
+        return (f"{first}\n\n{own}" if first and not own.startswith(first) else own)[:2200]
     cap = manifest.get("caption", "")
+    ig_first = (manifest.get("keyword_line") or "").strip()
+    if ig_first and cap.startswith(ig_first):
+        cap = cap[len(ig_first):].lstrip()
     tags = [w for w in re.findall(r"#\w+", cap)]
     body = re.sub(r"#\w+", "", cap.split("\n\n")[0]).strip()
     topic = (manifest.get("topic") or "").strip()
@@ -121,9 +124,12 @@ def tiktok_text(manifest: dict) -> str:
     m = re.search(r"(Sources?:[^\n]+)", cap)
     if m:
         sources = m.group(1)[:300]
-    parts = [manifest["hook"]["screen"], f"{topic} | Austin grocery prices and labels" if topic else "",
-             body if body != manifest["hook"]["screen"] else "", (manifest.get("cta") or "").strip(), sources,
-             "Narrated with an AI voice." if ai else "", " ".join(final[:5])]
+    cta = (manifest.get("cta") or "").strip()
+    if first:
+        cta = "\n".join(l for l in cta.split("\n")
+                        if not re.search(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK)\b", l, re.I))
+    parts = [first, manifest["hook"]["screen"], f"{topic} | Austin grocery prices and labels" if topic else "",
+             body if body != manifest["hook"]["screen"] else "", cta, sources, " ".join(final[:5])]
     return "\n\n".join(p for p in parts if p).strip()[:2200]
 
 

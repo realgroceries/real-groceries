@@ -27,8 +27,11 @@ plus GitHub Actions for the parts that need secrets. Total added cost: $0.
 
 ## Link CTA and keyword DMs (Dec 7, 2026)
 
-Every Instagram caption ends with config `link_cta.text` ("Comment MAP and we'll DM you the link. It's in our bio
-too."), after the post's own CTA and after any TRUE/FALSE line. A comment of 6 words or fewer that contains MAP,
+Since Dec 8 the FIRST line of every Instagram and TikTok caption is "Comment MAP to receive our free Austin market-day
+map." (posts quoting prices offer GUIDE, "our free Austin grocery guide"). Instagram adds "It's also the link in our
+bio."; TikTok doesn't until the TikTok account has a bio link. Other GUIDE/MAP/bio asks in the CTA are dropped.
+Config `link_cta`. TikTok has no comment API, so TikTok keyword comments are answered by hand (Buffer's Community
+inbox or the TikTok app). No AI-voice caption line on either app: both get the platform AI label from Buffer. A comment of 6 words or fewer that contains MAP,
 GUIDE or LINK gets an Instagram private reply (one DM with the map and guide links, allowed within 7 days of the
 comment, needs only the comment permission) plus a short public reply. If Instagram refuses the DM, the public
 reply carries the link and John gets an alert. Keywords and wording: config `comments.keywords`.

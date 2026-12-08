@@ -132,26 +132,56 @@ def cta_text(post: dict) -> str:
     return cta
 
 
-LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP)\b", re.I)
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK)\b", re.I)
+DEFAULT_ASSETS = {"MAP": "our free Austin market-day map", "GUIDE": "our free Austin grocery guide"}
+
+
+def cta_keyword(cfg: dict | None, post: dict) -> str | None:
+    """The comment keyword this post offers: post cta_keyword, else GUIDE when the post's own CTA or
+    its prices point at the guide, else MAP. None when switched off."""
+    lc = (cfg or {}).get("link_cta") or {}
+    if not lc.get("enabled") or post.get("link_cta") is False:
+        return None
+    assets = lc.get("assets") or DEFAULT_ASSETS
+    kw = (post.get("cta_keyword") or "").upper()
+    if kw in assets:
+        return kw
+    if re.search(r"comment GUIDE\b", post.get("cta") or "", re.I) and "GUIDE" in assets:
+        return "GUIDE"
+    pat = lc.get("guide_when")
+    if pat and "GUIDE" in assets and re.search(pat, post.get("caption") or "", re.I):
+        return "GUIDE"
+    return lc.get("default_keyword", "MAP")
+
+
+def keyword_line(cfg: dict | None, post: dict, platform: str = "instagram") -> str:
+    """First caption line on every post (John, Dec 8 2026): "Comment MAP to receive our free ..."."""
+    kw = cta_keyword(cfg, post)
+    if not kw:
+        return ""
+    lc = (cfg or {}).get("link_cta") or {}
+    asset = (lc.get("assets") or DEFAULT_ASSETS)[kw]
+    suffix = (lc.get("ig_suffix") if platform == "instagram" else lc.get("tiktok_suffix")) or ""
+    return f"Comment {kw} to receive {asset}. {suffix}".strip()
 
 
 def link_cta(cfg: dict | None, post: dict) -> str:
-    """The line that sends people to the bio link or a comment keyword (John, Dec 7 2026).
-    Skipped when the post's own CTA already asks for GUIDE/MAP or the bio link."""
-    lc = (cfg or {}).get("link_cta") or {}
-    if not lc.get("enabled") or post.get("link_cta") is False:
-        return ""
-    if LINK_CTA_RE.search(post.get("cta") or ""):
-        return ""
-    return (post.get("link_cta") or lc.get("text") or "").strip()
+    """Instagram first line (kept under this name for callers from PR 17)."""
+    return keyword_line(cfg, post, "instagram")
+
+
+def _drop_keyword_asks(text: str) -> str:
+    """Remove CTA lines that ask for GUIDE/MAP/the bio link; the first line already does."""
+    return "\n".join(l for l in (text or "").split("\n") if not LINK_CTA_RE.search(l)).strip()
 
 
 def caption_text(post: dict, plan: str = "free", link: str = "") -> str:
-    parts = [post["caption"].strip(), "", cta_text(post)]
-    if link:
-        parts += ["", link]
-    if post.get("format") == "reel" and post.get("ai_voice", True):
-        parts += ["", "Narration: AI voice."]
+    """Instagram caption. With a keyword line it comes first and any other keyword ask is dropped.
+    No "Narration: AI voice." line (John, Dec 8 2026): Instagram's AI label (isAiGenerated) discloses it."""
+    cta = _drop_keyword_asks(cta_text(post)) if link else cta_text(post)
+    parts = ([link, ""] if link else []) + [post["caption"].strip()]
+    if cta:
+        parts += ["", cta]
     if post.get("first_comment"):
         # Buffer Free can't schedule a first comment, so sources go in the caption.
         parts += ["", post["first_comment"].strip() if plan == "free" else "Sources in the first comment."]
@@ -273,6 +303,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             "kind": kind, "ai_voice": ai_voice,
             "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": cta_text(dict(post, format=publish_format)),
             "beats": post.get("beats"), "slides": post.get("slides"), "sources": post.get("claims"),
+            "keyword_line": link_cta(cfg, post), "keyword_line_tiktok": keyword_line(cfg, post, "tiktok"),
             "files": files, "due_at_utc": due_at_utc(cfg, date, slot), "content_hash": posts.content_hash(post),
             "swapped_from": swapped_from, "swap_reason": swap_reason, "media": media,
         }

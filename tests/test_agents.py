@@ -135,18 +135,35 @@ with tempfile.TemporaryDirectory() as tmp:
           "CTA comment only on posts without one")
     check(comments.cta_old_posts(True, ig, "Comment MAP") == [], "never comments twice")
 
-# captions: the link CTA line
-from rg import pipeline  # noqa: E402
-cfg = {"link_cta": {"enabled": True, "text": "Comment MAP and we'll DM you the link."}}
+# captions: "Comment X to receive Y" is the first line on Instagram and TikTok (John, Dec 8 2026)
+from rg import pipeline, publisher  # noqa: E402
+cfg = {"link_cta": {"enabled": True, "default_keyword": "MAP", "guide_when": "[$¢]",
+                    "assets": {"MAP": "our free map", "GUIDE": "our free guide"},
+                    "ig_suffix": "It's also the link in our bio.", "tiktok_suffix": ""}}
 base = {"caption": "Body.", "cta": "Follow for more.", "format": "carousel"}
 cap = pipeline.caption_text(base, "essentials", pipeline.link_cta(cfg, base))
-check("Follow for more.\n\nComment MAP and we'll DM you the link." in cap, "link CTA follows the post CTA")
-check(pipeline.link_cta(cfg, dict(base, cta="Comment GUIDE and we'll reply.")) == "", "no double keyword ask")
-check(pipeline.link_cta(cfg, dict(base, link_cta=False)) == "", "post can opt out")
-check(pipeline.link_cta({}, base) == "", "off without config")
+check(cap.startswith("Comment MAP to receive our free map. It's also the link in our bio.\n\nBody."), "IG first line")
+check(pipeline.keyword_line(cfg, base, "tiktok") == "Comment MAP to receive our free map.", "TikTok line has no bio claim")
+check(pipeline.cta_keyword(cfg, dict(base, caption="Eggs $2.98")) == "GUIDE", "price posts offer the GUIDE")
+check(pipeline.cta_keyword(cfg, dict(base, caption="Eggs $2.98", cta_keyword="MAP")) == "MAP", "post can pick")
+g = dict(base, cta="Comment GUIDE and we'll reply with our free guide.")
+cap = pipeline.caption_text(g, "essentials", pipeline.link_cta(cfg, g))
+check(cap.startswith("Comment GUIDE") and cap.count("GUIDE") == 1, "old GUIDE ask folded into the first line")
+check(pipeline.link_cta(cfg, dict(base, link_cta=False)) == "" and pipeline.link_cta({}, base) == "", "opt out / off")
 myth = dict(base, slides=[{"type": "myth_fact"}])
 cap = pipeline.caption_text(myth, "essentials", pipeline.link_cta(cfg, myth))
-check(cap.index("TRUE or FALSE") < cap.index("Comment MAP"), "true/false line stays first")
+check(cap.startswith("Comment MAP") and "TRUE or FALSE" in cap, "true/false line kept")
+reel = dict(base, format="reel", ai_voice=True)
+check("AI voice" not in pipeline.caption_text(reel, "essentials"), "no AI-voice line in IG captions")
+check(pipeline.ig_metadata(reel, True)["instagram"]["isAiGenerated"], "IG AI label still set on Reels")
+man = {"caption": pipeline.caption_text(reel, "essentials", pipeline.link_cta(cfg, reel)), "format": "reel",
+       "ai_voice": True, "hook": {"screen": "Hook"}, "cta": "Follow for more.\nComment MAP and we'll DM you",
+       "keyword_line": pipeline.link_cta(cfg, reel), "keyword_line_tiktok": pipeline.keyword_line(cfg, reel, "tiktok")}
+tt = publisher.tiktok_text(man)
+check(tt.startswith("Comment MAP to receive our free map.\n\nHook") and "bio" not in tt and "AI voice" not in tt
+      and tt.count("Comment MAP") == 1 and "Body." in tt, "TikTok caption: keyword line first, no AI line, no bio claim")
+own = publisher.tiktok_text(dict(man, tiktok_text="Weekend list"))
+check(own == "Comment MAP to receive our free map.\n\nWeekend list", "custom TikTok text also opens with it")
 
 # metrics: old header is upgraded with a platform column
 from rg import metrics  # noqa: E402
