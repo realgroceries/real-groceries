@@ -27,7 +27,7 @@ beats:
   secs: 3.4
   say: Holiday turkey says "no hormones added"? That's just... turkey. Hormones aren't allowed in any poultry.
 - photo_query: red apples
-  photo_id: 2788651
+  photo_id: 8212695
   small: '"Gluten-free" apples?'
   big: APPLES
   after: Gluten comes from wheat, barley and rye.
