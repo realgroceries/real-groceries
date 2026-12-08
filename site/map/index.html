@@ -272,7 +272,7 @@
     const near = list.filter((s) => s.id !== "richardson");
     document.getElementById("count").textContent = list.length + (list.length === 1 ? " spot" : " spots") + " open " + (d === now.dow ? "today (" + DAYS[d] + ")" : "on " + DAYS[d]);
     const m = list.filter((s) => s.type === "market").length, st = list.filter((s) => s.type === "stand").length, p = list.filter((s) => s.type === "pickup").length;
-    document.getElementById("countsub").textContent = [m && m + " farmers market" + (m > 1 ? "s" : ""), st && st + " farm stand" + (st > 1 ? "s" : ""), p && p + " preorder pickup" + (p > 1 ? "s" : "")].filter(Boolean).join(" · ");
+    document.getElementById("countsub").textContent = [m && m + " farmers market" + (m > 1 ? "s" : ""), st && st + " farm store" + (st > 1 ? "s" : ""), p && p + " preorder pickup" + (p > 1 ? "s" : "")].filter(Boolean).join(" · ");
     let html = list.map(card).join("");
     if (near.length === 0) {
       const busiest = ORDER.slice().sort((a, b) => spotsFor(b).length - spotsFor(a).length)[0];

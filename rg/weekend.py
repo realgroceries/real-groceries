@@ -38,7 +38,7 @@ MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split()
 # ---- data -----------------------------------------------------------------
 
 def _js_to_json(src: str) -> str:
-    """Turn the object-literal JS in spots.js into JSON: quote bare keys, drop comments and trailing commas."""
+    """Turn the object-literal JS in spots.js into JSON: quote bare and numeric keys, drop comments and trailing commas."""
     out, i, n = [], 0, len(src)
     while i < n:
         c = src[i]
@@ -51,6 +51,12 @@ def _js_to_json(src: str) -> str:
         elif src.startswith("//", i):
             i = src.find("\n", i)
             i = n if i < 0 else i
+        elif c.isdigit():
+            # Numbers, or numeric keys such as the weekday keys in hrs: { 0: [...], 6: [...] }.
+            word = re.match(r"\d+(?:\.\d+)?(?:[eE][+-]?\d+)?", src[i:]).group(0)
+            rest = src[i + len(word):].lstrip(" \t")
+            out.append(f'"{word}"' if rest.startswith(":") else word)
+            i += len(word)
         elif c.isalpha() or c == "_":
             m = re.match(r"[A-Za-z_]\w*", src[i:])
             word = m.group(0)
