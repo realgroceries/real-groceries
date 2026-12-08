@@ -474,10 +474,11 @@ def url_reachable(url: str) -> bool:
         return False
 
 
-def _tiktok_payload(manifest, urls) -> tuple[str, list, dict]:
-    """Caption, assets and settings for TikTok: videos as videos, carousels as photo posts (max 10)."""
+def _tiktok_payload(manifest, urls, cfg: dict | None = None) -> tuple[str, list, dict]:
+    """Caption, assets and settings for TikTok: videos as videos, carousels as photo posts (max 10).
+    TikTok's AI label follows config tiktok_ai_label (off since Dec 8 2026, John: no "AI-generated" on TikTok)."""
     video = manifest["format"] == "reel"
-    ai = bool(manifest.get("ai_voice", video))
+    ai = bool((cfg or {}).get("tiktok_ai_label", False) and manifest.get("ai_voice", video))
     text = tiktok_text(manifest)
     title = manifest["hook"]["screen"][:90]
     if video:
@@ -524,7 +525,7 @@ def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
         ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="deferred_queue_full",
                    detail="tiktok copy; next run adds it")
         return
-    text, assets, meta = _tiktok_payload(manifest, urls)
+    text, assets, meta = _tiktok_payload(manifest, urls, cfg)
     tt_due = tiktok_due_utc(cfg, dt.date.fromisoformat(date), slot)
     if tt_due <= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"):
         tt_due = manifest["due_at_utc"]  # TikTok's hour already passed today: go out with Instagram
@@ -594,7 +595,7 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                         res = found
                         break
                 if tt_only:
-                    _, tt_assets, tt_meta = _tiktok_payload(manifest, urls)
+                    _, tt_assets, tt_meta = _tiktok_payload(manifest, urls, cfg)
                     res = client.create(channel, text, manifest["due_at_utc"], tt_assets, tt_meta)
                 else:
                     assets = assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500),

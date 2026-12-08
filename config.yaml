@@ -105,6 +105,7 @@ music:                    # licensed instrumental beds live in brand/music (see 
   slideshow_db: -6
 reel_seconds: [20, 40]
 ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels (the only IG disclosure since Dec 8; no caption line)
+tiktok_ai_label: false    # TikTok's AI-generated label on narrated Reels. Off (John, Dec 8): TikTok asks for labels on realistic AI audio and may label or remove unlabeled posts; true turns it back on
 
 # ---- Publishing ------------------------------------------------------------
 publisher: buffer         # buffer | meta (fallback)

@@ -164,6 +164,10 @@ check(tt.startswith("Comment MAP to receive our free map.\n\nHook") and "bio" no
       and tt.count("Comment MAP") == 1 and "Body." in tt, "TikTok caption: keyword line first, no AI line, no bio claim")
 own = publisher.tiktok_text(dict(man, tiktok_text="Weekend list"))
 check(own == "Comment MAP to receive our free map.\n\nWeekend list", "custom TikTok text also opens with it")
+m_reel = dict(man, media={})
+check(pipeline._tiktok_payload(m_reel, ["u"], {})[2]["tiktok"]["isAiGenerated"] is False
+      and pipeline._tiktok_payload(m_reel, ["u"], {"tiktok_ai_label": True})[2]["tiktok"]["isAiGenerated"] is True,
+      "TikTok AI label off unless tiktok_ai_label is true")
 
 # metrics: old header is upgraded with a platform column
 from rg import metrics  # noqa: E402

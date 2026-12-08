@@ -31,7 +31,7 @@ Since Dec 8 the FIRST line of every Instagram and TikTok caption is "Comment MAP
 map." (posts quoting prices offer GUIDE, "our free Austin grocery guide"). Instagram adds "It's also the link in our
 bio."; TikTok doesn't until the TikTok account has a bio link. Other GUIDE/MAP/bio asks in the CTA are dropped.
 Config `link_cta`. TikTok has no comment API, so TikTok keyword comments are answered by hand (Buffer's Community
-inbox or the TikTok app). No AI-voice caption line on either app: both get the platform AI label from Buffer. A comment of 6 words or fewer that contains MAP,
+inbox or the TikTok app). No AI-voice caption line on either app. Instagram Reels get Instagram's AI label; TikTok's AI label is off (config tiktok_ai_label, John, Dec 8). A comment of 6 words or fewer that contains MAP,
 GUIDE or LINK gets an Instagram private reply (one DM with the map and guide links, allowed within 7 days of the
 comment, needs only the comment permission) plus a short public reply. If Instagram refuses the DM, the public
 reply carries the link and John gets an alert. Keywords and wording: config `comments.keywords`.
