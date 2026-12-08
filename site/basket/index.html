@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Austin grocery basket tracker | Real Groceries</title>
-<meta name="description" content="The same 15 groceries priced every week at H-E-B, Walmart, Costco and Central Market in Austin. Week-by-week totals, item prices with links, and the date each price was read.">
+<meta name="description" content="The same 15 groceries priced every week at H-E-B, Walmart, Whole Foods and Central Market in Austin. Week-by-week totals, item prices with links, and the date each price was read.">
 <meta name="theme-color" content="#1F5E3B">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Austin grocery basket tracker">
-<meta property="og:description" content="Same 15 groceries, 4 Austin stores, priced every week. Free, no signup.">
+<meta property="og:description" content="Same 15 groceries at Austin's big grocery stores, priced every week. Free, no signup.">
 <meta property="og:image" content="https://realgroceries.github.io/real-groceries/avatar.png">
 <link rel="icon" href="../avatar.png">
 <link rel="apple-touch-icon" href="../avatar.png">
@@ -22,7 +22,7 @@
     --ink: #1B1B1B; --sage: #DCE8D2; --muted: #5a5a52; --line: rgba(27,27,27,.1);
     --display: "Inter Display", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
     /* chart series: validated categorical order (dataviz reference palette, slots 1-4) */
-    --s-heb: #257de0; --s-walmart: #f47230; --s-costco: #00b894; --s-cm: #f2a600;
+    --s-heb: #257de0; --s-walmart: #f47230; --s-wf: #00b894; --s-cm: #f2a600;
   }
   * { box-sizing: border-box; min-width: 0; }
   html { -webkit-text-size-adjust: 100%; }
@@ -127,7 +127,7 @@
   <div class="wrap">
     <span class="tag">Weekly basket tracker</span>
     <h1>What 15 groceries cost in <em>Austin</em> this week</h1>
-    <p class="lede">Same items every week at H-E-B, Walmart, Costco and Central Market. Each price read on the store's own site, with that Austin store selected.</p>
+    <p class="lede">Same items every week at H-E-B, Walmart, Whole Foods and Central Market. Each price read on the store's own site, with that Austin store selected.</p>
     <div class="vs">
       <div><span class="k">Cheapest this week</span><b class="num" id="h-low">&nbsp;</b><span class="s" id="h-low-s">&nbsp;</span></div>
       <div><span class="k">Vs last week</span><b class="num" id="h-chg">&nbsp;</b><span class="s" id="h-chg-s">&nbsp;</span></div>
@@ -140,13 +140,14 @@
 <div class="wrap">
   <div class="how">
     <h3>How we price it</h3>
-    <p>Every Sunday we open each store's website with one Austin store picked: H-E-B South Congress, Walmart E Ben White, Costco South Austin (ZIP 78741) and Central Market North Lamar. Walmart, Costco and Central Market show online prices, which can differ from the shelf.</p>
-    <p>We pick the cheapest store-brand version of each item and keep the same product every week. Costco sells bigger packs, so we scale its price to the same amount by unit price. You'd still have to buy the whole pack.</p>
+    <p>Every Sunday we open each store's website with one Austin store picked: H-E-B South Congress, Walmart E Ben White, Whole Foods East Austin and Central Market North Lamar. These are online prices, which can differ from the shelf. Sale prices count when everyone gets them; member and coupon prices don't.</p>
+    <p>We pick the cheapest store-brand version of each item and keep the same product every week. When a store only sells a bigger pack, we scale its price to the basket amount by unit price.</p>
+    <p id="left-out"></p>
     <p>Store totals only add up items every store had that week, so they compare the same basket. Tap any price to open the product page we read.</p>
   </div>
   <section class="tell">
     <h2>What should we add?</h2>
-    <p>Tell us the item you buy every week. We'll price it at all four stores.</p>
+    <p>Tell us the item you buy every week. We'll price it at every store.</p>
     <a href="https://ig.me/m/realgroceries" rel="noopener" data-tap="basket-dm">DM us on Instagram</a>
   </section>
   <footer>
@@ -196,6 +197,8 @@
     const common = (wi, ids) => D.items.filter((it) => ids.length && ids.every((s) => C[wi][s][it.id] != null)).map((it) => it.id);
     const sum = (wi, s, items) => Math.round(items.reduce((a, i) => a + C[wi][s][i], 0) * 100) / 100;
     const last = weeks.length - 1;
+    const lo_ = D.stores.filter((s) => s.note && !weeks[weeks.length - 1].stores[s.id]);
+    if (lo_.length) document.getElementById("left-out").textContent = lo_.map((s) => s.name + ": " + s.note).join(" ");
     const ids = active(last), same = common(last, ids);
     const name = (id) => D.stores.find((s) => s.id === id);
     const checked = (w) => Object.values(w.stores).map((s) => s.checked).filter(Boolean).sort();
