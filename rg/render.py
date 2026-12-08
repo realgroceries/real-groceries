@@ -22,7 +22,7 @@ from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, 
                     handle_tag, hexrgb, new_canvas, price_card, wordmark, wrap)
 
 FPS = 30
-STYLE = "m5"  # m5 (Dec 8): spoken + on-screen "Comment X to receive Y" ending. Bump when the Reel look changes; queued Reels in an older style get re-rendered
+STYLE = "m4"  # Dec 8: the "Comment X to receive Y" ending ships in new renders only (John chose no re-render). Bump when the Reel look changes; queued Reels in an older style get re-rendered
 PAD = 0.28  # seconds of breath after each beat
 MUSIC_DIR = Path(__file__).resolve().parent.parent / "brand" / "music"
 

@@ -655,7 +655,7 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                 continue
             media = manifest.get("media", {})
             if manifest.get("kind", "reel") == "slideshow":
-                if media.get("style") == render.STYLE:
+                if media.get("style", render.STYLE) == render.STYLE:
                     continue  # slideshows have no voice; only a new look (e.g. the keyword end card) re-renders them
             elif manifest.get("kind", "reel") != "reel":
                 continue
