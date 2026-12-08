@@ -263,6 +263,17 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
                         + body_ig + ["", warn])
     if len(caption) > 1700:  # keep room for CTA, sources line and hashtags under Instagram's 2,200
         caption = "\n".join([f"Open this weekend around Austin, {span}."] + body(False)[0] + ["", warn])
+    if len(caption) > 1700:  # still long: drop the last spots of the longer day, then point to the map
+        lines, dropped = body(False)[0], 0
+        while len("\n".join(lines)) > 1500:
+            bullets = [i for i, x in enumerate(lines) if x.startswith("• ")]
+            sun_at = lines.index("SUNDAY") if "SUNDAY" in lines else len(lines)
+            sat_b = [i for i in bullets if i < sun_at]
+            sun_b = [i for i in bullets if i > sun_at]
+            lines.pop((sat_b if len(sat_b) >= len(sun_b) else sun_b)[-1])
+            dropped += 1
+        caption = "\n".join([f"Open this weekend around Austin, {span}."] + lines
+                             + ["", f"Plus {dropped} more on the slides and our free map.", warn])
     sources = sorted({s["src"] for s in got["sat"] + got["sun"] if s["id"] in shown_ids})
     claims = [{"id": f"hours-{s['id']}", "text": f"{s['name']} open {hours(s)}", "type": "general",
                "sources": [{"url": s["src"], "checked": s["checked"], "kind": "market_organizer",

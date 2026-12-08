@@ -127,7 +127,7 @@ def tiktok_text(manifest: dict) -> str:
     cta = (manifest.get("cta") or "").strip()
     if first:
         cta = "\n".join(l for l in cta.split("\n")
-                        if not re.search(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS)\b", l, re.I))
+                        if not re.search(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS|MEAT|BASKET)\b", l, re.I))
     parts = [first, manifest["hook"]["screen"], f"{topic} | Austin grocery prices and labels" if topic else "",
              body if body != manifest["hook"]["screen"] else "", cta, sources, " ".join(final[:5])]
     return "\n\n".join(p for p in parts if p).strip()[:2200]

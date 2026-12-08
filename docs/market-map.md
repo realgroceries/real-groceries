@@ -25,7 +25,6 @@ Pick a day, see which Austin-area farmers markets, farm stands and preorder pick
 | Tiny Farmers Market (2009 Chicon St) | Dates posted on Instagram only |
 | Zilker, Guerrilla Grocers, Chaparral Crossing, Texana Bloom | Directory listings only, no own site found |
 | Free Range Farmers Market, San Marcos (Fri/Sat at breweries) | Venue addresses not published |
-| Amber Oaks pickups (Taylor, Pflugerville, Domain) | No street addresses on the ranch's page |
 | Craft/market days (Round Rock, Cedar Park, Kyle, Wimberley) | Mostly crafts, not food |
 | Always Fun Markets (Cedar Park Sat, Georgetown Sun) | Set dates only, none left in 2026; mostly crafts |
 | WilCo Farmers Market, Georgetown square (Thu) | do512 lists it; WilCo's own site says Thursday is closed |
@@ -34,3 +33,16 @@ Pick a day, see which Austin-area farmers markets, farm stands and preorder pick
 | Isle Acre Farms, Leander (Wed farm stand) | Its site's security certificate is broken; couldn't read it |
 | Market at Indian Mound Ranch / The Market LHTX, Liberty Hill | Seasonal (spring to fall) |
 | New Braunfels, Kerrville, Florence | Outside the Austin area |
+| Silos Farmers Market, Hutto (Fri 4-8) | Only 2025 listings found; no 2026 source |
+| Hutto Farmers Market (Wed) | City calendar marks it ended, no upcoming dates (rechecked Dec 8) |
+| Home Grown Farm & Ranch, Dripping Springs | Store moved twice (2400-B, 2800-B, now 2001 US 290); own site gives no hours |
+| UT Farm Stand | A few Wednesdays per semester at Jester; no posted dates |
+| Lone Star Farmers Market, Jovie Belterra | Not on Lone Star's own site (only Springdale and Steiner) |
+| LBJ Farmers Market, Johnson City (Sat) | Directory listings and 2023 city events only |
+| Blanco Market Day (3rd Sat) | Monthly courthouse-square market day, mostly crafts |
+| Urban Roots, HausBar, Berkeley Farm, Austin Honey Co, Hillside Farm, In the Garden, Lost Flamingo, Ptarm Farm | Directory "farm stand" listings with no public hours on any own site |
+| Pure Pastures ranch store, Canyon Lake | Outside the Austin area; no hours published |
+
+## Sweep 3, Dec 8, 2026: added 10
+
+Farmshare Fresh for Less mobile markets (Del Valle Tue, Montopolis Thu, Camino La Costa Thu, Hornsby Bend 3rd Fri; farmshareaustin.org/mobile-markets), Downtown Marble Falls Farmers Market (Tue 4-7, Burnet County tourism calendar), Smithville Farmers Market (Sun 10-2, Community Impact Apr 2026 + a vendor's own page), Eden East farm stand in Bastrop (Sat 9-1, farm's own page), Headlong Farm store in Elgin (Fri-Sat 10-4, City of Elgin page), Amber Oaks Ranch pickups (Domain 1st Sun noon-1, Pflugerville Tue 5-6; ranch's own page now gives addresses). The weekend post caption now trims the longest day and points to the map when the list passes Instagram's limit.

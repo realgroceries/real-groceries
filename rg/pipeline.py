@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, budget, hooks, posts, render, stories, tts, verify, weekend
+from . import alerts, basket, budget, hooks, posts, render, stories, tts, verify, weekend
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
 from .publisher import PublishError, assets_for, ig_metadata, slide_alts, tiktok_caption, tiktok_text
@@ -37,7 +37,10 @@ def slots_for(cfg, date: dt.date | None = None) -> list[str]:
     extra = cfg.get("third_post_enabled") or (cfg.get("tiktok_extra_slot") and cfg.get("buffer_tiktok_channel_id"))
     # W: the Friday "Open this weekend" carousel built from the market-day map (rg/weekend.py)
     wk = date is not None and date.weekday() == 4 and (cfg.get("weekend") or {}).get("enabled")
-    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else [])
+    # K: the weekly Austin grocery basket carousel (rg/basket.py), on basket.weekday (Tuesdays)
+    b = cfg.get("basket") or {}
+    bk = date is not None and b.get("enabled") and WEEKDAYS[date.weekday()] == b.get("weekday", "tue")
+    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else [])
 
 
 def tiktok_only(cfg, slot: str) -> bool:
@@ -162,9 +165,10 @@ def cta_text(post: dict) -> str:
     return cta
 
 
-LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS)\b", re.I)
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK|EGGS|MEAT|BASKET)\b", re.I)
 DEFAULT_ASSETS = {"MAP": "our free Austin market-day map", "GUIDE": "our free Austin grocery guide",
-                  "EGGS": "our free Austin local egg guide"}
+                  "EGGS": "our free Austin local egg guide", "MEAT": "our free Austin local meat guide",
+                  "BASKET": "our free Austin grocery basket tracker"}
 
 
 def cta_keyword(cfg: dict | None, post: dict) -> str | None:
@@ -285,9 +289,13 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
                        detail=existing["state"])
             manifests.append(existing)
             continue
-        post = posts.for_slot(n, slot) if n and slot != "W" else None
+        post = posts.for_slot(n, slot) if n and slot not in ("W", "K") else None
         if slot == "W":
             post = _weekend_post(cfg, date, live, key)
+            if post is None:
+                continue
+        if slot == "K":
+            post = _basket_post(cfg, date, live, key)
             if post is None:
                 continue
         if slot == "C" and post is None and tiktok_only(cfg, slot):
@@ -333,7 +341,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         mcfg = cfg.get("music", {})
         track = render.pick_track(f"{date}:{slot}") if mcfg.get("enabled", True) else None
         kind = post["format"]
-        if kind == "carousel" and slot != "W" and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
+        if kind == "carousel" and slot not in ("W", "K") and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
             kind = "slideshow"
         if kind == "reel":
             media = _render_narrated(cfg, post if post.get("style") in FORMAT_STYLES else with_keyword_end(cfg, post), out_dir, engine, track if mcfg.get("under_voice", True) else None,
@@ -422,6 +430,27 @@ def _weekend_post(cfg, date: dt.date, live: bool, key: str) -> dict | None:
                     f"{key}: {', '.join(stale)} are open {sat} weekend but were last checked more than "
                     f"{weekend.max_age(cfg, sat)} days before it, so the post skips them. Re-check them in "
                     "site/map/spots.js.", live, "info")
+    return post
+
+
+def _basket_post(cfg, date: dt.date, live: bool, key: str) -> dict | None:
+    """Build the weekly basket post, or log + alert why there is none this week."""
+    ledger = Ledger(live)
+    try:
+        post = basket.build(cfg, date)
+    except Exception as err:  # bad basket data must not stop the other slots
+        alerts.send("Basket post failed", f"{key}: could not build the weekly basket post: {err}", live)
+        ledger.log(date=str(date), slot="K", event="no_post", detail=f"basket build error: {err}")
+        return None
+    if post is None:
+        # The daily run looks 7 days ahead and the prices are checked on Sundays, so only alert
+        # on the last run before the post (no ledger entry is written; the next run tries again).
+        if (date - dt.date.today()).days <= 1:
+            b = cfg.get("basket") or {}
+            alerts.send("No basket post this week",
+                        f"{key}: no basket prices checked within {b.get('max_age_days', 4)} days at "
+                        f"{b.get('min_stores', 3)}+ stores. Run the weekly price check (docs/basket.md).", live)
+        ledger.log(date=str(date), slot="K", event="no_post", detail="no fresh basket prices")
     return post
 
 
@@ -680,7 +709,9 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         if e["state"] == "prepared" and not e.get("replaces"):
             continue
         manifest = load_manifest(e["manifest"])
-        moved = _weekend_changed(cfg, key, manifest) if key.endswith(":W") else _calendar_moved(cfg, key, e, manifest)
+        moved = (_weekend_changed(cfg, key, manifest) if key.endswith(":W")
+                 else _basket_changed(cfg, key, manifest) if key.endswith(":K")
+                 else _calendar_moved(cfg, key, e, manifest))
         if not moved:
             if manifest.get("format") != "reel":
                 continue
@@ -723,6 +754,17 @@ def _weekend_changed(cfg, key, manifest) -> str | None:
     if post is None or posts.content_hash(post) == manifest.get("content_hash"):
         return None
     return post["id"] + " (map data changed)"
+
+
+def _basket_changed(cfg, key, manifest) -> str | None:
+    """A queued basket post whose prices were corrected since gets rebuilt."""
+    try:
+        post = basket.build(cfg, dt.date.fromisoformat(key[:10]))
+    except Exception:
+        return None
+    if post is None or posts.content_hash(post) == manifest.get("content_hash"):
+        return None
+    return post["id"] + " (basket prices changed)"
 
 
 def _calendar_moved(cfg, key, e, manifest) -> str | None:
