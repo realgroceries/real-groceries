@@ -100,12 +100,18 @@ buffer_channel_id: null   # filled from repository variable RG_BUFFER_CHANNEL_ID
 buffer_tiktok_channel_id: 6b11bbaa8541f09ecb34b8e0   # TikTok @realgroceries in Buffer; RG_BUFFER_TIKTOK_CHANNEL_ID overrides; null turns TikTok off
 media_base_url: null      # public URL where rendered media is served (GitHub Pages)
 
-# ---- Link CTA (John, Dec 7 2026: every IG post pushes the bio link or a comment keyword) ----
+# ---- Keyword CTA (John: Dec 7 every IG post pushes the link; Dec 8 it is the FIRST caption line on IG and TikTok) ----
 link_cta:
   enabled: true
-  text: "Want our free Austin market-day map? Comment MAP and we'll DM you the link. It's in our bio too."
-  # A post can override with its own link_cta: "..." or turn it off with link_cta: false.
-  # Skipped automatically when the post's CTA already asks for GUIDE/MAP or the bio link.
+  default_keyword: MAP
+  assets:                      # "Comment MAP to receive our free Austin market-day map."
+    MAP: our free Austin market-day map
+    GUIDE: our free Austin grocery guide
+  guide_when: "[$¢]|\\bprices?\\b|\\bcosts?\\b|\\bcheap"   # posts quoting prices offer the GUIDE instead
+  ig_suffix: "It's also the link in our bio."
+  tiktok_suffix: ""            # TikTok personal accounts get a bio link at 1,000 followers; add "It's the link in our bio." then
+  # A post can pick its keyword with cta_keyword: GUIDE, or turn the line off with link_cta: false.
+  # Other "Comment GUIDE/MAP" or "link in bio" CTA lines are dropped so each post asks once.
 
 # ---- Comments --------------------------------------------------------------
 comments:

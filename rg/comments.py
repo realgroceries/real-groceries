@@ -204,7 +204,7 @@ DEFAULT_KEYWORDS = {
               "public": "Sent you a DM with the guide! It's also the link in our bio.", "fallback": GUIDE_REPLY},
 }
 MAX_KEYWORD_WORDS = 6
-LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP)\b", re.I)
+LINK_CTA_RE = re.compile(r"link in (?:our )?bio|comment (?:GUIDE|MAP|LINK)\b", re.I)
 
 
 def _cfg_comments() -> dict:
@@ -340,7 +340,8 @@ def cta_old_posts(live: bool, ig: IG | None = None, text: str | None = None,
     if not text:
         try:
             from .config import load
-            text = ((load().get("link_cta") or {}).get("text") or "").strip()
+            from .pipeline import keyword_line
+            text = keyword_line(load(), {"link_cta": None, "cta_keyword": "MAP"}, "instagram")
         except Exception:
             text = ""
     if not text:
