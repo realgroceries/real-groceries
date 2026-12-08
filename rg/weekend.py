@@ -275,12 +275,12 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
         "caption": caption,
         "cta": "Want every day, not just the weekend? Comment MAP and we'll DM you our free market map. "
                "It's the link in our bio too.",
-        "link_cta": False,
+        "cta_keyword": "MAP",
         "first_comment": "Sources: each market's own site, checked " + short_date(oldest)
                          + ("" if oldest == checked else f" to {short_date(checked)}") + ". "
                          + " ".join(u.replace("https://", "").replace("www.", "").rstrip("/") for u in sources),
         "tiktok_text": "\n".join([f"Open this weekend around Austin: farmers markets and farm stands, {span}."]
-                                 + body_tt + ["", warn, "Full map for every day: link in bio.",
+                                 + body_tt + ["", warn,
                                               "#austin #atx #farmersmarket #austintx #shoplocal"])[:2200],
         "hashtags": ["#austin", "#atx", "#austinfarmersmarket", "#farmersmarket", "#shoplocal"],
         "claims": claims,
