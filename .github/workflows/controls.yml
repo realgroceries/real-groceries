@@ -67,5 +67,5 @@ jobs:
           git init -q -b format-samples && git add -A
           git -c user.name=real-groceries-bot -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "format samples $(date -u +%FT%TZ)"
           git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" format-samples
-      - if: always()
+      - if: always() && inputs.action != 'format-samples'
         run: bash scripts/commit_data.sh "controls ${{ inputs.action }}"
