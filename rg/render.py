@@ -22,7 +22,7 @@ from .brand import (PALETTE, REEL_SAFE, REEL_SIZE, SLIDE_SIZE, draw_lines, egg, 
                     handle_tag, hexrgb, new_canvas, price_card, wordmark, wrap)
 
 FPS = 30
-STYLE = "m4"  # bump when the Reel look changes; queued Reels in an older style get re-rendered
+STYLE = "m5"  # m5 (Dec 8): spoken + on-screen "Comment X to receive Y" ending. Bump when the Reel look changes; queued Reels in an older style get re-rendered
 PAD = 0.28  # seconds of breath after each beat
 MUSIC_DIR = Path(__file__).resolve().parent.parent / "brand" / "music"
 
@@ -261,6 +261,11 @@ def frame_cta(beat, post, t):
             y += 60
     wordmark(d, x0, 1700, scale=0.9)
     return img
+
+
+def keyword_card(end: dict) -> Image.Image:
+    """Music-only ending: "Comment GUIDE / to receive our free Austin grocery guide"."""
+    return frame_cta({"screen": f"Comment {end['keyword']}", "sub": f"to receive {end['asset']}"}, {}, 0)
 
 
 _SLIDE_CACHE: dict = {}
@@ -562,6 +567,8 @@ def render_slideshow(post: dict, out_dir: Path, music: Path, music_db: float = -
         if s.get("type", "text") not in ("cover", "cta", "photo_title", "headline"):  # those slides carry their own handle
             handle_tag(d, 80, REEL_SIZE[1] - 190)
         frames.append((canvas, _slide_secs(s)))
+    if post.get("end_card"):
+        frames.append((keyword_card(post["end_card"]), 3.0))
     xf = 0.35
     total = sum(sec for _, sec in frames)
     mp4 = out_dir / f"{post['id']}.mp4"
@@ -582,7 +589,7 @@ def render_slideshow(post: dict, out_dir: Path, music: Path, music_db: float = -
     if proc.wait() != 0:
         raise RuntimeError("ffmpeg failed")
     return {"video": str(mp4), "cover": str(out_dir / "cover.jpg"), "seconds": round(total, 1),
-            "thumbnail_offset_ms": 500, "length_ok": 7 <= total <= 90, "music": music.name}
+            "thumbnail_offset_ms": 500, "length_ok": 7 <= total <= 90, "music": music.name, "style": STYLE}
 
 
 # ------------------------------------------------------------- Carousel slides

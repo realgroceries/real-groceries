@@ -170,6 +170,27 @@ def link_cta(cfg: dict | None, post: dict) -> str:
     return keyword_line(cfg, post, "instagram")
 
 
+def keyword_end(cfg: dict | None, post: dict) -> dict | None:
+    """Spoken + on-screen ending for every video (John, Dec 8 2026): "Comment GUIDE to receive ..."."""
+    kw = cta_keyword(cfg, post)
+    if not kw:
+        return None
+    asset = (((cfg or {}).get("link_cta") or {}).get("assets") or DEFAULT_ASSETS)[kw]
+    return {"keyword": kw, "asset": asset, "say": f"Comment {kw} to receive {asset}."}
+
+
+def with_keyword_end(cfg: dict | None, post: dict) -> dict:
+    """Reels get a last beat that says and shows the keyword ask; slideshows get an end card."""
+    end = keyword_end(cfg, post)
+    if not end:
+        return post
+    if post.get("beats"):
+        beat = {"visual": "cta", "screen": f"Comment {end['keyword']}", "sub": f"to receive {end['asset']}",
+                "say": end["say"], "keyword_end": True}
+        return dict(post, beats=[b for b in post["beats"] if not b.get("keyword_end")] + [beat])
+    return dict(post, end_card=end)
+
+
 def _drop_keyword_asks(text: str) -> str:
     """Remove CTA lines that ask for GUIDE/MAP/the bio link; the first line already does."""
     return "\n".join(l for l in (text or "").split("\n") if not LINK_CTA_RE.search(l)).strip()
@@ -284,11 +305,12 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         if kind == "carousel" and slot != "W" and track and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
             kind = "slideshow"
         if kind == "reel":
-            media = _render_narrated(cfg, post, out_dir, engine, track if mcfg.get("under_voice", True) else None,
+            media = _render_narrated(cfg, with_keyword_end(cfg, post), out_dir, engine, track if mcfg.get("under_voice", True) else None,
                                      live, today, key)
             files = [media["video"]]
         elif kind == "slideshow":
-            media = render.render_slideshow(post, out_dir, track, float(mcfg.get("slideshow_db", -6)))
+            media = render.render_slideshow(with_keyword_end(cfg, post), out_dir, track,
+                                            float(mcfg.get("slideshow_db", -6)))
             files = [media["video"]]
         else:
             media = render.render_carousel(post, out_dir)
@@ -629,9 +651,14 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         manifest = load_manifest(e["manifest"])
         moved = _weekend_changed(cfg, key, manifest) if key.endswith(":W") else _calendar_moved(cfg, key, e, manifest)
         if not moved:
-            if manifest.get("format") != "reel" or manifest.get("kind", "reel") != "reel":
+            if manifest.get("format") != "reel":
                 continue
             media = manifest.get("media", {})
+            if manifest.get("kind", "reel") == "slideshow":
+                if media.get("style") == render.STYLE:
+                    continue  # slideshows have no voice; only a new look (e.g. the keyword end card) re-renders them
+            elif manifest.get("kind", "reel") != "reel":
+                continue
             same_voice = media.get("voice_engine", "kokoro") == engine and media.get("voice_id") == vid
             wants_photos = bool(os.environ.get("PIXABAY_API_KEY")) and not media.get("photo_search")
             old_style = media.get("style") != render.STYLE

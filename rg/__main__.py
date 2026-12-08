@@ -140,6 +140,7 @@ def main(argv=None):
             if a.post and p["id"] not in a.post.split(","):
                 continue
             out = OUT / "format-samples" / p["id"]
+            p["end"] = pipeline.keyword_end(cfg, p)
             if p.get("style") == "tiers":
                 print(p["id"], formats.render_tiers_carousel(p, out))
             else:

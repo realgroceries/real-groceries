@@ -152,6 +152,11 @@ def _just_frame(beat, base, stock, local, dur) -> Image.Image:
 def render_just(post: dict, out_dir: Path, music: Path | None, music_db: float = -4.0,
                 voice_cfg: dict | None = None) -> dict:
     beats = [dict(b) for b in post["beats"]]
+    if post.get("end"):  # "Comment MAP to receive ..." closes every video (John, Dec 8 2026)
+        e = post["end"]
+        beats = [dict(b, wordmark=False) for b in beats] + [
+            {"bg": "field", "small": "Comment", "big": e["keyword"], "big_at": 0.3, "after": f"to receive {e['asset']}",
+             "after_at": 0.9, "say": e["say"], "secs": 3.0, "wordmark": True}]
     bases = [_just_base(b, post, i) for i, b in enumerate(beats)]
     durs = [float(b.get("secs", 3.0)) for b in beats]
     audio = None
@@ -243,7 +248,12 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
     if post.get("voice"):
         from . import tts
         says = [post["say_intro"]] + [it["say"] for it in items[:4]] + [post["say_plate"]]
+        if post.get("end"):
+            says.append(post["end"]["say"])
         audio, starts, words = _voice(says, voice_cfg)
+        if post.get("end"):
+            t_end = starts[-1] - 0.1
+            starts = starts[:-1]
         pops = [starts[1 + i] for i in range(len(tiles))]
         for i, it in enumerate(items[:4]):  # pop the tag when the price is said, if we can find it
             nxt = starts[2 + i]
@@ -252,8 +262,27 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
                 pops[i] = digits[0][0] - 0.05
         t_plate = starts[-1] - 0.1
         total_secs = max(len(audio) / tts.SR + 0.8, t_plate + 3.2)
+        if not post.get("end"):
+            t_end = total_secs
+    elif post.get("end"):
+        t_end = total_secs
+        total_secs += 3.0
+    if not post.get("end"):
+        t_end = total_secs
+    end_beat = None
+    if post.get("end"):
+        e = post["end"]
+        end_beat = {"small": "Comment", "big": e["keyword"], "big_at": 0.3, "after": f"to receive {e['asset']}",
+                    "after_at": 0.9, "wordmark": True}
+        end_base = new_canvas((round(W * 1.04), round(H * 1.04)), "field")
 
     def frame(t):
+        if end_beat and t >= t_end:
+            return _just_frame(end_beat, end_base, False, t - t_end, total_secs - t_end)
+        if end_beat and t_end - t < XF:
+            img = plate_frame(t - t_plate)
+            nxt = _just_frame(end_beat, end_base, False, 0, 3.0)
+            return Image.blend(img, nxt, 1 - (t_end - t) / XF)
         if t < t_plate:
             img = base.copy()
             d = ImageDraw.Draw(img)
