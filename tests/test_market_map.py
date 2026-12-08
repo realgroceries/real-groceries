@@ -35,3 +35,13 @@ def test_spots_are_complete():
         else:
             assert 0 <= s["nth"]["day"] <= 6 and 1 <= s["nth"]["n"] <= 5, s["id"]
         assert 29.5 < s["lat"] < 31.5 and -98.8 < s["lng"] < -96.8, s["id"]
+
+
+def test_weekend_post_parses_spots():
+    """rg/weekend.py reads spots.js with its own JS-to-JSON converter for the Friday post: it must agree with node."""
+    from rg.weekend import load_spots
+
+    checked, spots = load_spots(SPOTS)
+    data = load()
+    assert checked == data["c"]
+    assert spots == data["s"]
