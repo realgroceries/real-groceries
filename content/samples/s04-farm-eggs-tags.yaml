@@ -1,0 +1,52 @@
+id: s04-farm-eggs-tags
+format: reel
+style: tags
+series_label: AUSTIN PRICES
+topic: Are $9 farm eggs worth it? Same farm, two prices, vs H-E-B
+model: John's fave Reels 5 + 8 (price tag on each item, then the reveal). Our wording.
+header: Are $9 farm eggs worth it?
+subheader: One dozen, four ways to buy it
+items:
+- short: Farm pickup
+  cost: $9.75
+  name: Shirttail Creek Farm, Pastured Eggs - Dozen (non-GMO, corn/soy free), pickup only, $9.75
+  photo_query: eggs carton brown market
+  photo_id: 10005692
+  say: Shirttail Creek Farm's own shop... nine seventy-five a dozen. Pickup only.
+- short: Same farm, MilkRun
+  cost: $6.50
+  name: Shirttail Creek Farm Eggs on Local MilkRun (Austin), $6.50
+  photo_query: eggs box brown
+  photo_id: 3193714
+  say: The same farm's eggs on MilkRun? Six fifty.
+- short: H-E-B pasture-raised
+  cost: $5.98
+  name: Central Market Pasture Raised Large Brown Eggs 12 ct, H-E-B SoCo, $5.98
+  photo_query: eggs packaging
+  photo_id: 5616647
+  say: Pasture-raised at H-E-B... five ninety-eight.
+- short: H-E-B cheapest
+  cost: $1.67
+  name: Hill Country Fare Grade A Large White Eggs 12 ct, H-E-B SoCo, $1.67
+  photo_query: egg cartons
+  photo_id: 3253299
+  say: And the cheapest dozen at H-E-B? A dollar sixty-seven.
+plate_query: egg chicken hen nature
+plate_id: 1581947
+plate_line: Same farm, two prices
+total: "$3.25"
+total_sub: less on MilkRun than at the farm shop
+question: Worth $9 to you?
+source: 'Prices: shirttailcreekfarm.com + localmilkrun.com Dec 7; heb.com SoCo H-E-B Dec 2-7, 2026'
+caption: |-
+  Same Brenham farm, two prices:
+  Shirttail Creek Farm's own shop: $9.75 a dozen, pickup only (sold out this week)
+  Shirttail Creek eggs on Local MilkRun: $6.50, free pickup or local delivery
+  H-E-B Central Market pasture-raised: $5.98
+  H-E-B cheapest dozen (Hill Country Fare): $1.67
+cta: Would you pay $9 for farm eggs? Tell us why or why not.
+voice: true
+say_intro: Nine seventy-five for a dozen eggs... and the same farm's eggs cost three dollars less somewhere else.
+say_plate: Same farm... three twenty-five less. So... are nine-dollar farm eggs worth it to you?
+voice_id: OF8aycveTXJGiYWzf5IN
+voice_name: Wyman - Conversational
