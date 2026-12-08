@@ -3,7 +3,7 @@
 // open/close: 24h "HH:MM" Central time. Pins from OpenStreetMap (Nominatim) or the US Census geocoder.
 // approx: true when the pin is only street-level (Directions uses the address).
 // To add or fix a spot: edit this list, keep the source + date honest, and re-run tests/test_market_map.py.
-window.RG_CHECKED = "Dec 7, 2026";
+window.RG_CHECKED = "Dec 7-8, 2026";
 window.RG_SPOTS = [
   { id: "sfc", type: "market", name: "SFC Farmers' Market", where: "Toney Burger Center",
     addr: "3200 Jones Rd, Austin, TX 78745", lat: 30.227976, lng: -97.808653,
@@ -114,6 +114,21 @@ window.RG_SPOTS = [
     addr: "400 N Main St, Taylor, TX 76574", lat: 30.570768, lng: -97.409615,
     days: [6], open: "10:00", close: "13:00", note: "Year-round, rain or shine. Amber Oaks Ranch picks up preorders here.",
     src: "https://hsfm-market.duckdns.org/become-a-vendor", checked: "2026-12-07" },
+  { id: "lp-oltorf", type: "stand", name: "Local Pastures (Oltorf)", where: "Farm store, South Austin",
+    addr: "1301 W Oltorf St, Austin, TX 78704", lat: 30.245344, lng: -97.768400,
+    days: [0, 1, 2, 3, 4, 5, 6], open: "11:00", close: "18:00", hrs: { 0: ["10:00", "16:00"], 6: ["10:00", "16:00"] },
+    note: "Retail farm store run by Belle Vie Farm and Shirttail Creek Farm: pasture-raised pork, chicken, duck, eggs, grass-finished beef. Online order for curbside pickup or delivery.",
+    src: "https://www.localpastures.farm/", checked: "2026-12-08" },
+  { id: "lp-lamar", type: "stand", name: "Local Pastures (North Lamar)", where: "Farm store, North Loop",
+    addr: "5501 N Lamar Blvd, B110, Austin, TX 78751", lat: 30.323243, lng: -97.727987,
+    days: [0, 1, 2, 3, 4, 5, 6], open: "09:00", close: "19:00",
+    note: "Same farms and products as the Oltorf store. Open every day.",
+    src: "https://www.localpastures.farm/", checked: "2026-12-08" },
+  { id: "coyote", type: "stand", name: "Coyote Creek Farm honor store", where: "On the farm, Elgin",
+    addr: "13817 Klaus Ln, Elgin, TX 78621", lat: 30.361337, lng: -97.429427,
+    days: [0, 1, 2, 3, 4, 5, 6], open: "09:00", close: "17:30",
+    note: "Self-serve honor store, 7 days, 9am to sunset. Organic pasture-raised eggs.",
+    src: "https://www.coyotecreekfarm.com", checked: "2026-12-08" },
   { id: "boggy", type: "stand", name: "Boggy Creek Farm", where: "Farm stand, East Austin",
     addr: "3414 Lyons Rd, Austin, TX 78702", lat: 30.261896, lng: -97.702027,
     days: [3, 4, 5, 6], open: "08:00", close: "13:00",
