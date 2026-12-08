@@ -19,6 +19,7 @@ hooks:
 chosen_hook: 0
 beats:
 - photo_query: raw turkey meat
+  photo_id: 4734514
   small: '"No hormones added" turkey?'
   big: TURKEY
   after: No poultry gets hormones. Any of it.
@@ -26,6 +27,7 @@ beats:
   secs: 3.4
   say: Holiday turkey says "no hormones added"? That's just... turkey. Hormones aren't allowed in any poultry.
 - photo_query: red apples
+  photo_id: 2788651
   small: '"Gluten-free" apples?'
   big: APPLES
   after: Gluten comes from wheat, barley and rye.
@@ -33,6 +35,7 @@ beats:
   secs: 3.0
   say: '"Gluten-free" apples? Gluten comes from wheat, barley and rye... fresh fruit never had any.'
 - photo_query: raw salmon fillet
+  photo_id: 2326479
   small: '"Gluten-free" salmon?'
   big: SALMON
   after: Fresh seafood never had any either.
