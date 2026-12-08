@@ -5,6 +5,11 @@ on:
   # 4 AM CST. Buffer Essentials (since Dec 4, 2026) has no queue cap, so one run keeps 7 days queued.
   schedule: [{cron: "0 10 * * *"}]
   workflow_dispatch:
+    inputs:
+      pages_only:
+        description: "Only redeploy the website (no rendering, no Buffer changes)"
+        type: boolean
+        default: false
 concurrency: {group: rg-pipeline, cancel-in-progress: false}
 permissions: {contents: write, issues: write, pages: write, id-token: write}
 env:
@@ -42,11 +47,13 @@ jobs:
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
       - run: pip install -r requirements.txt
       - name: Pick dates (next 7 days, plus any queued Reel still in an old voice)
+        if: ${{ !inputs.pages_only }}
         run: |
           dates="$(for i in 1 2 3 4 5 6 7; do TZ=America/Chicago date -d "+$i day" +%F; done)"
           if [ "$RG_LIVE_MODE" = "true" ]; then dates="$(python -m rg revoice) $dates"; fi
           echo "RG_DATES=$(echo $dates | tr ' ' '\n' | sort -u | tr '\n' ' ')" >> "$GITHUB_ENV"
       - name: Prepare (choose, verify, render)
+        if: ${{ !inputs.pages_only }}
         run: |
           echo "dates: $RG_DATES"
           for d in $RG_DATES; do python -m rg prepare --date "$d"; done
@@ -63,11 +70,12 @@ jobs:
       - uses: actions/deploy-pages@v4
         if: steps.deploy.outcome == 'failure'
       - name: Wait for media URLs
-        if: env.RG_LIVE_MODE == 'true'
+        if: env.RG_LIVE_MODE == 'true' && !inputs.pages_only
         run: python scripts/wait_media.py
       - name: Queue in Buffer
+        if: ${{ !inputs.pages_only }}
         run: |
           for d in $RG_DATES; do python -m rg schedule --date "$d"; done
       - name: Save records
-        if: always()
+        if: always() && !inputs.pages_only
         run: bash scripts/commit_data.sh "daily run"
