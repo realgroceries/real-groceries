@@ -1,13 +1,13 @@
 # Weekly Austin grocery basket
 
-The same 15 groceries priced every week at four Austin stores, charted at
+The same 15 groceries priced every week at four Austin stores (Costco was dropped Dec 8, 2026: costco.com doesn't list fresh staples; John chose Whole Foods instead), charted at
 https://realgroceries.github.io/real-groceries/basket/ and posted every Tuesday.
 
 | Store | Site | Store selected on the site |
 |---|---|---|
 | H-E-B | heb.com | South Congress (SoCo) |
 | Walmart | walmart.com | Austin E Ben White Supercenter |
-| Costco | costco.com | ZIP 78741 (South Austin warehouse). **Not priced yet** (Dec 8, 2026): the site doesn't list fresh eggs, milk, bread, produce or fresh meat, and its pantry items are bulk or other brands. Skip Costco unless John decides otherwise. |
+| Whole Foods | wholefoodsmarket.com | East Austin, 901 E 5th St (pickup price). Prime-only deals don't count. |
 | Central Market | centralmarket.com | Austin North Lamar |
 
 ## The basket
@@ -24,7 +24,7 @@ Specs per item: `items[].spec` in `site/basket/basket.json`.
 - Each price records `price`, `size`, `unit` (ct, oz, lb, floz, gal), `product` (name as the site shows it),
   `url` (the product page) and, per store, `checked` (the date read). Use the regular price shown to everyone;
   a sale price shown to everyone counts (add `note: "sale"`); member-only or coupon prices don't.
-- Costco and other bulk packs: record the real pack size. The code scales it to the basket amount by unit price.
+- Bigger packs (when a store doesn't sell the basket size): record the real pack size. The code scales it to the basket amount by unit price.
 - Can't find it or the site won't show a price: `{"price": null, "missing": "why"}`. Never guess a price.
 - heb.com shows a "security check" CAPTCHA after many page loads: stop there, never solve it. Finish H-E-B later
   or the next day, or leave the rest `missing`.
@@ -36,7 +36,7 @@ Specs per item: `items[].spec` in `site/basket/basket.json`.
 A scheduled task runs **Sundays 10:23 AM CT** in a fresh thread (needs John's Mac with the Claude desktop app open,
 for its built-in browser). It:
 
-1. Adds a week to `site/basket/basket.json` (H-E-B, Walmart, Central Market): `{"week": "<Monday of this week>", "stores": {...}}`.
+1. Adds a week to `site/basket/basket.json` (H-E-B, Walmart, Whole Foods, Central Market): `{"week": "<Monday of this week>", "stores": {...}}`.
    Start from last week's product URLs; read each page with the store picked.
 2. Runs `python -m rg basket check` (structure + warnings: 40%+ moves, product switches, missing items) and
    `python -m pytest tests/test_basket.py`. Re-checks any flagged price on the page before pushing.

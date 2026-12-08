@@ -1,5 +1,5 @@
 {
- "about": "Weekly Austin grocery basket. Same 15 items every week, read off each store's own website with that Austin store selected. Each price keeps its product, size, link and the date it was read. Costco bulk packs are scaled to the basket amount by unit price. Rules: docs/basket.md.",
+ "about": "Weekly Austin grocery basket. Same 15 items every week, read off each store's own website with that Austin store selected. Each price keeps its product, size, link and the date it was read. Bigger packs are scaled to the basket amount by unit price. Rules: docs/basket.md.",
  "stores": [
   {
    "id": "heb",
@@ -18,13 +18,12 @@
    "price_kind": "online price, Austin E Ben White Supercenter"
   },
   {
-   "id": "costco",
-   "name": "Costco",
-   "short": "Costco",
-   "where": "South Austin",
-   "site": "costco.com",
-   "price_kind": "Online Price, ZIP 78741; bulk sizes scaled by unit price",
-   "note": "Not priced yet: costco.com doesn't list most basket items (fresh eggs, milk, bread, produce, fresh meat) for ZIP 78741. Checked Dec 8, 2026."
+   "id": "wf",
+   "name": "Whole Foods",
+   "short": "Whole Foods",
+   "where": "East Austin",
+   "site": "wholefoodsmarket.com",
+   "price_kind": "online pickup price, East Austin (901 E 5th St) selected; Prime-only deals don't count"
   },
   {
    "id": "cm",
@@ -74,7 +73,7 @@
    "short": "Bananas",
    "qty": 1,
    "unit": "lb",
-   "spec": "Bananas, sold by the pound (Costco: per-lb price of the bag)"
+   "spec": "Bananas, per-lb price"
   },
   {
    "id": "chicken",
@@ -497,6 +496,121 @@
        "product": "CAFE Olé by H-E-B Texas Pecan Medium Roast Ground Coffee, 12 oz",
        "url": "https://www.centralmarket.com/product/cafe-ole-by-h-e-b-texas-pecan-medium-roast-ground-coffee-12-oz/583162",
        "note": "only store-brand 12 oz ground listed (flavored)"
+      }
+     }
+    },
+    "wf": {
+     "checked": "2026-12-08",
+     "prices": {
+      "eggs": {
+       "price": 3.99,
+       "size": 12,
+       "unit": "ct",
+       "product": "365 by Whole Foods Market Large White Grade A Eggs, 12ct",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-large-white-grade-a-eggs-12-ct-b074h73hvj"
+      },
+      "milk": {
+       "price": 5.69,
+       "size": 1,
+       "unit": "gal",
+       "product": "365 Whole Milk, 128 fl oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-whole-milk-gallon-128-fl-oz-b074h6r3pc"
+      },
+      "butter": {
+       "price": 3.69,
+       "size": 16,
+       "unit": "oz",
+       "product": "365 Salted Butter, 16oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-salted-butter-16-ounce-b074vbl8d5"
+      },
+      "bread": {
+       "price": 3.29,
+       "size": 24,
+       "unit": "oz",
+       "product": "365 Classic White Bread, 24oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-classic-white-bread-24-oz-b0dpxlgh62",
+       "note": "no 20 oz loaf; 24 oz scaled"
+      },
+      "bananas": {
+       "price": 0.59,
+       "size": 1,
+       "unit": "lb",
+       "product": "Banana ($0.59/lb)",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-banana-conventional-1-each-b07fyykkqk"
+      },
+      "chicken": {
+       "price": 5.99,
+       "size": 1,
+       "unit": "lb",
+       "product": "365 Boneless Skinless Chicken Breast ($5.99/lb)",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-boneless-skinless-chicken-breast-b0787tjrc2"
+      },
+      "beef": {
+       "price": 6.99,
+       "size": 16,
+       "unit": "oz",
+       "product": "365 80/20 Ground Beef, 16oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-ground-beef-80-20-step-1-16-ounce-b0cbcx4thf"
+      },
+      "rice": {
+       "price": 4.19,
+       "size": 80,
+       "unit": "oz",
+       "product": "365 Long Grain White Rice, 80oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-enriched-long-grain-white-rice-80-ounce-b084n8lzs3",
+       "note": "non-organic only sold as 80 oz; scaled to 2 lb"
+      },
+      "beans": {
+       "price": 2.79,
+       "size": 16,
+       "unit": "oz",
+       "product": "365 Organic Pinto Beans (dried), 16oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-organic-pinto-beans-16-ounce-b084nf3nhq",
+       "note": "organic; only dried pinto listed"
+      },
+      "potatoes": {
+       "price": 4.49,
+       "size": 80,
+       "unit": "oz",
+       "product": "Russet Potato Bag, 80oz (5 lb)",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-russet-potato-bag-b00e3jfk5y"
+      },
+      "onions": {
+       "price": 1.49,
+       "size": 1,
+       "unit": "lb",
+       "product": "Yellow Onion ($1.49/lb)",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/fresh-produce-brands-may-vary-onion-yellow-conventional-1-each-b07qtzbz2c"
+      },
+      "cheese": {
+       "price": 3.19,
+       "size": 8,
+       "unit": "oz",
+       "product": "365 Shredded Mild Cheddar, 8oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-shredded-mild-cheddar-8-oz-b07vm5hqcq"
+      },
+      "pb": {
+       "price": 2.49,
+       "size": 16,
+       "unit": "oz",
+       "product": "365 Creamy Peanut Butter, 16oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-creamy-peanut-butter-spread-no-stir-16-ounce-b0cjzrtlw3"
+      },
+      "tortillas": {
+       "price": 5.49,
+       "size": 18,
+       "unit": "ct",
+       "product": "365 Flour Tortillas, 18ct",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-flour-tortillas-family-pack-18-count-b09d8s7k36",
+       "note": "no 10-count pack; 18 ct scaled (8 ct is $3.29)"
+      },
+      "coffee": {
+       "price": 16.99,
+       "size": 24,
+       "unit": "oz",
+       "product": "365 Medium-Dark Ground Coffee, 24oz",
+       "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-pleasant-morning-buzz-ground-coffee-medium-dark-roast-24-ounce-b01bl9wrko",
+       "note": "no plain 12 oz bag; cheapest per oz scaled to 12 oz"
       }
      }
     }

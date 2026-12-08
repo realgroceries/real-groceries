@@ -28,7 +28,7 @@ def fake_week(data, week, checked, bump=0.0, drop=()):
             if (st["id"], it["id"]) in drop:
                 prices[it["id"]] = {"price": None, "missing": "not sold online"}
                 continue
-            mult = 3 if st["id"] == "costco" else 1
+            mult = 3 if st["id"] == "wf" else 1
             prices[it["id"]] = {"price": round((1.0 + j * 0.5 + k * 0.1 + bump) * mult, 2), "size": it["qty"] * mult,
                                 "unit": it["unit"], "product": f"{st['name']} {it['short']}",
                                 "url": f"https://www.{st['site']}/p/{it['id']}"}
@@ -38,7 +38,7 @@ def fake_week(data, week, checked, bump=0.0, drop=()):
 
 def test_real_file_is_valid():
     data = real()
-    assert len(data["items"]) == 15 and {s["id"] for s in data["stores"]} == {"heb", "walmart", "costco", "cm"}
+    assert len(data["items"]) == 15 and {s["id"] for s in data["stores"]} == {"heb", "walmart", "wf", "cm"}
     assert basket.validate(data) == []
     for w in data["weeks"]:
         for st in w["stores"].values():
@@ -57,15 +57,15 @@ def test_unit_scaling():
 def test_totals_change_and_post():
     data = real()
     data["weeks"] = [fake_week(data, "2026-12-07", "2026-12-06"),
-                     fake_week(data, "2026-12-14", "2026-12-13", bump=0.1, drop={("costco", "bread")})]
+                     fake_week(data, "2026-12-14", "2026-12-13", bump=0.1, drop={("wf", "bread")})]
     assert basket.validate(data) == []
     cur, prev = basket.week_for(data, TUE, 4)
     assert cur["week"] == "2026-12-14" and prev["week"] == "2026-12-07"
     tot = basket.totals(data, cur)
     assert all(t["same_n"] == 14 for t in tot.values())   # bread missing at Costco: compare 14 items
-    assert tot["heb"]["own_n"] == 15 and tot["costco"]["own_n"] == 14
+    assert tot["heb"]["own_n"] == 15 and tot["wf"]["own_n"] == 14
     ch = basket.change(data, cur, prev)
-    assert ch["heb"]["delta"] == 1.5 and ch["costco"]["n"] == 14
+    assert ch["heb"]["delta"] == 1.5 and ch["wf"]["n"] == 14
     p = basket.build(CFG, TUE, data)
     assert p and p["id"] == "basket-2026-12-14" and p["format"] == "carousel"
     assert 2 <= len(p["slides"]) <= 10 and p["slides"][-1]["type"] == "cta"
@@ -87,7 +87,7 @@ def test_no_post_when_stale_wrong_day_or_thin():
     assert p and p["chosen_hook"] == 0 and "Same 15" in p["hooks"][0]["screen"]   # first week: no change line
     assert not any(s["type"] == "list" for s in p["slides"])
     thin = copy.deepcopy(data)
-    for sid in ("walmart", "costco"):
+    for sid in ("walmart", "wf"):
         del thin["weeks"][0]["stores"][sid]
     assert basket.build(CFG, dt.date(2026, 12, 8), thin) is None        # only 2 stores
 

@@ -9,7 +9,7 @@ Rules:
 - Prices only from each store's own website with that Austin store selected (docs/price-sources.md).
   Every price keeps its product name, URL and the date it was read.
 - Each item has a fixed basket size (1 dozen eggs, 1 gal milk, 1 lb chicken...). A store's price is
-  scaled by unit price to that size, so Costco's 5 lb bag counts as 1 lb at the same per-lb price.
+  scaled by unit price to that size, so a 24 oz loaf counts as 20 oz at the same per-oz price.
 - Totals that compare stores only use items priced at every store that week ("same N items").
   Week-over-week change per store only uses items priced at that store in both weeks.
 - No post unless the newest week was checked within basket.max_age_days of the post date and
@@ -278,7 +278,7 @@ def build(cfg: dict, date: dt.date, data: dict | None = None) -> dict | None:
                      "change": signed(c["delta"]) if c else "new", "delta": c["delta"] if c else None,
                      "best": s == cheapest})
     src = (f"Online prices with each Austin store selected on its own site, {when}. "
-           + ("Bulk packs scaled to the same amount by unit price. " if "costco" in order else "") + "Prices change.")
+           + "Bigger packs scaled to the same amount by unit price. Prices change.")
     slides.append({"type": "basket", "title": "This week's basket" if not first else "Week 1: the basket",
                    "sub": f"{same_txt.capitalize()}, cheapest first" + ("" if first else ". Change vs last week"),
                    "rows": rows, "source": src})
