@@ -16,6 +16,7 @@ from zoneinfo import ZoneInfo
 import yaml
 
 from . import alerts, basket, budget, hooks, posts, render, stories, tts, verify, weekend
+from . import tags as autotag
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
 from .publisher import PublishError, assets_for, ig_metadata, slide_alts, tiktok_caption, tiktok_text
@@ -236,6 +237,8 @@ def caption_text(post: dict, plan: str = "free", link: str = "") -> str:
     No "Narration: AI voice." line (John, Dec 8 2026): Instagram's AI label (isAiGenerated) discloses it."""
     cta = _drop_keyword_asks(cta_text(post)) if link else cta_text(post)
     parts = ([link, ""] if link else []) + [post["caption"].strip()]
+    if post.get("auto_mentions"):
+        parts += ["", autotag.mention_line(post["auto_mentions"])]
     if cta:
         parts += ["", cta]
     if post.get("first_comment"):
@@ -356,10 +359,11 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             files = media["images"]
         publish_format = "carousel" if kind == "carousel" else "reel"
         ai_voice = kind == "reel"
+        mentions = autotag.find(post)
         manifest = {
             "key": key, "date": str(date), "slot": slot, "post_id": post["id"], "format": publish_format,
             "series": post.get("series"), "topic": post.get("topic"), "hook_index": idx, "hook_reason": why,
-            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(dict(post, format=publish_format, ai_voice=ai_voice), cfg.get("buffer_plan", "free"),
+            "hook": post["hooks"][idx], "hook_options": post["hooks"], "caption": caption_text(dict(post, format=publish_format, ai_voice=ai_voice, auto_mentions=mentions), cfg.get("buffer_plan", "free"),
                                                                            link_cta(cfg, post)),
             "kind": kind, "ai_voice": ai_voice,
             "first_comment": post.get("first_comment") if cfg.get("buffer_plan") == "essentials" else None, "cta": cta_text(dict(post, format=publish_format)),
@@ -372,6 +376,10 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             manifest["tiktok_text"] = post["tiktok_text"]
         if slot == "W" and kind == "carousel":
             manifest["user_tags"] = weekend.user_tags(post)
+        elif mentions:
+            manifest["mentions"] = mentions
+            if kind == "carousel":
+                manifest["user_tags"] = autotag.slide_tags(dict(post, auto_mentions=mentions))
         (out_dir / "manifest.json").write_text(json.dumps(manifest, indent=1, default=str))
         mdir = (DATA if live else DATA / "dryrun") / "manifests"
         mdir.mkdir(parents=True, exist_ok=True)

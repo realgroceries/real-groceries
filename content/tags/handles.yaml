@@ -1,0 +1,32 @@
+# Instagram handles that posts tag automatically when they name a farm, market or shop (John, Dec 9 2026).
+# Only handles linked from the spot's OWN website count (or, for farms with no site, their vendor page on
+# the market's site). Never add one found only on Instagram search, Google or a third-party list.
+# names: exact spellings that mean this spot in post text (matched case-sensitively, whole words; domains too).
+# Markets also live in content/weekend/handles.yaml (by map id); tests keep the two in step.
+shirttail:     {ig: shirttailcreekfarm,     names: [Shirttail Creek, Shirttail, shirttailcreekfarm.com], source: https://shirttailcreekfarm.com, checked: 2026-12-08}
+richardson:    {ig: richardson_farms,       names: [Richardson Farms, Richardson Farm, richardsonfarms.com], source: https://www.richardsonfarms.com/, checked: 2026-12-08}
+coyote:        {ig: feedmillatcoyotecreek,  names: [Coyote Creek, coyotecreekfarm.com], source: https://coyotecreekfarm.com, checked: 2026-12-08, note: "the only Instagram link on the farm's site"}
+localpastures: {ig: localpastures,          names: [Local Pastures, localpastures.farm], source: https://localpastures.farm, checked: 2026-12-08}
+radius:        {ig: eatradius,              names: [Radius Butcher, eatradius.com], source: https://www.eatradius.com, checked: 2026-12-08}
+bali:          {ig: balifamilyfarm,         names: [Bali Family Farm, balifamilyfarm.com], source: https://balifamilyfarm.com, checked: 2026-12-08}
+motheracres:   {ig: motheracres,            names: [Mother Acres, motheracres.com], source: https://motheracres.com, checked: 2026-12-08}
+farmhouse:     {ig: farmhousedelivery,      names: [Farmhouse Delivery, farmhousedelivery.com], source: https://farmhousedelivery.com, checked: 2026-12-08}
+guerrilla:     {ig: guerrillagrocers,       names: [Guerrilla Grocers, guerrillagrocers.com], source: https://store.guerrillagrocers.com, checked: 2026-12-08}
+amberoaks:     {ig: amber_oaks_ranch,       names: [Amber Oaks, amberoaksranch.com], source: https://www.amberoaksranch.com, checked: 2026-12-08}
+smith:         {ig: smithandsmithfarms08,   names: [Smith & Smith, Smith and Smith Farms], source: https://texasfarmersmarket.org/bell-vendors/smith-and-smith-farms, checked: 2026-12-08}
+munkebo:       {ig: munkebofarm,            names: [Munkebo], source: https://texasfarmersmarket.org/bell-vendors/munkebo-farm, checked: 2026-12-08}
+boggy:         {ig: boggycreekfarm_atx,     names: [Boggy Creek Farm, Boggy Creek, boggycreekfarm.com], source: https://www.boggycreekfarm.com, checked: 2026-12-07}
+# Markets (same handles as content/weekend/handles.yaml)
+tfm:           {ig: texasfarmersmarket,     names: [Texas Farmers Market, TFM, "Texas Farmers' Market", Mueller market, Mueller farmers market, texasfarmersmarket.org], source: https://texasfarmersmarket.org/mueller, checked: 2026-12-07}
+afm:           {ig: theaustinfarmersmarket, names: [The Austin Farmers Market, austinfarmersmarket.com, Goodnight Ranch Market, Hat and Heart, Brangus Best], source: https://www.austinfarmersmarket.com/, checked: 2026-12-08}
+sfc:           {ig: sfcfarmersmarket,       names: [SFC, SFC Farmers Market, "SFC Farmers' Market", SFC market], source: https://sustainablefoodcenter.org/farmers-market, checked: 2026-12-07}
+barton:        {ig: bartoncreekfarmersmarket, names: [Barton Creek Farmers Market, Barton Creek market, Barton Creek Farmers' Market], source: https://bartoncreekfarmersmarket.org, checked: 2026-12-07}
+lonestar:      {ig: lonestarfarmersmarket,  names: [Lone Star Farmers Market], source: https://lonestarfarmersmarket.com, checked: 2026-12-07}
+lakeline:      {ig: lakelinefarmersmarket,  names: [Lakeline Farmers Market], source: https://lakelinefarmersmarket.com, checked: 2026-12-07}
+domain:        {ig: domainfarmersmarket,    names: [Domain Farmers Market], source: https://lakelinefarmersmarket.com, checked: 2026-12-07}
+roundrock:     {ig: farmergeorge.market,    names: [Round Rock Farmers Market], source: https://farmergeorge.market, checked: 2026-12-07}
+bastrop:       {ig: bastropfarmersmarket,   names: [Bastrop 1832 Farmers Market], source: https://bastrop1832farmersmarket.com, checked: 2026-12-07}
+greengate:     {ig: greengatefarms,         names: [Green Gate Farms], source: https://greengatefarms.net, checked: 2026-12-07}
+buda:          {ig: budaful_farmers_market, names: [Budaful Farmers Market], source: https://budafulfarmersmarket.com, checked: 2026-12-07}
+pedernales:    {ig: pedernalesfarmersmarket, names: [Pedernales Farmers Market], source: https://pedernalesfarmersmarket.com, checked: 2026-12-07}
+taylor:        {ig: taylor_heritage_square_market, names: [Heritage Square Farmers Market], source: https://hsfm-market.duckdns.org/, checked: 2026-12-07}
