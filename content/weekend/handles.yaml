@@ -30,3 +30,4 @@ radius:       {ig: eatradius,                     source: https://www.eatradius.
 guerrilla:    {ig: guerrillagrocers,              source: https://store.guerrillagrocers.com, checked: 2026-12-09}
 amber-domain: {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-09}
 amber-pf:     {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-09}
+wildfire:     {ig: wildfire_park,                 source: https://www.wildfirepark.org/farmers-market.html, checked: 2026-12-09, note: "the park's account; the market page links it"}
