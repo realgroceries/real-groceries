@@ -1068,3 +1068,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-08T21:29:01+00:00,live,2026-12-08,A,v06-same-cart-3-stores,,,published,6b16220ae32eb2caf20a7975,,https://www.instagram.com/reel/Dgs7MXeSGul/,,,
 2026-12-08T21:29:01+00:00,live,2026-12-08,C,c06-eggs-fridge-door,,,published,6b16220bc54b0ff2c97ad761,,https://tiktok.com/@realgroceries/video/7717041565738290445,,,
 2026-12-08T21:29:01+00:00,live,2026-12-08,S1,story-reel:v06-same-cart-3-stores,,,published,6b138dae553e4aa09ce7bc74,,https://www.instagram.com/stories/realgroceries/4047879020667183814,,,
+2026-12-09T02:00:04+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,tiktok_published,6b139895553e4aa09ceb7da1,,https://tiktok.com/@realgroceries/video/7717103523535605006,,,
+2026-12-09T02:00:07+00:00,live,2026-12-08,B,v10-bowls-peanut-butter,,,failed,6b139895440ea314296003dc,,,,,
+2026-12-09T02:00:08+00:00,live,2026-12-08,S3,story-new:v10-bowls-peanut-butter,,,published,6b1398967dfe7571aa2c4a43,,https://www.instagram.com/stories/realgroceries/4047994816038987431,,,
