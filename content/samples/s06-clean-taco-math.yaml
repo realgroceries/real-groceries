@@ -12,11 +12,11 @@ cta_keyword: BASKET
 slides:
 - type: clean_photo
   title: ''
-  photo_query: breakfast tacos egg tortilla
+  photo_query: tacos
 - type: clean_photo
   title: the tortilla, 13¢
   tag: H-E-B fajita flour tortillas · 10 for $1.34
-  photo_query: flour tortillas stack
+  photo_query: tortillas
 - type: clean_photo
   title: the egg, 22¢
   tag: H-E-B cage-free brown · 12 for $2.66
@@ -24,7 +24,7 @@ slides:
 - type: clean_photo
   title: the cheese, 19¢
   tag: H-E-B shredded cheddar · 8 oz for $2.98
-  photo_query: shredded cheddar cheese
+  photo_query: grated cheese
 - type: where
   title: two tacos, four austin stores
   rows:
