@@ -8,6 +8,12 @@ hooks:
 - style: number
   say: Two breakfast tacos, a dollar eight.
   screen: two breakfast tacos. $1.08.
+- style: local
+  say: Breakfast tacos priced at four Austin stores.
+  screen: breakfast tacos, four austin stores
+- style: question
+  say: What do two breakfast tacos cost to make?
+  screen: what do two tacos cost?
 chosen_hook: 0
 cta_keyword: BASKET
 slides:

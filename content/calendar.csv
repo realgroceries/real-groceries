@@ -59,7 +59,6 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 21,B,18:00,carousel,label_breakdown,d15b-peanut-butter-labels,H-E-B Natural vs Jif creamy peanut butter: price and ingredients,sourced,
 22,A,12:00,reel,label_breakdown,f04-just-labels-turkey-apples-salmon,"Label Reel: ""no hormones added"" turkey, ""gluten-free"" apples and salmon (FSIS, FDA)",sourced,
 22,B,18:00,carousel,farm_price,d08b-farm-eggs-details,"How to buy pasture-raised eggs direct near Austin: who, where, when, cost",verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
-23,B,18:00,carousel,ask_austin,d13b-ask-sold-out,What sold out at your market? (availability-report test),sourced,
 24,B,18:00,carousel,better_swaps,v19-wtf-terms,"wtf is it: five confusing grocery label terms, one per slide, with the federal definition",sourced,
 25,A,12:00,reel,smart_tip,d14a-two-week-recap,Two weeks of Austin egg prices: what we learned,verification gap,Refresh all prices used in the recap within 7 days of posting
 25,B,18:00,carousel,how_raised,d11b-hens-four-questions,Four questions behind any animal-care claim (no footage),sourced,
@@ -76,3 +75,4 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 31,B,18:00,carousel,better_swaps,v15-swap-coffee-creamer,Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo,verification gap,Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)
 32,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026
 33,B,18:00,carousel,ask_austin,d14b-free-guide,Free Austin local food guide (demand test: link taps and DMs),sourced,
+34,B,18:00,carousel,ask_austin,d13b-ask-sold-out,What sold out at your market? (availability-report test),sourced,
