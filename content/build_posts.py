@@ -696,7 +696,7 @@ post(id="d13a-preorder-real-cost", day=21, slot="A", format="reel", series="farm
      verification_gaps=["Collect dated minimums, fees and cutoffs from three farm storefronts"],
      claims=[claim("fees", "minimums and fees", "price")])
 
-post(id="d13b-ask-sold-out", day=23, slot="B", format="carousel", series="ask_austin",
+post(id="d13b-ask-sold-out", day=34, slot="B", format="carousel", series="ask_austin",
      topic="What sold out at your market? (availability-report test)",
      hooks=[H("question", "What sold out at your farmers market last weekend?"),
             H("local", "Austin market regulars: what sold out early?"),

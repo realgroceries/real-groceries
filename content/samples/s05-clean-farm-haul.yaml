@@ -8,6 +8,12 @@ hooks:
 - style: local
   say: Real food, grown near Austin.
   screen: real food, grown near austin
+- style: number
+  say: Eggs, beef and pork from farms near Austin, with the price.
+  screen: austin farm food, priced
+- style: question
+  say: Where do you buy food grown near Austin?
+  screen: where do you buy local?
 chosen_hook: 0
 cta_keyword: MEAT
 slides:
