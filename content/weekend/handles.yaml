@@ -22,3 +22,11 @@ boggy:      {ig: boggycreekfarm_atx,            source: https://www.boggycreekfa
 leona:      {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-07}
 goodnight:  {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-07}
 richardson: {ig: richardson_farms,              source: https://www.richardsonfarms.com/, checked: 2026-12-07}
+# Added Dec 9, 2026 from content/tags/handles.yaml (each read off the farm's or shop's own site Dec 8).
+lp-oltorf:    {ig: localpastures,                 source: https://localpastures.farm, checked: 2026-12-08}
+lp-lamar:     {ig: localpastures,                 source: https://localpastures.farm, checked: 2026-12-08}
+coyote:       {ig: feedmillatcoyotecreek,         source: https://coyotecreekfarm.com, checked: 2026-12-08, note: "the only Instagram link on the farm's site"}
+radius:       {ig: eatradius,                     source: https://www.eatradius.com, checked: 2026-12-08}
+guerrilla:    {ig: guerrillagrocers,              source: https://store.guerrillagrocers.com, checked: 2026-12-08}
+amber-domain: {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-08}
+amber-pf:     {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-08}

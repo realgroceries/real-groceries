@@ -24,6 +24,8 @@ def test_market_handles_match_weekend_file():
     weekend_igs = {v["ig"] for v in weekend.load_handles().values()}
     ours = {v["ig"] for v in H.values()}
     assert weekend_igs <= ours, f"weekend handles missing here: {weekend_igs - ours}"
+    spot_ids = {s["id"] for s in weekend.load_spots()[1]}
+    assert set(weekend.load_handles()) <= spot_ids, "weekend handles.yaml has an id that isn't on the map"
 
 
 def test_names_match_whole_words_case_sensitive():
