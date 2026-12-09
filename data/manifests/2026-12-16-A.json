@@ -1,0 +1,121 @@
+{
+ "key": "2026-12-16:A",
+ "date": "2026-12-16",
+ "slot": "A",
+ "post_id": "v22-thaw-turkey-math",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "How long to thaw a turkey in the fridge (USDA)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "A 16-pound turkey needs about 4 days in the fridge to thaw.",
+  "screen": "16 lb turkey = about 4 days"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "A 16-pound turkey needs about 4 days in the fridge to thaw.",
+   "screen": "16 lb turkey = about 4 days"
+  },
+  {
+   "style": "warning",
+   "say": "Thawing the turkey on the counter isn't safe.",
+   "screen": "Don't thaw it on the counter"
+  },
+  {
+   "style": "question",
+   "say": "When do you move the turkey to the fridge?",
+   "screen": "When does the turkey go in the fridge?"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA: thaw a turkey in the fridge about 24 hours per 4 to 5 pounds. A 16-lb bird needs about 3 to 4 days. Once thawed it keeps 1 to 2 days. Counter and hot-water thawing aren't safe.\n\nSend this to whoever's cooking.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.",
+ "cta": "Send this to whoever's cooking.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "USDA's thawing math"
+  },
+  {
+   "visual": "fact",
+   "kicker": "The rule",
+   "screen": "24 hours per 4 to 5 lb",
+   "say": "USDA says to allow about twenty-four hours in the fridge for every four to five pounds."
+  },
+  {
+   "visual": "fact",
+   "kicker": "16 lb turkey",
+   "screen": "About 3 to 4 days",
+   "say": "So a sixteen-pound turkey needs roughly three to four days. Move it to the fridge early."
+  },
+  {
+   "visual": "fact",
+   "kicker": "After it thaws",
+   "screen": "Good for 1 to 2 more days",
+   "say": "Once it's thawed, it keeps in the fridge one to two more days."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Not safe",
+   "screen": "Counter or hot water",
+   "say": "Thawing on the counter or in hot water isn't safe, says USDA."
+  },
+  {
+   "visual": "cta",
+   "screen": "Send this to whoever's cooking",
+   "sub": "Follow @realgroceries for Austin grocery prices.",
+   "say": "Send this to whoever's cooking this year."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "thaw",
+   "text": "Fridge thaw 24 h per 4-5 lb, 1-2 days after, counter unsafe",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+     "checked": "2026-12-06",
+     "kind": "standard",
+     "evidence": "USDA FSIS: thaw in the fridge about 24 hours per 4 to 5 lb; after thawing safe in the fridge 1 to 2 days. Cold water: 30 minutes per pound, in original wrapping, change water every 30 minutes, cook immediately. Counter or hot-water thawing is not safe. Cook to 165\u00b0F; check thickest part of the breast, innermost wing and innermost thigh, not touching bone. Leftovers up to four days in the fridge, freezer 2 to 6 months for best quality; reheat to 165\u00b0F. Don't leave perishables out more than two hours (one hour above 90\u00b0F). USDA does not recommend stuffing a whole turkey; stuffing center must reach 165\u00b0F; don't stuff the night before. Safest not to wash raw turkey; bacteria can spread around the kitchen. Fresh turkeys should not be purchased until one or two days before the holiday unless the tag gives a date. Microwave thawing is OK if cooked immediately."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/A/v22-thaw-turkey-math-elCJwaa6-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-16T18:00:00.000Z",
+ "content_hash": "b6afa26a3de42580",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/A/v22-thaw-turkey-math-elCJwaa6-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/A/cover.jpg",
+  "seconds": 28.4,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "CJwaa6QLx3f9LXu0uBeq",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:19648",
+   "1": "pixabay:7761505",
+   "2": "pixabay:7357413",
+   "3": "pixabay:317497",
+   "4": "pixabay:10572103"
+  },
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m4"
+ }
+}

@@ -609,17 +609,17 @@
   "updated_at_utc": "2026-12-05T20:23:22+00:00"
  },
  "2026-12-11:W": {
-  "buffer_id": "6b17e0708d4c04cb21ed1706",
+  "buffer_id": "6b193d4b3f34dee2e8979e91",
   "channel": "instagram",
-  "content_hash": "1d8e9fa7c9d406c5",
+  "content_hash": "77781c5b5a6d4a44",
   "due_at_utc": "2026-12-11T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-W.json",
   "post_id": "wknd-2026-12-12",
   "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-11T16:00:00.000Z",
-  "tiktok_id": "6b17e0702ad9763be733dda2",
-  "updated_at_utc": "2026-12-08T10:48:16+00:00"
+  "tiktok_id": "6b193d4b8fd0331f8f6754be",
+  "updated_at_utc": "2026-12-09T11:36:43+00:00"
  },
  "2026-12-12:A": {
   "buffer_id": "6b162216e32eb2caf20a8249",
@@ -825,16 +825,17 @@
   "updated_at_utc": "2026-12-08T00:28:06+00:00"
  },
  "2026-12-15:A": {
-  "buffer_id": "6b17e0728d4c04cb21ed1857",
+  "buffer_id": "6b193d4f76780be08da84adf",
   "channel": "instagram",
   "content_hash": "facbef51028c0dae",
   "due_at_utc": "2026-12-15T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-15-A.json",
   "post_id": "e05-pack-date-reel",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-15T12:00:00.000Z",
-  "tiktok_id": "6b17e07207c0aaa851d652a5",
-  "updated_at_utc": "2026-12-08T10:48:18+00:00"
+  "tiktok_id": "6b193d4f8fd0331f8f6756ec",
+  "updated_at_utc": "2026-12-09T11:36:47+00:00"
  },
  "2026-12-15:B": {
   "buffer_id": "6b17e0721c781cfeae6e3e74",
@@ -860,41 +861,91 @@
  },
  "2026-12-15:S1": {
   "alt": "New Reel: That 3-digit number is a date",
-  "buffer_id": null,
+  "buffer_id": "6b193d503f34dee2e897a24b",
   "due_at_utc": "2026-12-15T21:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:e05-pack-date-reel",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/S1/story-reel-e05-pack-date-reel.jpg",
-  "updated_at_utc": "2026-12-08T10:47:26+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-15/S1/story-reel-e05-pack-date-reel.jpg",
+  "updated_at_utc": "2026-12-09T11:36:48+00:00"
  },
  "2026-12-15:S2": {
   "alt": "Tonight at 7 PM: What sold out at your farmers market last weekend?",
-  "buffer_id": null,
+  "buffer_id": "6b193d50cc198646c066c8a5",
   "due_at_utc": "2026-12-15T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:d13b-ask-sold-out",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/S2/story-teaser-d13b-ask-sold-out.jpg",
-  "updated_at_utc": "2026-12-08T10:47:26+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-15/S2/story-teaser-d13b-ask-sold-out.jpg",
+  "updated_at_utc": "2026-12-09T11:36:49+00:00"
  },
  "2026-12-15:S3": {
   "alt": "New post: What sold out at your farmers market last weekend?",
-  "buffer_id": null,
+  "buffer_id": "6b193d5176780be08da84bdf",
   "due_at_utc": "2026-12-16T01:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d13b-ask-sold-out",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/S3/story-new-d13b-ask-sold-out.jpg",
-  "updated_at_utc": "2026-12-08T10:47:26+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-15/S3/story-new-d13b-ask-sold-out.jpg",
+  "updated_at_utc": "2026-12-09T11:36:49+00:00"
+ },
+ "2026-12-16:A": {
+  "buffer_id": "6b193d526d02bc7ff130e5c7",
+  "channel": "instagram",
+  "content_hash": "b6afa26a3de42580",
+  "due_at_utc": "2026-12-16T18:00:00.000Z",
+  "manifest": "data/manifests/2026-12-16-A.json",
+  "post_id": "v22-thaw-turkey-math",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-17T04:00:00.000Z",
+  "tiktok_id": "6b193d523f34dee2e897a343",
+  "updated_at_utc": "2026-12-09T11:36:50+00:00"
+ },
+ "2026-12-16:B": {
+  "buffer_id": "6b193d53cc198646c066c944",
+  "channel": "instagram",
+  "content_hash": "9dc6b5677bdfbc65",
+  "due_at_utc": "2026-12-17T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-16-B.json",
+  "post_id": "d14b-free-guide",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-17T00:00:00.000Z",
+  "tiktok_id": "6b193d539de5f0b095986953",
+  "updated_at_utc": "2026-12-09T11:36:51+00:00"
+ },
+ "2026-12-16:C": {
+  "buffer_id": "6b193d5476780be08da84c99",
+  "channel": "tiktok",
+  "content_hash": "7832f81dff075232",
+  "due_at_utc": "2026-12-16T18:00:00.000Z",
+  "manifest": "data/manifests/2026-12-16-C.json",
+  "post_id": "c14-thermometer-spots",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-09T11:36:52+00:00"
+ },
+ "2026-12-16:S1": {
+  "alt": "New Reel: 16 lb turkey = about 4 days",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-16T18:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:v22-thaw-turkey-math",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/S1/story-reel-v22-thaw-turkey-math.jpg",
+  "updated_at_utc": "2026-12-09T11:32:54+00:00"
  }
 }

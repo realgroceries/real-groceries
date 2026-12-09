@@ -100,21 +100,21 @@
  ],
  "due_at_utc": "2026-12-15T21:00:00.000Z",
  "content_hash": "facbef51028c0dae",
- "swapped_from": "d13a-preorder-real-cost",
- "swap_reason": "open verification gap: Collect dated minimums, fees and cutoffs from three farm storefronts; fees: no source",
+ "swapped_from": "f01-tags-heb-breakfast",
+ "swap_reason": "eggs: price evidence is 8 days old (max 7); bread: price evidence is 8 days old (max 7); avocado: price evidence is 8 days old (max 7); berries: price evidence is 8 days old (max 7)",
  "media": {
   "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/e05-pack-date-reel-el1TpbWa-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/cover.jpg",
-  "seconds": 20.1,
+  "seconds": 20.6,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "1TpbWaJ30f9Hwyf07tsg",
   "voice_model": "eleven_v4",
   "photos": {
-   "0": "pixabay:379406",
+   "0": "pixabay:7394906",
    "1": "pixabay:7394920",
-   "2": "pixabay:5180900"
+   "2": "pixabay:379406"
   },
   "photo_search": true,
   "music": "bed-02.mp3",

@@ -1,0 +1,120 @@
+{
+ "key": "2026-12-16:B",
+ "date": "2026-12-16",
+ "slot": "B",
+ "post_id": "d14b-free-guide",
+ "format": "reel",
+ "series": "ask_austin",
+ "topic": "Free Austin local food guide (demand test: link taps and DMs)",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "local",
+  "say": "Free: the Austin local food guide",
+  "screen": "Free: the Austin local food guide"
+ },
+ "hook_options": [
+  {
+   "style": "local",
+   "say": "Free: the Austin local food guide",
+   "screen": "Free: the Austin local food guide"
+  },
+  {
+   "style": "question",
+   "say": "Want one list of Austin markets, farms and pickups?",
+   "screen": "Want one list of Austin markets, farms and pickups?"
+  },
+  {
+   "style": "number",
+   "say": "4 markets, 2 farm preorders, 1 free guide",
+   "screen": "4 markets, 2 farm preorders, 1 free guide"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nThe free Austin local food guide is live on the link in bio. No signup, no email. DM us GUIDE with what you want added next.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "slideshow",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Get the free guide from the link in bio.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Markets, farm preorders and real prices"
+  },
+  {
+   "type": "list",
+   "title": "What's in it",
+   "items": [
+    {
+     "text": "Austin-area market days and addresses"
+    },
+    {
+     "text": "Farms with preorder pickup"
+    },
+    {
+     "text": "Dated grocery vs farm prices"
+    },
+    {
+     "text": "What other shoppers saw sold out"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Free, no signup: link in bio",
+   "body": "DM us GUIDE with what you want added."
+  }
+ ],
+ "sources": [
+  {
+   "id": "markets",
+   "text": "market schedules",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://sustainablefoodcenter.org/farmers-market",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
+    },
+    {
+     "url": "https://texasfarmersmarket.org/mueller",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+    },
+    {
+     "url": "https://bartoncreekfarmersmarket.org",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
+    },
+    {
+     "url": "https://texasfarmersmarket.org/bell/",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/d14b-free-guide.mp4"
+ ],
+ "due_at_utc": "2026-12-17T00:00:00.000Z",
+ "content_hash": "9dc6b5677bdfbc65",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/d14b-free-guide.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/cover.jpg",
+  "seconds": 15.8,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "music": "bed-03.mp3",
+  "style": "m4"
+ }
+}
