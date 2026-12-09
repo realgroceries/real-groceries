@@ -1,0 +1,91 @@
+id: r04-milk-same-gallon
+day: 12
+slot: A
+format: reel
+series: smart_tip
+series_label: AUSTIN PRICES
+topic: 'The same H-E-B whole milk gallon: $3.89 at Central Market, $3.99 at H-E-B'
+hooks:
+- style: myth
+  say: The same H-E-B milk... was cheaper at Central Market.
+  screen: Same milk, cheaper at Central Market
+- style: number
+  say: 'A gallon of whole milk in Austin: three seventy-four to five sixty-nine.'
+  screen: 'Milk: $3.74 to $5.69'
+- style: local
+  say: I priced a gallon of whole milk at four Austin stores.
+  screen: Milk at 4 Austin stores
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Whole milk, 1 gallon, store brand
+- visual: bars
+  screen: 1 gallon whole milk
+  data:
+  - label: Walmart, E Ben White
+    value: 3.74
+  - label: Central Market (H-E-B milk)
+    value: 3.89
+    hi: true
+  - label: H-E-B, South Congress
+    value: 3.99
+  - label: Whole Foods, East Austin
+    value: 5.69
+  source: Store sites, Austin stores selected, Dec 8, 2026
+  say: Okay, this one's weird. The exact same H-E-B gallon... three eighty-nine at Central Market. Three ninety-nine
+    at H-E-B.
+- visual: fact
+  screen: Same jug. 10¢ less.
+  sub: Walmart was lowest. Whole Foods was $5.69.
+  say: Same jug, ten cents less. Walmart was lowest... and Whole Foods? Five sixty-nine.
+- visual: cta
+  screen: Did you know that?
+  sub: Tell us what else is cheaper there
+  say: Did you know that? What else is cheaper there?
+caption: 'Whole milk, 1 gallon, store brand, read on each store''s site with the Austin store selected (Dec 8, 2026):
+
+
+  Walmart E Ben White $3.74
+
+  Central Market North Lamar $3.89 (H-E-B Whole Milk)
+
+  H-E-B South Congress $3.99 (H-E-B Whole Milk)
+
+  Whole Foods East Austin $5.69'
+cta: Seen anything else cheaper at Central Market?
+first_comment: 'Sources: walmart.com, centralmarket.com, heb.com and wholefoodsmarket.com with the Austin store
+  selected, Dec 8, 2026.'
+claims:
+- id: milk
+  text: 'H-E-B Whole Milk 1 gal: $3.89 at Central Market North Lamar, $3.99 at H-E-B SoCo; Walmart $3.74; Whole
+    Foods $5.69'
+  type: price
+  sources:
+  - url: https://www.centralmarket.com/product/h-e-b-whole-milk-1-gal/314130
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Central Market North Lamar online listing, Austin store selected, 2026-12-08: H-E-B Whole Milk, 1
+      gal, $3.89'
+  - url: https://www.heb.com/product-detail/h-e-b-whole-milk-1-gal/314130
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo online listing, Austin store selected, 2026-12-08: H-E-B Whole Milk, 1 gal, $3.99'
+  - url: https://www.walmart.com/ip/Great-Value-Whole-Vitamin-D-Milk-Gallon-Plastic-Jug-128-Fl-Oz/10450114
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Walmart E Ben White Supercenter online listing, Austin store selected, 2026-12-08: Great Value Whole
+      Vitamin D Milk, Gallon, $3.74'
+  - url: https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-whole-milk-gallon-128-fl-oz-b074h6r3pc
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Whole Foods East Austin (pickup) online listing, Austin store selected, 2026-12-08: 365 Whole Milk,
+      128 fl oz, $5.69'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

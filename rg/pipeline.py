@@ -48,6 +48,12 @@ def tiktok_only(cfg, slot: str) -> bool:
     return slot == "C" and not cfg.get("third_post_enabled") and bool(cfg.get("buffer_tiktok_channel_id"))
 
 
+def c_as_photos(cfg, slot: str, post: dict) -> bool:
+    """TikTok-only slot C posts its Reel as a photo carousel (config tiktok_c_photos, Dec 9 2026)."""
+    return (tiktok_only(cfg, slot) and bool(cfg.get("tiktok_c_photos")) and post.get("format") == "reel"
+            and post.get("style") not in FORMAT_STYLES)
+
+
 WEEKDAYS = ("mon", "tue", "wed", "thu", "fri", "sat", "sun")
 
 
@@ -305,6 +311,8 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             continue
         if slot == "C" and post is None:
             post, _ = _pick_evergreen(cfg, ledger, "carousel", today, used_today)
+        if post is not None and c_as_photos(cfg, slot, post):
+            post = posts.reel_as_carousel(post)
         swapped_from, swap_reason = None, None
         if post is not None:
             res = verify.check(post, cfg, today)
@@ -714,6 +722,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                  else _basket_changed(cfg, key, manifest) if key.endswith(":K")
                  else _calendar_moved(cfg, key, e, manifest))
         if not moved:
+            moved = _format_switched(cfg, key, manifest)
+        if not moved:
             if manifest.get("format") != "reel":
                 continue
             media = manifest.get("media", {})
@@ -744,6 +754,22 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                            else "add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
         dates.add(key[:10])
     return sorted(dates)
+
+
+def _format_switched(cfg, key, manifest) -> str | None:
+    """A queued post whose format the config now changes: a slot C Reel that should go out as TikTok photos,
+    or a music slideshow Reel when slideshows are off (carousels then go out as photo posts)."""
+    slot = key[11:]
+    if manifest.get("kind") == "reel" and tiktok_only(cfg, slot) and cfg.get("tiktok_c_photos"):
+        try:
+            post = posts.find(manifest["post_id"])
+        except KeyError:
+            return None
+        if c_as_photos(cfg, slot, post):
+            return manifest["post_id"] + " (TikTok photo carousel)"
+    if manifest.get("kind") == "slideshow" and str(cfg.get("music", {}).get("slideshow", "alternate")).lower() == "off":
+        return manifest["post_id"] + " (photo carousel, slideshows off)"
+    return None
 
 
 def _weekend_changed(cfg, key, manifest) -> str | None:
