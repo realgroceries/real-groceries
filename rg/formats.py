@@ -421,7 +421,7 @@ def slide_clean_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
     img = ph.copy() if ph is not None else new_canvas(SLIDE_SIZE, "sage")
     d = ImageDraw.Draw(img)
     title = (spec.get("title") or "").lower()
-    size = int(spec.get("size", 92 if idx == 1 else 78))
+    size = int(spec.get("size", 108 if idx == 1 else 94))
     while size > 44:
         f = serif(size, 600)
         lines = wrap(d, title, f, SW - 140)
@@ -438,7 +438,8 @@ def slide_clean_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
         ft = font("semi", 34)
         t = spec["tag"]
         tw = d.textlength(t, font=ft)
-        box = Image.new("RGBA", (int(tw + 56), 64), (20, 20, 20, 150))
+        box = Image.new("RGBA", (int(tw + 56), 64), (0, 0, 0, 0))
+        ImageDraw.Draw(box).rounded_rectangle((0, 0, box.width - 1, 63), radius=32, fill=(20, 20, 20, 150))
         img.paste(box, (int((SW - tw - 56) / 2), SH - 170), box)
         d.text((SW / 2, SH - 138), t, font=ft, fill="#FFFFFF", anchor="mm")
     fs = font("medium", 24)
