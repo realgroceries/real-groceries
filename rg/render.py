@@ -1498,6 +1498,9 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_headline(spec, idx, n, post)
     if kind == "tier":
         return slide_tier(spec, idx, n, post)
+    if kind in ("clean_photo", "where"):  # clean photo carousel (rg/formats.py, Dec 9 2026)
+        from .formats import slide_clean_photo, slide_where
+        return (slide_clean_photo if kind == "clean_photo" else slide_where)(spec, idx, n, post)
     if kind == "tiers":  # budget / middle / splurge columns (rg/formats.py)
         from .formats import slide_tiers
         return slide_tiers(spec, idx, n, post)
@@ -1590,7 +1593,9 @@ def render_carousel(post: dict, out_dir: Path) -> dict:
     slides = [dict(post["slides"][0], title=hook["screen"])] + post["slides"][1:]
     paths = []
     for i, s in enumerate(slides, start=1):
-        img = badge(slide(s, i, len(slides), post, swipe=i > 1), cover=i == 1)
+        img = slide(s, i, len(slides), post, swipe=i > 1)
+        if post.get("style") != "clean":  # the clean look keeps the photo free of badges
+            img = badge(img, cover=i == 1)
         p = out_dir / f"{post['id']}-{i:02d}.jpg"
         img.save(p, quality=93)
         paths.append(str(p))

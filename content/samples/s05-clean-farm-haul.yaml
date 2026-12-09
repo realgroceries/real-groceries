@@ -1,0 +1,49 @@
+id: s05-clean-farm-haul
+format: carousel
+style: clean
+series: farm_price
+series_label: LOCAL FOOD
+model: "John's aesthetic examples, Dec 9 2026 (photo-led cards, few words, where to get it locally). Our photos, words and prices."
+hooks:
+- style: local
+  screen: real food, grown near austin
+chosen_hook: 0
+cta_keyword: MEAT
+slides:
+- type: clean_photo
+  title: ''
+  photo_query: farm fresh brown eggs basket
+- type: clean_photo
+  title: eggs from elgin
+  tag: Coyote Creek Farm honor store · $6 a dozen
+  photo_query: brown eggs carton
+- type: clean_photo
+  title: grass-fed ground beef
+  tag: Mother Acres, Cedar Park · $10.99/lb
+  photo_query: raw ground beef
+- type: clean_photo
+  title: pastured pork chops
+  tag: Shirttail Creek Farm, Mueller pickup · $11.89 a chop
+  photo_query: raw pork chops
+- type: where
+  title: where to get it in austin
+  rows:
+  - {name: Coyote Creek Farm, detail: 'Honor store in Elgin, daily 9am to sunset. Flat of 30 for $15.', price: '$6.00', unit: a dozen}
+  - {name: Mother Acres, detail: 'Grass-fed ground beef. Delivery, or pickup in Cedar Park.', price: '$10.99', unit: per lb}
+  - {name: Shirttail Creek Farm, detail: 'Preorder, pick up at the Mueller market. Chop is 0.7 to 0.99 lb.', price: '$11.89', unit: a chop}
+  - {name: 'H-E-B, South Congress', detail: 'For comparison: 80/20 ground beef, Dec 8.', price: '$6.49', unit: per lb}
+  source: Prices from each farm's own site, Dec 8-9, 2026; H-E-B from heb.com. All of it is in our free local meat and egg guides.
+caption: "Eggs, beef and pork from farms around Austin, and where to get them.\n\nCoyote Creek Farm (Elgin honor store): flat of 30 eggs $15, $6 a dozen\nMother Acres (Cedar Park): grass-fed ground beef $10.99/lb\nShirttail Creek Farm (Mueller pickup): pork chop $11.89\nH-E-B South Congress, for comparison: 80/20 ground beef $6.49/lb"
+claims:
+- id: coyote
+  text: Coyote Creek flat of 30 eggs $15; honor store daily 9am to sunset
+  type: price
+  sources: [{url: 'https://coyotecreekfarm.com/collections/all', checked: '2026-12-09', kind: farm_documentation, evidence: 'Repo site/eggs/eggs.js row coyote, read Dec 9'}]
+- id: mother
+  text: Mother Acres grass-fed ground beef 1 lb $10.99
+  type: price
+  sources: [{url: 'https://motheracres.com/collections/all', checked: '2026-12-08', kind: farm_documentation, evidence: 'Repo site/meat/meat.js row mother, read Dec 8'}]
+- id: shirttail
+  text: Shirttail Creek pork chop 0.7-0.99 lb $11.89
+  type: price
+  sources: [{url: 'https://shirttailcreekfarm.com/collections/chops-new-menu', checked: '2026-12-08', kind: farm_documentation, evidence: 'Repo site/meat/meat.js row shirttail, read Dec 8'}]
