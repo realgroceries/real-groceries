@@ -158,7 +158,11 @@ def main(argv=None):
                 continue
             out = OUT / "format-samples" / p["id"]
             p["end"] = pipeline.keyword_end(cfg, p)
-            if p.get("style") == "tiers":
+            if p.get("style") == "clean":
+                hook = p["hooks"][p.get("chosen_hook", 0)]
+                p["slides"][0] = dict(p["slides"][0], title=hook["screen"])
+                print(p["id"], render.render_carousel(p, out))
+            elif p.get("style") == "tiers":
                 print(p["id"], formats.render_tiers_carousel(p, out))
             else:
                 fn = formats.render_just if p.get("style") == "just" else formats.render_tags

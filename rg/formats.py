@@ -404,3 +404,82 @@ def render_tiers_carousel(post: dict, out_dir: Path) -> list[str]:
         img.convert("RGB").save(p, quality=92)
         paths.append(str(p))
     return paths
+
+
+# ------------------------------------------------- Clean photo carousel (John's aesthetic examples, Dec 9 2026)
+# Full-bleed food photo, a few lowercase words in white serif, nothing else on the photo but one small
+# "where to get it" tag. The last slide lists where to buy it in Austin, with checked prices.
+# Copied format only: our own photos (Pixabay), wording and Austin prices.
+
+def _soft_text(d, xy, text, fnt, fill="#FFFFFF", stroke=3, anchor="mm"):
+    d.text(xy, text, font=fnt, fill=fill, stroke_width=stroke, stroke_fill=(20, 20, 20), anchor=anchor)
+
+
+def slide_clean_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
+    SW, SH = SLIDE_SIZE
+    ph = _photo(spec.get("photo_query"), SLIDE_SIZE, f"{post.get('photo_seed') or post['id']}-clean-{idx}",
+                spec.get("photo_id"))
+    img = ph.copy() if ph is not None else new_canvas(SLIDE_SIZE, "sage")
+    d = ImageDraw.Draw(img)
+    title = (spec.get("title") or "").lower()
+    size = int(spec.get("size", 108 if idx == 1 else 94))
+    while size > 44:
+        f = serif(size, 600)
+        lines = wrap(d, title, f, SW - 140)
+        if len(lines) <= 3 and all(d.textlength(ln, font=f) <= SW - 140 for ln in lines):
+            break
+        size -= 4
+    f = serif(size, 600)
+    lines = wrap(d, title, f, SW - 140)
+    y = SH / 2 - (len(lines) - 1) * size * 0.55
+    for ln in lines:
+        _soft_text(d, (SW / 2, y), ln, f, stroke=max(3, size // 26))
+        y += size * 1.1
+    if spec.get("tag"):  # where to get it, one line
+        ft = font("semi", 34)
+        t = spec["tag"]
+        tw = d.textlength(t, font=ft)
+        box = Image.new("RGBA", (int(tw + 56), 64), (0, 0, 0, 0))
+        ImageDraw.Draw(box).rounded_rectangle((0, 0, box.width - 1, 63), radius=32, fill=(20, 20, 20, 150))
+        img.paste(box, (int((SW - tw - 56) / 2), SH - 170), box)
+        d.text((SW / 2, SH - 138), t, font=ft, fill="#FFFFFF", anchor="mm")
+    fs = font("medium", 24)
+    d.text((48, SH - 52), "@realgroceries", font=fs, fill="#FFFFFF", stroke_width=2, stroke_fill=(20, 20, 20))
+    if ph is not None:
+        d.text((SW - 48, SH - 52), "stock photo", font=fs, fill="#FFFFFF", stroke_width=2, stroke_fill=(20, 20, 20),
+               anchor="ra")
+    return img
+
+
+def slide_where(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
+    """Where to get it in Austin: one row per seller, price on the right."""
+    SW, SH = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    d.text((SW / 2, 150), (spec.get("title") or "where to get it in austin").lower(), font=serif(70, 600),
+           fill=PALETTE["field"], anchor="mm")
+    rows = spec["rows"][:6]
+    top, bottom = 250, SH - 170
+    step = (bottom - top) / max(len(rows), 1)
+    fn, fd, fp = font("bold", 40), font("medium", 30), serif(52, 700)
+    for i, r in enumerate(rows):
+        y = top + i * step + 18
+        d.text((80, y), r["name"], font=fn, fill=PALETTE["ink"])
+        dy = y + 54
+        for ln in wrap(d, r.get("detail", ""), fd, SW - 420)[:2]:
+            d.text((80, dy), ln, font=fd, fill="#5A5A5A")
+            dy += 38
+        if r.get("price"):
+            d.text((SW - 80, y + 4), r["price"], font=fp, fill=PALETTE["tomato"], anchor="ra")
+            if r.get("unit"):
+                d.text((SW - 80, y + 66), r["unit"], font=fd, fill="#5A5A5A", anchor="ra")
+        if i < len(rows) - 1:
+            d.line((80, top + (i + 1) * step - 6, SW - 80, top + (i + 1) * step - 6), fill=hexrgb(PALETTE["sage"]), width=3)
+    if spec.get("source"):
+        sf = font("regular", 24)
+        yy = SH - 130
+        for ln in wrap(d, spec["source"], sf, SW - 160)[:3]:
+            d.text((80, yy), ln, font=sf, fill="#5A5A5A")
+            yy += 30
+    d.text((SW / 2, SH - 40), "@realgroceries", font=font("semi", 26), fill=PALETTE["field"], anchor="mm")
+    return img

@@ -9,6 +9,7 @@ live_mode: false        # RG_LIVE_MODE. false = dry run: nothing is sent to Buff
 paused: false           # RG_PAUSED. true = schedule nothing new and alert once.
 third_post_enabled: false  # RG_THIRD_POST. true = slot C posts to Instagram too.
 tiktok_extra_slot: true    # slot C (8:30 PM) posts a TikTok-only Reel when the calendar has one
+tiktok_c_photos: true      # Dec 9 2026: slot C goes to TikTok as a photo carousel made from its Reel (TikTok photo posts out-pull our videos)
 
 # ---- Schedule --------------------------------------------------------------
 timezone: America/Chicago
@@ -101,7 +102,7 @@ music:                    # licensed instrumental beds live in brand/music (see 
   enabled: true           # no tracks in brand/music = no music, nothing breaks
   under_voice: true       # quiet bed under narrated Reels, ducked while the voice talks
   under_voice_db: -20
-  slideshow: alternate    # carousel slot B as music slideshow Reel: off | alternate (even days) | all
+  slideshow: "off"        # carousel slot B as music slideshow Reel: off | alternate (even days) | all. Off since Dec 9 2026: carousels win as photo posts on TikTok
   slideshow_db: -6
 reel_seconds: [20, 40]
 ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels (the only IG disclosure since Dec 8; no caption line)

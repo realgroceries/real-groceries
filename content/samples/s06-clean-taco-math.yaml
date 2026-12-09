@@ -1,0 +1,43 @@
+id: s06-clean-taco-math
+format: carousel
+style: clean
+series: smart_tip
+series_label: AUSTIN PRICES
+model: "John's aesthetic examples, Dec 9 2026 ('wtf is' plate cards). Our photos, words and Austin prices."
+hooks:
+- style: number
+  say: Two breakfast tacos, a dollar eight.
+  screen: two breakfast tacos. $1.08.
+chosen_hook: 0
+cta_keyword: BASKET
+slides:
+- type: clean_photo
+  title: ''
+  photo_query: tacos
+- type: clean_photo
+  title: the tortilla, 13¢
+  tag: H-E-B fajita flour tortillas · 10 for $1.34
+  photo_query: tortillas
+- type: clean_photo
+  title: the egg, 22¢
+  tag: H-E-B cage-free brown · 12 for $2.66
+  photo_query: brown eggs bowl
+- type: clean_photo
+  title: the cheese, 19¢
+  tag: H-E-B shredded cheddar · 8 oz for $2.98
+  photo_id: 8379082
+  photo_query: grated cheese
+- type: where
+  title: two tacos, four austin stores
+  rows:
+  - {name: 'Walmart, E Ben White', detail: 'Great Value tortillas, eggs and cheddar', price: '$0.97', unit: for two}
+  - {name: 'H-E-B, South Congress', detail: 'H-E-B tortillas, cage-free eggs, cheddar', price: '$1.08', unit: for two}
+  - {name: 'Central Market, N Lamar', detail: 'Central Market tortillas, H-E-B eggs and cheddar', price: '$1.41', unit: for two}
+  - {name: 'Whole Foods, East Austin', detail: '365 tortillas (18 ct), eggs and cheddar', price: '$1.67', unit: for two}
+  source: 'Each taco = 1 tortilla, 1 egg, 1/2 oz cheddar, at package price. Store sites with the Austin store selected, Dec 8, 2026.'
+caption: "Two breakfast tacos (1 tortilla, 1 egg, 1/2 oz cheddar each), priced at four Austin stores on Dec 8, 2026:\n\nWalmart E Ben White $0.97\nH-E-B South Congress $1.08\nCentral Market North Lamar $1.41\nWhole Foods East Austin $1.67"
+claims:
+- id: basket
+  text: Tortillas, eggs and cheddar prices at 4 Austin stores
+  type: price
+  sources: [{url: 'https://realgroceries.github.io/real-groceries/basket/', checked: '2026-12-08', kind: retailer_listing, evidence: 'site/basket/basket.json week 2026-12-07'}]

@@ -1,0 +1,93 @@
+id: r03-coffee-whole-foods
+day: 10
+slot: A
+format: reel
+series: smart_tip
+series_label: AUSTIN PRICES
+topic: 'Store-brand ground coffee per 12 oz: Whole Foods $8.50 under H-E-B $8.98'
+hooks:
+- style: myth
+  say: Whole Foods coffee... cheaper than H-E-B's?
+  screen: Whole Foods beat H-E-B?
+- style: number
+  say: 'Store-brand coffee: six thirty-eight to eight ninety-eight.'
+  screen: 'Coffee: $6.38 to $8.98'
+- style: local
+  say: I priced store-brand coffee at four Austin stores.
+  screen: Coffee at 4 Austin stores
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Store-brand ground coffee, per 12 oz
+- visual: bars
+  screen: Per 12 oz, store brand
+  data:
+  - label: Walmart, E Ben White
+    value: 6.38
+  - label: Whole Foods (24 oz bag)
+    value: 8.5
+    hi: true
+  - label: H-E-B, South Congress
+    value: 8.98
+  - label: Central Market, N Lamar
+    value: 8.98
+  source: Store sites, Austin stores selected, Dec 8, 2026
+  say: So I looked up store-brand coffee... and Whole Foods came in under H-E-B. Eight fifty for twelve ounces...
+    versus eight ninety-eight.
+- visual: fact
+  screen: 'The catch: the big bag'
+  sub: Whole Foods' 365 comes in 24 oz. Walmart was cheapest.
+  say: The catch? It's a twenty-four ounce bag. And Walmart still won at six thirty-eight.
+- visual: cta
+  screen: What's in your coffee maker?
+  sub: Store brand or name brand?
+  say: So what's in your coffee maker right now?
+caption: 'Cheapest store-brand ground coffee per 12 oz, read on each store''s site with the Austin store selected
+  (Dec 8, 2026):
+
+
+  Walmart E Ben White $6.38
+
+  Whole Foods East Austin $8.50 (365 24 oz bag $16.99)
+
+  H-E-B South Congress $8.98 (CAFE Olé)
+
+  Central Market North Lamar $8.98 (CAFE Olé Texas Pecan)'
+cta: Store brand or name brand coffee?
+first_comment: 'Sources: walmart.com, wholefoodsmarket.com, heb.com and centralmarket.com with the Austin store
+  selected, Dec 8, 2026. Whole Foods had no plain 12 oz bag, so its 24 oz price is halved.'
+claims:
+- id: coffee
+  text: 'Store-brand ground coffee per 12 oz: Walmart $6.38, Whole Foods $8.50 (24 oz scaled), H-E-B $8.98, Central
+    Market $8.98'
+  type: price
+  sources:
+  - url: https://www.walmart.com/ip/Great-Value-Donut-Shop-100-Arabica-Medium-Roast-Ground-Coffee-12-oz/311974881
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Walmart E Ben White Supercenter online listing, Austin store selected, 2026-12-08: Great Value Donut
+      Shop Medium Roast Ground Coffee, 12 oz, $6.38'
+  - url: https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-pleasant-morning-buzz-ground-coffee-medium-dark-roast-24-ounce-b01bl9wrko
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Whole Foods East Austin (pickup) online listing, Austin store selected, 2026-12-08: 365 Medium-Dark
+      Ground Coffee, 24 oz, $16.99 (no plain 12 oz bag). Per 12 oz: $8.50'
+  - url: https://www.heb.com/product-detail/cafe-ol-by-h-e-b-medium-roast-breakfast-blend-ground-coffee-12-oz/583163
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo online listing, Austin store selected, 2026-12-08: CAFE Olé by H-E-B Medium Roast Breakfast
+      Blend Ground Coffee, 12 oz, $8.98'
+  - url: https://www.centralmarket.com/product/cafe-ole-by-h-e-b-texas-pecan-medium-roast-ground-coffee-12-oz/583162
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Central Market North Lamar online listing, Austin store selected, 2026-12-08: CAFE Olé by H-E-B Texas
+      Pecan Medium Roast Ground Coffee, 12 oz, $8.98 (only store-brand 12 oz ground listed)'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

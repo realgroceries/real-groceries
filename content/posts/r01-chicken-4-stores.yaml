@@ -1,0 +1,92 @@
+id: r01-chicken-4-stores
+day: 8
+slot: A
+format: reel
+series: smart_tip
+series_label: AUSTIN PRICES
+topic: 'Chicken breast per lb at 4 Austin stores: $2.23 to $6.99'
+hooks:
+- style: number
+  say: Chicken breast in Austin... two twenty-three, or six ninety-nine a pound.
+  screen: 'Chicken: $2.23 or $6.99/lb'
+- style: question
+  say: Why is chicken $2.23 a pound at one Austin store and $6.99 at another?
+  screen: $2.23 or $6.99 a pound?
+- style: local
+  say: I priced chicken breast at four Austin stores.
+  screen: Chicken at 4 Austin stores
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Boneless skinless breast, per pound
+- visual: bars
+  screen: Per lb, cheapest regular pack
+  data:
+  - label: Walmart, E Ben White
+    value: 2.23
+    hi: true
+  - label: H-E-B, South Congress
+    value: 4.29
+  - label: Whole Foods, East Austin
+    value: 5.99
+  - label: Central Market, N Lamar
+    value: 6.99
+  source: Store sites, Austin stores selected, Dec 8, 2026
+  say: So I looked up chicken breast at four Austin stores... Walmart? Two twenty-three a pound. Central Market?
+    Six ninety-nine.
+- visual: fact
+  screen: Over 3x the price
+  sub: Walmart's was a Rollback. Central Market's is air-chilled.
+  say: That's more than three times the price. Walmart's was on Rollback... and Central Market's is air-chilled.
+- visual: cta
+  screen: Where do you buy chicken?
+  sub: Tell us in the comments
+  say: So... where do you buy yours?
+caption: 'Boneless skinless chicken breast, cheapest regular pack per lb, read on each store''s site with the Austin
+  store selected (Dec 8, 2026):
+
+
+  Walmart E Ben White $2.23 (Rollback)
+
+  H-E-B South Congress $4.29
+
+  Whole Foods East Austin $5.99
+
+  Central Market North Lamar $6.99 (air-chilled)'
+cta: Where do you buy chicken, and what do you pay?
+first_comment: 'Sources: walmart.com, heb.com, wholefoodsmarket.com and centralmarket.com with the Austin store
+  selected, Dec 8, 2026. Same numbers as our weekly basket tracker.'
+claims:
+- id: chicken
+  text: 'Chicken breast per lb: Walmart $2.23, H-E-B $4.29, Whole Foods $5.99, Central Market $6.99'
+  type: price
+  sources:
+  - url: https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-2-75-7-0-lb-Tray/27935840
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Walmart E Ben White Supercenter online listing, Austin store selected, 2026-12-08: Freshness Guaranteed
+      Boneless Skinless Chicken Breasts, tray, $2.23/lb (Rollback)'
+  - url: https://www.heb.com/product-detail/h-e-b-natural-boneless-chicken-breasts-avg-1-39-lbs/2231854
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'H-E-B SoCo online listing, Austin store selected, 2026-12-08: H-E-B Natural Boneless Chicken Breasts,
+      Avg. 1.39 lbs, $4.29/lb'
+  - url: https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-boneless-skinless-chicken-breast-b0787tjrc2
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Whole Foods East Austin (pickup) online listing, Austin store selected, 2026-12-08: 365 Boneless
+      Skinless Chicken Breast $5.99/lb'
+  - url: https://www.centralmarket.com/product/central-market-air-chilled-boneless-skinless-chicken-breast/1588746
+    checked: '2026-12-08'
+    kind: retailer_listing
+    evidence: 'Central Market North Lamar online listing, Austin store selected, 2026-12-08: Central Market Air-Chilled
+      Boneless Skinless Chicken Breast $6.99/lb'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -641,7 +641,7 @@ post(id="d11b-hens-four-questions", day=25, slot="B", format="carousel", series=
      claims=[claim("fr", "no USDA minimum outdoor", "definition", S["ams_qa"], S["fr_2024"]),
              claim("ch", "CH pasture standard", "practice", S["ch_pasture"], S["ch_truth"])])
 
-post(id="d12a-brown-vs-white", day=12, slot="A", format="reel", series="label_breakdown",
+post(id="d12a-brown-vs-white", day=30, slot="A", format="reel", series="label_breakdown",
      topic="Brown vs white eggs",
      hooks=[H("myth", "Brown eggs aren't healthier than white eggs.", "Brown isn't healthier"),
             H("question", "Why do brown eggs cost more?", "Why do brown eggs cost more?"),
@@ -696,7 +696,7 @@ post(id="d13a-preorder-real-cost", day=21, slot="A", format="reel", series="farm
      verification_gaps=["Collect dated minimums, fees and cutoffs from three farm storefronts"],
      claims=[claim("fees", "minimums and fees", "price")])
 
-post(id="d13b-ask-sold-out", day=13, slot="B", format="carousel", series="ask_austin",
+post(id="d13b-ask-sold-out", day=23, slot="B", format="carousel", series="ask_austin",
      topic="What sold out at your market? (availability-report test)",
      hooks=[H("question", "What sold out at your farmers market last weekend?"),
             H("local", "Austin market regulars: what sold out early?"),
@@ -727,7 +727,7 @@ post(id="d14a-two-week-recap", day=25, slot="A", format="reel", series="smart_ti
      verification_gaps=["Refresh all prices used in the recap within 7 days of posting"],
      claims=[claim("prices", "recap prices", "price")])
 
-post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_austin",
+post(id="d14b-free-guide", day=33, slot="B", format="carousel", series="ask_austin",
      topic="Free Austin local food guide (demand test: link taps and DMs)",
      hooks=[H("local", "Free: the Austin local food guide"),
             H("question", "Want one list of Austin markets, farms and pickups?"),
@@ -1333,7 +1333,7 @@ post(id="v02-wtf-is-free-range", day=4, slot="A", format="reel", series="label_b
      claims=[claim("fr", "Free-range = cage-free + outdoor access during laying cycle", "definition", S["ams_qa"], S["usda_blog"]),
              claim("nomin", "No USDA minimum outdoor space or time", "definition", S["fr_2024"], S["ams_qa"])])
 
-post(id="v03-four-label-myths", day=8, slot="A", format="reel", series="label_breakdown",
+post(id="v03-four-label-myths", day=28, slot="A", format="reel", series="label_breakdown",
      topic="Four more grocery label myths, corrected with USDA sources",
      hooks=[H("number", "Four grocery labels that fool a lot of people. Number two is sneaky.", "4 label myths in 30 seconds"),
             H("myth", "'Fresh' chicken doesn't mean what you think.", "'Fresh' isn't what you think"),
@@ -1376,7 +1376,7 @@ post(id="v03-four-label-myths", day=8, slot="A", format="reel", series="label_br
              claim("pusa", "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026", "definition", S3["pusa"]),
              claim("bibu", "Best if Used By = quality, not safety", "definition", S3["dating"])])
 
-post(id="v04-wtf-organic-eggs", day=9, slot="A", format="reel", series="label_breakdown",
+post(id="v04-wtf-organic-eggs", day=29, slot="A", format="reel", series="label_breakdown",
      topic="wtf is USDA Organic on eggs",
      hooks=[H("question", "Okay, wtf does organic actually mean on eggs?", "wtf is organic"),
             H("myth", "Organic eggs aren't only about the feed.", "Organic isn't only the feed"),
@@ -2203,7 +2203,7 @@ S11 = {
 SRC_AFBF = "AFBF Thanksgiving dinner survey, Nov 18, 2026 (national)"
 SRC_FSIS = "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026."
 
-post(id="v20-guess-dinner-cost", day=10, slot="A", format="reel", series="smart_tip",
+post(id="v20-guess-dinner-cost", retired=True, day=10, slot="A", format="reel", series="smart_tip",
      topic="Guess the price: holiday dinner for 10 (AFBF survey)",
      hooks=[H("question", "Okay, guess what a turkey dinner for ten cost this year.", "Guess what dinner for 10 cost"),
             H("number", "$5.86 a person for the whole turkey dinner.", "$5.86 a person"),
@@ -2606,6 +2606,204 @@ post(id="f04-just-labels-turkey-apples-salmon", day=22, slot="A", format="reel",
                    "federal rules prohibit them", "general", FSIS_HORMONES),
              claim("gluten", "Gluten grains are wheat, rye, barley; fresh fruits, vegetables and fresh seafood are "
                    "inherently gluten-free and may carry the claim", "general", FDA_GF)])
+
+
+# =========================================================== PRICE-SURPRISE REELS (Dec 9, 2026)
+# Dec 8 numbers: real Austin price comparisons with a surprise win; plain definition and guess-the-price Reels
+# lose people in 2-3 s. These replace the queued definition / guess Reels for Dec 10, 11, 12 and 14
+# (docs/format-rotation.md). Prices: the weekly basket check of Dec 8 (site/basket/basket.json), each read
+# on the store's own site with the Austin store selected.
+D8 = "2026-12-08"
+
+
+def shelf(url, store, evidence):
+    return src(url, "retailer_listing", store + " online listing, Austin store selected, " + D8 + ": " + evidence, D8)
+
+
+BASKET8 = {
+    "chicken_walmart": shelf("https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-2-75-7-0-lb-Tray/27935840",
+                             "Walmart E Ben White Supercenter", "Freshness Guaranteed Boneless Skinless Chicken Breasts, tray, "
+                             "$2.23/lb (Rollback)"),
+    "chicken_heb": shelf("https://www.heb.com/product-detail/h-e-b-natural-boneless-chicken-breasts-avg-1-39-lbs/2231854",
+                         "H-E-B SoCo", "H-E-B Natural Boneless Chicken Breasts, Avg. 1.39 lbs, $4.29/lb"),
+    "chicken_wf": shelf("https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-boneless-skinless-chicken-breast-b0787tjrc2",
+                        "Whole Foods East Austin (pickup)", "365 Boneless Skinless Chicken Breast $5.99/lb"),
+    "chicken_cm": shelf("https://www.centralmarket.com/product/central-market-air-chilled-boneless-skinless-chicken-breast/1588746",
+                        "Central Market North Lamar", "Central Market Air-Chilled Boneless Skinless Chicken Breast $6.99/lb"),
+    "tort_heb": shelf("https://www.heb.com/product-detail/h-e-b-original-fajita-flour-tortillas-10-ct/324984",
+                      "H-E-B SoCo", "H-E-B Original Fajita Flour Tortillas, 10 ct, $1.34"),
+    "tort_walmart": shelf("https://www.walmart.com/ip/Great-Value-Medium-Soft-Taco-Flour-Tortillas-17-5-oz-Bag-10-Count-Shelf-Stable/953466267",
+                          "Walmart E Ben White Supercenter", "Great Value Medium Soft Taco Flour Tortillas, 10 Count, $1.98"),
+    "tort_cm": shelf("https://www.centralmarket.com/product/central-market-all-natural-flour-tortillas-10-ct/411588",
+                     "Central Market North Lamar", "Central Market All Natural Flour Tortillas, 10 ct, $2.99"),
+    "tort_wf": shelf("https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-flour-tortillas-family-pack-18-count-b09d8s7k36",
+                     "Whole Foods East Austin (pickup)", "365 Flour Tortillas, 18 ct, $5.49 (no 10-count pack; 8 ct is $3.29). "
+                     "Scaled to 10: $3.05"),
+    "coffee_walmart": shelf("https://www.walmart.com/ip/Great-Value-Donut-Shop-100-Arabica-Medium-Roast-Ground-Coffee-12-oz/311974881",
+                            "Walmart E Ben White Supercenter", "Great Value Donut Shop Medium Roast Ground Coffee, 12 oz, $6.38"),
+    "coffee_wf": shelf("https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-pleasant-morning-buzz-ground-coffee-medium-dark-roast-24-ounce-b01bl9wrko",
+                       "Whole Foods East Austin (pickup)", "365 Medium-Dark Ground Coffee, 24 oz, $16.99 (no plain 12 oz bag). "
+                       "Per 12 oz: $8.50"),
+    "coffee_heb": shelf("https://www.heb.com/product-detail/cafe-ol-by-h-e-b-medium-roast-breakfast-blend-ground-coffee-12-oz/583163",
+                        "H-E-B SoCo", "CAFE Olé by H-E-B Medium Roast Breakfast Blend Ground Coffee, 12 oz, $8.98"),
+    "coffee_cm": shelf("https://www.centralmarket.com/product/cafe-ole-by-h-e-b-texas-pecan-medium-roast-ground-coffee-12-oz/583162",
+                       "Central Market North Lamar", "CAFE Olé by H-E-B Texas Pecan Medium Roast Ground Coffee, 12 oz, $8.98 "
+                       "(only store-brand 12 oz ground listed)"),
+    "milk_heb": shelf("https://www.heb.com/product-detail/h-e-b-whole-milk-1-gal/314130", "H-E-B SoCo",
+                      "H-E-B Whole Milk, 1 gal, $3.99"),
+    "milk_cm": shelf("https://www.centralmarket.com/product/h-e-b-whole-milk-1-gal/314130", "Central Market North Lamar",
+                     "H-E-B Whole Milk, 1 gal, $3.89"),
+    "milk_walmart": shelf("https://www.walmart.com/ip/Great-Value-Whole-Vitamin-D-Milk-Gallon-Plastic-Jug-128-Fl-Oz/10450114",
+                          "Walmart E Ben White Supercenter", "Great Value Whole Vitamin D Milk, Gallon, $3.74"),
+    "milk_wf": shelf("https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-whole-milk-gallon-128-fl-oz-b074h6r3pc", "Whole Foods East Austin (pickup)",
+                     "365 Whole Milk, 128 fl oz, $5.69"),
+}
+BASKET_SRC = "Store sites, Austin stores selected, Dec 8, 2026"
+
+post(id="r01-chicken-4-stores", day=8, slot="A", format="reel", series="smart_tip", series_label="AUSTIN PRICES",
+     topic="Chicken breast per lb at 4 Austin stores: $2.23 to $6.99",
+     hooks=[H("number", "Chicken breast in Austin... two twenty-three, or six ninety-nine a pound.", "Chicken: $2.23 or $6.99/lb"),
+            H("question", "Why is chicken $2.23 a pound at one Austin store and $6.99 at another?", "$2.23 or $6.99 a pound?"),
+            H("local", "I priced chicken breast at four Austin stores.", "Chicken at 4 Austin stores")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Boneless skinless breast, per pound"},
+         {"visual": "bars", "screen": "Per lb, cheapest regular pack", "data": [
+             {"label": "Walmart, E Ben White", "value": 2.23, "hi": True},
+             {"label": "H-E-B, South Congress", "value": 4.29},
+             {"label": "Whole Foods, East Austin", "value": 5.99},
+             {"label": "Central Market, N Lamar", "value": 6.99}],
+          "source": BASKET_SRC,
+          "say": "So I looked up chicken breast at four Austin stores... Walmart? Two twenty-three a pound. "
+                 "Central Market? Six ninety-nine."},
+         {"visual": "fact", "screen": "Over 3x the price", "sub": "Walmart's was a Rollback. Central Market's is air-chilled.",
+          "say": "That's more than three times the price. Walmart's was on Rollback... and Central Market's is air-chilled."},
+         {"visual": "cta", "screen": "Where do you buy chicken?", "sub": "Tell us in the comments",
+          "say": "So... where do you buy yours?"}],
+     caption="Boneless skinless chicken breast, cheapest regular pack per lb, read on each store's site with the "
+             "Austin store selected (Dec 8, 2026):\n\nWalmart E Ben White $2.23 (Rollback)\nH-E-B South Congress $4.29\n"
+             "Whole Foods East Austin $5.99\nCentral Market North Lamar $6.99 (air-chilled)",
+     cta="Where do you buy chicken, and what do you pay?",
+     first_comment="Sources: walmart.com, heb.com, wholefoodsmarket.com and centralmarket.com with the Austin store "
+                   "selected, Dec 8, 2026. Same numbers as our weekly basket tracker.",
+     claims=[claim("chicken", "Chicken breast per lb: Walmart $2.23, H-E-B $4.29, Whole Foods $5.99, Central Market $6.99",
+                   "price", BASKET8["chicken_walmart"], BASKET8["chicken_heb"], BASKET8["chicken_wf"], BASKET8["chicken_cm"])])
+
+post(id="r02-tortillas-heb-beats-walmart", day=9, slot="A", format="reel", series="smart_tip", series_label="AUSTIN PRICES",
+     topic="Flour tortillas, 10 ct, at 4 Austin stores: H-E-B $1.34 beat Walmart $1.98",
+     hooks=[H("myth", "Walmart's the cheap one, right? Not on tortillas.", "H-E-B beat Walmart"),
+            H("number", "Ten flour tortillas... a dollar thirty-four, or three oh five.", "10 tortillas: $1.34 or $3.05"),
+            H("local", "I priced flour tortillas at four Austin stores.", "Tortillas at 4 Austin stores")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Flour tortillas, 10 count, cheapest store brand"},
+         {"visual": "bars", "screen": "10 flour tortillas", "data": [
+             {"label": "H-E-B, South Congress", "value": 1.34, "hi": True},
+             {"label": "Walmart, E Ben White", "value": 1.98},
+             {"label": "Central Market, N Lamar", "value": 2.99},
+             {"label": "Whole Foods (18 ct, per 10)", "value": 3.05}],
+          "source": BASKET_SRC,
+          "say": "I checked four Austin stores... and H-E-B's ten-pack was a dollar thirty-four. Walmart's? A dollar ninety-eight."},
+         {"visual": "fact", "screen": "64¢ less than Walmart", "sub": "Whole Foods only had 18 ct, so it's scaled to 10.",
+          "say": "That's sixty-four cents under Walmart. Whole Foods only sells an eighteen-pack... so that one's scaled to ten."},
+         {"visual": "cta", "screen": "Whose tortillas are best?", "sub": "Store brand or the good stuff?",
+          "say": "Okay, real question... whose tortillas are actually the best?"}],
+     caption="Flour tortillas, cheapest store-brand 10-count, read on each store's site with the Austin store "
+             "selected (Dec 8, 2026):\n\nH-E-B South Congress $1.34\nWalmart E Ben White $1.98\nCentral Market North "
+             "Lamar $2.99\nWhole Foods East Austin $3.05 (18 ct $5.49, scaled to 10)",
+     cta="Whose tortillas are the best in Austin?",
+     first_comment="Sources: heb.com, walmart.com, centralmarket.com and wholefoodsmarket.com with the Austin store "
+                   "selected, Dec 8, 2026.",
+     claims=[claim("tortillas", "10 flour tortillas: H-E-B $1.34, Walmart $1.98, Central Market $2.99, Whole Foods $3.05 "
+                   "(18 ct scaled)", "price", BASKET8["tort_heb"], BASKET8["tort_walmart"], BASKET8["tort_cm"],
+                   BASKET8["tort_wf"])])
+
+post(id="r03-coffee-whole-foods", day=10, slot="A", format="reel", series="smart_tip", series_label="AUSTIN PRICES",
+     topic="Store-brand ground coffee per 12 oz: Whole Foods $8.50 under H-E-B $8.98",
+     hooks=[H("myth", "Whole Foods coffee... cheaper than H-E-B's?", "Whole Foods beat H-E-B?"),
+            H("number", "Store-brand coffee: six thirty-eight to eight ninety-eight.", "Coffee: $6.38 to $8.98"),
+            H("local", "I priced store-brand coffee at four Austin stores.", "Coffee at 4 Austin stores")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Store-brand ground coffee, per 12 oz"},
+         {"visual": "bars", "screen": "Per 12 oz, store brand", "data": [
+             {"label": "Walmart, E Ben White", "value": 6.38},
+             {"label": "Whole Foods (24 oz bag)", "value": 8.50, "hi": True},
+             {"label": "H-E-B, South Congress", "value": 8.98},
+             {"label": "Central Market, N Lamar", "value": 8.98}],
+          "source": BASKET_SRC,
+          "say": "So I looked up store-brand coffee... and Whole Foods came in under H-E-B. Eight fifty for twelve ounces... "
+                 "versus eight ninety-eight."},
+         {"visual": "fact", "screen": "The catch: the big bag", "sub": "Whole Foods' 365 comes in 24 oz. Walmart was cheapest.",
+          "say": "The catch? It's a twenty-four ounce bag. And Walmart still won at six thirty-eight."},
+         {"visual": "cta", "screen": "What's in your coffee maker?", "sub": "Store brand or name brand?",
+          "say": "So what's in your coffee maker right now?"}],
+     caption="Cheapest store-brand ground coffee per 12 oz, read on each store's site with the Austin store selected "
+             "(Dec 8, 2026):\n\nWalmart E Ben White $6.38\nWhole Foods East Austin $8.50 (365 24 oz bag $16.99)\n"
+             "H-E-B South Congress $8.98 (CAFE Olé)\nCentral Market North Lamar $8.98 (CAFE Olé Texas Pecan)",
+     cta="Store brand or name brand coffee?",
+     first_comment="Sources: walmart.com, wholefoodsmarket.com, heb.com and centralmarket.com with the Austin store "
+                   "selected, Dec 8, 2026. Whole Foods had no plain 12 oz bag, so its 24 oz price is halved.",
+     claims=[claim("coffee", "Store-brand ground coffee per 12 oz: Walmart $6.38, Whole Foods $8.50 (24 oz scaled), "
+                   "H-E-B $8.98, Central Market $8.98", "price", BASKET8["coffee_walmart"], BASKET8["coffee_wf"],
+                   BASKET8["coffee_heb"], BASKET8["coffee_cm"])])
+
+post(id="r04-milk-same-gallon", day=12, slot="A", format="reel", series="smart_tip", series_label="AUSTIN PRICES",
+     topic="The same H-E-B whole milk gallon: $3.89 at Central Market, $3.99 at H-E-B",
+     hooks=[H("myth", "The same H-E-B milk... was cheaper at Central Market.", "Same milk, cheaper at Central Market"),
+            H("number", "A gallon of whole milk in Austin: three seventy-four to five sixty-nine.", "Milk: $3.74 to $5.69"),
+            H("local", "I priced a gallon of whole milk at four Austin stores.", "Milk at 4 Austin stores")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Whole milk, 1 gallon, store brand"},
+         {"visual": "bars", "screen": "1 gallon whole milk", "data": [
+             {"label": "Walmart, E Ben White", "value": 3.74},
+             {"label": "Central Market (H-E-B milk)", "value": 3.89, "hi": True},
+             {"label": "H-E-B, South Congress", "value": 3.99},
+             {"label": "Whole Foods, East Austin", "value": 5.69}],
+          "source": BASKET_SRC,
+          "say": "Okay, this one's weird. The exact same H-E-B gallon... three eighty-nine at Central Market. "
+                 "Three ninety-nine at H-E-B."},
+         {"visual": "fact", "screen": "Same jug. 10¢ less.", "sub": "Walmart was lowest. Whole Foods was $5.69.",
+          "say": "Same jug, ten cents less. Walmart was lowest... and Whole Foods? Five sixty-nine."},
+         {"visual": "cta", "screen": "Did you know that?", "sub": "Tell us what else is cheaper there",
+          "say": "Did you know that? What else is cheaper there?"}],
+     caption="Whole milk, 1 gallon, store brand, read on each store's site with the Austin store selected "
+             "(Dec 8, 2026):\n\nWalmart E Ben White $3.74\nCentral Market North Lamar $3.89 (H-E-B Whole Milk)\n"
+             "H-E-B South Congress $3.99 (H-E-B Whole Milk)\nWhole Foods East Austin $5.69",
+     cta="Seen anything else cheaper at Central Market?",
+     first_comment="Sources: walmart.com, centralmarket.com, heb.com and wholefoodsmarket.com with the Austin store "
+                   "selected, Dec 8, 2026.",
+     claims=[claim("milk", "H-E-B Whole Milk 1 gal: $3.89 at Central Market North Lamar, $3.99 at H-E-B SoCo; Walmart "
+                   "$3.74; Whole Foods $5.69", "price", BASKET8["milk_cm"], BASKET8["milk_heb"], BASKET8["milk_walmart"],
+                   BASKET8["milk_wf"])])
+
+TACO8 = [shelf(u, st, ev) for u, st, ev in (
+    ("https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs-12-ct/1011641", "H-E-B SoCo",
+     "H-E-B Grade AA Cage Free Large Brown Eggs, 12 ct, $2.66"),
+    ("https://www.walmart.com/ip/Great-Value-Large-White-Eggs-12-Count/145051970", "Walmart E Ben White Supercenter",
+     "Great Value Large White Eggs, 12 Count, $1.97"),
+    ("https://www.centralmarket.com/product/h-e-b-grade-aa-cage-free-large-brown-eggs-12-ct/1011641", "Central Market North Lamar",
+     "H-E-B Grade AA Cage Free Large Brown Eggs, 12 ct, $2.66"),
+    ('https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-large-white-grade-a-eggs-12-ct-b074h73hvj', "Whole Foods East Austin (pickup)", "365 Large White Grade A Eggs, 12 ct, $3.99"),
+    ('https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182', "H-E-B SoCo", "H-E-B Mild Cheddar Shredded Cheese, 8 oz, $2.98"),
+    ('https://www.walmart.com/ip/Great-Value-Finely-Shredded-Mild-Cheddar-Cheese-8-oz/10452370', "Walmart E Ben White Supercenter", "Great Value Mild Cheddar Finely Shredded Cheese, 8 oz, $1.97"),
+    ('https://www.centralmarket.com/product/h-e-b-sharp-cheddar-shredded-cheese-8-oz/123820', "Central Market North Lamar", "H-E-B Sharp Cheddar Shredded Cheese, 8 oz, $2.98"),
+    ('https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-shredded-mild-cheddar-8-oz-b07vm5hqcq', "Whole Foods East Austin (pickup)", "365 Shredded Mild Cheddar, 8 oz, $3.19"))]
+
+
+# =========================================================== CLEAN PHOTO CAROUSELS (John, Dec 9 2026: default carousel look)
+# Copies of the approved samples (content/samples/s05, s06). photo_seed keeps the same Pixabay picks John saw.
+def _from_sample(sid, **kw):
+    sp = yaml.safe_load((HERE / "samples" / f"{sid}.yaml").read_text())
+    sp.pop("model", None)
+    sp.update(photo_seed=sid, **kw)
+    post(**sp)
+
+
+_from_sample("s05-clean-farm-haul", id="g01-clean-farm-haul", day=13, slot="B",
+             topic="Real food grown near Austin: farm eggs, beef and pork, where to get them and the price")
+_from_sample("s06-clean-taco-math", id="g02-clean-taco-math", day=14, slot="B",
+             topic="Two breakfast tacos priced at four Austin stores: $0.97 to $1.67",
+             claims=[claim("taco", "Tortillas, eggs and cheddar at 4 Austin stores (Dec 8 basket); two tacos = 2 tortillas, "
+                           "2 eggs, 1 oz cheddar", "price", BASKET8["tort_heb"], BASKET8["tort_walmart"], BASKET8["tort_cm"],
+                           BASKET8["tort_wf"], *TACO8)])
 
 
 def write():
