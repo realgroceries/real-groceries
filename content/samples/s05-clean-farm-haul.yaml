@@ -6,6 +6,7 @@ series_label: LOCAL FOOD
 model: "John's aesthetic examples, Dec 9 2026 (photo-led cards, few words, where to get it locally). Our photos, words and prices."
 hooks:
 - style: local
+  say: Real food, grown near Austin.
   screen: real food, grown near austin
 chosen_hook: 0
 cta_keyword: MEAT

@@ -696,7 +696,7 @@ post(id="d13a-preorder-real-cost", day=21, slot="A", format="reel", series="farm
      verification_gaps=["Collect dated minimums, fees and cutoffs from three farm storefronts"],
      claims=[claim("fees", "minimums and fees", "price")])
 
-post(id="d13b-ask-sold-out", day=13, slot="B", format="carousel", series="ask_austin",
+post(id="d13b-ask-sold-out", day=23, slot="B", format="carousel", series="ask_austin",
      topic="What sold out at your market? (availability-report test)",
      hooks=[H("question", "What sold out at your farmers market last weekend?"),
             H("local", "Austin market regulars: what sold out early?"),
@@ -727,7 +727,7 @@ post(id="d14a-two-week-recap", day=25, slot="A", format="reel", series="smart_ti
      verification_gaps=["Refresh all prices used in the recap within 7 days of posting"],
      claims=[claim("prices", "recap prices", "price")])
 
-post(id="d14b-free-guide", day=14, slot="B", format="carousel", series="ask_austin",
+post(id="d14b-free-guide", day=33, slot="B", format="carousel", series="ask_austin",
      topic="Free Austin local food guide (demand test: link taps and DMs)",
      hooks=[H("local", "Free: the Austin local food guide"),
             H("question", "Want one list of Austin markets, farms and pickups?"),
@@ -2773,6 +2773,37 @@ post(id="r04-milk-same-gallon", day=12, slot="A", format="reel", series="smart_t
      claims=[claim("milk", "H-E-B Whole Milk 1 gal: $3.89 at Central Market North Lamar, $3.99 at H-E-B SoCo; Walmart "
                    "$3.74; Whole Foods $5.69", "price", BASKET8["milk_cm"], BASKET8["milk_heb"], BASKET8["milk_walmart"],
                    BASKET8["milk_wf"])])
+
+TACO8 = [shelf(u, st, ev) for u, st, ev in (
+    ("https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs-12-ct/1011641", "H-E-B SoCo",
+     "H-E-B Grade AA Cage Free Large Brown Eggs, 12 ct, $2.66"),
+    ("https://www.walmart.com/ip/Great-Value-Large-White-Eggs-12-Count/145051970", "Walmart E Ben White Supercenter",
+     "Great Value Large White Eggs, 12 Count, $1.97"),
+    ("https://www.centralmarket.com/product/h-e-b-grade-aa-cage-free-large-brown-eggs-12-ct/1011641", "Central Market North Lamar",
+     "H-E-B Grade AA Cage Free Large Brown Eggs, 12 ct, $2.66"),
+    ('https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-large-white-grade-a-eggs-12-ct-b074h73hvj', "Whole Foods East Austin (pickup)", "365 Large White Grade A Eggs, 12 ct, $3.99"),
+    ('https://www.heb.com/product-detail/h-e-b-mild-cheddar-shredded-cheese-8-oz/127182', "H-E-B SoCo", "H-E-B Mild Cheddar Shredded Cheese, 8 oz, $2.98"),
+    ('https://www.walmart.com/ip/Great-Value-Finely-Shredded-Mild-Cheddar-Cheese-8-oz/10452370', "Walmart E Ben White Supercenter", "Great Value Mild Cheddar Finely Shredded Cheese, 8 oz, $1.97"),
+    ('https://www.centralmarket.com/product/h-e-b-sharp-cheddar-shredded-cheese-8-oz/123820', "Central Market North Lamar", "H-E-B Sharp Cheddar Shredded Cheese, 8 oz, $2.98"),
+    ('https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-shredded-mild-cheddar-8-oz-b07vm5hqcq', "Whole Foods East Austin (pickup)", "365 Shredded Mild Cheddar, 8 oz, $3.19"))]
+
+
+# =========================================================== CLEAN PHOTO CAROUSELS (John, Dec 9 2026: default carousel look)
+# Copies of the approved samples (content/samples/s05, s06). photo_seed keeps the same Pixabay picks John saw.
+def _from_sample(sid, **kw):
+    sp = yaml.safe_load((HERE / "samples" / f"{sid}.yaml").read_text())
+    sp.pop("model", None)
+    sp.update(photo_seed=sid, **kw)
+    post(**sp)
+
+
+_from_sample("s05-clean-farm-haul", id="g01-clean-farm-haul", day=13, slot="B",
+             topic="Real food grown near Austin: farm eggs, beef and pork, where to get them and the price")
+_from_sample("s06-clean-taco-math", id="g02-clean-taco-math", day=14, slot="B",
+             topic="Two breakfast tacos priced at four Austin stores: $0.97 to $1.67",
+             claims=[claim("taco", "Tortillas, eggs and cheddar at 4 Austin stores (Dec 8 basket); two tacos = 2 tortillas, "
+                           "2 eggs, 1 oz cheddar", "price", BASKET8["tort_heb"], BASKET8["tort_walmart"], BASKET8["tort_cm"],
+                           BASKET8["tort_wf"], *TACO8)])
 
 
 def write():

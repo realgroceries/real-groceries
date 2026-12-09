@@ -417,7 +417,8 @@ def _soft_text(d, xy, text, fnt, fill="#FFFFFF", stroke=3, anchor="mm"):
 
 def slide_clean_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
     SW, SH = SLIDE_SIZE
-    ph = _photo(spec.get("photo_query"), SLIDE_SIZE, f"{post['id']}-clean-{idx}", spec.get("photo_id"))
+    ph = _photo(spec.get("photo_query"), SLIDE_SIZE, f"{post.get('photo_seed') or post['id']}-clean-{idx}",
+                spec.get("photo_id"))
     img = ph.copy() if ph is not None else new_canvas(SLIDE_SIZE, "sage")
     d = ImageDraw.Draw(img)
     title = (spec.get("title") or "").lower()

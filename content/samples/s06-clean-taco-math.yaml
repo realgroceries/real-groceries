@@ -6,6 +6,7 @@ series_label: AUSTIN PRICES
 model: "John's aesthetic examples, Dec 9 2026 ('wtf is' plate cards). Our photos, words and Austin prices."
 hooks:
 - style: number
+  say: Two breakfast tacos, a dollar eight.
   screen: two breakfast tacos. $1.08.
 chosen_hook: 0
 cta_keyword: BASKET

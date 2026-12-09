@@ -35,6 +35,19 @@ Demoted or cut:
   calendar (Dec 30 to Jan 1); replace them with price posts when the Sunday run has fresh prices.
 - Holiday food-safety facts stay on TikTok slot C, now as photo carousels.
 
+## Carousel look: clean photo (John, Dec 9 2026: default for most carousels)
+
+Modeled on John's favorite food carousels (format only): full-bleed food photo, a few lowercase words in white serif,
+one small tag saying where to get it and the price, and a last card "where to get it in austin" listing farms,
+markets or stores with checked prices. `style: clean`, slide types `clean_photo` and `where` (rg/formats.py).
+Templates: g01 (farm haul) and g02 (taco math) in `content/build_posts.py`, samples in `content/samples/s05-s06`.
+
+- Most slot B carousels use this look. Tiers (Saturday), the Tuesday basket and the Friday weekend post keep theirs.
+- Every `where` row needs a price or detail from our guides or a store/farm site checked within 7 days.
+- Pick the cut-off keyword that matches the last card: EGGS, MEAT, BASKET, MAP or GUIDE (`cta_keyword`).
+- Words stay short and plain. No health promises ("fixes everything", "wtf is brain fog"); food, place and price only.
+- Pin photos with `photo_id` when you can browse Pixabay; otherwise preview with `format-samples` and swap bad picks.
+
 Rules
 - Store mix: about half H-E-B, the rest Walmart, Costco or Central Market, plus farms and markets. Rotate stores
   week to week and put the store and check date on screen. Sources: `docs/price-sources.md`.
