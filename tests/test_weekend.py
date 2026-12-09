@@ -119,3 +119,12 @@ def test_refused_tags_still_post(tmp_path):
     pipeline.schedule(cfg, FRI, False, fb)
     e = ledger.Ledger(False).get(f"{FRI}:W")
     assert e["state"] == "scheduled" and e["buffer_id"] in fb.queue
+
+
+def test_caption_mentions_each_handle_once_and_at_most_20():
+    import re
+    post = weekend.build(config.load(), FRI)
+    if post is None:
+        return
+    at = re.findall(r"@[\w.]+", post["caption"])
+    assert len(at) == len(set(at)) and len(at) <= 20

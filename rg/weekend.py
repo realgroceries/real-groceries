@@ -174,6 +174,9 @@ def pick(cfg: dict, friday: dt.date, spots: list[dict] | None = None) -> dict:
     return out
 
 
+MAX_CAPTION_MENTIONS = 20
+
+
 def _rows(group: list[dict], handles: dict) -> list[dict]:
     rows = []
     for s in group:
@@ -237,8 +240,12 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
     ]
     week = friday.isocalendar()[1]
 
-    def line(r, where=True):
-        h = f" @{r['ig']}" if r.get("ig") else ""
+    def line(r, where=True, seen=None):
+        # Each handle once per caption, at most MAX_CAPTION_MENTIONS: Instagram refuses more than 20 @s.
+        h = ""
+        if r.get("ig") and seen is not None and r["ig"] not in seen and len(seen) < MAX_CAPTION_MENTIONS:
+            seen.add(r["ig"])
+            h = f" @{r['ig']}"
         w = f", {r['where']}" if where else ""
         return f"• {r['name']}{h}{w}, {r['hours']}"
 
@@ -246,11 +253,11 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
         return f"• {r['name']}, {r['hours']}"
 
     def body(where):
-        ig, tt = [], []
+        ig, tt, seen = [], [], set()
         for day, label in (("sat", "SATURDAY"), ("sun", "SUNDAY")):
             rows = [r for r in _rows(got[day], handles) if r["id"] in shown_ids]
             if rows:
-                ig += ["", label] + [line(r, where) for r in rows]
+                ig += ["", label] + [line(r, where, seen) for r in rows]
                 tt += ["", label] + [tline(r) for r in rows]
         return ig, tt
 
