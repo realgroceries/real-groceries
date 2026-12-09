@@ -19,7 +19,7 @@ boggy:         {ig: boggycreekfarm_atx,     names: [Boggy Creek Farm, Boggy Cree
 # Markets (same handles as content/weekend/handles.yaml)
 tfm:           {ig: texasfarmersmarket,     names: [Texas Farmers Market, TFM, "Texas Farmers' Market", Mueller market, Mueller farmers market, texasfarmersmarket.org], source: https://texasfarmersmarket.org/mueller, checked: 2026-12-07}
 afm:           {ig: theaustinfarmersmarket, names: [The Austin Farmers Market, austinfarmersmarket.com, Goodnight Ranch Market, Hat and Heart, Brangus Best], source: https://www.austinfarmersmarket.com/, checked: 2026-12-08}
-sfc:           {ig: sfcfarmersmarket,       names: [SFC Farmers Market, "SFC Farmers' Market", SFC market], source: https://sustainablefoodcenter.org/farmers-market, checked: 2026-12-07}
+sfc:           {ig: sfcfarmersmarket,       names: [SFC, SFC Farmers Market, "SFC Farmers' Market", SFC market], source: https://sustainablefoodcenter.org/farmers-market, checked: 2026-12-07}
 barton:        {ig: bartoncreekfarmersmarket, names: [Barton Creek Farmers Market, Barton Creek market, Barton Creek Farmers' Market], source: https://bartoncreekfarmersmarket.org, checked: 2026-12-07}
 lonestar:      {ig: lonestarfarmersmarket,  names: [Lone Star Farmers Market], source: https://lonestarfarmersmarket.com, checked: 2026-12-07}
 lakeline:      {ig: lakelinefarmersmarket,  names: [Lakeline Farmers Market], source: https://lakelinefarmersmarket.com, checked: 2026-12-07}
