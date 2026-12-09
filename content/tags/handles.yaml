@@ -30,3 +30,4 @@ greengate:     {ig: greengatefarms,         names: [Green Gate Farms], source: h
 buda:          {ig: budaful_farmers_market, names: [Budaful Farmers Market], source: https://budafulfarmersmarket.com, checked: 2026-12-07}
 pedernales:    {ig: pedernalesfarmersmarket, names: [Pedernales Farmers Market], source: https://pedernalesfarmersmarket.com, checked: 2026-12-07}
 taylor:        {ig: taylor_heritage_square_market, names: [Heritage Square Farmers Market], source: https://hsfm-market.duckdns.org/, checked: 2026-12-07}
+wildfire:      {ig: wildfire_park,          names: [Wildfire Park Farmers Market, Wildfire Park], source: https://www.wildfirepark.org/farmers-market.html, checked: 2026-12-09}
