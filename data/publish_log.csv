@@ -1129,3 +1129,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-09T11:36:51+00:00,live,2026-12-16,B,d14b-free-guide,,,tiktok_scheduled,6b193d539de5f0b095986953,2026-12-17T00:00:00.000Z,,,,
 2026-12-09T11:36:52+00:00,live,2026-12-16,C,c14-thermometer-spots,reel,smart_tip,scheduled,6b193d5476780be08da84c99,2026-12-16T18:00:00.000Z,,3 thermometer spots,7832f81dff075232,
 2026-12-09T15:21:00+00:00,live,2026-12-09,S2,story-teaser:v18-plates-under-2,,,published,6b1472b61c202fc1dc1e9853,,https://www.instagram.com/stories/realgroceries/4048368371339730537,,,
+2026-12-09T18:41:51+00:00,live,2026-12-09,A,v05-guess-butter,,,published,6b16220dc54b0ff2c97ad7f4,,https://www.instagram.com/reel/DgvL93ShQ7K/,,,
+2026-12-09T18:41:51+00:00,live,2026-12-09,C,c07-product-of-usa,,,published,6b16220ec54b0ff2c97ad8a5,,https://tiktok.com/@realgroceries/video/7717367550505471246,,,
+2026-12-09T18:41:52+00:00,live,2026-12-09,S1,story-reel:v05-guess-butter,,,published,6b138db2553e4aa09ce7bdef,,https://www.instagram.com/stories/realgroceries/4048513281296076716,,,
