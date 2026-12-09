@@ -25,6 +25,7 @@ slides:
 - type: clean_photo
   title: the cheese, 19¢
   tag: H-E-B shredded cheddar · 8 oz for $2.98
+  photo_id: 8379082
   photo_query: grated cheese
 - type: where
   title: two tacos, four austin stores
