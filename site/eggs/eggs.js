@@ -4,7 +4,7 @@
 // how: walk (walk in), market (farmers market stand), preorder (order ahead, pick up), delivery.
 // Sources here are seller sites only. localcutguide.com and Reddit were used as leads, never as data.
 // To add or fix a seller: edit this list, keep src + checked honest, and run tests/test_eggs_page.py.
-window.RG_EGGS_CHECKED = "Dec 7-8, 2026";
+window.RG_EGGS_CHECKED = "Dec 7-9, 2026";
 window.RG_EGGS_BASELINE = {
   store: "H-E-B South Congress (heb.com, online prices)", checked: "2026-12-04",
   src: "https://www.heb.com/product-detail/central-market-pasture-raised-large-brown-eggs-12-ct/2089028",
@@ -16,12 +16,12 @@ window.RG_EGGS_BASELINE = {
   ]
 };
 window.RG_EGGS = [
-  { id: "coyote", name: "Coyote Creek Farm", where: "Honor store on the farm, Elgin", what: "Pasture-raised eggs, large, 1 dozen",
-    price: 7.5, count: 12, status: "verified", how: ["walk", "preorder"],
-    also: "Big flats on their shop: 2.5 dozen large for $15 ($6.00 a dozen).",
+  { id: "coyote", name: "Coyote Creek Farm", where: "Honor store on the farm, Elgin", what: "Pasture-raised eggs, large, flat of 30 (2.5 dozen) for $15",
+    price: 15.0, count: 30, status: "verified", how: ["walk", "preorder"],
+    also: "Smaller packs on their shop: 1 dozen large $7.50, 1 dozen soy-free $8, 20 extra large $15. Shoppers tell us the honor store sells eggs by the flat.",
     buy: "Self-serve honor store, every day 9am to sunset. Pay cash or check in the box, or Venmo/Zelle. Or order online by Wednesday 6pm for free Friday pickup at the farm.",
     addr: "13817 Klaus Ln, Elgin, TX 78621",
-    src: "https://coyotecreekfarm.com/collections/all", checked: "2026-12-08" },
+    src: "https://coyotecreekfarm.com/collections/all", checked: "2026-12-09" },
   { id: "richardson", name: "Richardson Farms", where: "Preorder, pick up at Barton Creek or Georgetown market", what: "Free-range eggs, large brown, 1 dozen",
     price: 8.0, count: 12, status: "verified", how: ["preorder", "walk"],
     buy: "Order by Friday noon. Pick up Saturday before noon at Barton Creek Farmers Market (Austin) or Wolf Ranch Farmers Market (Georgetown), or at the farm store in Rockdale, open daily 8am-5pm.",
@@ -39,10 +39,10 @@ window.RG_EGGS = [
     src: "https://austinfarmersmarket.com/collections/dairy-eggs", checked: "2026-12-08" },
   { id: "shirttail", name: "Shirttail Creek Farm", where: "Preorder, pick up at Mueller market", what: "Pastured eggs, corn and soy free, 1 dozen",
     price: 9.75, count: 12, status: "verified", how: ["preorder", "market"],
-    also: "Sold out on their shop when we checked. A shopper told us $8.75-9 at Local Pastures and the Mueller market (reported, not on their site).",
+    also: "In stock on their shop Dec 9 (sold out Dec 7). Shoppers tell us $9-9.75 at Local Pastures and the Mueller market, and that they sell out fast.",
     buy: "Preorder on their site by Friday 3pm, pick up at Texas Farmers' Market at Mueller, Sundays 10am-2pm. Eggs are pickup only, never shipped.",
     addr: "Mary Elizabeth Branch Park, 2006 Philomena St, Austin",
-    src: "https://shirttailcreekfarm.com/collections/pasture-raised-eggs", checked: "2026-12-07" },
+    src: "https://shirttailcreekfarm.com/collections/pasture-raised-eggs", checked: "2026-12-09" },
   { id: "milkrun", name: "Local MilkRun", where: "Delivery or free pickup", what: "Shirttail Creek Farm eggs",
     price: 6.5, count: null, status: "verified", how: ["delivery", "preorder"],
     also: "Their listing doesn't say how many eggs are in the pack, so we left it out of the per-dozen ranking.",
@@ -61,7 +61,7 @@ window.RG_EGGS = [
     src: "https://austinfarmersmarket.com/collections/dairy-eggs", checked: "2026-12-08" },
   { id: "farmhouse", name: "Farmhouse Delivery", where: "Home delivery", what: "Coyote Creek organic pasture-raised eggs, 1 dozen",
     price: 11.99, count: 12, status: "verified", how: ["delivery"],
-    buy: "Order online and enter your zip to see your delivery day. Same farm as the $7.50 honor-store eggs, organic line, brought to your door.",
+    buy: "Order online and enter your zip to see your delivery day. Same farm as the Elgin honor-store eggs, organic line, brought to your door.",
     addr: "",
     src: "https://farmhousedelivery.com/p/shop/item/16332/local-organic-pastured-raised-chicken-eggs", checked: "2026-12-08" },
   { id: "motheracres", name: "Mother Acres", where: "Delivery or pickup in Cedar Park", what: "Doublegate Farms organic pasture-raised, soy-free eggs",
@@ -72,7 +72,7 @@ window.RG_EGGS = [
     src: "https://motheracres.com/collections/all", checked: "2026-12-07" },
 
   { id: "localpastures", name: "Local Pastures", where: "Farm stores on Oltorf and North Lamar", what: "Pasture-raised eggs from Shirttail Creek and Belle Vie",
-    price: null, reportedPrice: "$8.75-9", reported: "$8.75-9 a dozen, told to us Dec 7", status: "reported", how: ["walk", "delivery"],
+    price: null, reportedPrice: "$9-9.75", reported: "$9-9.75 a dozen for Shirttail eggs, told to us Dec 7-8 (their online shop lists no chicken eggs)", status: "reported", how: ["walk", "delivery"],
     buy: "Walk in. Oltorf: Mon-Fri 11am-6pm, Sat-Sun 10am-4pm. North Lamar: every day 9am-7pm. Or order online for curbside pickup or delivery.",
     addr: "1301 W Oltorf St, Austin, TX 78704",
     src: "https://localpastures.farm", checked: "2026-12-08" },
