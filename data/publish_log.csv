@@ -1263,3 +1263,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-10T11:29:20+00:00,live,2026-12-17,B,v16-inside-gatorade,carousel,label_breakdown,scheduled,6b1a8d10087961fbf2a7aa76,2026-12-17T19:00:00.000Z,,What's actually inside a Gatorade?,2736f2e6d2012015,
 2026-12-10T11:29:21+00:00,live,2026-12-17,B,v16-inside-gatorade,,,tiktok_scheduled,6b1a8d11aa3309b93bf32c61,2026-12-18T04:00:00.000Z,,,,
 2026-12-10T11:29:22+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,scheduled,6b1a8d1266e1be5098ecf248,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-10T14:35:29+00:00,live,2026-12-10,S2,story-teaser:v11-chicken-cuts-prices,,,published,6b13a5db791eaf0af256448d,,https://www.instagram.com/stories/realgroceries/4049093129311182907,,,
