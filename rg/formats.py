@@ -404,3 +404,72 @@ def render_tiers_carousel(post: dict, out_dir: Path) -> list[str]:
         img.convert("RGB").save(p, quality=92)
         paths.append(str(p))
     return paths
+
+
+GEN_DIR = Path(__file__).resolve().parent.parent / "content" / "gen"
+
+
+def gen_photo_path(post: dict, name: str) -> Path | None:
+    """A generated food image saved at content/gen/<post id or photo_seed>/<name>.jpg."""
+    for key in (post.get("id"), post.get("photo_seed")):
+        if key:
+            p = GEN_DIR / key / f"{name}.jpg"
+            if p.exists():
+                return p
+    return None
+
+
+def slide_gen_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
+    """Real-looking food photo on top, clean labelled spread below (Dec 10 2026).
+
+    The photo is an AI image (ElevenLabs), labelled "AI image" on the slide. With `items` the lower
+    panel lists each ingredient and its cost with a total; without, it carries the headline (cover).
+    """
+    SW, SH = SLIDE_SIZE
+    img = new_canvas(SLIDE_SIZE, "cream")
+    d = ImageDraw.Draw(img)
+    items = spec.get("items") or []
+    ph_h = int(spec.get("photo_h", 760 if items else 700))
+    path = gen_photo_path(post, spec["photo"]) if spec.get("photo") else None
+    if path:
+        img.paste(render._cover(Image.open(path).convert("RGB"), (SW, ph_h)), (0, 0))
+        fs = font("medium", 22)
+        d.text((SW - 36, ph_h - 40), "AI image", font=fs, fill="#FFFFFF", stroke_width=2,
+               stroke_fill=(20, 20, 20), anchor="ra")
+    ink, field = PALETTE["ink"], PALETTE["field"]
+    if not items:  # cover: headline under the photo
+        title = spec.get("title") or ""
+        size = 104
+        while size > 48:
+            f = serif(size, 700)
+            lines = wrap(d, title, f, SW - 140)
+            if len(lines) <= 2:
+                break
+            size -= 4
+        y = ph_h + 60 + (2 - len(lines)) * size * 0.4 + size / 2
+        for ln in lines:
+            d.text((SW / 2, y), ln, font=f, fill=field, anchor="mm")
+            y += size * 1.12
+        if spec.get("sub"):
+            d.text((SW / 2, y + 20), spec["sub"], font=serif(42, 400, italic=True), fill="#5A5A5A",
+                   anchor="mm")
+        d.text((SW / 2, SH - 44), "@realgroceries", font=font("semi", 26), fill=field, anchor="mm")
+        return img
+    y = ph_h + 44
+    d.text((80, y), spec.get("title") or "", font=serif(70, 700), fill=field)
+    if spec.get("total"):
+        d.text((SW - 80, y - 4), spec["total"], font=serif(76, 700), fill=PALETTE["tomato"], anchor="ra")
+    y += 130
+    fn, fp = font("medium", 36), font("semi", 36)
+    for it in items[:4]:
+        d.text((80, y), it["name"], font=fn, fill=ink)
+        d.text((SW - 80, y), it["cost"], font=fp, fill=ink, anchor="ra")
+        y += 62
+    if spec.get("source"):
+        sf = font("regular", 22)
+        yy = SH - 108
+        for ln in wrap(d, spec["source"], sf, SW - 160)[:2]:
+            d.text((80, yy), ln, font=sf, fill="#6A6A6A")
+            yy += 28
+    d.text((SW / 2, SH - 40), "@realgroceries", font=font("semi", 24), fill=field, anchor="mm")
+    return img
