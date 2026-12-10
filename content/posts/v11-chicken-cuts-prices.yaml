@@ -17,6 +17,9 @@ hooks:
 chosen_hook: 0
 slideshow: false
 slides:
+- type: gen_photo
+  photo: raw-chicken-cuts
+  sub: Average sale price per lb, Texas-region grocery ads
 - type: cuts
   title: Complete Chicken
   heading: Complete Chicken

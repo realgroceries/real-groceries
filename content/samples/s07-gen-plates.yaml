@@ -1,0 +1,43 @@
+# Sample (not in calendar): v18 "3 plates under $2" rebuilt with generated food photos, Dec 10 2026.
+id: s07-gen-plates
+format: carousel
+series: smart_tip
+hooks:
+- style: number
+  say: 3 plates under $2 at H-E-B
+  screen: 3 plates under $2 at H-E-B
+chosen_hook: 0
+slides:
+- type: gen_photo
+  photo: cover
+  sub: 3 ingredients each · South Congress H-E-B
+- type: gen_photo
+  photo: tacos
+  title: breakfast tacos
+  total: $1.06
+  items:
+  - {name: 2 H-E-B fajita flour tortillas, cost: $0.21}
+  - {name: 2 H-E-B cage-free large eggs, cost: $0.48}
+  - {name: 1/4 cup H-E-B shredded cheddar, cost: $0.37}
+  source: "Cost = package price ÷ label servings. heb.com, South Congress H-E-B, Dec 5, 2026"
+- type: gen_photo
+  photo: bowl
+  title: yogurt bowl
+  total: $1.98
+  items:
+  - {name: 3/4 cup H-E-B plain Greek yogurt, cost: $0.98}
+  - {name: 1 cup H-E-B frozen blueberries, cost: $0.84}
+  - {name: 2 Tbsp H-E-B creamy peanut butter, cost: $0.16}
+  source: "Cost = package price ÷ label servings. heb.com, South Congress H-E-B, Dec 5, 2026"
+- type: gen_photo
+  photo: toast
+  title: pb toast + carrots
+  total: $0.55
+  items:
+  - {name: 2 slices H-E-B Round Top white bread, cost: $0.21}
+  - {name: 2 Tbsp H-E-B creamy peanut butter, cost: $0.16}
+  - {name: 1/2 cup H-E-B baby carrots, cost: $0.18}
+  source: "Cost = package price ÷ label servings. heb.com, South Congress H-E-B, Dec 5, 2026"
+- type: cta
+  title: Want the full price list?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.

@@ -1486,6 +1486,9 @@ def slide_cuts(spec, idx, n, post):
 
 def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
+    if kind == "gen_photo":  # generated food photo + labelled spread (rg/formats.py, Dec 10 2026)
+        from .formats import slide_gen_photo
+        return slide_gen_photo(spec, idx, n, post)
     if kind == "photo_title":
         return slide_photo_title(spec, idx, n, post, swipe)
     if kind == "labels":

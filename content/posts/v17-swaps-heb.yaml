@@ -17,47 +17,57 @@ hooks:
 chosen_hook: 0
 slideshow: false
 slides:
-- type: photo_title
-  title: ''
+- type: gen_photo
+  photo: oats-rice-carrots-spread
   sub: 3 swaps, priced at H-E-B SoCo
-  photo_query: grocery shopping
-- type: swap
-  buy:
-    name: Quaker Instant Oatmeal, Original
-    size: 10 packets × 28 g
-    price: $2.97
-    unit: $0.30 per oz
-  try:
-    name: H-E-B Old Fashioned Oats
-    size: 42 oz canister
-    price: $3.99
-    unit: $0.10 per oz
-  note: 'Instant label: whole grain oats, calcium carbonate, salt, reduced iron.'
-  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
-- type: swap
-  buy:
-    name: Minute Instant White Rice
-    size: 14 oz
-    price: $2.74
-    unit: $0.20 per oz
-  try:
-    name: H-E-B Long Grain White Rice
-    size: 2 lb bag
-    price: $1.82
-    unit: $0.06 per oz
-  note: 'Minute''s label: precooked long grain rice. Prices are per ounce, dry.'
-  source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
-- type: swap
-  buy:
-    name: H-E-B Sweet Petite Baby Carrots
-    size: 12 oz
-    price: $2.04
-    unit: $0.17 per oz
-  try:
-    name: H-E-B Fresh Baby Carrots
-    size: 1 lb bag
-    price: $0.89
-    unit: $0.06 per oz
+- type: gen_photo
+  photo: oatmeal-bowl
+  title: oats
+  total: $0.10/oz
+  items:
+  - kicker: IF YOU BUY
+    hl: false
+    name: Quaker Instant Oatmeal, 10 packets
+    cost: $2.97
+    detail: $0.30 per oz
+  - kicker: TRY
+    hl: true
+    name: H-E-B Old Fashioned Oats, 42 oz
+    cost: $3.99
+    detail: $0.10 per oz
+  source: 'Instant label: whole grain oats, calcium carbonate, salt, reduced iron. Prices: heb.com, SoCo H-E-B,
+    Dec 5, 2026'
+- type: gen_photo
+  photo: white-rice-bowl
+  title: white rice
+  total: $0.06/oz
+  items:
+  - kicker: IF YOU BUY
+    hl: false
+    name: Minute Instant White Rice, 14 oz
+    cost: $2.74
+    detail: $0.20 per oz
+  - kicker: TRY
+    hl: true
+    name: H-E-B Long Grain White Rice, 2 lb
+    cost: $1.82
+    detail: $0.06 per oz
+  source: 'Minute''s label: precooked long grain rice. Per ounce, dry. Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+- type: gen_photo
+  photo: baby-carrots-bowl
+  title: baby carrots
+  total: $0.06/oz
+  items:
+  - kicker: IF YOU BUY
+    hl: false
+    name: H-E-B Sweet Petite Baby Carrots, 12 oz
+    cost: $2.04
+    detail: $0.17 per oz
+  - kicker: TRY
+    hl: true
+    name: H-E-B Fresh Baby Carrots, 1 lb
+    cost: $0.89
+    detail: $0.06 per oz
   source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
 - type: text
   title: Not every swap saves
