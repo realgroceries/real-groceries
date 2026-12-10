@@ -2,124 +2,209 @@
  "key": "2026-12-15:B",
  "date": "2026-12-15",
  "slot": "B",
- "post_id": "d13b-ask-sold-out",
+ "post_id": "g01-clean-farm-haul",
  "format": "carousel",
- "series": "ask_austin",
- "topic": "What sold out at your market? (availability-report test)",
+ "series": "farm_price",
+ "topic": "Real food grown near Austin: farm eggs, beef and pork, where to get them and the price",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "question",
-  "say": "What sold out at your farmers market last weekend?",
-  "screen": "What sold out at your farmers market last weekend?"
+  "style": "local",
+  "say": "Real food, grown near Austin.",
+  "screen": "real food, grown near austin"
  },
  "hook_options": [
   {
-   "style": "question",
-   "say": "What sold out at your farmers market last weekend?",
-   "screen": "What sold out at your farmers market last weekend?"
-  },
-  {
    "style": "local",
-   "say": "Austin market regulars: what sold out early?",
-   "screen": "Austin market regulars: what sold out early?"
+   "say": "Real food, grown near Austin.",
+   "screen": "real food, grown near austin"
   },
   {
    "style": "number",
-   "say": "Tell us one thing that sold out by 10am",
-   "screen": "Tell us one thing that sold out by 10am"
+   "say": "Eggs, beef and pork from farms near Austin, with the price.",
+   "screen": "austin farm food, priced"
+  },
+  {
+   "style": "question",
+   "say": "Where do you buy food grown near Austin?",
+   "screen": "where do you buy local?"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nHelp other Austin shoppers: what sold out at your market, and when?\n\nComment the market, the item and the time.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.\n\nEggs, beef and pork from farms around Austin, and where to get them.\n\nCoyote Creek Farm (Elgin honor store): flat of 30 eggs $15, $6 a dozen\nMother Acres (Cedar Park): grass-fed ground beef $10.99/lb\nShirttail Creek Farm (Mueller pickup): pork chop $11.89\nH-E-B South Congress, for comparison: 80/20 ground beef $6.49/lb\n\nFeaturing @feedmillatcoyotecreek @motheracres @shirttailcreekfarm @texasfarmersmarket\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
  "first_comment": null,
- "cta": "Comment the market, the item and the time.",
+ "cta": "",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
+   "type": "clean_photo",
    "title": "",
-   "sub": "Help other Austin shoppers plan"
+   "photo_query": "farm fresh brown eggs basket"
   },
   {
-   "type": "list",
-   "title": "Reply with",
-   "items": [
+   "type": "clean_photo",
+   "title": "eggs from elgin",
+   "tag": "Coyote Creek Farm honor store \u00b7 $6 a dozen",
+   "photo_query": "brown eggs carton"
+  },
+  {
+   "type": "clean_photo",
+   "title": "grass-fed ground beef",
+   "tag": "Mother Acres, Cedar Park \u00b7 $10.99/lb",
+   "photo_query": "raw ground beef"
+  },
+  {
+   "type": "clean_photo",
+   "title": "pastured pork chops",
+   "tag": "Shirttail Creek Farm, Mueller pickup \u00b7 $11.89 a chop",
+   "photo_query": "raw pork chops"
+  },
+  {
+   "type": "where",
+   "title": "where to get it in austin",
+   "rows": [
     {
-     "text": "The market"
+     "name": "Coyote Creek Farm",
+     "detail": "Honor store in Elgin, daily 9am to sunset. Flat of 30 for $15.",
+     "price": "$6.00",
+     "unit": "a dozen"
     },
     {
-     "text": "The item"
+     "name": "Mother Acres",
+     "detail": "Grass-fed ground beef. Delivery, or pickup in Cedar Park.",
+     "price": "$10.99",
+     "unit": "per lb"
     },
     {
-     "text": "About what time it sold out"
+     "name": "Shirttail Creek Farm",
+     "detail": "Preorder, pick up at the Mueller market. Chop is 0.7 to 0.99 lb.",
+     "price": "$11.89",
+     "unit": "a chop"
+    },
+    {
+     "name": "H-E-B, South Congress",
+     "detail": "For comparison: 80/20 ground beef, Dec 8.",
+     "price": "$6.49",
+     "unit": "per lb"
     }
-   ]
-  },
-  {
-   "type": "text",
-   "title": "Market days",
-   "body": "SFC: Sat 9 to 1 (Toney Burger Center). Mueller: Sun 10 to 2. Barton Creek: Sat 9 to 1. Bell (Cedar Park): Sat 9 to 1.",
-   "source": "Organizer sites, checked Dec 2, 2026"
-  },
-  {
-   "type": "cta",
-   "title": "Comment: market, item, time",
-   "body": "We'll share the patterns."
+   ],
+   "source": "Prices from each farm's own site, Dec 8-9, 2026; H-E-B from heb.com. All of it is in our free local meat and egg guides."
   }
  ],
  "sources": [
   {
-   "id": "days",
-   "text": "market days and hours",
-   "type": "general",
+   "id": "coyote",
+   "text": "Coyote Creek flat of 30 eggs $15; honor store daily 9am to sunset",
+   "type": "price",
    "sources": [
     {
-     "url": "https://sustainablefoodcenter.org/farmers-market",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
-    },
+     "url": "https://coyotecreekfarm.com/collections/all",
+     "checked": "2026-12-09",
+     "kind": "farm_documentation",
+     "evidence": "Repo site/eggs/eggs.js row coyote, read Dec 9"
+    }
+   ]
+  },
+  {
+   "id": "mother",
+   "text": "Mother Acres grass-fed ground beef 1 lb $10.99",
+   "type": "price",
+   "sources": [
     {
-     "url": "https://texasfarmersmarket.org/mueller",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
-    },
+     "url": "https://motheracres.com/collections/all",
+     "checked": "2026-12-08",
+     "kind": "farm_documentation",
+     "evidence": "Repo site/meat/meat.js row mother, read Dec 8"
+    }
+   ]
+  },
+  {
+   "id": "shirttail",
+   "text": "Shirttail Creek pork chop 0.7-0.99 lb $11.89",
+   "type": "price",
+   "sources": [
     {
-     "url": "https://bartoncreekfarmersmarket.org",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
-    },
-    {
-     "url": "https://texasfarmersmarket.org/bell/",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"
+     "url": "https://shirttailcreekfarm.com/collections/chops-new-menu",
+     "checked": "2026-12-08",
+     "kind": "farm_documentation",
+     "evidence": "Repo site/meat/meat.js row shirttail, read Dec 8"
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MEAT to receive our free Austin local meat guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-04.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-05.jpg"
  ],
  "due_at_utc": "2026-12-16T01:00:00.000Z",
- "content_hash": "4cf6f38d2c49c1d3",
+ "content_hash": "adde9eb9095f7a85",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/d13b-ask-sold-out-04.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/B/g01-clean-farm-haul-05.jpg"
   ]
- }
+ },
+ "mentions": [
+  "feedmillatcoyotecreek",
+  "motheracres",
+  "shirttailcreekfarm",
+  "texasfarmersmarket"
+ ],
+ "user_tags": [
+  [],
+  [
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "motheracres",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "shirttailcreekfarm",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "motheracres",
+    "x": 0.4,
+    "y": 0.88
+   },
+   {
+    "handle": "shirttailcreekfarm",
+    "x": 0.6,
+    "y": 0.88
+   },
+   {
+    "handle": "texasfarmersmarket",
+    "x": 0.8,
+    "y": 0.88
+   }
+  ]
+ ]
 }

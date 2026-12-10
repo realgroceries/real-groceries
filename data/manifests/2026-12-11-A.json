@@ -2,157 +2,140 @@
  "key": "2026-12-11:A",
  "date": "2026-12-11",
  "slot": "A",
- "post_id": "v04-wtf-organic-eggs",
+ "post_id": "r02-tortillas-heb-beats-walmart",
  "format": "reel",
- "series": "label_breakdown",
- "topic": "wtf is USDA Organic on eggs",
+ "series": "smart_tip",
+ "topic": "Flour tortillas, 10 ct, at 4 Austin stores: H-E-B $1.34 beat Walmart $1.98",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "question",
-  "say": "Okay, wtf does organic actually mean on eggs?",
-  "screen": "wtf is organic"
+  "style": "myth",
+  "say": "Walmart's the cheap one, right? Not on tortillas.",
+  "screen": "H-E-B beat Walmart"
  },
  "hook_options": [
   {
-   "style": "question",
-   "say": "Okay, wtf does organic actually mean on eggs?",
-   "screen": "wtf is organic"
-  },
-  {
    "style": "myth",
-   "say": "Organic eggs aren't only about the feed.",
-   "screen": "Organic isn't only the feed"
+   "say": "Walmart's the cheap one, right? Not on tortillas.",
+   "screen": "H-E-B beat Walmart"
   },
   {
    "style": "number",
-   "say": "Three rules behind the organic seal on eggs.",
-   "screen": "3 rules behind the seal"
+   "say": "Ten flour tortillas... a dollar thirty-four, or three oh five.",
+   "screen": "10 tortillas: $1.34 or $3.05"
+  },
+  {
+   "style": "local",
+   "say": "I priced flour tortillas at four Austin stores.",
+   "screen": "Tortillas at 4 Austin stores"
   }
  ],
- "caption": "USDA Organic on eggs: 100% organic feed, no antibiotics, year-round outdoor access. Under the newer rule, porches don't count as outdoors; layer farms certified before 2025 have until Jan 2, 2029 for the space rules.\n\nDid you think it was TRUE or FALSE? Comment before you scroll.\nSave this for your next egg run.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFlour tortillas, cheapest store-brand 10-count, read on each store's site with the Austin store selected (Dec 8, 2026):\n\nH-E-B South Congress $1.34\nWalmart E Ben White $1.98\nCentral Market North Lamar $2.99\nWhole Foods East Austin $3.05 (18 ct $5.49, scaled to 10)\n\nWhose tortillas are the best in Austin?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Sources: USDA AMS organic livestock requirements; OLPS fact sheet; Federal Register Nov 2, 2023. Checked Dec 2, 2026.",
- "cta": "Did you think it was TRUE or FALSE? Comment before you scroll.\nSave this for your next egg run.",
+ "first_comment": "Sources: heb.com, walmart.com, centralmarket.com and wholefoodsmarket.com with the Austin store selected, Dec 8, 2026.",
+ "cta": "Whose tortillas are the best in Austin?",
  "beats": [
   {
-   "visual": "slide",
+   "visual": "title",
    "say": "",
    "screen": "",
-   "slide": {
-    "type": "photo_title",
-    "style": "wtf",
-    "title": "",
-    "photo_query": "eggs carton"
-   }
+   "sub": "Flour tortillas, 10 count, cheapest store brand"
   },
   {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "Organic just means organic feed",
-    "fact": "Organic feed, no antibiotics, and outdoor access all year",
-    "myth_query": "chicken barn",
-    "fact_query": "hens farm",
-    "source": "USDA AMS organic livestock requirements"
-   },
-   "say": "So that organic seal means three things. Organic feed, no antibiotics, and outdoor access, all year."
+   "visual": "bars",
+   "screen": "10 flour tortillas",
+   "data": [
+    {
+     "label": "H-E-B, South Congress",
+     "value": 1.34,
+     "hi": true
+    },
+    {
+     "label": "Walmart, E Ben White",
+     "value": 1.98
+    },
+    {
+     "label": "Central Market, N Lamar",
+     "value": 2.99
+    },
+    {
+     "label": "Whole Foods (18 ct, per 10)",
+     "value": 3.05
+    }
+   ],
+   "source": "Store sites, Austin stores selected, Dec 8, 2026",
+   "say": "I checked four Austin stores... and H-E-B's ten-pack was a dollar thirty-four. Walmart's? A dollar ninety-eight."
   },
   {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "A covered porch counts as outdoors",
-    "fact": "Under the newer USDA rule, porches don't count.",
-    "myth_query": "chicken barn",
-    "fact_query": "hens farm",
-    "source": "USDA OLPS fact sheet"
-   },
-   "say": "And here's the part most people miss. Under the newer rule, a covered porch doesn't count as outdoors."
-  },
-  {
-   "visual": "slide",
-   "slide": {
-    "type": "text",
-    "title": "Older farms get time",
-    "body": "Layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space rules.",
-    "source": "Federal Register, Nov 2, 2023 (OLPS final rule)"
-   },
-   "say": "But farms certified before 2025? They get until 2029 to catch up on space."
+   "visual": "fact",
+   "screen": "64\u00a2 less than Walmart",
+   "sub": "Whole Foods only had 18 ct, so it's scaled to 10.",
+   "say": "That's sixty-four cents under Walmart. Whole Foods only sells an eighteen-pack... so that one's scaled to ten."
   },
   {
    "visual": "cta",
-   "screen": "Save this for your next egg run",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Save this for your next egg run."
+   "screen": "Whose tortillas are best?",
+   "sub": "Store brand or the good stuff?",
+   "say": "Okay, real question... whose tortillas are actually the best?"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "org",
-   "text": "Organic layers: organic feed, no antibiotics, year-round outdoor access",
-   "type": "definition",
+   "id": "tortillas",
+   "text": "10 flour tortillas: H-E-B $1.34, Walmart $1.98, Central Market $2.99, Whole Foods $3.05 (18 ct scaled)",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"
+     "url": "https://www.heb.com/product-detail/h-e-b-original-fajita-flour-tortillas-10-ct/324984",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo online listing, Austin store selected, 2026-12-08: H-E-B Original Fajita Flour Tortillas, 10 ct, $1.34"
     },
     {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
-    }
-   ]
-  },
-  {
-   "id": "porch",
-   "text": "Porches don't count as outdoors",
-   "type": "definition",
-   "sources": [
+     "url": "https://www.walmart.com/ip/Great-Value-Medium-Soft-Taco-Flour-Tortillas-17-5-oz-Bag-10-Count-Shelf-Stable/953466267",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "Walmart E Ben White Supercenter online listing, Austin store selected, 2026-12-08: Great Value Medium Soft Taco Flour Tortillas, 10 Count, $1.98"
+    },
     {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
-    }
-   ]
-  },
-  {
-   "id": "2029",
-   "text": "Layer farms certified before 2025 have until Jan 2, 2029",
-   "type": "definition",
-   "sources": [
+     "url": "https://www.centralmarket.com/product/central-market-all-natural-flour-tortillas-10-ct/411588",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "Central Market North Lamar online listing, Austin store selected, 2026-12-08: Central Market All Natural Flour Tortillas, 10 ct, $2.99"
+    },
     {
-     "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-02/html/2023-23726.htm",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS final rule published 2023-11-02, effective 2024-01-02; layer operations certified before 2025 have until 2029-01-02 for outdoor space rules"
+     "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-flour-tortillas-family-pack-18-count-b09d8s7k36",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "Whole Foods East Austin (pickup) online listing, Austin store selected, 2026-12-08: 365 Flour Tortillas, 18 ct, $5.49 (no 10-count pack; 8 ct is $3.29). Scaled to 10: $3.05"
     }
    ]
   }
  ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/r02-tortillas-heb-beats-walmart-el1TpbWa-m4.mp4"
  ],
  "due_at_utc": "2026-12-11T12:00:00.000Z",
- "content_hash": "0bed7d8b7764376d",
+ "content_hash": "050f093943bd0264",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/v04-wtf-organic-eggs-elkdnRe2-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/r02-tortillas-heb-beats-walmart-el1TpbWa-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/A/cover.jpg",
-  "seconds": 25.7,
+  "seconds": 24.8,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
-  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
+  "voice_id": "1TpbWaJ30f9Hwyf07tsg",
   "voice_model": "eleven_v4",
-  "photos": {},
+  "photos": {
+   "0": "pixabay:1836411",
+   "2": "pixabay:3409076"
+  },
   "photo_search": true,
   "music": "bed-01.mp3",
   "style": "m4"

@@ -30,13 +30,18 @@
    "screen": "Every chicken cut, priced from this week's Texas-region grocery ads"
   }
  ],
- "caption": "Complete chicken cuts guide, with the average advertised price per lb from this week's grocery ads in USDA's South Central region (Texas plus seven nearby states):\nBone-in thighs 99\u00a2 \u00b7 Drumsticks $1.19 \u00b7 Whole chicken $1.30 \u00b7 Wings $1.42 \u00b7 Tenders $1.92 \u00b7 Leg quarters $1.99 (10 lb+ bags 79\u00a2) \u00b7 Boneless breast $2.60 \u00b7 Boneless thighs $4.99\n\nThese are sale prices from store ads (USDA report released Dec 4, 2026), not shelf prices at every store.\n\nComment BEEF or PORK for the next guide.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nComplete chicken cuts guide, with the average advertised price per lb from this week's grocery ads in USDA's South Central region (Texas plus seven nearby states):\nBone-in thighs 99\u00a2 \u00b7 Drumsticks $1.19 \u00b7 Whole chicken $1.30 \u00b7 Wings $1.42 \u00b7 Tenders $1.92 \u00b7 Leg quarters $1.99 (10 lb+ bags 79\u00a2) \u00b7 Boneless breast $2.60 \u00b7 Boneless thighs $4.99\n\nThese are sale prices from store ads (USDA report released Dec 4, 2026), not shelf prices at every store.\n\nComment BEEF or PORK for the next guide.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
  "first_comment": "Source: USDA AMS Weekly Grocery Store Chicken Feature Activity (report 2756), released Dec 4, 2026, South Central U.S., conventional fresh, weighted average advertised price. H-E-B SoCo shelf price from heb.com, Dec 4, 2026.",
  "cta": "Comment BEEF or PORK for the next guide.",
  "beats": null,
  "slides": [
+  {
+   "type": "gen_photo",
+   "photo": "raw-chicken-cuts",
+   "sub": "Average sale price per lb, Texas-region grocery ads"
+  },
   {
    "type": "cuts",
    "title": "Complete Chicken",
@@ -199,15 +204,18 @@
    ]
   }
  ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-01.jpg",
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-02.jpg",
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-03.jpg",
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-05.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-06.jpg"
  ],
  "due_at_utc": "2026-12-10T19:00:00.000Z",
- "content_hash": "1ca6cba71c6070d7",
+ "content_hash": "75dec9115425ceca",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
@@ -216,7 +224,8 @@
    "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-02.jpg",
    "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-03.jpg",
    "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-05.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/B/v11-chicken-cuts-prices-06.jpg"
   ]
  }
 }

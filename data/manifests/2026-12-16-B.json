@@ -2,99 +2,105 @@
  "key": "2026-12-16:B",
  "date": "2026-12-16",
  "slot": "B",
- "post_id": "d14b-free-guide",
- "format": "reel",
- "series": "ask_austin",
- "topic": "Free Austin local food guide (demand test: link taps and DMs)",
+ "post_id": "e01-pack-date",
+ "format": "carousel",
+ "series": "evergreen",
+ "topic": "Read the pack date on an egg carton",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "local",
-  "say": "Free: the Austin local food guide",
-  "screen": "Free: the Austin local food guide"
+  "style": "number",
+  "say": "The 3-digit code on your egg carton is a date",
+  "screen": "The 3-digit code on your egg carton is a date"
  },
  "hook_options": [
   {
-   "style": "local",
-   "say": "Free: the Austin local food guide",
-   "screen": "Free: the Austin local food guide"
+   "style": "number",
+   "say": "The 3-digit code on your egg carton is a date",
+   "screen": "The 3-digit code on your egg carton is a date"
   },
   {
    "style": "question",
-   "say": "Want one list of Austin markets, farms and pickups?",
-   "screen": "Want one list of Austin markets, farms and pickups?"
+   "say": "How old are the eggs in your fridge?",
+   "screen": "How old are the eggs in your fridge?"
   },
   {
-   "style": "number",
-   "say": "4 markets, 2 farm preorders, 1 free guide",
-   "screen": "4 markets, 2 farm preorders, 1 free guide"
+   "style": "warning",
+   "say": "Check this number before you buy eggs",
+   "screen": "Check this number before you buy eggs"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nThe free Austin local food guide is live on the link in bio. No signup, no email. DM us GUIDE with what you want added next.\n\n#austin #atx #austinfood #groceryshopping",
- "kind": "slideshow",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nThe 3-digit number on a USDA-graded egg carton is the pack date: the day of the year the eggs were packed (001 = Jan 1). Sell-by/exp dates are optional; if present, they can't be more than 30 days after packing.\n\nSave this and check your fridge.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
  "ai_voice": false,
  "first_comment": null,
- "cta": "Get the free guide from the link in bio.",
+ "cta": "Save this and check your fridge.",
  "beats": null,
  "slides": [
   {
    "type": "cover",
    "title": "",
-   "sub": "Markets, farm preorders and real prices"
+   "sub": "How to read the pack date"
   },
   {
-   "type": "list",
-   "title": "What's in it",
-   "items": [
+   "type": "text",
+   "title": "Find the 3-digit number",
+   "body": "On USDA-graded cartons, it's the day of the year the eggs were packed. 001 is January 1. 365 is December 31.",
+   "source": "USDA AMS shell egg Q&A"
+  },
+  {
+   "type": "compare",
+   "title": "Examples",
+   "cards": [
     {
-     "text": "Austin-area market days and addresses"
+     "label": "Code 032",
+     "price": "Feb 1",
+     "unit": "packed"
     },
     {
-     "text": "Farms with preorder pickup"
-    },
-    {
-     "text": "Dated grocery vs farm prices"
-    },
-    {
-     "text": "What other shoppers saw sold out"
+     "label": "Code 336",
+     "price": "Dec 2",
+     "unit": "packed (2026)",
+     "hi": true
     }
    ]
   },
   {
+   "type": "text",
+   "title": "Sell-by and exp dates",
+   "body": "They're optional. When a carton has one, it can be no more than 30 days after the pack date.",
+   "source": "USDA FSIS, shell eggs from farm to table"
+  },
+  {
    "type": "cta",
-   "title": "Free, no signup: link in bio",
-   "body": "DM us GUIDE with what you want added."
+   "title": "Save this and check your fridge",
+   "body": "Follow @realgroceries for Austin grocery prices."
   }
  ],
  "sources": [
   {
-   "id": "markets",
-   "text": "market schedules",
-   "type": "general",
+   "id": "pack",
+   "text": "pack date day-of-year",
+   "type": "definition",
    "sources": [
     {
-     "url": "https://sustainablefoodcenter.org/farmers-market",
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
      "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
-    },
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    }
+   ]
+  },
+  {
+   "id": "sellby",
+   "text": "sell-by max 30 days after pack",
+   "type": "definition",
+   "sources": [
     {
-     "url": "https://texasfarmersmarket.org/mueller",
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
      "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
-    },
-    {
-     "url": "https://bartoncreekfarmersmarket.org",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
-    },
-    {
-     "url": "https://texasfarmersmarket.org/bell/",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
     }
    ]
   }
@@ -102,19 +108,23 @@
  "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/d14b-free-guide.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-05.jpg"
  ],
  "due_at_utc": "2026-12-17T00:00:00.000Z",
- "content_hash": "9dc6b5677bdfbc65",
- "swapped_from": null,
- "swap_reason": null,
+ "content_hash": "fa9bbaebde1358b1",
+ "swapped_from": "g02-clean-taco-math",
+ "swap_reason": "taco: price evidence is 8 days old (max 7)",
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/d14b-free-guide.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/cover.jpg",
-  "seconds": 15.8,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
-  "music": "bed-03.mp3",
-  "style": "m4"
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-05.jpg"
+  ]
  }
 }

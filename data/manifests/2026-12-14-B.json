@@ -3,7 +3,7 @@
  "date": "2026-12-14",
  "slot": "B",
  "post_id": "d12b-preorder-how-it-works",
- "format": "reel",
+ "format": "carousel",
  "series": "farm_price",
  "topic": "How farm preorders work near Austin: cutoffs, pickup, fees",
  "hook_index": 0,
@@ -30,8 +30,8 @@
    "screen": "Miss the cutoff, miss the eggs"
   }
  ],
- "caption": "How farm preorders work around Austin. Always confirm the cutoff on the farm's own page.\n\nGet the free Austin guide from the link in bio.\n\n#austin #atx #austinfood #groceryshopping",
- "kind": "slideshow",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nHow farm preorders work around Austin. Always confirm the cutoff on the farm's own page.\n\nFeaturing @richardson_farms @bartoncreekfarmersmarket\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
  "ai_voice": false,
  "first_comment": null,
  "cta": "Get the free Austin guide from the link in bio.",
@@ -87,19 +87,45 @@
    ]
   }
  ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-04.jpg"
  ],
  "due_at_utc": "2026-12-15T02:00:00.000Z",
  "content_hash": "bf37a409f554cca8",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/cover.jpg",
-  "seconds": 18.6,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
-  "music": "bed-01.mp3"
- }
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-14/B/d12b-preorder-how-it-works-04.jpg"
+  ]
+ },
+ "mentions": [
+  "richardson_farms",
+  "bartoncreekfarmersmarket"
+ ],
+ "user_tags": [
+  [],
+  [],
+  [
+   {
+    "handle": "richardson_farms",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "bartoncreekfarmersmarket",
+    "x": 0.4,
+    "y": 0.88
+   }
+  ],
+  []
+ ]
 }
