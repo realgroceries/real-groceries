@@ -17,10 +17,9 @@ hooks:
 chosen_hook: 0
 slideshow: false
 slides:
-- type: photo_title
-  title: ''
+- type: gen_photo
+  photo: store-vs-homemade-white-loaf
   sub: Every ingredient in its own bowl
-  photo_query: white bread loaf
 - type: bowls
   title: Store loaf vs homemade
   sides:
