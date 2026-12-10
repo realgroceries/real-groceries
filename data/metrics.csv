@@ -5,3 +5,11 @@ d02a-unit-price-tag,instagram,2026-12-04,A,reel,smart_tip,number,https://www.ins
 d02a-unit-price-tag,tiktok,2026-12-04,A,reel,smart_tip,number,https://tiktok.com/@realgroceries/video/7715239713866534158,2026-12-04T13:04:38.074Z,2026-12-05T13:56:53+00:00,24.9,0,108,,,0,,0,2,3.57
 d02a-unit-price-tag,instagram,2026-12-04,A,reel,smart_tip,number,https://www.instagram.com/reel/DghxIbMTgEx/,2026-12-04T13:04:38.074Z,2026-12-06T13:55:02+00:00,48.8,78,82,,0,0,,0,0,29.26
 d02a-unit-price-tag,tiktok,2026-12-04,A,reel,smart_tip,number,https://tiktok.com/@realgroceries/video/7715239713866534158,2026-12-04T13:04:38.074Z,2026-12-06T13:55:02+00:00,48.8,0,116,,,0,,0,3,3.78
+d01a-egg-labels,instagram,2026-12-03,A,reel,label_breakdown,myth,https://www.instagram.com/reel/DgeP71DSQln/,2026-12-03T04:17:59.026Z,2026-12-10T14:46:47+00:00,178.5,15,15,,0,0,,1,1,8.75
+d01b-carton-size-math,instagram,2026-12-03,B,carousel,smart_tip,question,https://www.instagram.com/p/Dgf04PilEaG/,2026-12-03T18:58:05.429Z,2026-12-10T14:46:47+00:00,163.8,13,29,,0,0,0,1,1,
+v06-same-cart-3-stores,instagram,2026-12-08,A,reel,smart_tip,question,https://www.instagram.com/reel/Dgs7MXeSGul/,2026-12-08T21:04:37.219Z,2026-12-10T14:46:47+00:00,41.7,8,12,,0,0,,2,0,4.35
+v06-same-cart-3-stores,tiktok,2026-12-08,A,reel,smart_tip,question,https://tiktok.com/@realgroceries/video/7716902425256332558,2026-12-08T21:04:37.219Z,2026-12-10T14:46:47+00:00,41.7,239,287,,,0,,2,9,14.35
+c06-eggs-fridge-door,tiktok,2026-12-08,C,reel,smart_tip,warning,https://tiktok.com/@realgroceries/video/7717041565738290445,2026-12-08T21:03:54.135Z,2026-12-10T14:46:47+00:00,41.7,92,119,,,0,,0,1,3.32
+v05-guess-butter,instagram,2026-12-09,A,reel,smart_tip,question,https://www.instagram.com/reel/DgvL93ShQ7K/,2026-12-09T18:10:04.906Z,2026-12-10T14:46:47+00:00,20.6,3,3,,0,0,,2,0,0.79
+v05-guess-butter,tiktok,2026-12-09,A,reel,smart_tip,question,https://tiktok.com/@realgroceries/video/7717520474237897997,2026-12-09T18:10:04.906Z,2026-12-10T14:46:47+00:00,20.6,0,100,,,0,,0,1,2.75
+c07-product-of-usa,tiktok,2026-12-09,C,reel,label_breakdown,myth,https://tiktok.com/@realgroceries/video/7717367550505471246,2026-12-09T18:08:32.866Z,2026-12-10T14:46:47+00:00,20.6,0,116,,,0,,0,2,4.62
