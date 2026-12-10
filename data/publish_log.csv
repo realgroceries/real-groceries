@@ -1267,3 +1267,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-10T16:16:12+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,published,6b1a8ce1aa3309b93bf322d7,,https://www.instagram.com/reel/DgxbhxRMftb/,,,
 2026-12-10T16:16:12+00:00,live,2026-12-10,C,c08-fresh-chicken,,,published,6b1a8ce417557ea6e97278f1,,https://tiktok.com/@realgroceries/video/7717690633372159245,,,
 2026-12-10T16:16:12+00:00,live,2026-12-10,S1,story-reel:r01-chicken-4-stores,,,published,6b1a8ce5087961fbf2a7a38e,,https://www.instagram.com/stories/realgroceries/4049147438107308982,,,
+2026-12-10T20:07:05+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,tiktok_published,6b1a8ce1087961fbf2a7a386,,https://tiktok.com/@realgroceries/video/7717752670206872846,,,
+2026-12-10T20:07:05+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,published,6b1a8ce3087961fbf2a7a389,,https://www.instagram.com/p/Dgx3JVEiUm7/,,,
+2026-12-10T20:07:06+00:00,live,2026-12-10,S3,story-new:v11-chicken-cuts-prices,,,published,6b13a5dceaa13026b6426909,,https://www.instagram.com/stories/realgroceries/4049263210914144118,,,
