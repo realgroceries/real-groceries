@@ -1264,3 +1264,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-10T11:29:21+00:00,live,2026-12-17,B,v16-inside-gatorade,,,tiktok_scheduled,6b1a8d11aa3309b93bf32c61,2026-12-18T04:00:00.000Z,,,,
 2026-12-10T11:29:22+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,scheduled,6b1a8d1266e1be5098ecf248,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
 2026-12-10T14:35:29+00:00,live,2026-12-10,S2,story-teaser:v11-chicken-cuts-prices,,,published,6b13a5db791eaf0af256448d,,https://www.instagram.com/stories/realgroceries/4049093129311182907,,,
+2026-12-10T16:16:12+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,published,6b1a8ce1aa3309b93bf322d7,,https://www.instagram.com/reel/DgxbhxRMftb/,,,
+2026-12-10T16:16:12+00:00,live,2026-12-10,C,c08-fresh-chicken,,,published,6b1a8ce417557ea6e97278f1,,https://tiktok.com/@realgroceries/video/7717690633372159245,,,
+2026-12-10T16:16:12+00:00,live,2026-12-10,S1,story-reel:r01-chicken-4-stores,,,published,6b1a8ce5087961fbf2a7a38e,,https://www.instagram.com/stories/realgroceries/4049147438107308982,,,

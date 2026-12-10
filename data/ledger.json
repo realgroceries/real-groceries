@@ -479,12 +479,14 @@
   "content_hash": "74f4edcb0001d26f",
   "due_at_utc": "2026-12-10T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-10-A.json",
+  "permalink": "https://www.instagram.com/reel/DgxbhxRMftb/",
   "post_id": "r01-chicken-4-stores",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-10T15:03:29.482Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-10T19:00:00.000Z",
   "tiktok_id": "6b1a8ce1087961fbf2a7a386",
-  "updated_at_utc": "2026-12-10T11:28:33+00:00"
+  "updated_at_utc": "2026-12-10T16:16:12+00:00"
  },
  "2026-12-10:B": {
   "buffer_id": "6b1a8ce3087961fbf2a7a389",
@@ -505,25 +507,29 @@
   "content_hash": "327f6860b525f6b5",
   "due_at_utc": "2026-12-10T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-10-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7717690633372159245",
   "post_id": "c08-fresh-chicken",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-10T15:03:27.752Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:28:37+00:00"
+  "updated_at_utc": "2026-12-10T16:16:12+00:00"
  },
  "2026-12-10:S1": {
   "alt": "New Reel: Chicken: $2.23 or $6.99/lb",
   "buffer_id": "6b1a8ce5087961fbf2a7a38e",
   "due_at_utc": "2026-12-10T15:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4049147438107308982",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:r01-chicken-4-stores",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-10T15:20:18.121Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/S1/story-reel-r01-chicken-4-stores.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-10/S1/story-reel-r01-chicken-4-stores.jpg",
-  "updated_at_utc": "2026-12-10T11:28:37+00:00"
+  "updated_at_utc": "2026-12-10T16:16:12+00:00"
  },
  "2026-12-10:S2": {
   "alt": "Tonight at 1 PM: Thighs 99\u00a2/lb. Boneless thighs $4.99. Same bird.",
