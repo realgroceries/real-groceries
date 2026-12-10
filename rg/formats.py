@@ -410,8 +410,9 @@ GEN_DIR = Path(__file__).resolve().parent.parent / "content" / "gen"
 
 
 def gen_photo_path(post: dict, name: str) -> Path | None:
-    """A generated food image saved at content/gen/<post id or photo_seed>/<name>.jpg."""
-    for key in (post.get("id"), post.get("photo_seed")):
+    """A generated food image: content/gen/<post id or photo_seed>/<name>.jpg, else the shared
+    library content/gen/library/<name>.jpg (one image per food, reused across posts)."""
+    for key in (post.get("id"), post.get("photo_seed"), "library"):
         if key:
             p = GEN_DIR / key / f"{name}.jpg"
             if p.exists():
