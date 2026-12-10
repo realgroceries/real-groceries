@@ -25,24 +25,49 @@ slides:
   title: oats
   total: $0.10/oz
   items:
-  - {kicker: IF YOU BUY, hl: false, name: 'Quaker Instant Oatmeal, 10 packets', cost: $2.97, detail: $0.30 per oz}
-  - {kicker: TRY, hl: true, name: 'H-E-B Old Fashioned Oats, 42 oz', cost: $3.99, detail: $0.10 per oz}
-  source: 'Instant label: whole grain oats, calcium carbonate, salt, reduced iron. Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
+  - kicker: IF YOU BUY
+    hl: false
+    name: Quaker Instant Oatmeal, 10 packets
+    cost: $2.97
+    detail: $0.30 per oz
+  - kicker: TRY
+    hl: true
+    name: H-E-B Old Fashioned Oats, 42 oz
+    cost: $3.99
+    detail: $0.10 per oz
+  source: 'Instant label: whole grain oats, calcium carbonate, salt, reduced iron. Prices: heb.com, SoCo H-E-B,
+    Dec 5, 2026'
 - type: gen_photo
   photo: white-rice-bowl
   title: white rice
   total: $0.06/oz
   items:
-  - {kicker: IF YOU BUY, hl: false, name: 'Minute Instant White Rice, 14 oz', cost: $2.74, detail: $0.20 per oz}
-  - {kicker: TRY, hl: true, name: 'H-E-B Long Grain White Rice, 2 lb', cost: $1.82, detail: $0.06 per oz}
+  - kicker: IF YOU BUY
+    hl: false
+    name: Minute Instant White Rice, 14 oz
+    cost: $2.74
+    detail: $0.20 per oz
+  - kicker: TRY
+    hl: true
+    name: H-E-B Long Grain White Rice, 2 lb
+    cost: $1.82
+    detail: $0.06 per oz
   source: 'Minute''s label: precooked long grain rice. Per ounce, dry. Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
 - type: gen_photo
   photo: baby-carrots-bowl
   title: baby carrots
   total: $0.06/oz
   items:
-  - {kicker: IF YOU BUY, hl: false, name: 'H-E-B Sweet Petite Baby Carrots, 12 oz', cost: $2.04, detail: $0.17 per oz}
-  - {kicker: TRY, hl: true, name: 'H-E-B Fresh Baby Carrots, 1 lb', cost: $0.89, detail: $0.06 per oz}
+  - kicker: IF YOU BUY
+    hl: false
+    name: H-E-B Sweet Petite Baby Carrots, 12 oz
+    cost: $2.04
+    detail: $0.17 per oz
+  - kicker: TRY
+    hl: true
+    name: H-E-B Fresh Baby Carrots, 1 lb
+    cost: $0.89
+    detail: $0.06 per oz
   source: 'Prices: heb.com, SoCo H-E-B, Dec 5, 2026'
 - type: text
   title: Not every swap saves
