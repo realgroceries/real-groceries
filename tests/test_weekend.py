@@ -92,7 +92,9 @@ def test_pipeline_friday_slot(tmp_path):
     assert ig["metadata"]["instagram"]["type"] == "post" and len(ig["assets"]) >= 3
     assert any(a["image"].get("metadata", {}).get("userTags") for a in ig["assets"])
     assert "Comment MAP" in ig["text"] and "@" in ig["text"] and "@" not in tt["text"]
-    assert not any(a["image"].get("metadata", {}).get("userTags") for a in tt["assets"])
+    assert not any((a.get("image") or {}).get("metadata", {}).get("userTags") for a in tt["assets"])
+    if pipeline.tiktok_music(cfg):  # TikTok gets the slides as one music video (Dec 10 2026)
+        assert len(tt["assets"]) == 1 and "video" in tt["assets"][0]
     # map data changes after queueing: revoice rebuilds it
     real = weekend.load_spots
     try:

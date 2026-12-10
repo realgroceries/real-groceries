@@ -49,6 +49,28 @@ def tiktok_only(cfg, slot: str) -> bool:
     return slot == "C" and not cfg.get("third_post_enabled") and bool(cfg.get("buffer_tiktok_channel_id"))
 
 
+def tiktok_music(cfg, slot: str | None = None) -> bool:
+    """Carousels reach TikTok as a music slideshow video instead of a silent photo post
+    (config music.tiktok_slideshow, John Dec 10 2026: "put music on these slideshows").
+    Buffer can't attach a sound to photo posts, so the licensed bed is baked into a video."""
+    return bool(cfg.get("buffer_tiktok_channel_id")) and bool(cfg.get("music", {}).get("tiktok_slideshow"))
+
+
+def _render_tiktok_slideshow(cfg, post, out_dir: Path, track) -> str | None:
+    """Slides over a music bed, saved beside the carousel images as <id>-tiktok.mp4 (hosted with them)."""
+    tmp = out_dir / "_tiktok"
+    try:
+        m = render.render_slideshow(with_keyword_end(cfg, post), tmp, track,
+                                    float(cfg.get("music", {}).get("slideshow_db", -6)))
+    except Exception as err:  # noqa: BLE001  TikTok falls back to the photo post
+        print(f"tiktok slideshow failed for {post['id']}: {err}")
+        return None
+    dest = out_dir / f"{post['id']}-tiktok.mp4"
+    shutil.move(m["video"], dest)
+    shutil.rmtree(tmp, ignore_errors=True)
+    return str(dest)
+
+
 def c_as_photos(cfg, slot: str, post: dict) -> bool:
     """TikTok-only slot C posts its Reel as a photo carousel (config tiktok_c_photos, Dec 9 2026)."""
     return (tiktok_only(cfg, slot) and bool(cfg.get("tiktok_c_photos")) and post.get("format") == "reel"
@@ -365,6 +387,8 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         else:
             media = render.render_carousel(post, out_dir)
             files = media["images"]
+            if tiktok_music(cfg, slot) and track:
+                media["tiktok_video"] = _render_tiktok_slideshow(cfg, post, out_dir, track)
         publish_format = "carousel" if kind == "carousel" else "reel"
         ai_voice = kind == "reel"
         mentions = autotag.find(post)
@@ -500,6 +524,11 @@ def _tiktok_payload(manifest, urls, cfg: dict | None = None) -> tuple[str, list,
     if video:
         assets = assets_for({"format": "reel"}, urls, manifest["media"].get("thumbnail_offset_ms", 500))
         return text, assets, {"tiktok": {"isAiGenerated": ai, "title": title}}
+    tv = (manifest.get("media") or {}).get("tiktok_video")
+    if tv and urls:
+        vurl = urls[0].rsplit("/", 1)[0] + "/" + Path(tv).name
+        if url_reachable(vurl):  # music slideshow video; else the silent photo post below
+            return text, assets_for({"format": "reel"}, [vurl], 500), {"tiktok": {"isAiGenerated": False, "title": title}}
     return text, assets_for({"format": "carousel"}, urls[:10], alts=slide_alts(manifest)[:10]), {"tiktok": {"title": title}}
 
 
@@ -731,6 +760,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                  else _calendar_moved(cfg, key, e, manifest) or _slides_changed(key, e, manifest))
         if not moved:
             moved = _format_switched(cfg, key, manifest)
+        if not moved and _wants_tiktok_music(cfg, e, manifest, now):
+            moved = f"{e.get('post_id')} (TikTok music slideshow)"
         if not moved:
             if manifest.get("format") != "reel":
                 continue
@@ -778,6 +809,16 @@ def _format_switched(cfg, key, manifest) -> str | None:
     if manifest.get("kind") == "slideshow" and str(cfg.get("music", {}).get("slideshow", "alternate")).lower() == "off":
         return manifest["post_id"] + " (photo carousel, slideshows off)"
     return None
+
+
+def _wants_tiktok_music(cfg, e, manifest, now) -> bool:
+    """A queued carousel whose TikTok copy is still a silent photo post (queued before tiktok_slideshow)."""
+    if not tiktok_music(cfg) or manifest.get("format") != "carousel" or manifest.get("kind") != "carousel":
+        return False
+    if (manifest.get("media") or {}).get("tiktok_video"):
+        return False
+    tt_due = e.get("tiktok_due_utc") or manifest.get("due_at_utc") or ""
+    return tt_due > now.strftime("%Y-%m-%dT%H:%M:%S.000Z")
 
 
 def _weekend_changed(cfg, key, manifest) -> str | None:

@@ -78,3 +78,12 @@ the usual verification rules; the photo is an illustration, never evidence.
 
 Changing the slides of a queued carousel re-queues it on the next daily run (pipeline
 `_slides_changed`), as long as it posts more than 90 minutes later.
+
+## Music on TikTok carousels (Dec 10, 2026)
+
+John: "You need to put music on these slideshows." Buffer can't attach a sound to Instagram or TikTok
+photo posts (Buffer help: music on posts and TikTok sounds need notification publishing and the app).
+So with `music.tiktok_slideshow: true` every carousel's TikTok copy (slots B, W, K and photo-mode C) is
+the same slides rendered as a music slideshow video over a licensed bed from brand/music, saved as
+`<id>-tiktok.mp4` beside the slide images. Instagram keeps the swipeable carousel. If the video isn't
+reachable, TikTok falls back to the photo post. Already-queued carousels re-queue on the next daily run.
