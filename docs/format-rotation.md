@@ -20,3 +20,22 @@ Rules
 - Tiers carousels never become slideshow Reels.
 - Preview without voice credits: dispatch `controls` with `action=format-samples` and `date=<post ids>`;
   output lands on the `format-samples` branch.
+
+## Generated food photos (Dec 10, 2026)
+
+John: "make it look like real food." Carousels show AI food photos instead of drawn circles or
+generic stock. John chose a reusable library: one image per food in `content/gen/library/<food>.jpg`,
+reused by any post. Generate only when no library file shows the food (ElevenLabs connector,
+`creative_generate_image`, model gpt-image-2.5-sunburst, generations_count 1, ~190 credits each;
+budget about 8 new images a week). Prompt rules in `content/gen/library/README.md`: only the foods
+on the slide, no packaging, logos, text, people or hands. The cloud environment allows
+elevenlabsusercontent.com for the download.
+
+Slide `gen_photo` (rg/formats.py): photo band on top, labelled "AI image"; below it either the
+headline (cover, no `items`) or a labelled spread: `title`, red `total`, `items` rows of `name` and
+`cost` with optional `kicker` (IF YOU BUY / TRY), `detail` and `hl` (bold the better unit price),
+then `source`. Use it for covers and for plate, swap and single-food slides. Prices and claims keep
+the usual verification rules; the photo is an illustration, never evidence.
+
+Changing the slides of a queued carousel re-queues it on the next daily run (pipeline
+`_slides_changed`), as long as it posts more than 90 minutes later.

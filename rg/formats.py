@@ -444,7 +444,7 @@ def slide_gen_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
         while size > 48:
             f = serif(size, 700)
             lines = wrap(d, title, f, SW - 140)
-            if len(lines) <= 2:
+            if len(lines) <= 2 or (size <= 76 and len(lines) <= 3):
                 break
             size -= 4
         y = ph_h + 60 + (2 - len(lines)) * size * 0.4 + size / 2
@@ -461,11 +461,19 @@ def slide_gen_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
     if spec.get("total"):
         d.text((SW - 80, y - 4), spec["total"], font=serif(76, 700), fill=PALETTE["tomato"], anchor="ra")
     y += 130
-    fn, fp = font("medium", 36), font("semi", 36)
+    fn, fp, fk, fd = font("medium", 36), font("semi", 36), font("bold", 24), font("regular", 28)
     for it in items[:4]:
+        if it.get("kicker"):  # e.g. IF YOU BUY / TRY
+            d.text((80, y), it["kicker"], font=fk, fill=PALETTE["tomato"] if it.get("hl") is False else field)
+            y += 34
         d.text((80, y), it["name"], font=fn, fill=ink)
         d.text((SW - 80, y), it["cost"], font=fp, fill=ink, anchor="ra")
-        y += 62
+        y += 48
+        if it.get("detail"):  # hl: true marks the better deal's unit price
+            d.text((80, y), it["detail"], font=font("bold", 28) if it.get("hl") else fd,
+                   fill=field if it.get("hl") else "#5A5A5A")
+            y += 40
+        y += 14
     if spec.get("source"):
         sf = font("regular", 22)
         yy = SH - 108

@@ -712,7 +712,7 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         manifest = load_manifest(e["manifest"])
         moved = (_weekend_changed(cfg, key, manifest) if key.endswith(":W")
                  else _basket_changed(cfg, key, manifest) if key.endswith(":K")
-                 else _calendar_moved(cfg, key, e, manifest))
+                 else _calendar_moved(cfg, key, e, manifest) or _slides_changed(key, e, manifest))
         if not moved:
             if manifest.get("format") != "reel":
                 continue
@@ -766,6 +766,19 @@ def _basket_changed(cfg, key, manifest) -> str | None:
     if post is None or posts.content_hash(post) == manifest.get("content_hash"):
         return None
     return post["id"] + " (basket prices changed)"
+
+
+def _slides_changed(key, e, manifest) -> str | None:
+    """A queued carousel whose slides were rewritten since (e.g. new generated food photos) gets rebuilt."""
+    if manifest.get("format") != "carousel" or manifest.get("kind") != "carousel" or key[11:] in ("W", "K"):
+        return None
+    try:
+        post = posts.find(e.get("post_id"))
+    except Exception:  # noqa: BLE001
+        return None
+    if not post or not manifest.get("slides") or post.get("slides") == manifest.get("slides"):
+        return None
+    return post["id"] + " (slides changed)"
 
 
 def _calendar_moved(cfg, key, e, manifest) -> str | None:
