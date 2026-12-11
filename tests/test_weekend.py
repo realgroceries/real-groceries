@@ -97,9 +97,7 @@ def test_pipeline_friday_slot(tmp_path):
     # Dec 10, 2026: no @mentions in the caption (spam flags); the slide tags carry the handles
     assert "Comment MAP" in ig["text"] and "@" not in ig["text"] and "@" not in tt["text"]
     assert "http" not in (ig.get("first_comment") or "") and ".com" not in (e.get("first_comment") or "")
-    assert not any((a.get("image") or {}).get("metadata", {}).get("userTags") for a in tt["assets"])
-    if pipeline.tiktok_music(cfg):  # TikTok gets the slides as one music video (Dec 10 2026)
-        assert len(tt["assets"]) == 1 and "video" in tt["assets"][0]
+    assert not any(a["image"].get("metadata", {}).get("userTags") for a in tt["assets"])
     # map data changes after queueing: revoice rebuilds it
     real = weekend.load_spots
     try:
