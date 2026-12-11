@@ -1270,3 +1270,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-10T20:07:05+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,tiktok_published,6b1a8ce1087961fbf2a7a386,,https://tiktok.com/@realgroceries/video/7717752670206872846,,,
 2026-12-10T20:07:05+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,published,6b1a8ce3087961fbf2a7a389,,https://www.instagram.com/p/Dgx3JVEiUm7/,,,
 2026-12-10T20:07:06+00:00,live,2026-12-10,S3,story-new:v11-chicken-cuts-prices,,,published,6b13a5dceaa13026b6426909,,https://www.instagram.com/stories/realgroceries/4049263210914144118,,,
+2026-12-11T04:14:28+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,tiktok_published,6b1a8ce308f0356dba3f2707,,https://tiktok.com/@realgroceries/video/7717891440684125454,,,
