@@ -93,7 +93,7 @@ def main(argv=None):
         pipeline.prepare(cfg, date, live, a.engine)
         pipeline.schedule(cfg, date, live, client_for(cfg), org)
     elif a.cmd == "confirm":
-        pipeline.confirm(cfg, live, client_for(cfg))
+        pipeline.confirm(cfg, live, client_for(cfg), org_id=org)
     elif a.cmd == "metrics":
         print(metrics.pull(live, client_for(cfg)), "snapshots")
     elif a.cmd == "review":
@@ -212,6 +212,7 @@ def main(argv=None):
             elif a.sub == "cta":
                 if (cfg.get("comments") or {}).get("cta_comment_old_posts", True):
                     print("cta comments on:", comments.cta_old_posts(live))
+                print("sources comments on recovered posts:", comments.first_comments_for_recovered(live))
             elif a.sub == "sync":
                 print(comments.sync(live))
             elif a.sub == "send":

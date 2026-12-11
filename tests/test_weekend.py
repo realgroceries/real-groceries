@@ -45,7 +45,10 @@ def test_build_fresh_stale_and_handles():
     p = weekend.build({"weekend": {}}, FRI, spots, handles)
     ids = {r["id"] for s in p["slides"] if s["type"] == "spots" for r in s["rows"]}
     assert ids == {"a", "b", "c", "d"} and p["stale"] == ["old"]
-    assert "@a_market" in p["caption"] and "@" not in p["tiktok_text"]
+    assert "@" not in p["caption"] and "@" not in p["tiktok_text"]        # default: no caption @s
+    assert "a_market" in p["mentions"]
+    p2 = weekend.build({"weekend": {"caption_mentions": 5}}, FRI, spots, handles)
+    assert "@a_market" in p2["caption"]
     assert 2 <= len(p["slides"]) <= 10 and p["slides"][-1]["type"] == "cta"
     tags = weekend.user_tags(p)
     assert [t["handle"] for ts in tags for t in ts] == ["a_market"]
@@ -91,7 +94,9 @@ def test_pipeline_friday_slot(tmp_path):
     assert tt["dueAt"] == "2026-12-11T16:00:00.000Z"            # 10 AM CST
     assert ig["metadata"]["instagram"]["type"] == "post" and len(ig["assets"]) >= 3
     assert any(a["image"].get("metadata", {}).get("userTags") for a in ig["assets"])
-    assert "Comment MAP" in ig["text"] and "@" in ig["text"] and "@" not in tt["text"]
+    # Dec 10, 2026: no @mentions in the caption (spam flags); the slide tags carry the handles
+    assert "Comment MAP" in ig["text"] and "@" not in ig["text"] and "@" not in tt["text"]
+    assert "http" not in (ig.get("first_comment") or "") and ".com" not in (e.get("first_comment") or "")
     assert not any(a["image"].get("metadata", {}).get("userTags") for a in tt["assets"])
     # map data changes after queueing: revoice rebuilds it
     real = weekend.load_spots
@@ -128,3 +133,13 @@ def test_caption_mentions_each_handle_once_and_at_most_20():
         return
     at = re.findall(r"@[\w.]+", post["caption"])
     assert len(at) == len(set(at)) and len(at) <= 20
+
+
+def test_first_comment_has_no_links():
+    import re
+    post = weekend.build(config.load(), FRI)
+    if post is None:
+        return
+    assert not re.search(r"https?://|\b[\w-]+\.(?:com|org|net|farm|market|gov)\b", post["first_comment"])
+    assert post["mentions"]                                   # handles still go on the slides
+

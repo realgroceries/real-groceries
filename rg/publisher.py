@@ -7,6 +7,7 @@ be told to fail on purpose so the failure paths get exercised.
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
 import re
 import os
@@ -133,6 +134,27 @@ def tiktok_text(manifest: dict) -> str:
     return "\n\n".join(p for p in parts if p).strip()[:2200]
 
 
+def _iso(t: dt.datetime) -> str:
+    return t.astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def _norm(text: str) -> str:
+    return " ".join((text or "").split())
+
+
+def match_live_copy(nodes: list[dict], text: str, start: dt.datetime, end: dt.datetime,
+                    exclude: str | None = None) -> dict | None:
+    want = _norm(text)
+    for n in nodes:
+        when = n.get("sentAt") or n.get("dueAt")
+        if not (n.get("externalLink") and when) or n.get("id") == exclude:
+            continue
+        t = dt.datetime.fromisoformat(when.replace("Z", "+00:00"))
+        if start <= t <= end and _norm(n.get("text")) == want:
+            return n
+    return None
+
+
 class BufferClient:
     def __init__(self, api_key: str | None = None):
         self.key = api_key or os.environ.get("BUFFER_API_KEY")
@@ -180,6 +202,28 @@ class BufferClient:
             n = e["node"]
             if n["dueAt"] and n["dueAt"][:16] == due_at[:16] and n["text"].strip() == text.strip():
                 return n
+        return None
+
+    def find_live_copy(self, org_id: str | None, channel_id: str, text: str, after: str,
+                       window_min: int = 120, exclude: str | None = None) -> dict | None:
+        """A sent post on this channel with the same caption, published within window_min of `after`.
+
+        Instagram sometimes answers Buffer's publish call with "flagged this post as potential spam"
+        and publishes the post anyway; Buffer then lists it as a separate post (via "network") with
+        the permalink, while the scheduled one stays in "error" (Dec 8-9, 2026)."""
+        q = """query($input: PostsInput!) { posts(first: 40, input: $input) {
+              edges { node { id status dueAt sentAt text externalLink } } } }"""
+        start = dt.datetime.fromisoformat(after.replace("Z", "+00:00")) - dt.timedelta(minutes=10)
+        end = start + dt.timedelta(minutes=window_min + 10)
+        base = {"organizationId": org_id, "filter": {"channelIds": [channel_id], "status": ["sent"]}}
+        tries = [dict(base, filter=dict(base["filter"], dueAt={"start": _iso(start), "end": _iso(end)})),
+                 dict(base, sort=[{"field": "dueAt", "direction": "desc"}]), base]
+        for inp in tries:
+            try:
+                edges = self._gql(q, {"input": inp})["posts"]["edges"]
+            except PublishError:
+                continue
+            return match_live_copy([e["node"] for e in edges], text, start, end, exclude)
         return None
 
     def ids(self) -> list[dict]:
@@ -230,6 +274,11 @@ class FakeBuffer:
 
     def delete(self, post_id):
         self.queue.pop(post_id, None)
+
+    def find_live_copy(self, org_id, channel_id, text, after, window_min=120, exclude=None):
+        start = dt.datetime.fromisoformat(after.replace("Z", "+00:00")) - dt.timedelta(minutes=10)
+        return match_live_copy(list(self.queue.values()), text, start,
+                               start + dt.timedelta(minutes=window_min + 10), exclude)
 
     def mark_sent(self, post_id):
         p = self.queue[post_id]

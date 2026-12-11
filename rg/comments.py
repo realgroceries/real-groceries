@@ -157,7 +157,7 @@ class IG:
     def media(self, since: dt.datetime) -> list[dict]:
         self.me()
         path = "me/media" if not self.facebook else f"{self.user_id}/media"
-        out, res = [], self._req("GET", path, {"fields": "id,permalink,timestamp,comments_count", "limit": 50})
+        out, res = [], self._req("GET", path, {"fields": "id,caption,permalink,timestamp,comments_count", "limit": 50})
         while True:
             for m in res.get("data", []):
                 if dt.datetime.fromisoformat(m["timestamp"].replace("+0000", "+00:00")) < since:
@@ -359,6 +359,37 @@ def cta_old_posts(live: bool, ig: IG | None = None, text: str | None = None,
         posted.append(m["id"])
     if posted and live:
         _save("cta_comments.json", done)
+    return posted
+
+
+def first_comments_for_recovered(live: bool, ig: IG | None = None, now: dt.datetime | None = None) -> list[str]:
+    """Post the sources first comment on posts that went live although Buffer showed an error.
+
+    Buffer only adds the first comment to posts it knows it published, so when Instagram flags a
+    post as "potential spam" but publishes it anyway (pipeline.confirm marks it first_comment_pending),
+    the sources comment never appears. Recorded in data/inbox/first_comments.json."""
+    from .ledger import Ledger
+    from .config import ROOT
+    pending = {k: e for k, e in Ledger(live).entries.items()
+               if e.get("first_comment_pending") and e.get("permalink") and e.get("manifest")}
+    done = _load("first_comments.json")
+    todo = {k: e for k, e in pending.items() if k not in done}
+    if not todo:
+        return []
+    now = now or dt.datetime.now(dt.timezone.utc)
+    ig = ig or IG()
+    by_link = {(m.get("permalink") or "").rstrip("/"): m for m in ig.media(now - dt.timedelta(days=7))}
+    posted = []
+    for key, e in todo.items():
+        m = by_link.get(e["permalink"].rstrip("/"))
+        text = (json.loads((ROOT / e["manifest"]).read_text()).get("first_comment") or "").strip()
+        if not m or not text:
+            continue
+        cid = ig.comment(m["id"], text).get("id") if live else "dry_run"
+        done[key] = {"media_id": m["id"], "comment_id": cid, "at": now.isoformat(timespec="seconds")}
+        posted.append(key)
+    if posted and live:
+        _save("first_comments.json", done)
     return posted
 
 
