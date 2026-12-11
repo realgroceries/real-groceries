@@ -1271,3 +1271,80 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-10T20:07:05+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,published,6b1a8ce3087961fbf2a7a389,,https://www.instagram.com/p/Dgx3JVEiUm7/,,,
 2026-12-10T20:07:06+00:00,live,2026-12-10,S3,story-new:v11-chicken-cuts-prices,,,published,6b13a5dceaa13026b6426909,,https://www.instagram.com/stories/realgroceries/4049263210914144118,,,
 2026-12-11T04:14:28+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,tiktok_published,6b1a8ce308f0356dba3f2707,,https://tiktok.com/@realgroceries/video/7717891440684125454,,,
+2026-12-11T11:20:21+00:00,live,2026-12-11,W,wknd-2026-12-12,,,revoice_marked,6b1a8cecaa3309b93bf323df,,,,,calendar now has wknd-2026-12-12 (map data changed)
+2026-12-11T11:20:23+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,revoice_marked,6b1a8cf36f08c9d998708386,,,,,calendar now has c10-dont-wash-turkey (slides changed)
+2026-12-11T11:20:26+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,revoice_marked,6b1a8cf817557ea6e97280d1,,,,,calendar now has c11-cold-water-thaw (slides changed)
+2026-12-11T11:20:28+00:00,live,2026-12-14,C,c12-two-hour-rule,,,revoice_marked,6b1a8cff6f08c9d998708662,,,,,calendar now has c12-two-hour-rule (slides changed)
+2026-12-11T11:20:31+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_marked,6b1a8d0508f0356dba3f2d1f,,,,,calendar now has c13-leftovers-four-days (slides changed)
+2026-12-11T11:20:33+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_marked,6b1a8d0caa3309b93bf329e2,,,,,calendar now has c14-thermometer-spots (slides changed)
+2026-12-11T11:20:36+00:00,live,2026-12-17,C,c15-stuffing-inside,,,revoice_marked,6b1a8d1266e1be5098ecf248,,,,,calendar now has c15-stuffing-inside (slides changed)
+2026-12-11T11:20:36+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:36+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:36+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:36+00:00,live,2026-12-11,W,wknd-2026-12-12,carousel,weekend,prepared,,2026-12-11T15:00:00.000Z,,Where to buy local food in Austin this weekend,207b079201f01712,
+2026-12-11T11:20:37+00:00,live,2026-12-12,A,r03-coffee-whole-foods,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:37+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:37+00:00,live,2026-12-12,C,c10-dont-wash-turkey,carousel,smart_tip,prepared,,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,df10c8606dee8554,
+2026-12-11T11:20:37+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:37+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:38+00:00,live,2026-12-13,C,c11-cold-water-thaw,carousel,smart_tip,prepared,,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,0a98c8a3801a95e3,
+2026-12-11T11:20:38+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:38+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:39+00:00,live,2026-12-14,C,c12-two-hour-rule,carousel,smart_tip,prepared,,2026-12-15T00:00:00.000Z,,2 hours on the table,5f5aab18c5609163,
+2026-12-11T11:20:39+00:00,live,2026-12-15,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:39+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:40+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,prepared,,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-11T11:20:40+00:00,live,2026-12-15,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-11T11:20:40+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:40+00:00,live,2026-12-16,B,e01-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:40+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,prepared,,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-11T11:20:41+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:41+00:00,live,2026-12-17,B,v16-inside-gatorade,,,skip_already_handled,,,,,,scheduled
+2026-12-11T11:20:41+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,prepared,,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-11T11:21:11+00:00,live,2026-12-18,A,d06a-natural-label,reel,label_breakdown,prepared,,2026-12-18T12:00:00.000Z,,'Natural' is about ingredients,e26e21b3f08af24e,
+2026-12-11T11:21:14+00:00,live,2026-12-18,B,v23-grocery-wrapped,carousel,smart_tip,prepared,,2026-12-19T03:00:00.000Z,,"Your 2026 grocery bill, wrapped",ab8432473f6f555c,
+2026-12-11T11:21:14+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,prepared,,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-11T11:21:15+00:00,live,2026-12-18,W,wknd-2026-12-19,carousel,weekend,prepared,,2026-12-18T15:00:00.000Z,,Open this weekend around Austin,e48c77c4114828e9,
+2026-12-11T11:21:15+00:00,live,2026-12-18,S1,story-reel:d06a-natural-label,story,,prepared,,2026-12-18T12:20:00.000Z,,,,
+2026-12-11T11:21:15+00:00,live,2026-12-18,S2,story-teaser:v23-grocery-wrapped,story,,prepared,,2026-12-18T13:30:00.000Z,,,,
+2026-12-11T11:21:15+00:00,live,2026-12-18,S3,story-new:v23-grocery-wrapped,story,,prepared,,2026-12-19T03:10:00.000Z,,,,
+2026-12-11T11:22:08+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,,,skip_duplicate,6b1a8ce7aa3309b93bf323d5,,,,,already in Buffer
+2026-12-11T11:22:08+00:00,live,2026-12-11,B,v17-swaps-heb,,,skip_duplicate,6b1a8ce917557ea6e9727991,,,,,already in Buffer
+2026-12-11T11:22:08+00:00,live,2026-12-11,C,c09-no-antibiotics,,,skip_duplicate,6b1a8ceb17557ea6e9727996,,,,,already in Buffer
+2026-12-11T11:22:09+00:00,live,2026-12-11,W,wknd-2026-12-12,,,revoice_replaced,6b1a8cecaa3309b93bf323df,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:09+00:00,live,2026-12-11,W,wknd-2026-12-12,carousel,weekend,scheduled,6b1bdce1baead1aa1bff9636,2026-12-11T15:00:00.000Z,,Where to buy local food in Austin this weekend,207b079201f01712,
+2026-12-11T11:22:09+00:00,live,2026-12-11,W,wknd-2026-12-12,,,tiktok_scheduled,6b1bdce1baead1aa1bff9645,2026-12-11T16:00:00.000Z,,,,
+2026-12-11T11:22:10+00:00,live,2026-12-12,A,r03-coffee-whole-foods,,,skip_duplicate,6b1a8cef6f08c9d9987082a9,,,,,already in Buffer
+2026-12-11T11:22:10+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_duplicate,6b1a8cf1087961fbf2a7a63c,,,,,already in Buffer
+2026-12-11T11:22:10+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,revoice_replaced,6b1a8cf36f08c9d998708386,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:10+00:00,live,2026-12-12,C,c10-dont-wash-turkey,carousel,smart_tip,scheduled,6b1bdce27b7f7683b5f92154,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,df10c8606dee8554,
+2026-12-11T11:22:10+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_duplicate,6b16221933eb5c4cdc676141,,,,,already in Buffer
+2026-12-11T11:22:10+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_duplicate,6b1a8cf617557ea6e9727fa6,,,,,already in Buffer
+2026-12-11T11:22:11+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,revoice_replaced,6b1a8cf817557ea6e97280d1,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:11+00:00,live,2026-12-13,C,c11-cold-water-thaw,carousel,smart_tip,scheduled,6b1bdce37b7f7683b5f92155,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,0a98c8a3801a95e3,
+2026-12-11T11:22:11+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,skip_duplicate,6b1a8cfa087961fbf2a7a93e,,,,,already in Buffer
+2026-12-11T11:22:11+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,skip_duplicate,6b1a8cfbaa3309b93bf328bf,,,,,already in Buffer
+2026-12-11T11:22:12+00:00,live,2026-12-14,C,c12-two-hour-rule,,,revoice_replaced,6b1a8cff6f08c9d998708662,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:12+00:00,live,2026-12-14,C,c12-two-hour-rule,carousel,smart_tip,scheduled,6b1bdce494a7ff696d733b47,2026-12-15T00:00:00.000Z,,2 hours on the table,5f5aab18c5609163,
+2026-12-11T11:22:12+00:00,live,2026-12-15,A,e05-pack-date-reel,,,skip_duplicate,6b193d4f76780be08da84adf,,,,,already in Buffer
+2026-12-11T11:22:12+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,skip_duplicate,6b1a8d04087961fbf2a7a94e,,,,,already in Buffer
+2026-12-11T11:22:12+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_replaced,6b1a8d0508f0356dba3f2d1f,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:13+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,scheduled,6b1bdce5829a22c579ac37e0,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-11T11:22:13+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_duplicate,6b193d526d02bc7ff130e5c7,,,,,already in Buffer
+2026-12-11T11:22:13+00:00,live,2026-12-16,B,e01-pack-date,,,skip_duplicate,6b1a8d0a087961fbf2a7aa6f,,,,,already in Buffer
+2026-12-11T11:22:13+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_replaced,6b1a8d0caa3309b93bf329e2,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:14+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,scheduled,6b1bdce6baead1aa1bff9651,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-11T11:22:14+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,skip_duplicate,6b1a8d0f17557ea6e9728f2b,,,,,already in Buffer
+2026-12-11T11:22:14+00:00,live,2026-12-17,B,v16-inside-gatorade,,,skip_duplicate,6b1a8d10087961fbf2a7aa76,,,,,already in Buffer
+2026-12-11T11:22:14+00:00,live,2026-12-17,C,c15-stuffing-inside,,,revoice_replaced,6b1a8d1266e1be5098ecf248,,,,,old-voice post removed; new render queued next
+2026-12-11T11:22:14+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,scheduled,6b1bdce694a7ff696d733b49,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-11T11:22:15+00:00,live,2026-12-17,S1,story-reel:f02-just-labels-hormones-gluten,story,,scheduled,6b1bdce7829a22c579ac37eb,,,,,
+2026-12-11T11:22:15+00:00,live,2026-12-17,S2,story-teaser:v16-inside-gatorade,story,,scheduled,6b1bdce7e028284d39984bfc,,,,,
+2026-12-11T11:22:16+00:00,live,2026-12-17,S3,story-new:v16-inside-gatorade,story,,scheduled,6b1bdce7e028284d39984bfd,,,,,
+2026-12-11T11:22:16+00:00,live,2026-12-18,A,d06a-natural-label,reel,label_breakdown,scheduled,6b1bdce8baead1aa1bff965e,2026-12-18T12:00:00.000Z,,'Natural' is about ingredients,e26e21b3f08af24e,
+2026-12-11T11:22:17+00:00,live,2026-12-18,A,d06a-natural-label,,,tiktok_scheduled,6b1bdce9b3df1db4e3f797fe,2026-12-19T00:00:00.000Z,,,,
+2026-12-11T11:22:17+00:00,live,2026-12-18,B,v23-grocery-wrapped,carousel,smart_tip,scheduled,6b1bdce994a7ff696d733ba0,2026-12-19T03:00:00.000Z,,"Your 2026 grocery bill, wrapped",ab8432473f6f555c,
+2026-12-11T11:22:18+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,tiktok_scheduled,6b1bdce9829a22c579ac3819,2026-12-19T03:00:00.000Z,,,,
+2026-12-11T11:22:18+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,scheduled,6b1bdcea829a22c579ac381b,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-11T11:22:19+00:00,live,2026-12-18,W,wknd-2026-12-19,carousel,weekend,scheduled,6b1bdceb7b7f7683b5f92179,2026-12-18T15:00:00.000Z,,Open this weekend around Austin,e48c77c4114828e9,
+2026-12-11T11:22:19+00:00,live,2026-12-18,W,wknd-2026-12-19,,,tiktok_scheduled,6b1bdceb94a7ff696d733ba3,2026-12-18T16:00:00.000Z,,,,
