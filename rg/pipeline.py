@@ -677,7 +677,28 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
     stories.schedule(cfg, date, live, client)
 
 
-def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: int = 30) -> None:
+def _live_copy(cfg, client, org_id, e) -> dict | None:
+    """The Instagram post that went live although Buffer shows this one as failed, if any."""
+    if e.get("channel", "instagram") != "instagram" or not hasattr(client, "find_live_copy"):
+        return None
+    try:
+        text = load_manifest(e["manifest"])["caption"]
+        return client.find_live_copy(org_id, cfg.get("buffer_channel_id") or "dry-channel", text,
+                                     e["due_at_utc"], exclude=e.get("buffer_id"))
+    except (PublishError, KeyError, OSError, ValueError):
+        return None
+
+
+def _mark_recovered(ledger, key, e, copy, error) -> None:
+    ledger.put(key, state="published", permalink=copy["externalLink"], sent_at=copy.get("sentAt"),
+               live_buffer_id=copy["id"], buffer_error=error, first_comment_pending=True)
+    ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="published",
+               buffer_id=copy["id"], permalink=copy["externalLink"],
+               detail=f"Buffer showed an error ({error}) but Instagram published it")
+
+
+def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: int = 30,
+            org_id: str | None = None) -> None:
     """After posting time: verify publication, record the permalink, alert on problems."""
     ledger = Ledger(live)
     now = now or dt.datetime.now(dt.timezone.utc)
@@ -685,6 +706,14 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
     stories.poll_reminders(cfg, live, now)
     ledger = Ledger(live)
     for key, e in list(ledger.entries.items()):
+        # A post marked failed in the last 3 days may still have gone live (see _live_copy).
+        if e.get("state") == "failed" and e.get("due_at_utc") and e.get("buffer_id") and e.get("manifest"):
+            due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
+            if now - due < dt.timedelta(days=3):
+                copy = _live_copy(cfg, client, org_id, e)
+                if copy:
+                    _mark_recovered(ledger, key, e, copy, e.get("error"))
+                    continue
         if e.get("tiktok_id") and not e.get("tiktok_permalink") and e.get("due_at_utc"):
             if now >= dt.datetime.fromisoformat((e.get("tiktok_due_utc") or e["due_at_utc"]).replace("Z", "+00:00")):
                 try:
@@ -717,6 +746,8 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
             ledger.put(key, state="published", permalink=p.get("externalLink"), sent_at=p.get("sentAt"))
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="published",
                        buffer_id=e["buffer_id"], permalink=p.get("externalLink"))
+        elif p["status"] == "error" and (copy := _live_copy(cfg, client, org_id, e)):
+            _mark_recovered(ledger, key, e, copy, (p.get("error") or {}).get("message"))
         elif p["status"] == "error":
             ledger.put(key, state="failed", error=(p.get("error") or {}).get("message"))
             alerts.send("Post failed", f"{key} ({e['post_id']}) failed in Buffer: {(p.get('error') or {}).get('message')}",

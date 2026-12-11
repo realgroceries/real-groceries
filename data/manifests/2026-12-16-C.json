@@ -3,7 +3,7 @@
  "date": "2026-12-16",
  "slot": "C",
  "post_id": "c14-thermometer-spots",
- "format": "reel",
+ "format": "carousel",
  "series": "smart_tip",
  "topic": "Where to put the thermometer in a turkey",
  "hook_index": 0,
@@ -31,49 +31,43 @@
   }
  ],
  "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS: cook turkey to 165\u00b0F. Check the thickest part of the breast, the innermost wing and the innermost thigh, without touching bone.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
- "kind": "reel",
- "ai_voice": true,
+ "kind": "carousel",
+ "ai_voice": false,
  "first_comment": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.",
  "cta": "Follow for more grocery tips.",
- "beats": [
+ "beats": null,
+ "slides": [
   {
-   "visual": "title",
-   "say": "",
-   "screen": "",
+   "type": "cover",
+   "title": "",
    "sub": "Where to put the thermometer in a turkey"
   },
   {
-   "visual": "fact",
-   "kicker": "Target",
-   "screen": "165\u00b0F",
-   "say": "USDA's safe temperature for turkey is one sixty-five."
+   "type": "text",
+   "title": "Target: 165\u00b0F"
   },
   {
-   "visual": "fact",
-   "kicker": "Spot 1",
-   "screen": "Thickest part of the breast",
-   "say": "Check the thickest part of the breast."
+   "type": "text",
+   "title": "Spot 1: Thickest part of the breast",
+   "body": "Check the thickest part of the breast."
   },
   {
-   "visual": "fact",
-   "kicker": "Spot 2 and 3",
-   "screen": "Innermost wing and thigh",
-   "say": "Then the innermost part of the wing and the thigh."
+   "type": "text",
+   "title": "Spot 2 and 3: Innermost wing and thigh",
+   "body": "Then the innermost part of the wing and the thigh."
   },
   {
-   "visual": "fact",
-   "kicker": "Tip",
-   "screen": "Don't touch the bone",
-   "say": "Keep the thermometer off the bone."
+   "type": "text",
+   "title": "Tip: Don't touch the bone",
+   "body": "Keep the thermometer off the bone.",
+   "source": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026."
   },
   {
-   "visual": "cta",
-   "screen": "Send this to whoever's cooking",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Send this to whoever's cooking."
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
   }
  ],
- "slides": null,
  "sources": [
   {
    "id": "fsis",
@@ -92,30 +86,25 @@
  "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-06.jpg"
  ],
  "due_at_utc": "2026-12-16T18:00:00.000Z",
- "content_hash": "7832f81dff075232",
+ "content_hash": "2d8592612f7fe246",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-elkdnRe2-m4.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/cover.jpg",
-  "seconds": 19.2,
-  "thumbnail_offset_ms": 500,
-  "length_ok": false,
-  "voice_engine": "elevenlabs",
-  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:9992621",
-   "1": "pixabay:1850464",
-   "2": "pixabay:7357413",
-   "3": "pixabay:7761505",
-   "4": "pixabay:10572103"
-  },
-  "photo_search": true,
-  "music": "bed-04.mp3",
-  "style": "m4"
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/C/c14-thermometer-spots-06.jpg"
+  ]
  }
 }

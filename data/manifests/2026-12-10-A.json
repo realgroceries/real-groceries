@@ -2,178 +2,140 @@
  "key": "2026-12-10:A",
  "date": "2026-12-10",
  "slot": "A",
- "post_id": "v03-four-label-myths",
+ "post_id": "r01-chicken-4-stores",
  "format": "reel",
- "series": "label_breakdown",
- "topic": "Four more grocery label myths, corrected with USDA sources",
+ "series": "smart_tip",
+ "topic": "Chicken breast per lb at 4 Austin stores: $2.23 to $6.99",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "Four grocery labels that fool a lot of people. Number two is sneaky.",
-  "screen": "4 label myths in 30 seconds"
+  "say": "Chicken breast in Austin... two twenty-three, or six ninety-nine a pound.",
+  "screen": "Chicken: $2.23 or $6.99/lb"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "Four grocery labels that fool a lot of people. Number two is sneaky.",
-   "screen": "4 label myths in 30 seconds"
-  },
-  {
-   "style": "myth",
-   "say": "'Fresh' chicken doesn't mean what you think.",
-   "screen": "'Fresh' isn't what you think"
+   "say": "Chicken breast in Austin... two twenty-three, or six ninety-nine a pound.",
+   "screen": "Chicken: $2.23 or $6.99/lb"
   },
   {
    "style": "question",
-   "say": "How many of these did you believe?",
-   "screen": "How many did you believe?"
+   "say": "Why is chicken $2.23 a pound at one Austin store and $6.99 at another?",
+   "screen": "$2.23 or $6.99 a pound?"
+  },
+  {
+   "style": "local",
+   "say": "I priced chicken breast at four Austin stores.",
+   "screen": "Chicken at 4 Austin stores"
   }
  ],
- "caption": "Four label myths, corrected:\n1. Cage-free hens roam inside a barn; outdoor access isn't required (USDA AMS).\n2. 'Fresh' poultry has never been below 26\u00b0F (FSIS).\n3. Since Jan 1, 2026, 'Product of USA' on meat, poultry and eggs means born, raised, slaughtered and processed in the US (FSIS).\n4. 'Best if Used By' is about flavor or quality, not safety (FSIS).\n\nDid you think it was TRUE or FALSE? Comment before you scroll.\nComment the number that got you.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBoneless skinless chicken breast, cheapest regular pack per lb, read on each store's site with the Austin store selected (Dec 8, 2026):\n\nWalmart E Ben White $2.23 (Rollback)\nH-E-B South Congress $4.29\nWhole Foods East Austin $5.99\nCentral Market North Lamar $6.99 (air-chilled)\n\nWhere do you buy chicken, and what do you pay?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Sources: USDA AMS shell egg Q&A; FSIS Meat and Poultry Labeling Terms; Federal Register Mar 18, 2024; FSIS Food Product Dating. Checked Dec 2 to 3, 2026.",
- "cta": "Did you think it was TRUE or FALSE? Comment before you scroll.\nComment the number that got you.",
+ "first_comment": "Sources: walmart.com, heb.com, wholefoodsmarket.com and centralmarket.com with the Austin store selected, Dec 8, 2026. Same numbers as our weekly basket tracker.",
+ "cta": "Where do you buy chicken, and what do you pay?",
  "beats": [
   {
-   "visual": "slide",
+   "visual": "title",
    "say": "",
    "screen": "",
-   "slide": {
-    "type": "photo_title",
-    "title": "",
-    "sub": "Corrected with USDA sources",
-    "photo_query": "supermarket"
-   }
+   "sub": "Boneless skinless breast, per pound"
   },
   {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "Cage-free hens go outside",
-    "fact": "Cage-free hens roam inside the barn. Outdoor access isn't required.",
-    "myth_query": "hens farm",
-    "fact_query": "chicken barn",
-    "source": "USDA AMS shell egg Q&A"
-   },
-   "say": "One. Cage-free? Inside a barn. They never have to go outside."
+   "visual": "bars",
+   "screen": "Per lb, cheapest regular pack",
+   "data": [
+    {
+     "label": "Walmart, E Ben White",
+     "value": 2.23,
+     "hi": true
+    },
+    {
+     "label": "H-E-B, South Congress",
+     "value": 4.29
+    },
+    {
+     "label": "Whole Foods, East Austin",
+     "value": 5.99
+    },
+    {
+     "label": "Central Market, N Lamar",
+     "value": 6.99
+    }
+   ],
+   "source": "Store sites, Austin stores selected, Dec 8, 2026",
+   "say": "So I looked up chicken breast at four Austin stores... Walmart? Two twenty-three a pound. Central Market? Six ninety-nine."
   },
   {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "\"Fresh\" chicken was packed today",
-    "fact": "\"Fresh\" means it was never below 26\u00b0F.",
-    "myth_query": "raw chicken",
-    "fact_query": "thermometer",
-    "source": "USDA FSIS, Meat and Poultry Labeling Terms"
-   },
-   "say": "Two. Fresh chicken. It just means it never went below twenty-six degrees. Nothing about when it was packed."
-  },
-  {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "\"Product of USA\" just means packed here",
-    "fact": "Since 2026: born, raised, slaughtered and processed in the US.",
-    "myth_query": "meat counter",
-    "fact_query": "cattle ranch",
-    "source": "USDA FSIS final rule, Mar 18, 2024"
-   },
-   "say": "Three. Product of USA on meat? As of 2026, it means born, raised, slaughtered and processed here. All of it."
-  },
-  {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "Best if Used By is a safety date",
-    "fact": "It's about best flavor or quality, not safety.",
-    "myth_query": "food packaging",
-    "fact_query": "refrigerator food",
-    "source": "USDA FSIS, Food Product Dating"
-   },
-   "say": "And four. Best if used by. That's flavor and quality... not safety."
+   "visual": "fact",
+   "screen": "Over 3x the price",
+   "sub": "Walmart's was a Rollback. Central Market's is air-chilled.",
+   "say": "That's more than three times the price. Walmart's was on Rollback... and Central Market's is air-chilled."
   },
   {
    "visual": "cta",
-   "screen": "Which one got you?",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Okay, which number got you?"
+   "screen": "Where do you buy chicken?",
+   "sub": "Tell us in the comments",
+   "say": "So... where do you buy yours?"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "cf",
-   "text": "Cage-free: indoors, no outdoor requirement",
-   "type": "definition",
+   "id": "chicken",
+   "text": "Chicken breast per lb: Walmart $2.23, H-E-B $4.29, Whole Foods $5.99, Central Market $6.99",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
-    }
-   ]
-  },
-  {
-   "id": "fresh",
-   "text": "'Fresh' poultry never below 26F",
-   "type": "definition",
-   "sources": [
+     "url": "https://www.walmart.com/ip/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-2-75-7-0-lb-Tray/27935840",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "Walmart E Ben White Supercenter online listing, Austin store selected, 2026-12-08: Freshness Guaranteed Boneless Skinless Chicken Breasts, tray, $2.23/lb (Rollback)"
+    },
     {
-     "url": "https://www.fsis.usda.gov/es/node/3311",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
-    }
-   ]
-  },
-  {
-   "id": "pusa",
-   "text": "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026",
-   "type": "definition",
-   "sources": [
+     "url": "https://www.heb.com/product-detail/h-e-b-natural-boneless-chicken-breasts-avg-1-39-lbs/2231854",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "H-E-B SoCo online listing, Austin store selected, 2026-12-08: H-E-B Natural Boneless Chicken Breasts, Avg. 1.39 lbs, $4.29/lb"
+    },
     {
-     "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS final rule, Mar 18, 2024: 'Product of USA' and 'Made in the USA' on meat, poultry and egg products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026"
-    }
-   ]
-  },
-  {
-   "id": "bibu",
-   "text": "Best if Used By = quality, not safety",
-   "type": "definition",
-   "sources": [
+     "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-365-by-whole-foods-market-boneless-skinless-chicken-breast-b0787tjrc2",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "Whole Foods East Austin (pickup) online listing, Austin store selected, 2026-12-08: 365 Boneless Skinless Chicken Breast $5.99/lb"
+    },
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+     "url": "https://www.centralmarket.com/product/central-market-air-chilled-boneless-skinless-chicken-breast/1588746",
+     "checked": "2026-12-08",
+     "kind": "retailer_listing",
+     "evidence": "Central Market North Lamar online listing, Austin store selected, 2026-12-08: Central Market Air-Chilled Boneless Skinless Chicken Breast $6.99/lb"
     }
    ]
   }
  ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/r01-chicken-4-stores-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-10T15:00:00.000Z",
- "content_hash": "5ad4b04a64b9aa72",
+ "content_hash": "74f4edcb0001d26f",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/v03-four-label-myths-elkdnRe2-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/r01-chicken-4-stores-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/A/cover.jpg",
-  "seconds": 33.5,
+  "seconds": 25.7,
   "thumbnail_offset_ms": 500,
   "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
-  "photos": {},
+  "photos": {
+   "0": "pixabay:3070851",
+   "2": "pixabay:19648"
+  },
   "photo_search": true,
   "music": "bed-04.mp3",
   "style": "m4"

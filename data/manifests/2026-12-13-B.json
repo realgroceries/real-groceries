@@ -30,7 +30,7 @@
    "screen": "Sandwich bread, one bowl per ingredient"
   }
  ],
- "caption": "Wonder Classic White lists 15 ingredients (counting \"dough conditioners\" as one, though it can mean any of 11): enriched flour, water, sugar, yeast, then 2% or less of calcium carbonate, wheat gluten, soybean oil, salt, dough conditioners, vinegar, monocalcium phosphate, citric acid, vitamin D3, soy lecithin, calcium propionate.\nA basic homemade loaf is flour, water, yeast and salt.\n\nBowls are drawn illustrations, one per ingredient, in label order.\n\nComment what we should put in bowls next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nWonder Classic White lists 15 ingredients (counting \"dough conditioners\" as one, though it can mean any of 11): enriched flour, water, sugar, yeast, then 2% or less of calcium carbonate, wheat gluten, soybean oil, salt, dough conditioners, vinegar, monocalcium phosphate, citric acid, vitamin D3, soy lecithin, calcium propionate.\nA basic homemade loaf is flour, water, yeast and salt.\n\nBowls are drawn illustrations, one per ingredient, in label order.\n\nComment what we should put in bowls next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
  "first_comment": "Source: Wonder Classic White 20 oz ingredient list as shown on a grocery listing (Wegmans), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
@@ -38,10 +38,9 @@
  "beats": null,
  "slides": [
   {
-   "type": "photo_title",
-   "title": "",
-   "sub": "Every ingredient in its own bowl",
-   "photo_query": "white bread loaf"
+   "type": "gen_photo",
+   "photo": "store-vs-homemade-white-loaf",
+   "sub": "Every ingredient in its own bowl"
   },
   {
    "type": "bowls",
@@ -127,6 +126,8 @@
    ]
   }
  ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-01.jpg",
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-02.jpg",
@@ -135,7 +136,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/B/v14-bowls-white-bread-05.jpg"
  ],
  "due_at_utc": "2026-12-14T03:30:00.000Z",
- "content_hash": "28f86b7d06954552",
+ "content_hash": "61ffc2e3e2614fe3",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

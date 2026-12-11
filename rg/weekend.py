@@ -174,7 +174,7 @@ def pick(cfg: dict, friday: dt.date, spots: list[dict] | None = None) -> dict:
     return out
 
 
-MAX_CAPTION_MENTIONS = 20
+MAX_CAPTION_MENTIONS = 20  # Instagram's hard limit; weekend.caption_mentions picks how many we use (default 0)
 
 
 def _rows(group: list[dict], handles: dict) -> list[dict]:
@@ -239,11 +239,14 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
          "screen": "Where to buy local food in Austin this weekend"},
     ]
     week = friday.isocalendar()[1]
+    # Dec 10, 2026: Instagram flagged carousels as "potential spam"; mass @mentions and links are on
+    # Buffer's list of spam triggers. The slide user tags still tag (and notify) every spot.
+    cap_mentions = min(MAX_CAPTION_MENTIONS, int(w.get("caption_mentions", 0)))
 
     def line(r, where=True, seen=None):
-        # Each handle once per caption, at most MAX_CAPTION_MENTIONS: Instagram refuses more than 20 @s.
+        # Each handle once per caption, at most cap_mentions.
         h = ""
-        if r.get("ig") and seen is not None and r["ig"] not in seen and len(seen) < MAX_CAPTION_MENTIONS:
+        if r.get("ig") and seen is not None and r["ig"] not in seen and len(seen) < cap_mentions:
             seen.add(r["ig"])
             h = f" @{r['ig']}"
         w = f", {r['where']}" if where else ""
@@ -281,7 +284,6 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
             dropped += 1
         caption = "\n".join([f"Open this weekend around Austin, {span}."] + lines
                              + ["", f"Plus {dropped} more on the slides and our free map.", warn])
-    sources = sorted({s["src"] for s in got["sat"] + got["sun"] if s["id"] in shown_ids})
     claims = [{"id": f"hours-{s['id']}", "text": f"{s['name']} open {hours(s)}", "type": "general",
                "sources": [{"url": s["src"], "checked": s["checked"], "kind": "market_organizer",
                             "evidence": f"{s['name']}: {hours(s)} per its own page"}]}
@@ -300,9 +302,11 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
         "cta": "Want every day, not just the weekend? Comment MAP and we'll DM you our free market map. "
                "It's the link in our bio too.",
         "cta_keyword": "MAP",
+        # No links here: Instagram treats URLs in a caption or first comment as spam. Every source
+        # link is on the map page (site/map/) and in the manifest's claims.
         "first_comment": "Sources: each market's own site, checked " + short_date(oldest)
-                         + ("" if oldest == checked else f" to {short_date(checked)}") + ". "
-                         + " ".join(u.replace("https://", "").replace("www.", "").rstrip("/") for u in sources),
+                         + ("" if oldest == checked else f" to {short_date(checked)}")
+                         + ". Each market's page is linked on our free map (link in bio).",
         "tiktok_text": "\n".join([f"Open this weekend around Austin: farmers markets and farm stands, {span}."]
                                  + body_tt + ["", warn,
                                               "#austin #atx #farmersmarket #austintx #shoplocal"])[:2200],

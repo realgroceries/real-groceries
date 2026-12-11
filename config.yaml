@@ -48,6 +48,7 @@ weekend:                # Friday "Open this weekend" post from the market-day ma
   max_age_days: 14      # a spot's hours must have been checked within this many days of the Sunday
   holiday_max_age_days: 7   # weekends touching Dec 24 - Jan 1
   min_spots: 4          # fewer fresh spots than this: no post that week, and an alert
+  caption_mentions: 0   # @handles in the caption (max 20). 0 since Dec 10, 2026: spam flags; slide tags still tag every spot
 basket:                 # weekly Austin grocery basket (rg/basket.py, site/basket/, docs/basket.md; Dec 8 2026)
   enabled: true         # adds slot K on basket weekday: Instagram carousel 11 AM + TikTok photo post noon
   weekday: tue          # prices are checked Sundays (scheduled task); the Monday 4 AM run queues Tuesday's post

@@ -3,7 +3,7 @@
  "date": "2026-12-15",
  "slot": "C",
  "post_id": "c13-leftovers-four-days",
- "format": "reel",
+ "format": "carousel",
  "series": "smart_tip",
  "topic": "How long holiday leftovers last",
  "hook_index": 0,
@@ -31,43 +31,38 @@
   }
  ],
  "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS: leftovers keep up to 4 days in the fridge, 2 to 6 months frozen for best quality. Reheat to 165\u00b0F.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
- "kind": "reel",
- "ai_voice": true,
+ "kind": "carousel",
+ "ai_voice": false,
  "first_comment": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.",
  "cta": "Follow for more grocery tips.",
- "beats": [
+ "beats": null,
+ "slides": [
   {
-   "visual": "title",
-   "say": "",
-   "screen": "",
+   "type": "cover",
+   "title": "",
    "sub": "How long holiday leftovers last"
   },
   {
-   "visual": "fact",
-   "kicker": "Fridge",
-   "screen": "Up to 4 days",
-   "say": "USDA says cooked leftovers are good in the fridge up to four days."
+   "type": "text",
+   "title": "Fridge: Up to 4 days",
+   "body": "USDA says cooked leftovers are good in the fridge up to four days."
   },
   {
-   "visual": "fact",
-   "kicker": "Freezer",
-   "screen": "2 to 6 months for best quality",
-   "say": "Frozen, they keep their best quality two to six months."
+   "type": "text",
+   "title": "Freezer: 2 to 6 months for best quality",
+   "body": "Frozen, they keep their best quality two to six months."
   },
   {
-   "visual": "fact",
-   "kicker": "Reheat",
-   "screen": "To 165\u00b0F",
-   "say": "Reheat leftovers to one sixty-five."
+   "type": "text",
+   "title": "Reheat: To 165\u00b0F",
+   "source": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026."
   },
   {
-   "visual": "cta",
-   "screen": "Send this to whoever's cooking",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Send this to whoever's cooking."
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
   }
  ],
- "slides": null,
  "sources": [
   {
    "id": "fsis",
@@ -86,29 +81,23 @@
  "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-elOF8ayc-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-05.jpg"
  ],
  "due_at_utc": "2026-12-15T21:00:00.000Z",
- "content_hash": "d6e5b41e8045c593",
+ "content_hash": "586849d6f7cf656e",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-elOF8ayc-m4.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/cover.jpg",
-  "seconds": 18.0,
-  "thumbnail_offset_ms": 500,
-  "length_ok": false,
-  "voice_engine": "elevenlabs",
-  "voice_id": "OF8aycveTXJGiYWzf5IN",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:7761505",
-   "1": "pixabay:839602",
-   "2": "pixabay:10572103",
-   "3": "pixabay:317497"
-  },
-  "photo_search": true,
-  "music": "bed-03.mp3",
-  "style": "m4"
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/C/c13-leftovers-four-days-05.jpg"
+  ]
  }
 }

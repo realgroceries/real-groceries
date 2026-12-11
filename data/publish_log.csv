@@ -1135,3 +1135,138 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-10T00:43:43+00:00,live,2026-12-09,B,v18-plates-under-2,,,tiktok_published,6b1472b5b4760ec00e12472a,,https://tiktok.com/@realgroceries/video/7717459289861934350,,,
 2026-12-10T00:43:44+00:00,live,2026-12-09,B,v18-plates-under-2,,,failed,6b1472b46f7991d6c5dd3bae,,,,,
 2026-12-10T00:43:44+00:00,live,2026-12-09,S3,story-new:v18-plates-under-2,,,published,6b1472b68f3fff7d728686bd,,https://www.instagram.com/stories/realgroceries/4048689394030313058,,,
+2026-12-10T05:23:33+00:00,live,2026-12-09,A,v05-guess-butter,,,tiktok_published,6b16220d214dac0209326217,,https://tiktok.com/@realgroceries/video/7717520474237897997,,,
+2026-12-10T11:24:10+00:00,live,2026-12-10,A,v03-four-label-myths,,,revoice_marked,6b162210214dac0209326361,,,,,calendar now has r01-chicken-4-stores
+2026-12-10T11:24:11+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,revoice_marked,6b13a5d9791eaf0af256444d,,,,,calendar now has v11-chicken-cuts-prices (slides changed)
+2026-12-10T11:24:12+00:00,live,2026-12-10,C,c08-fresh-chicken,,,revoice_marked,6b162211e32eb2caf20a7ccf,,,,,calendar now has c08-fresh-chicken (TikTok photo carousel)
+2026-12-10T11:24:13+00:00,live,2026-12-11,A,v04-wtf-organic-eggs,,,revoice_marked,6b1622131a952c2c3843a635,,,,,calendar now has r02-tortillas-heb-beats-walmart
+2026-12-10T11:24:14+00:00,live,2026-12-11,B,v17-swaps-heb,,,revoice_marked,6b1472b81c202fc1dc1e995d,,,,,calendar now has v17-swaps-heb (slides changed)
+2026-12-10T11:24:15+00:00,live,2026-12-11,C,c09-no-antibiotics,,,revoice_marked,6b162214214dac02093266b7,,,,,calendar now has c09-no-antibiotics (TikTok photo carousel)
+2026-12-10T11:24:15+00:00,live,2026-12-11,W,wknd-2026-12-12,,,revoice_marked,6b193d4b3f34dee2e8979e91,,,,,calendar now has wknd-2026-12-12 (map data changed)
+2026-12-10T11:24:16+00:00,live,2026-12-12,A,v20-guess-dinner-cost,,,revoice_marked,6b162216e32eb2caf20a8249,,,,,calendar now has r03-coffee-whole-foods
+2026-12-10T11:24:17+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,revoice_marked,6b13eb2eef6176db34eb7ed4,,,,,calendar now has v13-bowls-kraft-singles (slides changed)
+2026-12-10T11:24:18+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,revoice_marked,6b162218c54b0ff2c97add79,,,,,calendar now has c10-dont-wash-turkey (TikTok photo carousel)
+2026-12-10T11:24:20+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,revoice_marked,6b153ce1b4760ec00e6d48c2,,,,,calendar now has v14-bowls-white-bread (slides changed)
+2026-12-10T11:24:21+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,revoice_marked,6b16221b214dac020932691f,,,,,calendar now has c11-cold-water-thaw (TikTok photo carousel)
+2026-12-10T11:24:21+00:00,live,2026-12-14,A,d12a-brown-vs-white,,,revoice_marked,6b16918a3564661f451cd651,,,,,calendar now has r04-milk-same-gallon
+2026-12-10T11:24:22+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,revoice_marked,6b16aecd4f61affd2002709c,,,,,"calendar now has d12b-preorder-how-it-works (photo carousel, slideshows off)"
+2026-12-10T11:24:23+00:00,live,2026-12-14,C,c12-two-hour-rule,,,revoice_marked,6b16918b84562ca6f2e8c9a9,,,,,calendar now has c12-two-hour-rule (TikTok photo carousel)
+2026-12-10T11:24:24+00:00,live,2026-12-15,B,d13b-ask-sold-out,,,revoice_marked,6b17e0721c781cfeae6e3e74,,,,,calendar now has g01-clean-farm-haul
+2026-12-10T11:24:25+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_marked,6b17e0731c781cfeae6e3ec0,,,,,calendar now has c13-leftovers-four-days (TikTok photo carousel)
+2026-12-10T11:24:26+00:00,live,2026-12-16,B,d14b-free-guide,,,revoice_marked,6b193d53cc198646c066c944,,,,,calendar now has g02-clean-taco-math
+2026-12-10T11:24:28+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_marked,6b193d5476780be08da84c99,,,,,calendar now has c14-thermometer-spots (TikTok photo carousel)
+2026-12-10T11:24:59+00:00,live,2026-12-10,A,r01-chicken-4-stores,reel,smart_tip,prepared,,2026-12-10T15:00:00.000Z,,Chicken: $2.23 or $6.99/lb,74f4edcb0001d26f,
+2026-12-10T11:25:00+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,carousel,smart_tip,prepared,,2026-12-10T19:00:00.000Z,,Thighs 99¢/lb. Boneless thighs $4.99. Same bird.,75dec9115425ceca,
+2026-12-10T11:25:00+00:00,live,2026-12-10,C,c08-fresh-chicken,carousel,label_breakdown,prepared,,2026-12-10T15:00:00.000Z,,'Fresh' chicken: the 26° rule,327f6860b525f6b5,
+2026-12-10T11:25:00+00:00,live,2026-12-10,S1,story-reel:r01-chicken-4-stores,story,,prepared,,2026-12-10T15:20:00.000Z,,,,replaces=6b138db6a9e9f3efc0fcfbba
+2026-12-10T11:25:28+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,reel,smart_tip,prepared,,2026-12-11T12:00:00.000Z,,H-E-B beat Walmart,050f093943bd0264,
+2026-12-10T11:25:29+00:00,live,2026-12-11,B,v17-swaps-heb,carousel,better_swaps,prepared,,2026-12-12T03:00:00.000Z,,"If you buy these, try these",957a5a02cb637914,
+2026-12-10T11:25:30+00:00,live,2026-12-11,C,c09-no-antibiotics,carousel,label_breakdown,prepared,,2026-12-11T12:00:00.000Z,,Who checks 'no antibiotics'?,fc6f0811989e57f5,
+2026-12-10T11:25:30+00:00,live,2026-12-11,W,wknd-2026-12-12,carousel,weekend,prepared,,2026-12-11T15:00:00.000Z,,Where to buy local food in Austin this weekend,bf9345c0a84766f0,
+2026-12-10T11:25:30+00:00,live,2026-12-11,S1,story-reel:r02-tortillas-heb-beats-walmart,story,,prepared,,2026-12-11T12:20:00.000Z,,,,replaces=6b138db97dfe7571aa285eab
+2026-12-10T11:25:57+00:00,live,2026-12-12,A,r03-coffee-whole-foods,reel,smart_tip,prepared,,2026-12-13T02:00:00.000Z,,Whole Foods beat H-E-B?,436541895b93fc2a,
+2026-12-10T11:25:57+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,carousel,better_swaps,prepared,,2026-12-13T03:30:00.000Z,,Kraft Singles: 15 ingredients,4af70c7f1b574dca,
+2026-12-10T11:25:58+00:00,live,2026-12-12,C,c10-dont-wash-turkey,carousel,smart_tip,prepared,,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,df10c8606dee8554,
+2026-12-10T11:25:58+00:00,live,2026-12-12,S1,story-reel:r03-coffee-whole-foods,story,,prepared,,2026-12-13T02:20:00.000Z,,,,replaces=6b15c2b1d2f760b733a16f5c
+2026-12-10T11:25:58+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_already_handled,,,,,,scheduled
+2026-12-10T11:25:59+00:00,live,2026-12-13,B,v14-bowls-white-bread,carousel,better_swaps,prepared,,2026-12-14T03:30:00.000Z,,Wonder: 15 ingredients. Homemade: 4.,61ffc2e3e2614fe3,
+2026-12-10T11:25:59+00:00,live,2026-12-13,C,c11-cold-water-thaw,carousel,smart_tip,prepared,,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,0a98c8a3801a95e3,
+2026-12-10T11:26:29+00:00,live,2026-12-14,A,r04-milk-same-gallon,reel,smart_tip,prepared,,2026-12-15T00:00:00.000Z,,"Same milk, cheaper at Central Market",82b861ff45544cd2,
+2026-12-10T11:26:29+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,carousel,farm_price,prepared,,2026-12-15T02:00:00.000Z,,How do farm preorders work in Austin?,bf37a409f554cca8,
+2026-12-10T11:26:30+00:00,live,2026-12-14,C,c12-two-hour-rule,carousel,smart_tip,prepared,,2026-12-15T00:00:00.000Z,,2 hours on the table,5f5aab18c5609163,
+2026-12-10T11:26:30+00:00,live,2026-12-14,S1,story-reel:r04-milk-same-gallon,story,,prepared,,2026-12-15T00:20:00.000Z,,,,replaces=6b174f15b97aa26dc90bf910
+2026-12-10T11:26:30+00:00,live,2026-12-14,S2,story-teaser:d12b-preorder-how-it-works,story,,prepared,,2026-12-14T13:30:00.000Z,,,,
+2026-12-10T11:26:30+00:00,live,2026-12-14,S3,story-new:d12b-preorder-how-it-works,story,,prepared,,2026-12-15T02:10:00.000Z,,,,
+2026-12-10T11:26:30+00:00,live,2026-12-15,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-10T11:26:33+00:00,live,2026-12-15,B,g01-clean-farm-haul,carousel,farm_price,prepared,,2026-12-16T01:00:00.000Z,,"real food, grown near austin",adde9eb9095f7a85,
+2026-12-10T11:26:34+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,prepared,,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-10T11:26:34+00:00,live,2026-12-15,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-10T11:26:34+00:00,live,2026-12-15,S2,story-teaser:g01-clean-farm-haul,story,,prepared,,2026-12-15T13:30:00.000Z,,,,replaces=6b193d50cc198646c066c8a5
+2026-12-10T11:26:34+00:00,live,2026-12-15,S3,story-new:g01-clean-farm-haul,story,,prepared,,2026-12-16T01:10:00.000Z,,,,replaces=6b193d5176780be08da84bdf
+2026-12-10T11:26:34+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_already_handled,,,,,,scheduled
+2026-12-10T11:26:36+00:00,live,2026-12-16,B,e01-pack-date,carousel,evergreen,prepared,,2026-12-17T00:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,swapped_from=g02-clean-taco-math
+2026-12-10T11:26:36+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,prepared,,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-10T11:26:36+00:00,live,2026-12-16,S2,story-teaser:e01-pack-date,story,,prepared,,2026-12-16T13:30:00.000Z,,,,
+2026-12-10T11:26:36+00:00,live,2026-12-16,S3,story-new:e01-pack-date,story,,prepared,,2026-12-17T00:10:00.000Z,,,,
+2026-12-10T11:27:30+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,reel,label_breakdown,prepared,,2026-12-17T15:00:00.000Z,,That's just CHICKEN,ff8d6a802622b43e,
+2026-12-10T11:27:30+00:00,live,2026-12-17,B,v16-inside-gatorade,carousel,label_breakdown,prepared,,2026-12-17T19:00:00.000Z,,What's actually inside a Gatorade?,2736f2e6d2012015,
+2026-12-10T11:27:31+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,prepared,,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-10T11:27:31+00:00,live,2026-12-17,S1,story-reel:f02-just-labels-hormones-gluten,story,,prepared,,2026-12-17T15:20:00.000Z,,,,
+2026-12-10T11:27:31+00:00,live,2026-12-17,S2,story-teaser:v16-inside-gatorade,story,,prepared,,2026-12-17T13:30:00.000Z,,,,
+2026-12-10T11:27:31+00:00,live,2026-12-17,S3,story-new:v16-inside-gatorade,story,,prepared,,2026-12-17T19:10:00.000Z,,,,
+2026-12-10T11:28:32+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,revoice_replaced,6b162210214dac0209326361,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:33+00:00,live,2026-12-10,A,r01-chicken-4-stores,reel,smart_tip,scheduled,6b1a8ce1aa3309b93bf322d7,2026-12-10T15:00:00.000Z,,Chicken: $2.23 or $6.99/lb,74f4edcb0001d26f,
+2026-12-10T11:28:33+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,tiktok_scheduled,6b1a8ce1087961fbf2a7a386,2026-12-10T19:00:00.000Z,,,,
+2026-12-10T11:28:34+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,revoice_replaced,6b13a5d9791eaf0af256444d,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:35+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,carousel,smart_tip,scheduled,6b1a8ce3087961fbf2a7a389,2026-12-10T19:00:00.000Z,,Thighs 99¢/lb. Boneless thighs $4.99. Same bird.,75dec9115425ceca,
+2026-12-10T11:28:35+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,tiktok_scheduled,6b1a8ce308f0356dba3f2707,2026-12-11T04:00:00.000Z,,,,
+2026-12-10T11:28:36+00:00,live,2026-12-10,C,c08-fresh-chicken,,,revoice_replaced,6b162211e32eb2caf20a7ccf,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:37+00:00,live,2026-12-10,C,c08-fresh-chicken,carousel,label_breakdown,scheduled,6b1a8ce417557ea6e97278f1,2026-12-10T15:00:00.000Z,,'Fresh' chicken: the 26° rule,327f6860b525f6b5,
+2026-12-10T11:28:37+00:00,live,2026-12-10,S1,story-reel:r01-chicken-4-stores,story,,scheduled,6b1a8ce5087961fbf2a7a38e,,,,,
+2026-12-10T11:28:38+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,,,revoice_replaced,6b1622131a952c2c3843a635,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:39+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,reel,smart_tip,scheduled,6b1a8ce7aa3309b93bf323d5,2026-12-11T12:00:00.000Z,,H-E-B beat Walmart,050f093943bd0264,
+2026-12-10T11:28:39+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,,,tiktok_scheduled,6b1a8ce7aa3309b93bf323d6,2026-12-12T00:00:00.000Z,,,,
+2026-12-10T11:28:41+00:00,live,2026-12-11,B,v17-swaps-heb,,,revoice_replaced,6b1472b81c202fc1dc1e995d,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:41+00:00,live,2026-12-11,B,v17-swaps-heb,carousel,better_swaps,scheduled,6b1a8ce917557ea6e9727991,2026-12-12T03:00:00.000Z,,"If you buy these, try these",957a5a02cb637914,
+2026-12-10T11:28:42+00:00,live,2026-12-11,B,v17-swaps-heb,,,tiktok_scheduled,6b1a8cea66e1be5098ece039,2026-12-12T03:00:00.000Z,,,,
+2026-12-10T11:28:42+00:00,live,2026-12-11,C,c09-no-antibiotics,,,revoice_replaced,6b162214214dac02093266b7,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:43+00:00,live,2026-12-11,C,c09-no-antibiotics,carousel,label_breakdown,scheduled,6b1a8ceb17557ea6e9727996,2026-12-11T12:00:00.000Z,,Who checks 'no antibiotics'?,fc6f0811989e57f5,
+2026-12-10T11:28:44+00:00,live,2026-12-11,W,wknd-2026-12-12,,,revoice_replaced,6b193d4b3f34dee2e8979e91,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:44+00:00,live,2026-12-11,W,wknd-2026-12-12,carousel,weekend,scheduled,6b1a8cecaa3309b93bf323df,2026-12-11T15:00:00.000Z,,Where to buy local food in Austin this weekend,bf9345c0a84766f0,
+2026-12-10T11:28:45+00:00,live,2026-12-11,W,wknd-2026-12-12,,,tiktok_scheduled,6b1a8ced087961fbf2a7a3f9,2026-12-11T16:00:00.000Z,,,,
+2026-12-10T11:28:46+00:00,live,2026-12-11,S1,story-reel:r02-tortillas-heb-beats-walmart,story,,scheduled,6b1a8cee66e1be5098ece04d,,,,,
+2026-12-10T11:28:47+00:00,live,2026-12-12,A,r03-coffee-whole-foods,,,revoice_replaced,6b162216e32eb2caf20a8249,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:47+00:00,live,2026-12-12,A,r03-coffee-whole-foods,reel,smart_tip,scheduled,6b1a8cef6f08c9d9987082a9,2026-12-13T02:00:00.000Z,,Whole Foods beat H-E-B?,436541895b93fc2a,
+2026-12-10T11:28:48+00:00,live,2026-12-12,A,r03-coffee-whole-foods,,,tiktok_scheduled,6b1a8cf0aa3309b93bf32501,2026-12-12T23:00:00.000Z,,,,
+2026-12-10T11:28:49+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,revoice_replaced,6b13eb2eef6176db34eb7ed4,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:50+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,carousel,better_swaps,scheduled,6b1a8cf1087961fbf2a7a63c,2026-12-13T03:30:00.000Z,,Kraft Singles: 15 ingredients,4af70c7f1b574dca,
+2026-12-10T11:28:50+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,tiktok_scheduled,6b1a8cf26f08c9d998708383,2026-12-13T03:30:00.000Z,,,,
+2026-12-10T11:28:51+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,revoice_replaced,6b162218c54b0ff2c97add79,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:51+00:00,live,2026-12-12,C,c10-dont-wash-turkey,carousel,smart_tip,scheduled,6b1a8cf36f08c9d998708386,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,df10c8606dee8554,
+2026-12-10T11:28:52+00:00,live,2026-12-12,S1,story-reel:r03-coffee-whole-foods,story,,scheduled,6b1a8cf46f08c9d998708389,,,,,
+2026-12-10T11:28:52+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_duplicate,6b16221933eb5c4cdc676141,,,,,already in Buffer
+2026-12-10T11:28:54+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,revoice_replaced,6b153ce1b4760ec00e6d48c2,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:54+00:00,live,2026-12-13,B,v14-bowls-white-bread,carousel,better_swaps,scheduled,6b1a8cf617557ea6e9727fa6,2026-12-14T03:30:00.000Z,,Wonder: 15 ingredients. Homemade: 4.,61ffc2e3e2614fe3,
+2026-12-10T11:28:55+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,tiktok_scheduled,6b1a8cf717557ea6e9727fa8,2026-12-14T03:30:00.000Z,,,,
+2026-12-10T11:28:55+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,revoice_replaced,6b16221b214dac020932691f,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:56+00:00,live,2026-12-13,C,c11-cold-water-thaw,carousel,smart_tip,scheduled,6b1a8cf817557ea6e97280d1,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,0a98c8a3801a95e3,
+2026-12-10T11:28:57+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,revoice_replaced,6b16918a3564661f451cd651,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:58+00:00,live,2026-12-14,A,r04-milk-same-gallon,reel,smart_tip,scheduled,6b1a8cfa087961fbf2a7a93e,2026-12-15T00:00:00.000Z,,"Same milk, cheaper at Central Market",82b861ff45544cd2,
+2026-12-10T11:28:58+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,tiktok_scheduled,6b1a8cfaaa3309b93bf328b6,2026-12-14T19:00:00.000Z,,,,
+2026-12-10T11:28:59+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,revoice_replaced,6b16aecd4f61affd2002709c,,,,,old-voice post removed; new render queued next
+2026-12-10T11:28:59+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,carousel,farm_price,scheduled,6b1a8cfbaa3309b93bf328bf,2026-12-15T02:00:00.000Z,,How do farm preorders work in Austin?,bf37a409f554cca8,
+2026-12-10T11:29:00+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,tiktok_scheduled,6b1a8cfc17557ea6e9728e76,2026-12-15T02:00:00.000Z,,,,
+2026-12-10T11:29:02+00:00,live,2026-12-14,C,c12-two-hour-rule,,,revoice_replaced,6b16918b84562ca6f2e8c9a9,,,,,old-voice post removed; new render queued next
+2026-12-10T11:29:03+00:00,live,2026-12-14,C,c12-two-hour-rule,carousel,smart_tip,scheduled,6b1a8cff6f08c9d998708662,2026-12-15T00:00:00.000Z,,2 hours on the table,5f5aab18c5609163,
+2026-12-10T11:29:04+00:00,live,2026-12-14,S1,story-reel:r04-milk-same-gallon,story,,scheduled,6b1a8d006f08c9d998708665,,,,,
+2026-12-10T11:29:05+00:00,live,2026-12-14,S2,story-teaser:d12b-preorder-how-it-works,story,,scheduled,6b1a8d016f08c9d998708666,,,,,
+2026-12-10T11:29:06+00:00,live,2026-12-14,S3,story-new:d12b-preorder-how-it-works,story,,scheduled,6b1a8d0266e1be5098ece586,,,,,
+2026-12-10T11:29:06+00:00,live,2026-12-15,A,e05-pack-date-reel,,,skip_duplicate,6b193d4f76780be08da84adf,,,,,already in Buffer
+2026-12-10T11:29:07+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,revoice_replaced,6b17e0721c781cfeae6e3e74,,,,,old-voice post removed; new render queued next
+2026-12-10T11:29:08+00:00,live,2026-12-15,B,g01-clean-farm-haul,carousel,farm_price,scheduled,6b1a8d04087961fbf2a7a94e,2026-12-16T01:00:00.000Z,,"real food, grown near austin",adde9eb9095f7a85,
+2026-12-10T11:29:08+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,tiktok_scheduled,6b1a8d0408f0356dba3f2d1e,2026-12-16T01:00:00.000Z,,,,
+2026-12-10T11:29:09+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_replaced,6b17e0731c781cfeae6e3ec0,,,,,old-voice post removed; new render queued next
+2026-12-10T11:29:10+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,scheduled,6b1a8d0508f0356dba3f2d1f,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-10T11:29:11+00:00,live,2026-12-15,S2,story-teaser:g01-clean-farm-haul,story,,scheduled,6b1a8d0708f0356dba3f2efe,,,,,
+2026-12-10T11:29:12+00:00,live,2026-12-15,S3,story-new:g01-clean-farm-haul,story,,scheduled,6b1a8d0766e1be5098ece5d3,,,,,
+2026-12-10T11:29:12+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_duplicate,6b193d526d02bc7ff130e5c7,,,,,already in Buffer
+2026-12-10T11:29:14+00:00,live,2026-12-16,B,e01-pack-date,,,revoice_replaced,6b193d53cc198646c066c944,,,,,old-voice post removed; new render queued next
+2026-12-10T11:29:14+00:00,live,2026-12-16,B,e01-pack-date,carousel,evergreen,scheduled,6b1a8d0a087961fbf2a7aa6f,2026-12-17T00:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,
+2026-12-10T11:29:15+00:00,live,2026-12-16,B,e01-pack-date,,,tiktok_scheduled,6b1a8d0b08f0356dba3f2f38,2026-12-17T00:00:00.000Z,,,,
+2026-12-10T11:29:16+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_replaced,6b193d5476780be08da84c99,,,,,old-voice post removed; new render queued next
+2026-12-10T11:29:16+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,scheduled,6b1a8d0caa3309b93bf329e2,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-10T11:29:17+00:00,live,2026-12-16,S1,story-reel:v22-thaw-turkey-math,story,,scheduled,6b1a8d0d087961fbf2a7aa72,,,,,
+2026-12-10T11:29:17+00:00,live,2026-12-16,S2,story-teaser:e01-pack-date,story,,scheduled,6b1a8d0d6f08c9d998708c01,,,,,
+2026-12-10T11:29:18+00:00,live,2026-12-16,S3,story-new:e01-pack-date,story,,scheduled,6b1a8d0e17557ea6e9728f2a,,,,,
+2026-12-10T11:29:19+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,reel,label_breakdown,scheduled,6b1a8d0f17557ea6e9728f2b,2026-12-17T15:00:00.000Z,,That's just CHICKEN,ff8d6a802622b43e,
+2026-12-10T11:29:19+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,tiktok_scheduled,6b1a8d0f087961fbf2a7aa75,2026-12-17T19:00:00.000Z,,,,
+2026-12-10T11:29:20+00:00,live,2026-12-17,B,v16-inside-gatorade,carousel,label_breakdown,scheduled,6b1a8d10087961fbf2a7aa76,2026-12-17T19:00:00.000Z,,What's actually inside a Gatorade?,2736f2e6d2012015,
+2026-12-10T11:29:21+00:00,live,2026-12-17,B,v16-inside-gatorade,,,tiktok_scheduled,6b1a8d11aa3309b93bf32c61,2026-12-18T04:00:00.000Z,,,,
+2026-12-10T11:29:22+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,scheduled,6b1a8d1266e1be5098ecf248,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-10T14:35:29+00:00,live,2026-12-10,S2,story-teaser:v11-chicken-cuts-prices,,,published,6b13a5db791eaf0af256448d,,https://www.instagram.com/stories/realgroceries/4049093129311182907,,,
+2026-12-10T16:16:12+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,published,6b1a8ce1aa3309b93bf322d7,,https://www.instagram.com/reel/DgxbhxRMftb/,,,
+2026-12-10T16:16:12+00:00,live,2026-12-10,C,c08-fresh-chicken,,,published,6b1a8ce417557ea6e97278f1,,https://tiktok.com/@realgroceries/video/7717690633372159245,,,
+2026-12-10T16:16:12+00:00,live,2026-12-10,S1,story-reel:r01-chicken-4-stores,,,published,6b1a8ce5087961fbf2a7a38e,,https://www.instagram.com/stories/realgroceries/4049147438107308982,,,
+2026-12-10T20:07:05+00:00,live,2026-12-10,A,r01-chicken-4-stores,,,tiktok_published,6b1a8ce1087961fbf2a7a386,,https://tiktok.com/@realgroceries/video/7717752670206872846,,,
+2026-12-10T20:07:05+00:00,live,2026-12-10,B,v11-chicken-cuts-prices,,,published,6b1a8ce3087961fbf2a7a389,,https://www.instagram.com/p/Dgx3JVEiUm7/,,,
+2026-12-10T20:07:06+00:00,live,2026-12-10,S3,story-new:v11-chicken-cuts-prices,,,published,6b13a5dceaa13026b6426909,,https://www.instagram.com/stories/realgroceries/4049263210914144118,,,

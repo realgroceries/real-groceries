@@ -3,7 +3,7 @@
  "date": "2026-12-11",
  "slot": "C",
  "post_id": "c09-no-antibiotics",
- "format": "reel",
+ "format": "carousel",
  "series": "label_breakdown",
  "topic": "No antibiotics added label",
  "hook_index": 0,
@@ -30,44 +30,40 @@
    "screen": "Before paying extra for it"
   }
  ],
- "caption": "'No antibiotics added' may appear on meat and poultry labels if the producer gives USDA enough documentation (FSIS). Hormones are banned in poultry, but antibiotics aren't, so this claim means more.\n\nFollow for more label breakdowns.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
- "kind": "reel",
- "ai_voice": true,
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\n'No antibiotics added' may appear on meat and poultry labels if the producer gives USDA enough documentation (FSIS). Hormones are banned in poultry, but antibiotics aren't, so this claim means more.\n\nFollow for more label breakdowns.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
  "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
  "cta": "Follow for more label breakdowns.",
- "beats": [
+ "beats": null,
+ "slides": [
   {
-   "visual": "title",
-   "say": "",
-   "screen": "",
+   "type": "cover",
+   "title": "",
    "sub": "What backs the claim"
   },
   {
-   "visual": "fact",
-   "kicker": "USDA rule",
-   "screen": "Allowed with producer documentation",
-   "say": "USDA allows 'no antibiotics added' on meat and poultry labels if the producer provides enough documentation."
+   "type": "text",
+   "title": "USDA rule: Allowed with producer documentation",
+   "body": "USDA allows 'no antibiotics added' on meat and poultry labels if the producer provides enough documentation."
   },
   {
-   "visual": "fact",
-   "kicker": "Not the same",
-   "screen": "Unlike hormones, antibiotics are allowed",
-   "say": "That's different from hormones, which aren't allowed in poultry at all. So this claim does say something."
+   "type": "text",
+   "title": "Not the same: Unlike hormones, antibiotics are allowed",
+   "body": "That's different from hormones, which aren't allowed in poultry at all. So this claim does say something."
   },
   {
-   "visual": "fact",
-   "kicker": "Shop smarter",
-   "screen": "Look for a third-party certifier too",
-   "say": "If it matters to you, look for a third-party certifier on the package as well."
+   "type": "text",
+   "title": "Shop smarter: Look for a third-party certifier too",
+   "body": "If it matters to you, look for a third-party certifier on the package as well.",
+   "source": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026."
   },
   {
-   "visual": "cta",
-   "screen": "Follow for label breakdowns",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Follow for more label breakdowns."
+   "type": "cta",
+   "title": "Follow for label breakdowns",
+   "body": "Follow @realgroceries for Austin grocery prices."
   }
  ],
- "slides": null,
  "sources": [
   {
    "id": "abx",
@@ -96,30 +92,26 @@
    ]
   }
  ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-05.jpg"
  ],
  "due_at_utc": "2026-12-11T12:00:00.000Z",
- "content_hash": "0d59ad2fc5b5e40f",
+ "content_hash": "fc6f0811989e57f5",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-elkdnRe2-m4.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/cover.jpg",
-  "seconds": 22.2,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
-  "voice_engine": "elevenlabs",
-  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:2216491",
-   "1": "pixabay:7394899",
-   "2": "pixabay:2580929",
-   "3": "pixabay:379406"
-  },
-  "photo_search": true,
-  "music": "bed-01.mp3",
-  "style": "m4"
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/C/c09-no-antibiotics-05.jpg"
+  ]
  }
 }

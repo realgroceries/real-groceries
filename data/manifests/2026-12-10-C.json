@@ -3,7 +3,7 @@
  "date": "2026-12-10",
  "slot": "C",
  "post_id": "c08-fresh-chicken",
- "format": "reel",
+ "format": "carousel",
  "series": "label_breakdown",
  "topic": "What 'fresh' means on chicken",
  "hook_index": 0,
@@ -30,44 +30,40 @@
    "screen": "'Fresh' doesn't mean today"
   }
  ],
- "caption": "'Fresh' on whole poultry and cuts means it has never been below 26\u00b0F (USDA FSIS). It's a temperature rule, not a packing date. Compare price per pound on fresh and frozen.\n\nFollow for more label breakdowns.\n\nNarration: AI voice.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
- "kind": "reel",
- "ai_voice": true,
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\n'Fresh' on whole poultry and cuts means it has never been below 26\u00b0F (USDA FSIS). It's a temperature rule, not a packing date. Compare price per pound on fresh and frozen.\n\nFollow for more label breakdowns.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
  "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
  "cta": "Follow for more label breakdowns.",
- "beats": [
+ "beats": null,
+ "slides": [
   {
-   "visual": "title",
-   "say": "",
-   "screen": "",
+   "type": "cover",
+   "title": "",
    "sub": "One word, one temperature"
   },
   {
-   "visual": "fact",
-   "kicker": "USDA rule",
-   "screen": "Never below 26\u00b0F",
-   "say": "On whole chicken and cuts, USDA says 'fresh' means it has never been below 26 degrees."
+   "type": "text",
+   "title": "USDA rule: Never below 26\u00b0F",
+   "body": "On whole chicken and cuts, USDA says 'fresh' means it has never been below 26 degrees."
   },
   {
-   "visual": "fact",
-   "kicker": "What it isn't",
-   "screen": "Not a promise about when it was packed",
-   "say": "It's a temperature rule. It doesn't tell you when the chicken was packed."
+   "type": "text",
+   "title": "What it isn't: Not a promise about when it was packed",
+   "body": "It's a temperature rule. It doesn't tell you when the chicken was packed."
   },
   {
-   "visual": "fact",
-   "kicker": "Shop smarter",
-   "screen": "Frozen can be the better deal",
-   "say": "So compare price per pound on fresh and frozen before you pick."
+   "type": "text",
+   "title": "Shop smarter: Frozen can be the better deal",
+   "body": "So compare price per pound on fresh and frozen before you pick.",
+   "source": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026."
   },
   {
-   "visual": "cta",
-   "screen": "Follow for label breakdowns",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Follow for more label breakdowns."
+   "type": "cta",
+   "title": "Follow for label breakdowns",
+   "body": "Follow @realgroceries for Austin grocery prices."
   }
  ],
- "slides": null,
  "sources": [
   {
    "id": "fresh",
@@ -83,29 +79,26 @@
    ]
   }
  ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-05.jpg"
  ],
  "due_at_utc": "2026-12-10T15:00:00.000Z",
- "content_hash": "7c21250e0f40c665",
+ "content_hash": "327f6860b525f6b5",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-elkdnRe2-m4.mp4",
-  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/cover.jpg",
-  "seconds": 20.0,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
-  "voice_engine": "elevenlabs",
-  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:10589914",
-   "1": "pixabay:3070851",
-   "2": "pixabay:10534017"
-  },
-  "photo_search": true,
-  "music": "bed-04.mp3",
-  "style": "m4"
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-10/C/c08-fresh-chicken-05.jpg"
+  ]
  }
 }
