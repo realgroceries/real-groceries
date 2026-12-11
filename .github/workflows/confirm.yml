@@ -8,6 +8,8 @@ permissions: {contents: write, issues: write}
 env:
   RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
   BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  RG_BUFFER_CHANNEL_ID: ${{ vars.RG_BUFFER_CHANNEL_ID }}
+  RG_BUFFER_ORG_ID: ${{ vars.RG_BUFFER_ORG_ID }}
   RG_NTFY_TOPIC: ${{ secrets.RG_NTFY_TOPIC }}
   RG_ALERT_SMTP: ${{ secrets.RG_ALERT_SMTP }}
   RG_ALERT_EMAIL_TO: ${{ secrets.RG_ALERT_EMAIL_TO }}
