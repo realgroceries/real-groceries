@@ -567,12 +567,14 @@
   "content_hash": "050f093943bd0264",
   "due_at_utc": "2026-12-11T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-A.json",
+  "permalink": "https://www.instagram.com/reel/Dgzr9bwBD30/",
   "post_id": "r02-tortillas-heb-beats-walmart",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T12:07:28.814Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-12T00:00:00.000Z",
   "tiktok_id": "6b1a8ce7aa3309b93bf323d6",
-  "updated_at_utc": "2026-12-10T11:28:39+00:00"
+  "updated_at_utc": "2026-12-11T14:25:15+00:00"
  },
  "2026-12-11:B": {
   "buffer_id": "6b1a8ce917557ea6e9727991",
@@ -593,39 +595,45 @@
   "content_hash": "fc6f0811989e57f5",
   "due_at_utc": "2026-12-11T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7718015596704566541",
   "post_id": "c09-no-antibiotics",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T12:04:56.337Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:28:43+00:00"
+  "updated_at_utc": "2026-12-11T14:25:15+00:00"
  },
  "2026-12-11:S1": {
   "alt": "New Reel: H-E-B beat Walmart",
   "buffer_id": "6b1a8cee66e1be5098ece04d",
   "due_at_utc": "2026-12-11T12:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4049781600480969844",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:r02-tortillas-heb-beats-walmart",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T12:20:15.083Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S1/story-reel-r02-tortillas-heb-beats-walmart.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S1/story-reel-r02-tortillas-heb-beats-walmart.jpg",
-  "updated_at_utc": "2026-12-10T11:28:46+00:00"
+  "updated_at_utc": "2026-12-11T14:25:16+00:00"
  },
  "2026-12-11:S2": {
   "alt": "Tonight at 9 PM: If you buy these, try these",
   "buffer_id": "6b1472b91835e1e9e9e27078",
   "due_at_utc": "2026-12-11T13:30:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4049817849828918429",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v17-swaps-heb",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T13:32:16.725Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
-  "updated_at_utc": "2026-12-05T20:23:21+00:00"
+  "updated_at_utc": "2026-12-11T14:25:16+00:00"
  },
  "2026-12-11:S3": {
   "alt": "New post: If you buy these, try these",

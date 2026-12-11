@@ -1348,3 +1348,7 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-11T11:22:18+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,scheduled,6b1bdcea829a22c579ac381b,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
 2026-12-11T11:22:19+00:00,live,2026-12-18,W,wknd-2026-12-19,carousel,weekend,scheduled,6b1bdceb7b7f7683b5f92179,2026-12-18T15:00:00.000Z,,Open this weekend around Austin,e48c77c4114828e9,
 2026-12-11T11:22:19+00:00,live,2026-12-18,W,wknd-2026-12-19,,,tiktok_scheduled,6b1bdceb94a7ff696d733ba3,2026-12-18T16:00:00.000Z,,,,
+2026-12-11T14:25:15+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,,,published,6b1a8ce7aa3309b93bf323d5,,https://www.instagram.com/reel/Dgzr9bwBD30/,,,
+2026-12-11T14:25:15+00:00,live,2026-12-11,C,c09-no-antibiotics,,,published,6b1a8ceb17557ea6e9727996,,https://tiktok.com/@realgroceries/video/7718015596704566541,,,
+2026-12-11T14:25:16+00:00,live,2026-12-11,S1,story-reel:r02-tortillas-heb-beats-walmart,,,published,6b1a8cee66e1be5098ece04d,,https://www.instagram.com/stories/realgroceries/4049781600480969844,,,
+2026-12-11T14:25:16+00:00,live,2026-12-11,S2,story-teaser:v17-swaps-heb,,,published,6b1472b91835e1e9e9e27078,,https://www.instagram.com/stories/realgroceries/4049817849828918429,,,
