@@ -655,12 +655,15 @@
   "content_hash": "207b079201f01712",
   "due_at_utc": "2026-12-11T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-W.json",
+  "permalink": "https://www.instagram.com/p/Dg0ATQlFBhs/",
   "post_id": "wknd-2026-12-12",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T15:03:12.471Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-11T16:00:00.000Z",
   "tiktok_id": "6b1bdce1baead1aa1bff9645",
-  "updated_at_utc": "2026-12-11T11:22:09+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718077283625372941",
+  "updated_at_utc": "2026-12-11T16:07:33+00:00"
  },
  "2026-12-12:A": {
   "buffer_id": "6b1a8cef6f08c9d9987082a9",
