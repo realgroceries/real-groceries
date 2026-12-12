@@ -1358,3 +1358,76 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-12T04:07:36+00:00,live,2026-12-11,B,v17-swaps-heb,,,tiktok_published,6b1a8cea66e1be5098ece039,,https://tiktok.com/@realgroceries/video/7718247157198900493,,,
 2026-12-12T04:07:36+00:00,live,2026-12-11,B,v17-swaps-heb,,,published,6b1a8ce917557ea6e9727991,,https://www.instagram.com/p/Dg1Str-DWjr/,,,
 2026-12-12T04:07:36+00:00,live,2026-12-11,S3,story-new:v17-swaps-heb,,,published,6b1472ba1c202fc1dc1e99bd,,https://www.instagram.com/stories/realgroceries/4050229524163250140,,,
+2026-12-12T10:51:09+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,revoice_marked,6b1bdce27b7f7683b5f92154,,,,,calendar now has c10-dont-wash-turkey (slides changed)
+2026-12-12T10:51:11+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,revoice_marked,6b1bdce37b7f7683b5f92155,,,,,calendar now has c11-cold-water-thaw (slides changed)
+2026-12-12T10:51:12+00:00,live,2026-12-14,C,c12-two-hour-rule,,,revoice_marked,6b1bdce494a7ff696d733b47,,,,,calendar now has c12-two-hour-rule (slides changed)
+2026-12-12T10:51:14+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_marked,6b1bdce5829a22c579ac37e0,,,,,calendar now has c13-leftovers-four-days (slides changed)
+2026-12-12T10:51:16+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_marked,6b1bdce6baead1aa1bff9651,,,,,calendar now has c14-thermometer-spots (slides changed)
+2026-12-12T10:51:18+00:00,live,2026-12-17,C,c15-stuffing-inside,,,revoice_marked,6b1bdce694a7ff696d733b49,,,,,calendar now has c15-stuffing-inside (slides changed)
+2026-12-12T10:51:19+00:00,live,2026-12-18,C,c16-after-thawing,,,revoice_marked,6b1bdcea829a22c579ac381b,,,,,calendar now has c16-after-thawing (slides changed)
+2026-12-12T10:51:20+00:00,live,2026-12-12,A,r03-coffee-whole-foods,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:20+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:20+00:00,live,2026-12-12,C,c10-dont-wash-turkey,carousel,smart_tip,prepared,,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,df10c8606dee8554,
+2026-12-12T10:51:20+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:20+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:21+00:00,live,2026-12-13,C,c11-cold-water-thaw,carousel,smart_tip,prepared,,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,0a98c8a3801a95e3,
+2026-12-12T10:51:21+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:21+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:21+00:00,live,2026-12-14,C,c12-two-hour-rule,carousel,smart_tip,prepared,,2026-12-15T00:00:00.000Z,,2 hours on the table,5f5aab18c5609163,
+2026-12-12T10:51:21+00:00,live,2026-12-15,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:21+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:22+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,prepared,,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-12T10:51:22+00:00,live,2026-12-15,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-12T10:51:22+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:22+00:00,live,2026-12-16,B,e01-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:22+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,prepared,,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-12T10:51:23+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:23+00:00,live,2026-12-17,B,v16-inside-gatorade,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:23+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,prepared,,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-12T10:51:23+00:00,live,2026-12-18,A,d06a-natural-label,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:23+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:24+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,prepared,,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-12T10:51:24+00:00,live,2026-12-18,W,wknd-2026-12-19,,,skip_already_handled,,,,,,scheduled
+2026-12-12T10:51:50+00:00,live,2026-12-19,A,e06-organic-porch,reel,evergreen,prepared,,2026-12-20T02:00:00.000Z,,A porch isn't outdoors,7528a82f96e4f380,swapped_from=d04a-egg-price-range
+2026-12-12T10:51:51+00:00,live,2026-12-19,B,e02-shell-color,carousel,evergreen,prepared,,2026-12-20T03:30:00.000Z,,Brown eggs aren't healthier. Here's why.,00315a11a0b5661b,swapped_from=f03-tiers-heb-breakfast
+2026-12-12T10:51:51+00:00,live,2026-12-19,C,c17-egg-prices-2026,carousel,smart_tip,prepared,,2026-12-20T02:00:00.000Z,,Eggs: down 29.5%,d52c4b03bd65ee91,
+2026-12-12T10:51:51+00:00,live,2026-12-19,S1,story-reel:e06-organic-porch,story,,prepared,,2026-12-20T02:20:00.000Z,,,,
+2026-12-12T10:51:51+00:00,live,2026-12-19,S2,story-teaser:e02-shell-color,story,,prepared,,2026-12-19T13:30:00.000Z,,,,
+2026-12-12T10:51:51+00:00,live,2026-12-19,S3,story-new:e02-shell-color,story,,prepared,,2026-12-20T03:40:00.000Z,,,,
+2026-12-12T10:52:38+00:00,live,2026-12-12,A,r03-coffee-whole-foods,,,skip_duplicate,6b1a8cef6f08c9d9987082a9,,,,,already in Buffer
+2026-12-12T10:52:38+00:00,live,2026-12-12,B,v13-bowls-kraft-singles,,,skip_duplicate,6b1a8cf1087961fbf2a7a63c,,,,,already in Buffer
+2026-12-12T10:52:38+00:00,live,2026-12-12,C,c10-dont-wash-turkey,,,revoice_replaced,6b1bdce27b7f7683b5f92154,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:39+00:00,live,2026-12-12,C,c10-dont-wash-turkey,carousel,smart_tip,scheduled,6b1d2777669944ad5fcaa5ac,2026-12-13T02:00:00.000Z,,Rinsing doesn't make it cleaner,df10c8606dee8554,
+2026-12-12T10:52:39+00:00,live,2026-12-13,A,v21-dinner-receipt,,,skip_duplicate,6b16221933eb5c4cdc676141,,,,,already in Buffer
+2026-12-12T10:52:39+00:00,live,2026-12-13,B,v14-bowls-white-bread,,,skip_duplicate,6b1a8cf617557ea6e9727fa6,,,,,already in Buffer
+2026-12-12T10:52:40+00:00,live,2026-12-13,C,c11-cold-water-thaw,,,revoice_replaced,6b1bdce37b7f7683b5f92155,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:40+00:00,live,2026-12-13,C,c11-cold-water-thaw,carousel,smart_tip,scheduled,6b1d2778eb81417f3702dbdf,2026-12-14T02:00:00.000Z,,Forgot to thaw the turkey?,0a98c8a3801a95e3,
+2026-12-12T10:52:40+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,skip_duplicate,6b1a8cfa087961fbf2a7a93e,,,,,already in Buffer
+2026-12-12T10:52:40+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,skip_duplicate,6b1a8cfbaa3309b93bf328bf,,,,,already in Buffer
+2026-12-12T10:52:41+00:00,live,2026-12-14,C,c12-two-hour-rule,,,revoice_replaced,6b1bdce494a7ff696d733b47,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:41+00:00,live,2026-12-14,C,c12-two-hour-rule,carousel,smart_tip,scheduled,6b1d2779669944ad5fcaa5d1,2026-12-15T00:00:00.000Z,,2 hours on the table,5f5aab18c5609163,
+2026-12-12T10:52:41+00:00,live,2026-12-15,A,e05-pack-date-reel,,,skip_duplicate,6b193d4f76780be08da84adf,,,,,already in Buffer
+2026-12-12T10:52:41+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,skip_duplicate,6b1a8d04087961fbf2a7a94e,,,,,already in Buffer
+2026-12-12T10:52:42+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_replaced,6b1bdce5829a22c579ac37e0,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:43+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,scheduled,6b1d277a6424bceeb20fe74d,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-12T10:52:43+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_duplicate,6b193d526d02bc7ff130e5c7,,,,,already in Buffer
+2026-12-12T10:52:43+00:00,live,2026-12-16,B,e01-pack-date,,,skip_duplicate,6b1a8d0a087961fbf2a7aa6f,,,,,already in Buffer
+2026-12-12T10:52:43+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_replaced,6b1bdce6baead1aa1bff9651,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:44+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,scheduled,6b1d277ceb81417f3702dbea,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-12T10:52:44+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,skip_duplicate,6b1a8d0f17557ea6e9728f2b,,,,,already in Buffer
+2026-12-12T10:52:44+00:00,live,2026-12-17,B,v16-inside-gatorade,,,skip_duplicate,6b1a8d10087961fbf2a7aa76,,,,,already in Buffer
+2026-12-12T10:52:45+00:00,live,2026-12-17,C,c15-stuffing-inside,,,revoice_replaced,6b1bdce694a7ff696d733b49,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:45+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,scheduled,6b1d277deb81417f3702dbeb,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-12T10:52:45+00:00,live,2026-12-18,A,d06a-natural-label,,,skip_duplicate,6b1bdce8baead1aa1bff965e,,,,,already in Buffer
+2026-12-12T10:52:45+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,skip_duplicate,6b1bdce994a7ff696d733ba0,,,,,already in Buffer
+2026-12-12T10:52:46+00:00,live,2026-12-18,C,c16-after-thawing,,,revoice_replaced,6b1bdcea829a22c579ac381b,,,,,old-voice post removed; new render queued next
+2026-12-12T10:52:46+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,scheduled,6b1d277ebc9ba00e325e8706,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-12T10:52:46+00:00,live,2026-12-18,W,wknd-2026-12-19,,,skip_duplicate,6b1bdceb7b7f7683b5f92179,,,,,already in Buffer
+2026-12-12T10:52:47+00:00,live,2026-12-18,S1,story-reel:d06a-natural-label,story,,scheduled,6b1d277ff30f22d706be78b6,,,,,
+2026-12-12T10:52:47+00:00,live,2026-12-18,S2,story-teaser:v23-grocery-wrapped,story,,scheduled,6b1d277ff30f22d706be7a6e,,,,,
+2026-12-12T10:52:48+00:00,live,2026-12-18,S3,story-new:v23-grocery-wrapped,story,,scheduled,6b1d2780e4127730e156a121,,,,,
+2026-12-12T10:52:49+00:00,live,2026-12-19,A,e06-organic-porch,reel,evergreen,scheduled,6b1d2781eb81417f3702de3d,2026-12-20T02:00:00.000Z,,A porch isn't outdoors,7528a82f96e4f380,
+2026-12-12T10:52:49+00:00,live,2026-12-19,A,e06-organic-porch,,,tiktok_scheduled,6b1d2781e4127730e156a1d3,2026-12-19T23:00:00.000Z,,,,
+2026-12-12T10:52:50+00:00,live,2026-12-19,B,e02-shell-color,carousel,evergreen,scheduled,6b1d2782669944ad5fcaa6ea,2026-12-20T03:30:00.000Z,,Brown eggs aren't healthier. Here's why.,00315a11a0b5661b,
+2026-12-12T10:52:50+00:00,live,2026-12-19,B,e02-shell-color,,,tiktok_scheduled,6b1d2782e4127730e156a1d5,2026-12-20T03:30:00.000Z,,,,
+2026-12-12T10:52:51+00:00,live,2026-12-19,C,c17-egg-prices-2026,carousel,smart_tip,scheduled,6b1d27836424bceeb20ff012,2026-12-20T02:00:00.000Z,,Eggs: down 29.5%,d52c4b03bd65ee91,

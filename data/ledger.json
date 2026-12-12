@@ -698,7 +698,7 @@
   "updated_at_utc": "2026-12-10T11:28:50+00:00"
  },
  "2026-12-12:C": {
-  "buffer_id": "6b1bdce27b7f7683b5f92154",
+  "buffer_id": "6b1d2777669944ad5fcaa5ac",
   "channel": "tiktok",
   "content_hash": "df10c8606dee8554",
   "due_at_utc": "2026-12-13T02:00:00.000Z",
@@ -707,7 +707,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-11T11:22:10+00:00"
+  "updated_at_utc": "2026-12-12T10:52:39+00:00"
  },
  "2026-12-12:S1": {
   "alt": "New Reel: Whole Foods beat H-E-B?",
@@ -774,7 +774,7 @@
   "updated_at_utc": "2026-12-10T11:28:55+00:00"
  },
  "2026-12-13:C": {
-  "buffer_id": "6b1bdce37b7f7683b5f92155",
+  "buffer_id": "6b1d2778eb81417f3702dbdf",
   "channel": "tiktok",
   "content_hash": "0a98c8a3801a95e3",
   "due_at_utc": "2026-12-14T02:00:00.000Z",
@@ -783,7 +783,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-11T11:22:11+00:00"
+  "updated_at_utc": "2026-12-12T10:52:40+00:00"
  },
  "2026-12-13:S1": {
   "alt": "New Reel: The $58.63 dinner receipt",
@@ -854,7 +854,7 @@
   "updated_at_utc": "2026-12-10T11:29:00+00:00"
  },
  "2026-12-14:C": {
-  "buffer_id": "6b1bdce494a7ff696d733b47",
+  "buffer_id": "6b1d2779669944ad5fcaa5d1",
   "channel": "tiktok",
   "content_hash": "5f5aab18c5609163",
   "due_at_utc": "2026-12-15T00:00:00.000Z",
@@ -863,7 +863,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-11T11:22:12+00:00"
+  "updated_at_utc": "2026-12-12T10:52:41+00:00"
  },
  "2026-12-14:S1": {
   "alt": "New Reel: Same milk, cheaper at Central Market",
@@ -934,7 +934,7 @@
   "updated_at_utc": "2026-12-10T11:29:08+00:00"
  },
  "2026-12-15:C": {
-  "buffer_id": "6b1bdce5829a22c579ac37e0",
+  "buffer_id": "6b1d277a6424bceeb20fe74d",
   "channel": "tiktok",
   "content_hash": "586849d6f7cf656e",
   "due_at_utc": "2026-12-15T21:00:00.000Z",
@@ -943,7 +943,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-11T11:22:13+00:00"
+  "updated_at_utc": "2026-12-12T10:52:43+00:00"
  },
  "2026-12-15:S1": {
   "alt": "New Reel: That 3-digit number is a date",
@@ -1013,7 +1013,7 @@
   "updated_at_utc": "2026-12-10T11:29:15+00:00"
  },
  "2026-12-16:C": {
-  "buffer_id": "6b1bdce6baead1aa1bff9651",
+  "buffer_id": "6b1d277ceb81417f3702dbea",
   "channel": "tiktok",
   "content_hash": "2d8592612f7fe246",
   "due_at_utc": "2026-12-16T18:00:00.000Z",
@@ -1022,7 +1022,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-11T11:22:14+00:00"
+  "updated_at_utc": "2026-12-12T10:52:44+00:00"
  },
  "2026-12-16:S1": {
   "alt": "New Reel: 16 lb turkey = about 4 days",
@@ -1091,7 +1091,7 @@
   "updated_at_utc": "2026-12-10T11:29:21+00:00"
  },
  "2026-12-17:C": {
-  "buffer_id": "6b1bdce694a7ff696d733b49",
+  "buffer_id": "6b1d277deb81417f3702dbeb",
   "channel": "tiktok",
   "content_hash": "8b023aa2e34b7243",
   "due_at_utc": "2026-12-17T15:00:00.000Z",
@@ -1100,7 +1100,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-11T11:22:14+00:00"
+  "updated_at_utc": "2026-12-12T10:52:45+00:00"
  },
  "2026-12-17:S1": {
   "alt": "New Reel: That's just CHICKEN",
@@ -1169,53 +1169,58 @@
   "updated_at_utc": "2026-12-11T11:22:18+00:00"
  },
  "2026-12-18:C": {
-  "buffer_id": "6b1bdcea829a22c579ac381b",
+  "buffer_id": "6b1d277ebc9ba00e325e8706",
   "channel": "tiktok",
   "content_hash": "db275740334570d1",
   "due_at_utc": "2026-12-18T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-18-C.json",
   "post_id": "c16-after-thawing",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-11T11:22:18+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-12T10:52:46+00:00"
  },
  "2026-12-18:S1": {
   "alt": "New Reel: 'Natural' is about ingredients",
-  "buffer_id": null,
+  "buffer_id": "6b1d277ff30f22d706be78b6",
   "due_at_utc": "2026-12-18T12:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:d06a-natural-label",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S1/story-reel-d06a-natural-label.jpg",
-  "updated_at_utc": "2026-12-11T11:21:15+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S1/story-reel-d06a-natural-label.jpg",
+  "updated_at_utc": "2026-12-12T10:52:47+00:00"
  },
  "2026-12-18:S2": {
   "alt": "Tonight at 9 PM: Your 2026 grocery bill, wrapped",
-  "buffer_id": null,
+  "buffer_id": "6b1d277ff30f22d706be7a6e",
   "due_at_utc": "2026-12-18T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v23-grocery-wrapped",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S2/story-teaser-v23-grocery-wrapped.jpg",
-  "updated_at_utc": "2026-12-11T11:21:15+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S2/story-teaser-v23-grocery-wrapped.jpg",
+  "updated_at_utc": "2026-12-12T10:52:47+00:00"
  },
  "2026-12-18:S3": {
   "alt": "New post: Your 2026 grocery bill, wrapped",
-  "buffer_id": null,
+  "buffer_id": "6b1d2780e4127730e156a121",
   "due_at_utc": "2026-12-19T03:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:v23-grocery-wrapped",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S3/story-new-v23-grocery-wrapped.jpg",
-  "updated_at_utc": "2026-12-11T11:21:15+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S3/story-new-v23-grocery-wrapped.jpg",
+  "updated_at_utc": "2026-12-12T10:52:48+00:00"
  },
  "2026-12-18:W": {
   "buffer_id": "6b1bdceb7b7f7683b5f92179",
@@ -1228,5 +1233,78 @@
   "tiktok_due_utc": "2026-12-18T16:00:00.000Z",
   "tiktok_id": "6b1bdceb94a7ff696d733ba3",
   "updated_at_utc": "2026-12-11T11:22:19+00:00"
+ },
+ "2026-12-19:A": {
+  "buffer_id": "6b1d2781eb81417f3702de3d",
+  "channel": "instagram",
+  "content_hash": "7528a82f96e4f380",
+  "due_at_utc": "2026-12-20T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-19-A.json",
+  "post_id": "e06-organic-porch",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-19T23:00:00.000Z",
+  "tiktok_id": "6b1d2781e4127730e156a1d3",
+  "updated_at_utc": "2026-12-12T10:52:49+00:00"
+ },
+ "2026-12-19:B": {
+  "buffer_id": "6b1d2782669944ad5fcaa6ea",
+  "channel": "instagram",
+  "content_hash": "00315a11a0b5661b",
+  "due_at_utc": "2026-12-20T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-19-B.json",
+  "post_id": "e02-shell-color",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-20T03:30:00.000Z",
+  "tiktok_id": "6b1d2782e4127730e156a1d5",
+  "updated_at_utc": "2026-12-12T10:52:50+00:00"
+ },
+ "2026-12-19:C": {
+  "buffer_id": "6b1d27836424bceeb20ff012",
+  "channel": "tiktok",
+  "content_hash": "d52c4b03bd65ee91",
+  "due_at_utc": "2026-12-20T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-19-C.json",
+  "post_id": "c17-egg-prices-2026",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-12T10:52:51+00:00"
+ },
+ "2026-12-19:S1": {
+  "alt": "New Reel: A porch isn't outdoors",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-20T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:e06-organic-porch",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
+  "updated_at_utc": "2026-12-12T10:51:51+00:00"
+ },
+ "2026-12-19:S2": {
+  "alt": "Tonight at 9:30 PM: Brown eggs aren't healthier. Here's why.",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-19T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:e02-shell-color",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S2/story-teaser-e02-shell-color.jpg",
+  "updated_at_utc": "2026-12-12T10:51:51+00:00"
+ },
+ "2026-12-19:S3": {
+  "alt": "New post: Brown eggs aren't healthier. Here's why.",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-20T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:e02-shell-color",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S3/story-new-e02-shell-color.jpg",
+  "updated_at_utc": "2026-12-12T10:51:51+00:00"
  }
 }

@@ -1,0 +1,111 @@
+{
+ "key": "2026-12-19:B",
+ "date": "2026-12-19",
+ "slot": "B",
+ "post_id": "e02-shell-color",
+ "format": "carousel",
+ "series": "evergreen",
+ "topic": "Shell color and nutrition",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "Brown eggs aren't healthier. Here's why.",
+  "screen": "Brown eggs aren't healthier. Here's why."
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "Brown eggs aren't healthier. Here's why.",
+   "screen": "Brown eggs aren't healthier. Here's why."
+  },
+  {
+   "style": "question",
+   "say": "Brown or white eggs: which is better?",
+   "screen": "Brown or white eggs: which is better?"
+  },
+  {
+   "style": "number",
+   "say": "1 egg myth, 3 slides",
+   "screen": "1 egg myth, 3 slides"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nShell color comes from the hen's breed. Nutrients aren't significantly different (USDA FSIS).\n\nFollow for Austin grocery prices.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Follow for Austin grocery prices.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "What shell color tells you"
+  },
+  {
+   "type": "text",
+   "title": "Breed sets the color",
+   "body": "The hen's breed determines shell color.",
+   "source": "USDA FSIS"
+  },
+  {
+   "type": "text",
+   "title": "Nutrition: no real difference",
+   "body": "Nutrient levels aren't significantly different in white and brown eggs.",
+   "source": "USDA FSIS"
+  },
+  {
+   "type": "cta",
+   "title": "Compare price per egg instead",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "color",
+   "text": "shell color",
+   "type": "health",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+    }
+   ]
+  },
+  {
+   "id": "q",
+   "text": "quality",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-04.jpg"
+ ],
+ "due_at_utc": "2026-12-20T03:30:00.000Z",
+ "content_hash": "00315a11a0b5661b",
+ "swapped_from": "f03-tiers-heb-breakfast",
+ "swap_reason": "eggs: price evidence is 12 days old (max 7); avocado: price evidence is 12 days old (max 7); bread: price evidence is 12 days old (max 7); berries: price evidence is 12 days old (max 7)",
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-04.jpg"
+  ]
+ }
+}
