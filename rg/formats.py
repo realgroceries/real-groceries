@@ -232,13 +232,16 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
         y = y0 + (i // 2) * (tile_h + gap)
         base.paste(tile, (x, y), tile)
     bd = ImageDraw.Draw(base)
-    bd.text((W / 2, 300), post["header"], font=serif(84, 600), fill=hexrgb(PALETTE["cream"]), anchor="mm")
+    hs = 84
+    while hs > 56 and bd.textlength(post["header"], font=serif(hs, 600)) > W - 120:
+        hs -= 4
+    bd.text((W / 2, 300), post["header"], font=serif(hs, 600), fill=hexrgb(PALETTE["cream"]), anchor="mm")
     if post.get("subheader"):
         bd.text((W / 2, 385), post["subheader"], font=font("semi", 36), fill=hexrgb(PALETTE["butter"]), anchor="mm")
     bd.text((W / 2, 1640), post["source"], font=font("medium", 26), fill=hexrgb(PALETTE["cream"]), anchor="mm")
     if stock_used:
         _stock(base)
-    plate = _photo(post.get("plate_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-plate")
+    plate = _photo(post.get("plate_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-plate", post.get("plate_id"))
     plate_stock = plate is not None
     plate = _dim(plate, 0.35) if plate is not None else new_canvas((round(W * 1.04), round(H * 1.04)), "field")
     pops = [0.8 + 1.1 * i for i in range(len(tiles))]
