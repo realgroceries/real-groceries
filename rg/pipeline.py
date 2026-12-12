@@ -49,6 +49,17 @@ def tiktok_only(cfg, slot: str) -> bool:
     return slot == "C" and not cfg.get("third_post_enabled") and bool(cfg.get("buffer_tiktok_channel_id"))
 
 
+def sound_by_hand(cfg, network: str, manifest: dict) -> bool:
+    """Carousels on these networks go out by Buffer notification so John adds a sound in the app
+    (config music.sound_by_hand, John Dec 10 2026). Buffer can't attach music to photo posts."""
+    nets = cfg.get("music", {}).get("sound_by_hand") or []
+    return network in nets and manifest.get("format") == "carousel"
+
+
+def _sched(cfg, network: str, manifest: dict) -> str:
+    return "notification" if sound_by_hand(cfg, network, manifest) else "automatic"
+
+
 def c_as_photos(cfg, slot: str, post: dict) -> bool:
     """TikTok-only slot C posts its Reel as a photo carousel (config tiktok_c_photos, Dec 9 2026)."""
     return (tiktok_only(cfg, slot) and bool(cfg.get("tiktok_c_photos")) and post.get("format") == "reel"
@@ -546,12 +557,12 @@ def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
     if tt_due <= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"):
         tt_due = manifest["due_at_utc"]  # TikTok's hour already passed today: go out with Instagram
     try:
-        res = client.create(channel, text, tt_due, assets, meta)
+        res = client.create(channel, text, tt_due, assets, meta, _sched(cfg, "tiktok", manifest))
     except PublishError as err:
         alerts.send("TikTok upload failed", f"{key} ({e.get('post_id')}): {err}. Instagram is unaffected.", live)
         ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_failed", detail=str(err))
         return
-    ledger.put(key, tiktok_id=res["id"], tiktok_due_utc=tt_due)
+    ledger.put(key, tiktok_id=res["id"], tiktok_due_utc=tt_due, tiktok_by_hand=sound_by_hand(cfg, "tiktok", manifest))
     ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_scheduled", buffer_id=res["id"],
                due_at_utc=tt_due)
 
@@ -612,14 +623,16 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                         break
                 if tt_only:
                     _, tt_assets, tt_meta = _tiktok_payload(manifest, urls, cfg)
-                    res = client.create(channel, text, manifest["due_at_utc"], tt_assets, tt_meta)
+                    res = client.create(channel, text, manifest["due_at_utc"], tt_assets, tt_meta,
+                                        _sched(cfg, "tiktok", manifest))
                 else:
                     assets = assets_for(post, urls, manifest["media"].get("thumbnail_offset_ms", 500),
                                         alts=slide_alts(manifest))
                     tags = manifest.get("user_tags") if attempt == 0 else None
                     try:
                         res = client.create(channel, manifest["caption"], manifest["due_at_utc"],
-                                            with_user_tags(assets, tags), ig_metadata(post, cfg.get("ai_disclosure", True)))
+                                            with_user_tags(assets, tags), ig_metadata(post, cfg.get("ai_disclosure", True)),
+                                            _sched(cfg, "instagram", manifest))
                     except PublishError as err:
                         if not any(tags or []):
                             raise
@@ -627,7 +640,8 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                         ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="user_tags_dropped",
                                    detail=str(err)[:300])
                         res = client.create(channel, manifest["caption"], manifest["due_at_utc"], assets,
-                                            ig_metadata(post, cfg.get("ai_disclosure", True)))
+                                            ig_metadata(post, cfg.get("ai_disclosure", True)),
+                                            _sched(cfg, "instagram", manifest))
                 break
             except PublishError as err:
                 last_err = err
@@ -639,7 +653,8 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                         live, "error")
             ledger.log(date=str(date), slot=slot, post_id=e["post_id"], event="failed", detail=str(last_err))
             continue
-        ledger.put(key, state="scheduled", buffer_id=res["id"], channel="tiktok" if tt_only else "instagram")
+        ledger.put(key, state="scheduled", buffer_id=res["id"], channel="tiktok" if tt_only else "instagram",
+                   by_hand=sound_by_hand(cfg, "tiktok" if tt_only else "instagram", manifest))
         ledger.log(date=str(date), slot=slot, post_id=e["post_id"], format=manifest["format"],
                    series=manifest.get("series"), event="scheduled", buffer_id=res["id"],
                    due_at_utc=manifest["due_at_utc"], hook=manifest["hook"]["screen"],
@@ -713,7 +728,7 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
                 ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="due_moved",
                            buffer_id=e["buffer_id"], detail=p["dueAt"])
                 continue
-        if p["status"] == "sent" and (p.get("externalLink") or e.get("kind") == "story"):
+        if p["status"] == "sent" and (p.get("externalLink") or e.get("kind") == "story" or e.get("by_hand")):
             ledger.put(key, state="published", permalink=p.get("externalLink"), sent_at=p.get("sentAt"))
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="published",
                        buffer_id=e["buffer_id"], permalink=p.get("externalLink"))
@@ -724,8 +739,8 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
             alerts.send("Post failed", f"{key} ({e['post_id']}) failed in Buffer: {(p.get('error') or {}).get('message')}",
                         live, "error")
             ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="failed", buffer_id=e["buffer_id"])
-        elif e.get("poll"):
-            # Reminder-mode Story: John posts it by hand from Buffer's app. No late alarm.
+        elif e.get("poll") or e.get("by_hand"):
+            # Reminder-mode Story or carousel (John adds a sound in the app): posted by hand. No late alarm.
             if now - due > dt.timedelta(hours=18):
                 ledger.put(key, state="missed")
                 ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="missed",
@@ -762,6 +777,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                  else _calendar_moved(cfg, key, e, manifest) or _slides_changed(key, e, manifest))
         if not moved:
             moved = _format_switched(cfg, key, manifest)
+        if not moved and _needs_by_hand(cfg, e, manifest):
+            moved = f"{e.get('post_id')} (add a sound by hand)"
         if not moved:
             if manifest.get("format") != "reel":
                 continue
@@ -809,6 +826,14 @@ def _format_switched(cfg, key, manifest) -> str | None:
     if manifest.get("kind") == "slideshow" and str(cfg.get("music", {}).get("slideshow", "alternate")).lower() == "off":
         return manifest["post_id"] + " (photo carousel, slideshows off)"
     return None
+
+
+def _needs_by_hand(cfg, e, manifest) -> bool:
+    """A queued carousel that went to Buffer as automatic before sound_by_hand was switched on."""
+    net = e.get("channel") or "instagram"
+    if sound_by_hand(cfg, net, manifest) and not e.get("by_hand"):
+        return True
+    return bool(e.get("tiktok_id")) and sound_by_hand(cfg, "tiktok", manifest) and not e.get("tiktok_by_hand")
 
 
 def _weekend_changed(cfg, key, manifest) -> str | None:
