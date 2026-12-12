@@ -1355,3 +1355,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-11T16:07:32+00:00,live,2026-12-11,W,wknd-2026-12-12,,,tiktok_published,6b1bdce1baead1aa1bff9645,,https://tiktok.com/@realgroceries/video/7718077283625372941,,,
 2026-12-11T16:07:33+00:00,live,2026-12-11,W,wknd-2026-12-12,,,published,6b1bdce1baead1aa1bff9636,,https://www.instagram.com/p/Dg0ATQlFBhs/,,,
 2026-12-12T00:39:56+00:00,live,2026-12-11,A,r02-tortillas-heb-beats-walmart,,,tiktok_published,6b1a8ce7aa3309b93bf323d6,,https://tiktok.com/@realgroceries/video/7718201007297154318,,,
+2026-12-12T04:07:36+00:00,live,2026-12-11,B,v17-swaps-heb,,,tiktok_published,6b1a8cea66e1be5098ece039,,https://tiktok.com/@realgroceries/video/7718247157198900493,,,
+2026-12-12T04:07:36+00:00,live,2026-12-11,B,v17-swaps-heb,,,published,6b1a8ce917557ea6e9727991,,https://www.instagram.com/p/Dg1Str-DWjr/,,,
+2026-12-12T04:07:36+00:00,live,2026-12-11,S3,story-new:v17-swaps-heb,,,published,6b1472ba1c202fc1dc1e99bd,,https://www.instagram.com/stories/realgroceries/4050229524163250140,,,
