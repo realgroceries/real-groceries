@@ -1,18 +1,18 @@
-# Real Groceries week of Nov 30, 2026
+# Real Groceries week of Dec 7, 2026
 
-First full week live. We published 6 Instagram feed posts and 5 TikToks. Only 3 posts have metrics so far, so I can't call a winner or loser for any format, series, hook style or time yet.
-
-Measured totals: 98 views and 86 reach on Instagram, 116 views on TikTok. No follower counts in the data yet.
+Measured this week: 10 TikToks with 1,162 views, and 6 Instagram posts with 127 views and 94 reach. No follower counts yet.
 
 Top posts:
-1. Unit price tag Reel on TikTok: 116 views at 48 h. The number hook ("14¢ to 79¢ per egg") pulled views from non-followers.
-2. Same Reel on Instagram: 78 reach, 82 views, about 29 s average watch. People watched most of it.
-3. Carton size math carousel: 16 views at 43 h. Question hook, low reach, too early to judge.
+1. Same cart at 3 Austin stores, TikTok: 287 views and 2 comments, 2.5x the median. A real cart total invites comparing.
+2. Tortillas, H-E-B beats Walmart, Instagram Reel: 56 reach, almost 4x the Reel median. The surprise is the first line.
+3. Product of USA label myth, TikTok: 120 views, above the median.
 
-I moved no posts and changed no posting times, because each group has only 1 post. Build and dry run both passed (34/34).
+On Instagram, one-item Austin price Reels won (unit price tag and tortillas). On TikTok, two price Reels (chicken, tortillas) landed below the median, so the platforms disagree. Guess the price lost again and stays out.
 
-Trends to try next: a holiday dinner receipt (budget cap, plate first) and guess the price with a wrapping paper reveal.
+I moved no posts. Every queued price post from Dec 16 on has prices older than 7 days, so moving one earlier would only swap in an evergreen post. Posting times are unchanged; no hour has enough posts yet.
 
-Comments: 0 new. Austin asks: 0.
+Trends to try: the Christmas ham dinner for 4 receipt at three Austin stores, and a "paying full price" text Reel.
 
-Your to-do: approve or skip the "How it was raised" outdoor access post in data/approvals.yaml. It stays held until you decide.
+Comments to answer: 0. Austin asks: 0.
+
+For you: nothing today. The content run needs fresh store prices for the Dec 16 taco math carousel.
