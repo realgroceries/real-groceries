@@ -677,13 +677,15 @@
   "content_hash": "436541895b93fc2a",
   "due_at_utc": "2026-12-13T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-12-A.json",
+  "permalink": "https://www.instagram.com/reel/Dg3wt2KoXJJ/",
   "post_id": "r03-coffee-whole-foods",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T02:03:51.094Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-12T23:00:00.000Z",
   "tiktok_id": "6b1a8cf0aa3309b93bf32501",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718556601338154253",
-  "updated_at_utc": "2026-12-12T23:35:13+00:00"
+  "updated_at_utc": "2026-12-13T03:25:35+00:00"
  },
  "2026-12-12:B": {
   "buffer_id": "6b1a8cf1087961fbf2a7a63c",
@@ -704,25 +706,29 @@
   "content_hash": "df10c8606dee8554",
   "due_at_utc": "2026-12-13T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-12-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7718602654926081294",
   "post_id": "c10-dont-wash-turkey",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T02:01:46.104Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:39+00:00"
+  "updated_at_utc": "2026-12-13T03:25:36+00:00"
  },
  "2026-12-12:S1": {
   "alt": "New Reel: Whole Foods beat H-E-B?",
   "buffer_id": "6b1a8cf46f08c9d998708389",
   "due_at_utc": "2026-12-13T02:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4050929103561728969",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:r03-coffee-whole-foods",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T02:20:09.848Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S1/story-reel-r03-coffee-whole-foods.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S1/story-reel-r03-coffee-whole-foods.jpg",
-  "updated_at_utc": "2026-12-10T11:28:52+00:00"
+  "updated_at_utc": "2026-12-13T03:25:36+00:00"
  },
  "2026-12-12:S2": {
   "alt": "Tonight at 9:30 PM: Kraft Singles: 15 ingredients",
