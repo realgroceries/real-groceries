@@ -1,1 +1,31 @@
-{}
+{
+ "reel": {
+  "number": {
+   "posts": 2,
+   "wins": 1,
+   "median_ratio": 3.1
+  },
+  "question": {
+   "posts": 2,
+   "wins": 0,
+   "median_ratio": 0.4
+  },
+  "myth": {
+   "posts": 1,
+   "wins": 1,
+   "median_ratio": 3.7333333333333334
+  }
+ },
+ "carousel": {
+  "question": {
+   "posts": 2,
+   "wins": 1,
+   "median_ratio": 1.1666666666666665
+  },
+  "number": {
+   "posts": 1,
+   "wins": 0,
+   "median_ratio": 0.8333333333333334
+  }
+ }
+}

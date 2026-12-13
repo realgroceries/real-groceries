@@ -1,0 +1,104 @@
+{
+ "key": "2026-12-18:C",
+ "date": "2026-12-18",
+ "slot": "C",
+ "post_id": "c16-after-thawing",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "How long a thawed turkey keeps",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "A thawed turkey keeps 1 to 2 days in the fridge.",
+  "screen": "Thawed: 1 to 2 days"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "A thawed turkey keeps 1 to 2 days in the fridge.",
+   "screen": "Thawed: 1 to 2 days"
+  },
+  {
+   "style": "question",
+   "say": "Thawed it too early? Here's your window.",
+   "screen": "Thawed it too early?"
+  },
+  {
+   "style": "warning",
+   "say": "Don't buy a fresh turkey a week early.",
+   "screen": "Fresh turkey: buy late"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS: a fridge-thawed turkey keeps 1 to 2 days. Buy a fresh turkey 1 or 2 days before cooking unless the tag says otherwise.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "How long a thawed turkey keeps"
+  },
+  {
+   "type": "text",
+   "title": "Fridge thawed: Keeps 1 to 2 days",
+   "body": "Once a turkey thaws in the fridge, USDA gives it one to two days."
+  },
+  {
+   "type": "text",
+   "title": "Fresh turkey: Buy 1 to 2 days before",
+   "body": "Buying fresh? Get it one or two days before you cook."
+  },
+  {
+   "type": "text",
+   "title": "Unless: The tag gives a date",
+   "body": "Unless the tag gives a date to go by.",
+   "source": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fsis",
+   "text": "Thawed turkey 1-2 days; buy fresh 1-2 days ahead",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+     "checked": "2026-12-06",
+     "kind": "standard",
+     "evidence": "USDA FSIS: thaw in the fridge about 24 hours per 4 to 5 lb; after thawing safe in the fridge 1 to 2 days. Cold water: 30 minutes per pound, in original wrapping, change water every 30 minutes, cook immediately. Counter or hot-water thawing is not safe. Cook to 165\u00b0F; check thickest part of the breast, innermost wing and innermost thigh, not touching bone. Leftovers up to four days in the fridge, freezer 2 to 6 months for best quality; reheat to 165\u00b0F. Don't leave perishables out more than two hours (one hour above 90\u00b0F). USDA does not recommend stuffing a whole turkey; stuffing center must reach 165\u00b0F; don't stuff the night before. Safest not to wash raw turkey; bacteria can spread around the kitchen. Fresh turkeys should not be purchased until one or two days before the holiday unless the tag gives a date. Microwave thawing is OK if cooked immediately."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-05.jpg"
+ ],
+ "due_at_utc": "2026-12-18T12:00:00.000Z",
+ "content_hash": "db275740334570d1",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/C/c16-after-thawing-05.jpg"
+  ]
+ }
+}

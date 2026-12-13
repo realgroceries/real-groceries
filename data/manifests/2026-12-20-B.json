@@ -1,0 +1,139 @@
+{
+ "key": "2026-12-20:B",
+ "date": "2026-12-20",
+ "slot": "B",
+ "post_id": "d05b-five-checks",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Five checks before paying more for eggs",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "5 checks before you pay more for eggs",
+  "screen": "5 checks before you pay more for eggs"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "5 checks before you pay more for eggs",
+   "screen": "5 checks before you pay more for eggs"
+  },
+  {
+   "style": "warning",
+   "say": "Don't pay the egg premium until you check this",
+   "screen": "Don't pay the egg premium until you check this"
+  },
+  {
+   "style": "question",
+   "say": "Is the $9 dozen worth it?",
+   "screen": "Is the $9 dozen worth it?"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFive things worth checking before you pay more for a dozen.\n\nSave this for the egg aisle.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Save this for the egg aisle.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Save for the egg aisle"
+  },
+  {
+   "type": "list",
+   "title": "Check these",
+   "items": [
+    {
+     "text": "Unit price per egg on the tag"
+    },
+    {
+     "text": "The label: cage-free, free-range, pasture-raised, organic"
+    },
+    {
+     "text": "A certifier name, not just a word"
+    },
+    {
+     "text": "Sale end date on a price cut"
+    },
+    {
+     "text": "Pack date (3-digit day of the year)"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Brown eggs aren't a better tier",
+   "body": "Shell color comes from the hen's breed. Nutrients aren't significantly different.",
+   "source": "USDA FSIS"
+  },
+  {
+   "type": "cta",
+   "title": "Save this, then send it to your grocery person",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "unit",
+   "text": "unit price comparison",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.nist.gov/document/2026-hb-130-section-iv-c",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands; applies where stores provide unit pricing"
+    }
+   ]
+  },
+  {
+   "id": "pack",
+   "text": "pack date day-of-year",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    }
+   ]
+  },
+  {
+   "id": "color",
+   "text": "shell color",
+   "type": "health",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-04.jpg"
+ ],
+ "due_at_utc": "2026-12-21T03:30:00.000Z",
+ "content_hash": "1e17d566a3544fe8",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/B/d05b-five-checks-04.jpg"
+  ]
+ }
+}

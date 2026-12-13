@@ -502,7 +502,8 @@
   "state": "published",
   "tiktok_due_utc": "2026-12-11T04:00:00.000Z",
   "tiktok_id": "6b1a8ce308f0356dba3f2707",
-  "updated_at_utc": "2026-12-10T20:07:05+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7717891440684125454",
+  "updated_at_utc": "2026-12-11T04:14:28+00:00"
  },
  "2026-12-10:C": {
   "buffer_id": "6b1a8ce417557ea6e97278f1",
@@ -566,12 +567,15 @@
   "content_hash": "050f093943bd0264",
   "due_at_utc": "2026-12-11T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-A.json",
+  "permalink": "https://www.instagram.com/reel/Dgzr9bwBD30/",
   "post_id": "r02-tortillas-heb-beats-walmart",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T12:07:28.814Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-12T00:00:00.000Z",
   "tiktok_id": "6b1a8ce7aa3309b93bf323d6",
-  "updated_at_utc": "2026-12-10T11:28:39+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718201007297154318",
+  "updated_at_utc": "2026-12-12T00:39:56+00:00"
  },
  "2026-12-11:B": {
   "buffer_id": "6b1a8ce917557ea6e9727991",
@@ -579,12 +583,15 @@
   "content_hash": "957a5a02cb637914",
   "due_at_utc": "2026-12-12T03:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-B.json",
+  "permalink": "https://www.instagram.com/p/Dg1Str-DWjr/",
   "post_id": "v17-swaps-heb",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-12T03:03:50.599Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-12T03:00:00.000Z",
   "tiktok_id": "6b1a8cea66e1be5098ece039",
-  "updated_at_utc": "2026-12-10T11:28:42+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718247157198900493",
+  "updated_at_utc": "2026-12-12T04:07:36+00:00"
  },
  "2026-12-11:C": {
   "buffer_id": "6b1a8ceb17557ea6e9727996",
@@ -592,66 +599,77 @@
   "content_hash": "fc6f0811989e57f5",
   "due_at_utc": "2026-12-11T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7718015596704566541",
   "post_id": "c09-no-antibiotics",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T12:04:56.337Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:28:43+00:00"
+  "updated_at_utc": "2026-12-11T14:25:15+00:00"
  },
  "2026-12-11:S1": {
   "alt": "New Reel: H-E-B beat Walmart",
   "buffer_id": "6b1a8cee66e1be5098ece04d",
   "due_at_utc": "2026-12-11T12:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4049781600480969844",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:r02-tortillas-heb-beats-walmart",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T12:20:15.083Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S1/story-reel-r02-tortillas-heb-beats-walmart.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S1/story-reel-r02-tortillas-heb-beats-walmart.jpg",
-  "updated_at_utc": "2026-12-10T11:28:46+00:00"
+  "updated_at_utc": "2026-12-11T14:25:16+00:00"
  },
  "2026-12-11:S2": {
   "alt": "Tonight at 9 PM: If you buy these, try these",
   "buffer_id": "6b1472b91835e1e9e9e27078",
   "due_at_utc": "2026-12-11T13:30:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4049817849828918429",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v17-swaps-heb",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T13:32:16.725Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S2/story-teaser-v17-swaps-heb.jpg",
-  "updated_at_utc": "2026-12-05T20:23:21+00:00"
+  "updated_at_utc": "2026-12-11T14:25:16+00:00"
  },
  "2026-12-11:S3": {
   "alt": "New post: If you buy these, try these",
   "buffer_id": "6b1472ba1c202fc1dc1e99bd",
   "due_at_utc": "2026-12-12T03:10:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4050229524163250140",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:v17-swaps-heb",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-12T03:10:11.729Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-11/S3/story-new-v17-swaps-heb.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-11/S3/story-new-v17-swaps-heb.jpg",
-  "updated_at_utc": "2026-12-05T20:23:22+00:00"
+  "updated_at_utc": "2026-12-12T04:07:36+00:00"
  },
  "2026-12-11:W": {
-  "buffer_id": "6b1a8cecaa3309b93bf323df",
+  "buffer_id": "6b1bdce1baead1aa1bff9636",
   "channel": "instagram",
-  "content_hash": "bf9345c0a84766f0",
+  "content_hash": "207b079201f01712",
   "due_at_utc": "2026-12-11T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-11-W.json",
+  "permalink": "https://www.instagram.com/p/Dg0ATQlFBhs/",
   "post_id": "wknd-2026-12-12",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-11T15:03:12.471Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-11T16:00:00.000Z",
-  "tiktok_id": "6b1a8ced087961fbf2a7a3f9",
-  "updated_at_utc": "2026-12-10T11:28:45+00:00"
+  "tiktok_id": "6b1bdce1baead1aa1bff9645",
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718077283625372941",
+  "updated_at_utc": "2026-12-11T16:07:33+00:00"
  },
  "2026-12-12:A": {
   "buffer_id": "6b1a8cef6f08c9d9987082a9",
@@ -659,12 +677,15 @@
   "content_hash": "436541895b93fc2a",
   "due_at_utc": "2026-12-13T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-12-A.json",
+  "permalink": "https://www.instagram.com/reel/Dg3wt2KoXJJ/",
   "post_id": "r03-coffee-whole-foods",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T02:03:51.094Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-12T23:00:00.000Z",
   "tiktok_id": "6b1a8cf0aa3309b93bf32501",
-  "updated_at_utc": "2026-12-10T11:28:48+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718556601338154253",
+  "updated_at_utc": "2026-12-13T03:25:35+00:00"
  },
  "2026-12-12:B": {
   "buffer_id": "6b1a8cf1087961fbf2a7a63c",
@@ -672,62 +693,73 @@
   "content_hash": "4af70c7f1b574dca",
   "due_at_utc": "2026-12-13T03:30:00.000Z",
   "manifest": "data/manifests/2026-12-12-B.json",
+  "permalink": "https://www.instagram.com/p/Dg36yrfFXnM/",
   "post_id": "v13-bowls-kraft-singles",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T03:31:33.940Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-13T03:30:00.000Z",
   "tiktok_id": "6b1a8cf26f08c9d998708383",
-  "updated_at_utc": "2026-12-10T11:28:50+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718625883547897101",
+  "updated_at_utc": "2026-12-13T05:44:34+00:00"
  },
  "2026-12-12:C": {
-  "buffer_id": "6b1a8cf36f08c9d998708386",
+  "buffer_id": "6b1d2777669944ad5fcaa5ac",
   "channel": "tiktok",
   "content_hash": "df10c8606dee8554",
   "due_at_utc": "2026-12-13T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-12-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7718602654926081294",
   "post_id": "c10-dont-wash-turkey",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T02:01:46.104Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:28:51+00:00"
+  "updated_at_utc": "2026-12-13T03:25:36+00:00"
  },
  "2026-12-12:S1": {
   "alt": "New Reel: Whole Foods beat H-E-B?",
   "buffer_id": "6b1a8cf46f08c9d998708389",
   "due_at_utc": "2026-12-13T02:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4050929103561728969",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:r03-coffee-whole-foods",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T02:20:09.848Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S1/story-reel-r03-coffee-whole-foods.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S1/story-reel-r03-coffee-whole-foods.jpg",
-  "updated_at_utc": "2026-12-10T11:28:52+00:00"
+  "updated_at_utc": "2026-12-13T03:25:36+00:00"
  },
  "2026-12-12:S2": {
   "alt": "Tonight at 9:30 PM: Kraft Singles: 15 ingredients",
   "buffer_id": "6b1472bab4760ec00e12492a",
   "due_at_utc": "2026-12-12T13:30:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4050542286786524116",
   "post_id": "story-teaser:v13-bowls-kraft-singles",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-12T13:32:17.479Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S2/story-teaser-v13-bowls-kraft-singles.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S2/story-teaser-v13-bowls-kraft-singles.jpg",
-  "updated_at_utc": "2026-12-05T20:23:22+00:00"
+  "updated_at_utc": "2026-12-12T13:59:19+00:00"
  },
  "2026-12-12:S3": {
   "alt": "New post: Kraft Singles: 15 ingredients",
   "buffer_id": "6b14eec76f7991d6c514bc36",
   "due_at_utc": "2026-12-13T03:40:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4050969379793625693",
   "post_id": "story-new:v13-bowls-kraft-singles",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T03:40:10.783Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-12/S3/story-new-v13-bowls-kraft-singles.jpg",
-  "updated_at_utc": "2026-12-06T05:12:40+00:00"
+  "updated_at_utc": "2026-12-13T05:44:34+00:00"
  },
  "2026-12-13:A": {
   "buffer_id": "6b16221933eb5c4cdc676141",
@@ -740,7 +772,8 @@
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-13T15:00:00.000Z",
   "tiktok_id": "6b16221ac54b0ff2c97ade10",
-  "updated_at_utc": "2026-12-07T03:03:54+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7718804843057433870",
+  "updated_at_utc": "2026-12-13T15:43:41+00:00"
  },
  "2026-12-13:B": {
   "buffer_id": "6b1a8cf617557ea6e9727fa6",
@@ -756,7 +789,7 @@
   "updated_at_utc": "2026-12-10T11:28:55+00:00"
  },
  "2026-12-13:C": {
-  "buffer_id": "6b1a8cf817557ea6e97280d1",
+  "buffer_id": "6b1e7badbee0e9daaed5fbd6",
   "channel": "tiktok",
   "content_hash": "0a98c8a3801a95e3",
   "due_at_utc": "2026-12-14T02:00:00.000Z",
@@ -765,7 +798,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:28:56+00:00"
+  "updated_at_utc": "2026-12-13T11:04:13+00:00"
  },
  "2026-12-13:S1": {
   "alt": "New Reel: The $58.63 dinner receipt",
@@ -786,14 +819,16 @@
   "buffer_id": "6b15c2b5584d9bf481f73a34",
   "due_at_utc": "2026-12-13T13:30:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4051267043282199443",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v14-bowls-white-bread",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-13T13:31:33.315Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-13/S2/story-teaser-v14-bowls-white-bread.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-13/S2/story-teaser-v14-bowls-white-bread.jpg",
-  "updated_at_utc": "2026-12-06T20:16:53+00:00"
+  "updated_at_utc": "2026-12-13T14:00:43+00:00"
  },
  "2026-12-13:S3": {
   "alt": "New post: Wonder: 15 ingredients. Homemade: 4.",
@@ -836,7 +871,7 @@
   "updated_at_utc": "2026-12-10T11:29:00+00:00"
  },
  "2026-12-14:C": {
-  "buffer_id": "6b1a8cff6f08c9d998708662",
+  "buffer_id": "6b1e7baebee0e9daaed5fbd8",
   "channel": "tiktok",
   "content_hash": "5f5aab18c5609163",
   "due_at_utc": "2026-12-15T00:00:00.000Z",
@@ -845,7 +880,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:29:03+00:00"
+  "updated_at_utc": "2026-12-13T11:04:14+00:00"
  },
  "2026-12-14:S1": {
   "alt": "New Reel: Same milk, cheaper at Central Market",
@@ -916,7 +951,7 @@
   "updated_at_utc": "2026-12-10T11:29:08+00:00"
  },
  "2026-12-15:C": {
-  "buffer_id": "6b1a8d0508f0356dba3f2d1f",
+  "buffer_id": "6b1e7baf576400542871014b",
   "channel": "tiktok",
   "content_hash": "586849d6f7cf656e",
   "due_at_utc": "2026-12-15T21:00:00.000Z",
@@ -925,7 +960,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:29:10+00:00"
+  "updated_at_utc": "2026-12-13T11:04:15+00:00"
  },
  "2026-12-15:S1": {
   "alt": "New Reel: That 3-digit number is a date",
@@ -995,7 +1030,7 @@
   "updated_at_utc": "2026-12-10T11:29:15+00:00"
  },
  "2026-12-16:C": {
-  "buffer_id": "6b1a8d0caa3309b93bf329e2",
+  "buffer_id": "6b1e7bb02efac0defc101240",
   "channel": "tiktok",
   "content_hash": "2d8592612f7fe246",
   "due_at_utc": "2026-12-16T18:00:00.000Z",
@@ -1004,7 +1039,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-10T11:29:16+00:00"
+  "updated_at_utc": "2026-12-13T11:04:16+00:00"
  },
  "2026-12-16:S1": {
   "alt": "New Reel: 16 lb turkey = about 4 days",
@@ -1073,52 +1108,298 @@
   "updated_at_utc": "2026-12-10T11:29:21+00:00"
  },
  "2026-12-17:C": {
-  "buffer_id": "6b1a8d1266e1be5098ecf248",
+  "buffer_id": "6b1e7bb12efac0defc101243",
   "channel": "tiktok",
   "content_hash": "8b023aa2e34b7243",
   "due_at_utc": "2026-12-17T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-C.json",
   "post_id": "c15-stuffing-inside",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-10T11:29:22+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-13T11:04:17+00:00"
  },
  "2026-12-17:S1": {
   "alt": "New Reel: That's just CHICKEN",
-  "buffer_id": null,
+  "buffer_id": "6b1bdce7829a22c579ac37eb",
   "due_at_utc": "2026-12-17T15:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:f02-just-labels-hormones-gluten",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/S1/story-reel-f02-just-labels-hormones-gluten.jpg",
-  "updated_at_utc": "2026-12-10T11:27:31+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-17/S1/story-reel-f02-just-labels-hormones-gluten.jpg",
+  "updated_at_utc": "2026-12-11T11:22:15+00:00"
  },
  "2026-12-17:S2": {
   "alt": "Tonight at 1 PM: What's actually inside a Gatorade?",
-  "buffer_id": null,
+  "buffer_id": "6b1bdce7e028284d39984bfc",
   "due_at_utc": "2026-12-17T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:v16-inside-gatorade",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/S2/story-teaser-v16-inside-gatorade.jpg",
-  "updated_at_utc": "2026-12-10T11:27:31+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-17/S2/story-teaser-v16-inside-gatorade.jpg",
+  "updated_at_utc": "2026-12-11T11:22:15+00:00"
  },
  "2026-12-17:S3": {
   "alt": "New post: What's actually inside a Gatorade?",
-  "buffer_id": null,
+  "buffer_id": "6b1bdce7e028284d39984bfd",
   "due_at_utc": "2026-12-17T19:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:v16-inside-gatorade",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/S3/story-new-v16-inside-gatorade.jpg",
-  "updated_at_utc": "2026-12-10T11:27:31+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-17/S3/story-new-v16-inside-gatorade.jpg",
+  "updated_at_utc": "2026-12-11T11:22:16+00:00"
+ },
+ "2026-12-18:A": {
+  "buffer_id": "6b1bdce8baead1aa1bff965e",
+  "channel": "instagram",
+  "content_hash": "e26e21b3f08af24e",
+  "due_at_utc": "2026-12-18T12:00:00.000Z",
+  "manifest": "data/manifests/2026-12-18-A.json",
+  "post_id": "d06a-natural-label",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-19T00:00:00.000Z",
+  "tiktok_id": "6b1bdce9b3df1db4e3f797fe",
+  "updated_at_utc": "2026-12-11T11:22:17+00:00"
+ },
+ "2026-12-18:B": {
+  "buffer_id": "6b1bdce994a7ff696d733ba0",
+  "channel": "instagram",
+  "content_hash": "ab8432473f6f555c",
+  "due_at_utc": "2026-12-19T03:00:00.000Z",
+  "manifest": "data/manifests/2026-12-18-B.json",
+  "post_id": "v23-grocery-wrapped",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-19T03:00:00.000Z",
+  "tiktok_id": "6b1bdce9829a22c579ac3819",
+  "updated_at_utc": "2026-12-11T11:22:18+00:00"
+ },
+ "2026-12-18:C": {
+  "buffer_id": "6b1e7bb22efac0defc101244",
+  "channel": "tiktok",
+  "content_hash": "db275740334570d1",
+  "due_at_utc": "2026-12-18T12:00:00.000Z",
+  "manifest": "data/manifests/2026-12-18-C.json",
+  "post_id": "c16-after-thawing",
+  "replaces": null,
+  "state": "scheduled",
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-13T11:04:18+00:00"
+ },
+ "2026-12-18:S1": {
+  "alt": "New Reel: 'Natural' is about ingredients",
+  "buffer_id": "6b1d277ff30f22d706be78b6",
+  "due_at_utc": "2026-12-18T12:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:d06a-natural-label",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S1/story-reel-d06a-natural-label.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S1/story-reel-d06a-natural-label.jpg",
+  "updated_at_utc": "2026-12-12T10:52:47+00:00"
+ },
+ "2026-12-18:S2": {
+  "alt": "Tonight at 9 PM: Your 2026 grocery bill, wrapped",
+  "buffer_id": "6b1d277ff30f22d706be7a6e",
+  "due_at_utc": "2026-12-18T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:v23-grocery-wrapped",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S2/story-teaser-v23-grocery-wrapped.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S2/story-teaser-v23-grocery-wrapped.jpg",
+  "updated_at_utc": "2026-12-12T10:52:47+00:00"
+ },
+ "2026-12-18:S3": {
+  "alt": "New post: Your 2026 grocery bill, wrapped",
+  "buffer_id": "6b1d2780e4127730e156a121",
+  "due_at_utc": "2026-12-19T03:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:v23-grocery-wrapped",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S3/story-new-v23-grocery-wrapped.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S3/story-new-v23-grocery-wrapped.jpg",
+  "updated_at_utc": "2026-12-12T10:52:48+00:00"
+ },
+ "2026-12-18:W": {
+  "buffer_id": "6b1bdceb7b7f7683b5f92179",
+  "channel": "instagram",
+  "content_hash": "e48c77c4114828e9",
+  "due_at_utc": "2026-12-18T15:00:00.000Z",
+  "manifest": "data/manifests/2026-12-18-W.json",
+  "post_id": "wknd-2026-12-19",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-18T16:00:00.000Z",
+  "tiktok_id": "6b1bdceb94a7ff696d733ba3",
+  "updated_at_utc": "2026-12-11T11:22:19+00:00"
+ },
+ "2026-12-19:A": {
+  "buffer_id": "6b1d2781eb81417f3702de3d",
+  "channel": "instagram",
+  "content_hash": "7528a82f96e4f380",
+  "due_at_utc": "2026-12-20T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-19-A.json",
+  "post_id": "e06-organic-porch",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-19T23:00:00.000Z",
+  "tiktok_id": "6b1d2781e4127730e156a1d3",
+  "updated_at_utc": "2026-12-12T10:52:49+00:00"
+ },
+ "2026-12-19:B": {
+  "buffer_id": "6b1d2782669944ad5fcaa6ea",
+  "channel": "instagram",
+  "content_hash": "00315a11a0b5661b",
+  "due_at_utc": "2026-12-20T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-19-B.json",
+  "post_id": "e02-shell-color",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-20T03:30:00.000Z",
+  "tiktok_id": "6b1d2782e4127730e156a1d5",
+  "updated_at_utc": "2026-12-12T10:52:50+00:00"
+ },
+ "2026-12-19:C": {
+  "buffer_id": "6b1e7bb374fb13340948d2fa",
+  "channel": "tiktok",
+  "content_hash": "d52c4b03bd65ee91",
+  "due_at_utc": "2026-12-20T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-19-C.json",
+  "post_id": "c17-egg-prices-2026",
+  "replaces": null,
+  "state": "scheduled",
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-13T11:04:19+00:00"
+ },
+ "2026-12-19:S1": {
+  "alt": "New Reel: A porch isn't outdoors",
+  "buffer_id": "6b1e7bb374fb13340948d2fb",
+  "due_at_utc": "2026-12-20T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:e06-organic-porch",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
+  "updated_at_utc": "2026-12-13T11:04:19+00:00"
+ },
+ "2026-12-19:S2": {
+  "alt": "Tonight at 9:30 PM: Brown eggs aren't healthier. Here's why.",
+  "buffer_id": "6b1e7bb3bee0e9daaed5fc8d",
+  "due_at_utc": "2026-12-19T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:e02-shell-color",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S2/story-teaser-e02-shell-color.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S2/story-teaser-e02-shell-color.jpg",
+  "updated_at_utc": "2026-12-13T11:04:19+00:00"
+ },
+ "2026-12-19:S3": {
+  "alt": "New post: Brown eggs aren't healthier. Here's why.",
+  "buffer_id": "6b1e7bb357640054287106ac",
+  "due_at_utc": "2026-12-20T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:e02-shell-color",
+  "replaces": null,
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S3/story-new-e02-shell-color.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S3/story-new-e02-shell-color.jpg",
+  "updated_at_utc": "2026-12-13T11:04:20+00:00"
+ },
+ "2026-12-20:A": {
+  "buffer_id": "6b1e7bb44e5641fbccb86f4b",
+  "channel": "instagram",
+  "content_hash": "8682b85e4b9ce1bb",
+  "due_at_utc": "2026-12-21T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-20-A.json",
+  "post_id": "d03a-free-range",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-20T15:00:00.000Z",
+  "tiktok_id": "6b1e7bb54e5641fbccb86f53",
+  "updated_at_utc": "2026-12-13T11:04:21+00:00"
+ },
+ "2026-12-20:B": {
+  "buffer_id": "6b1e7bb5bee0e9daaed5fc92",
+  "channel": "instagram",
+  "content_hash": "1e17d566a3544fe8",
+  "due_at_utc": "2026-12-21T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-20-B.json",
+  "post_id": "d05b-five-checks",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-21T03:30:00.000Z",
+  "tiktok_id": "6b1e7bb6cc218f1d979ce12d",
+  "updated_at_utc": "2026-12-13T11:04:22+00:00"
+ },
+ "2026-12-20:C": {
+  "buffer_id": "6b1e7bb62efac0defc10124a",
+  "channel": "tiktok",
+  "content_hash": "9616e0a4c6a077d8",
+  "due_at_utc": "2026-12-21T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-20-C.json",
+  "post_id": "c18-no-counter-thaw",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-13T11:04:22+00:00"
+ },
+ "2026-12-20:S1": {
+  "alt": "New Reel: Free-range has no minimum time outside",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-21T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:d03a-free-range",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/S1/story-reel-d03a-free-range.jpg",
+  "updated_at_utc": "2026-12-13T11:03:30+00:00"
+ },
+ "2026-12-20:S2": {
+  "alt": "Tonight at 9:30 PM: 5 checks before you pay more for eggs",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-20T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d05b-five-checks",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/S2/story-teaser-d05b-five-checks.jpg",
+  "updated_at_utc": "2026-12-13T11:03:30+00:00"
+ },
+ "2026-12-20:S3": {
+  "alt": "New post: 5 checks before you pay more for eggs",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-21T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d05b-five-checks",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/S3/story-new-d05b-five-checks.jpg",
+  "updated_at_utc": "2026-12-13T11:03:30+00:00"
  }
 }

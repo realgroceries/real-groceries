@@ -1,0 +1,116 @@
+{
+ "key": "2026-12-18:A",
+ "date": "2026-12-18",
+ "slot": "A",
+ "post_id": "d06a-natural-label",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "'Natural' on meat and poultry",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "myth",
+  "say": "'Natural' on meat is about ingredients, not the farm.",
+  "screen": "'Natural' is about ingredients"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "'Natural' on meat is about ingredients, not the farm.",
+   "screen": "'Natural' is about ingredients"
+  },
+  {
+   "style": "question",
+   "say": "What does 'natural' on a meat label mean?",
+   "screen": "What does 'natural' mean?"
+  },
+  {
+   "style": "warning",
+   "say": "Don't pay extra for 'natural' until you know this.",
+   "screen": "Before you pay for 'natural'"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS: 'natural' = no artificial ingredient or added color, minimally processed. The definition is about ingredients and processing. Raising claims (like grass-fed or free-range) are separate.\n\nComment the label we should break down next.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": null,
+ "cta": "Comment the label we should break down next.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "USDA's definition for meat and poultry"
+  },
+  {
+   "visual": "list",
+   "screen": "'Natural' means",
+   "items": [
+    {
+     "text": "No artificial ingredients"
+    },
+    {
+     "text": "No added color"
+    },
+    {
+     "text": "Minimally processed"
+    }
+   ],
+   "say": "On meat and poultry, USDA says natural means no artificial ingredients, no added color, and minimal processing."
+  },
+  {
+   "visual": "fact",
+   "screen": "The definition covers ingredients and processing",
+   "sub": "For how animals were raised, look for a separate claim or certifier.",
+   "say": "That definition is about ingredients and processing. For how the animals were raised, look for a separate claim."
+  },
+  {
+   "visual": "cta",
+   "screen": "Which label should we break down next?",
+   "sub": "Comment it",
+   "say": "Which label should we break down next? Comment it."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "nat",
+   "text": "FSIS definition of natural",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/A/d06a-natural-label-elkdnRe2-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-18T12:00:00.000Z",
+ "content_hash": "e26e21b3f08af24e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/A/d06a-natural-label-elkdnRe2-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/A/cover.jpg",
+  "seconds": 24.7,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:9830647",
+   "2": "pixabay:10572103"
+  },
+  "photo_search": true,
+  "music": "bed-01.mp3",
+  "style": "m4"
+ }
+}
