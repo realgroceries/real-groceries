@@ -105,6 +105,7 @@ music:                    # licensed instrumental beds live in brand/music (see 
   under_voice_db: -20
   slideshow: "off"        # carousel slot B as music slideshow Reel: off | alternate (even days) | all. Off since Dec 9 2026: carousels win as photo posts on TikTok
   slideshow_db: -6
+  sound_by_hand: [instagram, tiktok]  # carousels go out by Buffer notification so John adds a sound in the app (John, Dec 10 2026). [] = automatic
 reel_seconds: [20, 40]
 ai_disclosure: true       # sets Instagram's AI label on AI-narrated Reels (the only IG disclosure since Dec 8; no caption line)
 tiktok_ai_label: false    # TikTok's AI-generated label on narrated Reels. Off (John, Dec 8): TikTok asks for labels on realistic AI audio and may label or remove unlabeled posts; true turns it back on

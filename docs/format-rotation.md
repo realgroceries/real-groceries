@@ -78,3 +78,12 @@ the usual verification rules; the photo is an illustration, never evidence.
 
 Changing the slides of a queued carousel re-queues it on the next daily run (pipeline
 `_slides_changed`), as long as it posts more than 90 minutes later.
+
+## Sounds on carousels (Dec 10, 2026)
+
+John: "You need to put music on these slideshows", then chose to add sounds himself. Buffer can't attach
+music to Instagram or TikTok photo posts, so with `music.sound_by_hand: [instagram, tiktok]` every
+carousel (slots B, W, K and photo-mode C) is queued with Buffer's notification publishing: at post time
+Buffer's phone app pings John, he opens the post in Instagram or TikTok, picks a sound and posts. Reels
+stay automatic. Confirm treats these like reminder Stories: no late alarm, "missed" after 18 hours.
+Already-queued carousels are re-queued as notifications on the next daily run. Set `[]` to go back.

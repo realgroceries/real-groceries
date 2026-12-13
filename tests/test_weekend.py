@@ -98,6 +98,8 @@ def test_pipeline_friday_slot(tmp_path):
     assert "Comment MAP" in ig["text"] and "@" not in ig["text"] and "@" not in tt["text"]
     assert "http" not in (ig.get("first_comment") or "") and ".com" not in (e.get("first_comment") or "")
     assert not any(a["image"].get("metadata", {}).get("userTags") for a in tt["assets"])
+    if pipeline.sound_by_hand(cfg, "tiktok", {"format": "carousel"}):  # John adds a sound by hand (Dec 10 2026)
+        assert tt["schedulingType"] == "notification" and ig["schedulingType"] == "notification"
     # map data changes after queueing: revoice rebuilds it
     real = weekend.load_spots
     try:
