@@ -1513,3 +1513,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-13T11:04:22+00:00,live,2026-12-20,B,d05b-five-checks,,,tiktok_scheduled,6b1e7bb6cc218f1d979ce12d,2026-12-21T03:30:00.000Z,,,,
 2026-12-13T11:04:22+00:00,live,2026-12-20,C,c18-no-counter-thaw,carousel,smart_tip,scheduled,6b1e7bb62efac0defc10124a,2026-12-21T02:00:00.000Z,,Counter thawing isn't safe,9616e0a4c6a077d8,
 2026-12-13T14:00:43+00:00,live,2026-12-13,S2,story-teaser:v14-bowls-white-bread,,,published,6b15c2b5584d9bf481f73a34,,https://www.instagram.com/stories/realgroceries/4051267043282199443,,,
+2026-12-13T15:43:41+00:00,live,2026-12-13,A,v21-dinner-receipt,,,tiktok_published,6b16221ac54b0ff2c97ade10,,https://tiktok.com/@realgroceries/video/7718804843057433870,,,
