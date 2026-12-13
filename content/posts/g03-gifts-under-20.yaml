@@ -21,7 +21,7 @@ chosen_hook: 0
 slides:
 - type: gen_photo
   photo: pecans-and-honey
-  sub: Austin food gifts under $20
+  sub: Honey, bacon and eggs from around Austin
 - type: clean_photo
   title: a pound of local honey
   tag: Round Rock Honey · from $14
@@ -34,6 +34,7 @@ slides:
   title: a pound of farm bacon
   tag: Richardson Farms · $15.50
   photo_query: raw bacon slices
+  photo_id: 1110577
 - type: clean_photo
   title: 2.5 dozen farm eggs
   tag: Coyote Creek Farm · $15

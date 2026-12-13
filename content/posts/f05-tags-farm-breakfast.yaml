@@ -30,11 +30,13 @@ items:
   cost: $1.94
   name: Smoked and Cured Bacon, 1 lb, $15.50
   photo_query: cooked bacon strips
+  photo_id: 4401891
   say: Two ounces of smoked bacon, a dollar ninety-four.
 - short: 2 oz sausage
   cost: $1.81
   name: Pan Sausage, 1 lb, $14.50
-  photo_query: sausage patties breakfast
+  photo_query: breakfast sausage
+  photo_id: 8540697
   say: And two ounces of pan sausage... a dollar eighty-one.
 plate_query: eggs bacon sausage breakfast plate
 plate_line: The whole plate

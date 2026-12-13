@@ -45,14 +45,17 @@ slides:
   photo_query: raw ground beef
   columns:
   - photo_query: raw ground beef
+    photo_id: 783564
     price: $8.99
     unit: per lb
     name: Farmhouse Delivery, Dean & Peeler Angus, 1 lb
-  - photo_query: ground beef bowl
+  - photo_query: raw ground beef
+    photo_id: 6018373
     price: $10.99
     unit: per lb
     name: Farmhouse Delivery, Chisholm Trail grass-fed, 1 lb
   - photo_query: raw minced beef
+    photo_id: 1747907
     price: $15.50
     unit: per lb
     name: Richardson Farms grass-fed, 1 lb
