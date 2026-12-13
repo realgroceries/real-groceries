@@ -788,7 +788,7 @@
   "updated_at_utc": "2026-12-10T11:28:55+00:00"
  },
  "2026-12-13:C": {
-  "buffer_id": "6b1d2778eb81417f3702dbdf",
+  "buffer_id": "6b1e7badbee0e9daaed5fbd6",
   "channel": "tiktok",
   "content_hash": "0a98c8a3801a95e3",
   "due_at_utc": "2026-12-14T02:00:00.000Z",
@@ -797,7 +797,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:40+00:00"
+  "updated_at_utc": "2026-12-13T11:04:13+00:00"
  },
  "2026-12-13:S1": {
   "alt": "New Reel: The $58.63 dinner receipt",
@@ -868,7 +868,7 @@
   "updated_at_utc": "2026-12-10T11:29:00+00:00"
  },
  "2026-12-14:C": {
-  "buffer_id": "6b1d2779669944ad5fcaa5d1",
+  "buffer_id": "6b1e7baebee0e9daaed5fbd8",
   "channel": "tiktok",
   "content_hash": "5f5aab18c5609163",
   "due_at_utc": "2026-12-15T00:00:00.000Z",
@@ -877,7 +877,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:41+00:00"
+  "updated_at_utc": "2026-12-13T11:04:14+00:00"
  },
  "2026-12-14:S1": {
   "alt": "New Reel: Same milk, cheaper at Central Market",
@@ -948,7 +948,7 @@
   "updated_at_utc": "2026-12-10T11:29:08+00:00"
  },
  "2026-12-15:C": {
-  "buffer_id": "6b1d277a6424bceeb20fe74d",
+  "buffer_id": "6b1e7baf576400542871014b",
   "channel": "tiktok",
   "content_hash": "586849d6f7cf656e",
   "due_at_utc": "2026-12-15T21:00:00.000Z",
@@ -957,7 +957,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:43+00:00"
+  "updated_at_utc": "2026-12-13T11:04:15+00:00"
  },
  "2026-12-15:S1": {
   "alt": "New Reel: That 3-digit number is a date",
@@ -1027,7 +1027,7 @@
   "updated_at_utc": "2026-12-10T11:29:15+00:00"
  },
  "2026-12-16:C": {
-  "buffer_id": "6b1d277ceb81417f3702dbea",
+  "buffer_id": "6b1e7bb02efac0defc101240",
   "channel": "tiktok",
   "content_hash": "2d8592612f7fe246",
   "due_at_utc": "2026-12-16T18:00:00.000Z",
@@ -1036,7 +1036,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:44+00:00"
+  "updated_at_utc": "2026-12-13T11:04:16+00:00"
  },
  "2026-12-16:S1": {
   "alt": "New Reel: 16 lb turkey = about 4 days",
@@ -1105,7 +1105,7 @@
   "updated_at_utc": "2026-12-10T11:29:21+00:00"
  },
  "2026-12-17:C": {
-  "buffer_id": "6b1d277deb81417f3702dbeb",
+  "buffer_id": "6b1e7bb12efac0defc101243",
   "channel": "tiktok",
   "content_hash": "8b023aa2e34b7243",
   "due_at_utc": "2026-12-17T15:00:00.000Z",
@@ -1114,7 +1114,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:45+00:00"
+  "updated_at_utc": "2026-12-13T11:04:17+00:00"
  },
  "2026-12-17:S1": {
   "alt": "New Reel: That's just CHICKEN",
@@ -1183,7 +1183,7 @@
   "updated_at_utc": "2026-12-11T11:22:18+00:00"
  },
  "2026-12-18:C": {
-  "buffer_id": "6b1d277ebc9ba00e325e8706",
+  "buffer_id": "6b1e7bb22efac0defc101244",
   "channel": "tiktok",
   "content_hash": "db275740334570d1",
   "due_at_utc": "2026-12-18T12:00:00.000Z",
@@ -1192,7 +1192,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-12T10:52:46+00:00"
+  "updated_at_utc": "2026-12-13T11:04:18+00:00"
  },
  "2026-12-18:S1": {
   "alt": "New Reel: 'Natural' is about ingredients",
@@ -1273,52 +1273,130 @@
   "updated_at_utc": "2026-12-12T10:52:50+00:00"
  },
  "2026-12-19:C": {
-  "buffer_id": "6b1d27836424bceeb20ff012",
+  "buffer_id": "6b1e7bb374fb13340948d2fa",
   "channel": "tiktok",
   "content_hash": "d52c4b03bd65ee91",
   "due_at_utc": "2026-12-20T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-19-C.json",
   "post_id": "c17-egg-prices-2026",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-12T10:52:51+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-13T11:04:19+00:00"
  },
  "2026-12-19:S1": {
   "alt": "New Reel: A porch isn't outdoors",
-  "buffer_id": null,
+  "buffer_id": "6b1e7bb374fb13340948d2fb",
   "due_at_utc": "2026-12-20T02:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:e06-organic-porch",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
-  "updated_at_utc": "2026-12-12T10:51:51+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
+  "updated_at_utc": "2026-12-13T11:04:19+00:00"
  },
  "2026-12-19:S2": {
   "alt": "Tonight at 9:30 PM: Brown eggs aren't healthier. Here's why.",
-  "buffer_id": null,
+  "buffer_id": "6b1e7bb3bee0e9daaed5fc8d",
   "due_at_utc": "2026-12-19T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:e02-shell-color",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S2/story-teaser-e02-shell-color.jpg",
-  "updated_at_utc": "2026-12-12T10:51:51+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S2/story-teaser-e02-shell-color.jpg",
+  "updated_at_utc": "2026-12-13T11:04:19+00:00"
  },
  "2026-12-19:S3": {
   "alt": "New post: Brown eggs aren't healthier. Here's why.",
-  "buffer_id": null,
+  "buffer_id": "6b1e7bb357640054287106ac",
   "due_at_utc": "2026-12-20T03:40:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:e02-shell-color",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S3/story-new-e02-shell-color.jpg",
-  "updated_at_utc": "2026-12-12T10:51:51+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S3/story-new-e02-shell-color.jpg",
+  "updated_at_utc": "2026-12-13T11:04:20+00:00"
+ },
+ "2026-12-20:A": {
+  "buffer_id": "6b1e7bb44e5641fbccb86f4b",
+  "channel": "instagram",
+  "content_hash": "8682b85e4b9ce1bb",
+  "due_at_utc": "2026-12-21T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-20-A.json",
+  "post_id": "d03a-free-range",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-20T15:00:00.000Z",
+  "tiktok_id": "6b1e7bb54e5641fbccb86f53",
+  "updated_at_utc": "2026-12-13T11:04:21+00:00"
+ },
+ "2026-12-20:B": {
+  "buffer_id": "6b1e7bb5bee0e9daaed5fc92",
+  "channel": "instagram",
+  "content_hash": "1e17d566a3544fe8",
+  "due_at_utc": "2026-12-21T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-20-B.json",
+  "post_id": "d05b-five-checks",
+  "state": "scheduled",
+  "tiktok_due_utc": "2026-12-21T03:30:00.000Z",
+  "tiktok_id": "6b1e7bb6cc218f1d979ce12d",
+  "updated_at_utc": "2026-12-13T11:04:22+00:00"
+ },
+ "2026-12-20:C": {
+  "buffer_id": "6b1e7bb62efac0defc10124a",
+  "channel": "tiktok",
+  "content_hash": "9616e0a4c6a077d8",
+  "due_at_utc": "2026-12-21T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-20-C.json",
+  "post_id": "c18-no-counter-thaw",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-13T11:04:22+00:00"
+ },
+ "2026-12-20:S1": {
+  "alt": "New Reel: Free-range has no minimum time outside",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-21T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:d03a-free-range",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/S1/story-reel-d03a-free-range.jpg",
+  "updated_at_utc": "2026-12-13T11:03:30+00:00"
+ },
+ "2026-12-20:S2": {
+  "alt": "Tonight at 9:30 PM: 5 checks before you pay more for eggs",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-20T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d05b-five-checks",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/S2/story-teaser-d05b-five-checks.jpg",
+  "updated_at_utc": "2026-12-13T11:03:30+00:00"
+ },
+ "2026-12-20:S3": {
+  "alt": "New post: 5 checks before you pay more for eggs",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-21T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d05b-five-checks",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/S3/story-new-d05b-five-checks.jpg",
+  "updated_at_utc": "2026-12-13T11:03:30+00:00"
  }
 }
