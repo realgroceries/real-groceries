@@ -1,0 +1,62 @@
+id: c21-spiral-ham-days
+day: 21
+slot: C
+format: reel
+series: smart_tip
+topic: How long spiral ham lasts in the fridge
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Spiral ham: 3 to 5 days in the fridge.'
+  screen: 'Spiral ham: 3 to 5 days'
+- style: question
+  say: How long is the leftover ham good for?
+  screen: How long is leftover ham good?
+- style: local
+  say: Bought a spiral ham for Christmas? Read this.
+  screen: Bought a spiral ham?
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: How long spiral ham lasts in the fridge
+- visual: fact
+  kicker: Spiral or sliced
+  screen: 3 to 5 days
+  say: A spiral, sliced or half ham keeps three to five days in the fridge.
+- visual: fact
+  kicker: Whole cooked ham
+  screen: 1 week
+  say: A whole one keeps a week.
+- visual: fact
+  kicker: Freezer
+  screen: 1 to 2 months
+  say: Freeze it and it's best within one to two months.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov cold storage chart: cooked store-wrapped spiral, sliced or half ham 3 to 5 days in the
+  fridge, whole 1 week, 1 to 2 months frozen.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Ham fridge and freezer times
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'Cold food storage chart (fridge / freezer): ham, cooked, store-wrapped, slices, half or spiral cut
+      3 to 5 days / 1 to 2 months; cooked store-wrapped whole 1 week / 1 to 2 months; fully cooked, vacuum sealed
+      at plant, unopened 2 weeks or use-by / 1 to 2 months; fresh uncured uncooked 3 to 5 days / 6 months; cooked
+      meat or poultry 3 to 4 days / 2 to 6 months; eggnog homemade 2 to 4 days / do not freeze; eggnog commercial
+      3 to 5 days / 6 months. Freezer times are for quality. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

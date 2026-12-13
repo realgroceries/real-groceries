@@ -129,7 +129,7 @@ claims:
     evidence: 'Whole Foods East Austin (pickup) online listing, Austin store selected, 2026-12-08: 365 Shredded
       Mild Cheddar, 8 oz, $3.19'
 photo_seed: s06-clean-taco-math
-day: 14
+day: 21
 slot: B
 topic: 'Two breakfast tacos priced at four Austin stores: $0.97 to $1.67'
 requires_footage_approval: false

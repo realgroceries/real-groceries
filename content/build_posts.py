@@ -550,7 +550,7 @@ post(id="d09a-grass-fed", day=20, slot="A", format="reel", series="label_breakdo
      verification_gaps=["Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)"],
      claims=[claim("gf", "grass-fed definition", "definition", S["fsis_grass"])])
 
-post(id="d09b-how-raised-outdoor-access", day=23, slot="B", retired=True,  # John, Dec 6: take it off (no farm footage)
+post(id="d09b-how-raised-outdoor-access", day=60, slot="B", retired=True,  # John, Dec 6: take it off (no farm footage)
      format="reel", series="how_raised",
      topic="Outdoor access: what two egg farms actually show (real footage)",
      requires_footage_approval=True,
@@ -2813,6 +2813,344 @@ _from_sample("s06-clean-taco-math", id="g02-clean-taco-math", day=14, slot="B",
              claims=[claim("taco", "Tortillas, eggs and cheddar at 4 Austin stores (Dec 8 basket); two tacos = 2 tortillas, "
                            "2 eggs, 1 oz cheddar", "price", BASKET8["tort_heb"], BASKET8["tort_walmart"], BASKET8["tort_cm"],
                            BASKET8["tort_wf"], *TACO8)])
+
+
+# =========================================================== WEEKLY RUN DEC 13 (Sunday content run)
+# The device browser was offline, so no H-E-B, Walmart or Central Market prices this run. This week's Tuesday tags
+# Reel and Saturday tiers carousel use farm prices read today on each farm's own site; the H-E-B versions (f01, f03)
+# and the taco math post (g02) move to Dec 22-26 and need a store-site re-check before they post.
+# Trend scout picks used: Austin food gifts (pick 5), 2026 price recap (pick 3, twice).
+D13 = "2026-12-13"
+
+
+def farm(url, evidence):
+    return src(url, "farm_documentation", "Seller's own site, read " + D13 + ": " + evidence, D13)
+
+
+F13 = {
+    "rich_eggs": farm("https://www.richardsonfarms.com/order-form",
+                      "Free Range Chicken Eggs $8.00/dozen (1 dozen large brown), available. Orders by 12 pm Friday "
+                      "for Saturday pickup at Barton Creek Farmer's Market (Sat 9am-1pm) or Wolf Ranch."),
+    "rich_pork": farm("https://www.richardsonfarms.com/order-form",
+                      "Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1 lb), both available."),
+    "rich_beef": farm("https://www.richardsonfarms.com/order-form", "Grass-fed Ground Beef $15.50 (1 lb), available."),
+    "coyote_eggs": farm("https://coyotecreekfarm.com/collections/all",
+                        "Eggs 1 Dozen - Large $7.50; Eggs - 2.5 Dozen - Large $15.00. Online orders pick up Friday only."),
+    "fh_beef": farm("https://farmhousedelivery.com/p/shop/addons/jumpto/ShopNav-beef-1",
+                    "Dean & Peeler Premium Ground Angus Beef, 1 lb, $8.99; Chisholm Trail 100% Grass-Fed Ground Beef, "
+                    "1 lb, $10.99."),
+    "rrhoney": src("https://www.roundrockhoney.com/", "retailer_listing",
+                   "Round Rock Honey's own site, read " + D13 + ": Honey (1lb) From $14; Vanilla Bean Honey (4oz) $5; "
+                   "Miel Picante Honey (Hot Honey) (4oz) From $5. Store at 1308 Chisholm Trail Rd, Round Rock; free "
+                   "home delivery in the Austin area with $25+ purchase.", D13),
+}
+FRED13 = {
+    "eggs": src("https://fred.stlouisfed.org/data/APU0000708111.txt", "government_data",
+                "BLS average price, eggs, grade A large, per dozen, US city average (via FRED, updated 2026-12-10): "
+                "Dec 2025 2.712, Feb 2026 2.500, Apr 2.250, Jun 2.141, Aug 2.272, Oct 2.320, Nov 2.301.", D13),
+    "beef": src("https://fred.stlouisfed.org/data/APU0000703112.txt", "government_data",
+                "BLS average price, ground beef, 100% beef, per lb, US city average (via FRED, updated 2026-12-10): "
+                "Dec 2025 6.687, Jun 2026 6.825, Aug 6.923, Nov 6.761.", D13),
+}
+FS13 = {
+    "temps": src("https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures", "standard",
+                 "Safe minimum internal temperatures: beef and pork roasts, steaks, chops 145°F, rest 3 minutes; raw "
+                 "(fresh) ham 145°F, rest 3 minutes; precooked ham to reheat 165°F, and 'Reheat cooked hams packaged in "
+                 "USDA-inspected plants to 140°F'; leftovers 165°F. Read " + D13, D13),
+    "cold": src("https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts", "standard",
+                "Cold food storage chart (fridge / freezer): ham, cooked, store-wrapped, slices, half or spiral cut 3 to "
+                "5 days / 1 to 2 months; cooked store-wrapped whole 1 week / 1 to 2 months; fully cooked, vacuum sealed "
+                "at plant, unopened 2 weeks or use-by / 1 to 2 months; fresh uncured uncooked 3 to 5 days / 6 months; "
+                "cooked meat or poultry 3 to 4 days / 2 to 6 months; eggnog homemade 2 to 4 days / do not freeze; "
+                "eggnog commercial 3 to 5 days / 6 months. Freezer times are for quality. Read " + D13, D13),
+    "left": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+                "standard", "FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; "
+                "'For whole roasts or hams, slice or cut them into smaller parts'; keep 3 to 4 days in the fridge or "
+                "freeze 3 to 4 months; reheat to 165°F; bring sauces, soups and gravies to a rolling boil. Read " + D13,
+                D13),
+    "eggs": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+                "standard", "FSIS shell eggs: use pasteurized eggs or egg products for recipes that call for raw or "
+                "undercooked eggs; egg mixtures are safe at 160°F. Read " + D13, D13),
+}
+SRC13 = "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+
+# ---- Tuesday tags Reel (farm prices this week)
+post(id="f05-tags-farm-breakfast", day=13, slot="A", format="reel", style="tags", series="farm_price",
+     series_label="AUSTIN FARM PRICES",
+     topic="Price-tag Reel: a Richardson Farms breakfast priced item by item ($5.08 a plate)",
+     hooks=[H("number", "A farm breakfast near Austin costs $5.08 a plate.", "Farm breakfast: $5.08"),
+            H("question", "What does a breakfast straight from the farm cost?", "What does a farm breakfast cost?"),
+            H("local", "I priced breakfast from Richardson Farms' order form.", "Breakfast from Richardson Farms")],
+     chosen_hook=0, cta_keyword="MEAT",
+     header="Farm breakfast", subheader="Priced on Richardson Farms' order form",
+     items=[
+         {"short": "2 eggs", "cost": "$1.33", "name": "Free Range Chicken Eggs, 1 dozen large brown, $8.00",
+          "photo_query": "brown eggs basket farm", "say": "Two farm eggs... a dollar thirty-three."},
+         {"short": "2 oz bacon", "cost": "$1.94", "name": "Smoked and Cured Bacon, 1 lb, $15.50",
+          "photo_query": "cooked bacon strips", "say": "Two ounces of smoked bacon, a dollar ninety-four."},
+         {"short": "2 oz sausage", "cost": "$1.81", "name": "Pan Sausage, 1 lb, $14.50",
+          "photo_query": "sausage patties breakfast", "say": "And two ounces of pan sausage... a dollar eighty-one."}],
+     plate_query="eggs bacon sausage breakfast plate", plate_line="The whole plate", total="$5.08",
+     total_sub="per person, at farm prices", question="Worth it for a weekend breakfast?",
+     source="Prices: richardsonfarms.com order form, Dec 13, 2026. Cost = price ÷ 12 eggs or ÷ 16 oz.",
+     say_intro="I priced a breakfast off Richardson Farms' order form...",
+     say_plate="The whole plate? Five oh eight. Worth it for a weekend breakfast?",
+     caption="2 eggs $1.33 + 2 oz smoked bacon $1.94 + 2 oz pan sausage $1.81 = $5.08 a plate.\n\nPrices from "
+             "Richardson Farms' order form on Dec 13, 2026: eggs $8.00 a dozen, bacon $15.50/lb, pan sausage "
+             "$14.50/lb. Order by Friday noon, pick up Saturday at Barton Creek Farmers Market.",
+     cta="Would you pay farm prices for breakfast?",
+     first_comment="Source: richardsonfarms.com/order-form, read Dec 13, 2026. Per-item cost = package price ÷ 12 "
+                   "eggs or ÷ 16 oz.",
+     claims=[claim("eggs", "Richardson Farms eggs $8.00 a dozen, $0.67 an egg", "price", F13["rich_eggs"]),
+             claim("pork", "Richardson Farms smoked bacon $15.50/lb, pan sausage $14.50/lb", "price", F13["rich_pork"])])
+
+# ---- Saturday tiers carousel (farm prices this week)
+post(id="f06-tiers-farm-meat", day=17, slot="B", format="carousel", style="tiers", series="farm_price",
+     series_label="AUSTIN FARM PRICES", cta_keyword="MEAT",
+     topic="Budget, middle or splurge from Austin-area farms: eggs and ground beef by unit price",
+     hooks=[H("number", "Farm eggs and beef: budget, middle or splurge?", "Farm food: budget or splurge?"),
+            H("question", "Is farm beef always $15 a pound?", "Is farm beef always $15/lb?"),
+            H("local", "Three farm prices for eggs and beef near Austin.", "3 farm prices near Austin")], chosen_hook=0,
+     source="Each farm's own site, Dec 13, 2026",
+     slides=[
+         {"type": "gen_photo", "photo": "raw-ground-beef-bacon-chicken",
+          "sub": "Budget, middle or splurge? Farm eggs and beef near Austin"},
+         {"type": "tiers", "title": "Farm eggs", "photo_query": "brown eggs", "columns": [
+             {"photo_query": "brown eggs carton", "price": "$6.00", "unit": "per dozen",
+              "name": "Coyote Creek Farm, 2.5 dozen large, $15.00"},
+             {"photo_query": "brown eggs", "price": "$7.50", "unit": "per dozen",
+              "name": "Coyote Creek Farm, 1 dozen large"},
+             {"photo_query": "brown eggs basket", "price": "$8.00", "unit": "per dozen",
+              "name": "Richardson Farms, 1 dozen large brown"}],
+          "takeaway": "Buy the 2.5 dozen and save $1.50 a dozen"},
+         {"type": "tiers", "title": "Ground beef", "photo_query": "raw ground beef", "columns": [
+             {"photo_query": "raw ground beef", "price": "$8.99", "unit": "per lb",
+              "name": "Farmhouse Delivery, Dean & Peeler Angus, 1 lb"},
+             {"photo_query": "ground beef bowl", "price": "$10.99", "unit": "per lb",
+              "name": "Farmhouse Delivery, Chisholm Trail grass-fed, 1 lb"},
+             {"photo_query": "raw minced beef", "price": "$15.50", "unit": "per lb",
+              "name": "Richardson Farms grass-fed, 1 lb"}],
+          "takeaway": "Grass-fed ranges from $10.99 to $15.50 a pound"},
+         {"type": "cta", "title": "Want every farm price?", "body": "Comment MEAT and we'll send our free Austin meat guide."}],
+     caption="Farm eggs and ground beef near Austin, three price tiers each, all read on the farms' own sites on "
+             "Dec 13, 2026.\n\nEggs: Coyote Creek 2.5 dozen $15.00 ($6.00 a dozen), Coyote Creek 1 dozen $7.50, "
+             "Richardson Farms $8.00.\nGround beef: Farmhouse Delivery Angus $8.99/lb, Chisholm Trail grass-fed "
+             "$10.99/lb, Richardson Farms grass-fed $15.50/lb.",
+     cta="Which one would you splurge on?",
+     first_comment="Sources: coyotecreekfarm.com, farmhousedelivery.com and richardsonfarms.com, read Dec 13, 2026.",
+     claims=[claim("eggs", "Farm eggs $6.00 / $7.50 / $8.00 a dozen", "price", F13["coyote_eggs"], F13["rich_eggs"]),
+             claim("beef", "Ground beef $8.99 / $10.99 / $15.50 per lb", "price", F13["fh_beef"], F13["rich_beef"])])
+
+# ---- Trend pick 5: Austin food gifts under $20 (clean look, AI cover)
+post(id="g03-gifts-under-20", day=14, slot="B", format="carousel", style="clean", series="farm_price",
+     series_label="LOCAL FOOD", cta_keyword="GUIDE",
+     topic="Last-minute Austin food gifts under $20 from a local beekeeper and farms",
+     hooks=[H("local", "Austin food gifts under $20, from real farms.", "austin food gifts under $20"),
+            H("number", "Four local food gifts, all under $20.", "4 local gifts under $20"),
+            H("question", "Need a last-minute gift that's actually local?", "last-minute local gift?")], chosen_hook=0,
+     slides=[
+         {"type": "gen_photo", "photo": "pecans-and-honey", "sub": "Austin food gifts under $20"},
+         {"type": "clean_photo", "title": "a pound of local honey", "tag": "Round Rock Honey · from $14",
+          "photo_query": "honey jar dipper"},
+         {"type": "clean_photo", "title": "vanilla bean honey", "tag": "Round Rock Honey · $5 for 4 oz",
+          "photo_query": "honey spoon"},
+         {"type": "clean_photo", "title": "a pound of farm bacon", "tag": "Richardson Farms · $15.50",
+          "photo_query": "raw bacon slices"},
+         {"type": "clean_photo", "title": "2.5 dozen farm eggs", "tag": "Coyote Creek Farm · $15",
+          "photo_query": "brown eggs basket"},
+         {"type": "where", "title": "where to get it in austin", "rows": [
+             {"name": "Round Rock Honey", "detail": "Store in Round Rock, Mon-Fri 10-5, Sat 10-1. Free Austin delivery over $25.",
+              "price": "from $14", "unit": "1 lb honey"},
+             {"name": "Richardson Farms", "detail": "Order by Friday noon, pick up Saturday at Barton Creek market.",
+              "price": "$15.50", "unit": "1 lb bacon"},
+             {"name": "Coyote Creek Farm", "detail": "Order online, pick up Friday at the farm in Elgin.",
+              "price": "$15.00", "unit": "2.5 dozen"}],
+          "source": "Prices from each seller's own site, Dec 13, 2026."}],
+     caption="Four food gifts under $20 from around Austin, priced on each seller's own site on Dec 13, 2026.\n\n"
+             "Round Rock Honey: 1 lb honey from $14, vanilla bean honey 4 oz $5\nRichardson Farms: smoked bacon "
+             "$15.50/lb (order by Friday noon, Saturday pickup at Barton Creek)\nCoyote Creek Farm: 2.5 dozen eggs "
+             "$15 (Friday pickup in Elgin)",
+     cta="Send this to whoever still needs a gift.",
+     first_comment="Sources: roundrockhoney.com, richardsonfarms.com/order-form and coyotecreekfarm.com, read Dec 13, 2026.",
+     claims=[claim("honey", "Round Rock Honey 1 lb from $14, vanilla bean 4 oz $5", "price", F13["rrhoney"]),
+             claim("bacon", "Richardson Farms bacon $15.50/lb; order by Friday noon", "price", F13["rich_pork"]),
+             claim("eggs", "Coyote Creek 2.5 dozen eggs $15.00, Friday pickup", "price", F13["coyote_eggs"])])
+
+# ---- Trend pick 3: 2026 price recap (BLS averages)
+post(id="v24-eggs-down-beef-flat", day=23, slot="A", format="reel", series="smart_tip", series_label="2026 PRICES",
+     topic="2026 in grocery prices: eggs fell 15%, ground beef barely moved (BLS averages)",
+     hooks=[H("myth", "Eggs got cheaper this year. Beef didn't.", "Eggs got cheaper. Beef didn't."),
+            H("number", "Eggs: down 41 cents a dozen in 2026.", "Eggs: down 41¢ a dozen"),
+            H("question", "Did groceries get cheaper this year?", "Did groceries get cheaper?")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "US average prices, Dec 2025 vs Nov 2026"},
+         {"visual": "bars", "screen": "Eggs, a dozen", "data": [
+             {"label": "Dec 2025", "value": 2.71},
+             {"label": "Nov 2026", "value": 2.30, "hi": True}],
+          "source": "BLS average price, grade A large eggs, US city average (FRED)",
+          "say": "Okay so... eggs actually got cheaper this year. Two seventy-one a dozen last December... two thirty now."},
+         {"visual": "bars", "screen": "Ground beef, a pound", "data": [
+             {"label": "Dec 2025", "value": 6.69},
+             {"label": "Nov 2026", "value": 6.76, "hi": True}],
+          "source": "BLS average price, ground beef 100% beef, US city average (FRED)",
+          "say": "Ground beef? Six sixty-nine... to six seventy-six. It barely moved."},
+         {"visual": "cta", "screen": "Which one did you feel?", "sub": "Eggs or beef?",
+          "say": "So which one did you actually feel this year?"}],
+     caption="US average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:\n\nEggs, grade A "
+             "large: $2.71 to $2.30 a dozen (down 15%)\nGround beef, 100% beef: $6.69 to $6.76 a pound (up 1%)\n\n"
+             "These are national averages, not Austin shelf prices.",
+     cta="Which price did you notice most this year?",
+     first_comment="Source: BLS average price data via FRED (series APU0000708111 and APU0000703112), updated Dec 10, 2026.",
+     claims=[claim("eggs", "US average grade A large eggs $2.712 Dec 2025, $2.301 Nov 2026", "general", FRED13["eggs"]),
+             claim("beef", "US average ground beef $6.687/lb Dec 2025, $6.761/lb Nov 2026", "general", FRED13["beef"])])
+
+post(id="v25-egg-prices-every-month", day=25, slot="A", format="reel", series="smart_tip", series_label="2026 PRICES",
+     topic="The price of a dozen eggs through 2026, every other month (BLS averages)",
+     hooks=[H("number", "Here's what eggs cost through 2026.", "Eggs, all of 2026"),
+            H("myth", "Egg prices bottomed out in June. Then they climbed.", "Eggs bottomed out in June"),
+            H("question", "When were eggs cheapest this year?", "When were eggs cheapest?")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "US average, grade A large, per dozen"},
+         {"visual": "bars", "screen": "A dozen eggs, 2026", "data": [
+             {"label": "Dec 2025", "value": 2.71},
+             {"label": "Feb 2026", "value": 2.50},
+             {"label": "Apr 2026", "value": 2.25},
+             {"label": "Jun 2026", "value": 2.14, "hi": True},
+             {"label": "Aug 2026", "value": 2.27},
+             {"label": "Nov 2026", "value": 2.30}],
+          "source": "BLS average price, grade A large eggs, US city average (FRED)",
+          "say": "Here's a dozen eggs through the year... two seventy-one last December, sliding every month... "
+                 "down to two fourteen in June. Then? Back up to two thirty."},
+         {"visual": "fact", "screen": "Cheapest: June, $2.14", "sub": "National average, not an Austin shelf price",
+          "say": "So June was the bottom. Two fourteen."},
+         {"visual": "cta", "screen": "What did you pay this week?", "sub": "Tell us your store",
+          "say": "What did you pay for eggs this week?"}],
+     caption="A dozen grade A large eggs, US average price from the Bureau of Labor Statistics:\n\nDec 2025 $2.71\n"
+             "Feb 2026 $2.50\nApr 2026 $2.25\nJun 2026 $2.14 (low)\nAug 2026 $2.27\nNov 2026 $2.30\n\nNational "
+             "averages, not Austin shelf prices.",
+     cta="What did you pay for a dozen this week, and where?",
+     first_comment="Source: BLS average price data via FRED (series APU0000708111), updated Dec 10, 2026.",
+     claims=[claim("eggs", "US average grade A large eggs by month, Dec 2025 to Nov 2026", "general", FRED13["eggs"])])
+
+# ---- Christmas Day carousel: store the leftovers
+post(id="v26-store-christmas-leftovers", day=23, slot="B", format="carousel", series="smart_tip",
+     topic="Store it right: ham, roast and eggnog leftovers (FoodSafety.gov, FSIS)",
+     hooks=[H("number", "Spiral ham leftovers: 3 to 5 days.", "Spiral ham: 3 to 5 days"),
+            H("question", "How long does the Christmas ham last?", "How long does the ham last?"),
+            H("warning", "Slice the ham before it goes in the fridge.", "Slice it before the fridge")], chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "gen_photo", "photo": "holiday-ham-dinner", "sub": "How long Christmas leftovers last"},
+         {"type": "store", "title": "Spiral, sliced or half ham", "fridge": "3 to 5 days", "freezer": "1 to 2 months",
+          "tip": "Cooked, store-wrapped.", "source": ST},
+         {"type": "store", "title": "Whole cooked ham", "fridge": "1 week", "freezer": "1 to 2 months",
+          "tip": "Vacuum sealed and unopened: 2 weeks or the use-by date.", "source": ST},
+         {"type": "store", "title": "Roast, turkey and other cooked meat", "fridge": "3 to 4 days",
+          "freezer": "2 to 6 months", "source": ST},
+         {"type": "store", "title": "Homemade eggnog", "fridge": "2 to 4 days", "freezer": "Don't freeze",
+          "tip": "Store-bought eggnog: 3 to 5 days in the fridge.", "source": ST},
+         {"type": "text", "title": "Fridge it within 2 hours",
+          "body": "Split big batches into shallow containers. Slice whole roasts and hams into smaller parts first.",
+          "source": "USDA FSIS leftovers guide"},
+         {"type": "cta", "title": "Which leftover should we do next?", "body": KEYWORD_CTA}],
+     caption=tcap("How long Christmas leftovers last in the fridge and freezer.", "storage times",
+                  [("Spiral, sliced or half ham", "3 to 5 days in the fridge, 1 to 2 months frozen."),
+                   ("Whole cooked ham", "1 week in the fridge; vacuum sealed and unopened, 2 weeks or the use-by date."),
+                   ("Cooked meat", "3 to 4 days in the fridge, 2 to 6 months frozen."),
+                   ("Homemade eggnog", "2 to 4 days; don't freeze it.")],
+                  "Get leftovers in the fridge within 2 hours, in shallow containers. Freezer times are for quality."),
+     cta=KEYWORD_CTA,
+     first_comment="Sources: FoodSafety.gov Cold Food Storage Chart and USDA FSIS Leftovers and Food Safety, checked "
+                   "Dec 13, 2026.",
+     claims=[claim("store", "Fridge and freezer times for ham, cooked meat and eggnog", "definition", FS13["cold"]),
+             claim("left", "Refrigerate within 2 hours, shallow containers, slice hams", "definition", FS13["left"])])
+
+
+# ---- TikTok slot C (photo carousels), Dec 21-27
+def safety_c13(pid, day, topic, hooks, beats, caption, claim_text, source):
+    post(id=pid, day=day, slot="C", format="reel", series="smart_tip", topic=topic, hashtags=TT_TAGS,
+         hooks=[H(*h) for h in hooks],
+         beats=[{"visual": "title", "say": "", "screen": "", "sub": topic}]
+               + [{"visual": "fact", "kicker": k, "screen": sc, "say": sa} for k, sc, sa in beats]
+               + [{"visual": "cta", "screen": "Send this to whoever's cooking", "sub": FOLLOW,
+                   "say": "Send this to whoever's cooking."}],
+         caption=caption, cta="Follow for more grocery tips.", first_comment=SRC13,
+         claims=[claim("fs", claim_text, "definition", source)])
+
+
+safety_c13("c19-reheat-ham", 19, "What temperature to reheat a cooked ham",
+           [("number", "A fully cooked ham only needs 140°F.", "Cooked ham: 140°F"),
+            ("question", "Reheating the Christmas ham? Here's the number.", "Reheating the ham?"),
+            ("warning", "Not every ham stops at 140°F.", "Not every ham stops at 140°F")],
+           [("Plant-packaged", "140°F", "A cooked ham packaged in a USDA-inspected plant? Reheat it to one forty."),
+            ("Any other cooked ham", "165°F", "Any other precooked ham goes to one sixty-five."),
+            ("How to tell", "Thermometer in the thickest part", "Check it with a thermometer in the thickest part.")],
+           "FoodSafety.gov: reheat cooked hams packaged in USDA-inspected plants to 140°F; other precooked ham to 165°F.",
+           "Reheat plant-packaged cooked ham to 140F; other precooked ham to 165F", FS13["temps"])
+safety_c13("c20-fresh-ham-roast", 20, "Fresh ham or a beef roast: the temperature and the rest",
+           [("number", "145°F, then rest it 3 minutes.", "145°F + 3 minute rest"),
+            ("question", "Cooking a fresh ham or a roast this year?", "Fresh ham or roast?"),
+            ("myth", "Pork doesn't need to be cooked gray.", "Pork doesn't need to be gray")],
+           [("Fresh ham", "145°F", "A raw, fresh ham is done at one forty-five."),
+            ("Beef or pork roast", "145°F", "Same number for a beef or pork roast."),
+            ("Then", "Rest 3 minutes", "Then let it rest three minutes before you slice.")],
+           "FoodSafety.gov: fresh (raw) ham and beef or pork roasts are safe at 145°F with a 3-minute rest.",
+           "Fresh ham and roasts 145F with 3-minute rest", FS13["temps"])
+safety_c13("c21-spiral-ham-days", 21, "How long spiral ham lasts in the fridge",
+           [("number", "Spiral ham: 3 to 5 days in the fridge.", "Spiral ham: 3 to 5 days"),
+            ("question", "How long is the leftover ham good for?", "How long is leftover ham good?"),
+            ("local", "Bought a spiral ham for Christmas? Read this.", "Bought a spiral ham?")],
+           [("Spiral or sliced", "3 to 5 days", "A spiral, sliced or half ham keeps three to five days in the fridge."),
+            ("Whole cooked ham", "1 week", "A whole one keeps a week."),
+            ("Freezer", "1 to 2 months", "Freeze it and it's best within one to two months.")],
+           "FoodSafety.gov cold storage chart: cooked store-wrapped spiral, sliced or half ham 3 to 5 days in the "
+           "fridge, whole 1 week, 1 to 2 months frozen.", "Ham fridge and freezer times", FS13["cold"])
+safety_c13("c22-eggnog", 22, "Homemade eggnog: how long it lasts and the egg rule",
+           [("number", "Homemade eggnog lasts 2 to 4 days.", "Homemade eggnog: 2-4 days"),
+            ("question", "Making eggnog from scratch this year?", "Making eggnog from scratch?"),
+            ("warning", "Don't freeze homemade eggnog.", "Don't freeze homemade eggnog")],
+           [("Raw-egg recipe?", "Use pasteurized eggs", "If the recipe uses raw eggs, use pasteurized eggs."),
+            ("Or cook it", "Egg mix to 160°F", "Or cook the egg mixture to one sixty."),
+            ("Fridge", "2 to 4 days", "Then it keeps two to four days. Don't freeze it.")],
+           "USDA FSIS and FoodSafety.gov: use pasteurized eggs for raw-egg recipes or cook the egg mixture to 160°F; "
+           "homemade eggnog keeps 2 to 4 days in the fridge and shouldn't be frozen.",
+           "Pasteurized eggs or 160F; homemade eggnog 2-4 days", FS13["eggs"])
+safety_c13("c23-two-hours-shallow", 23, "Christmas dinner leftovers: the 2-hour rule and shallow containers",
+           [("number", "Two hours. Then the leftovers go in the fridge.", "2 hours, then the fridge"),
+            ("question", "Is the ham still sitting on the counter?", "Ham still on the counter?"),
+            ("warning", "Don't put the whole roast in the fridge in one piece.", "Don't fridge the roast whole")],
+           [("Clock", "Fridge within 2 hours", "USDA says get leftovers in the fridge within two hours."),
+            ("Big batches", "Shallow containers", "Split big batches into shallow containers."),
+            ("Roasts and hams", "Slice them first", "And slice whole roasts and hams into smaller parts first.")],
+           "USDA FSIS: refrigerate leftovers within 2 hours, divide large amounts into shallow containers, and slice "
+           "whole roasts or hams into smaller parts.", "2-hour rule, shallow containers, slice hams", FS13["left"])
+safety_c13("c24-reheat-165-gravy", 24, "Reheating leftovers: 165°F, and gravy goes to a boil",
+           [("number", "Leftovers: reheat to 165°F.", "Reheat to 165°F"),
+            ("question", "Warming up yesterday's gravy?", "Warming up the gravy?"),
+            ("warning", "Warm isn't the same as reheated.", "Warm isn't reheated")],
+           [("Leftovers", "165°F", "Reheat leftovers to one sixty-five."),
+            ("Gravy, soup, sauce", "Rolling boil", "Gravy, soups and sauces? Bring them to a rolling boil."),
+            ("Check", "Use a thermometer", "A thermometer is the only way to know.")],
+           "USDA FSIS: reheat leftovers to 165°F; bring sauces, soups and gravies to a rolling boil.",
+           "Reheat to 165F; gravy to a rolling boil", FS13["left"])
+safety_c13("c25-leftovers-freeze", 25, "Leftovers: 3 to 4 days, or freeze them",
+           [("number", "Leftovers: 3 to 4 days in the fridge.", "Leftovers: 3 to 4 days"),
+            ("question", "Still eating Christmas leftovers?", "Still eating leftovers?"),
+            ("myth", "Freezing leftovers doesn't make them unsafe.", "Freezing is safe")],
+           [("Fridge", "3 to 4 days", "Leftovers keep three to four days in the fridge."),
+            ("Freezer", "3 to 4 months for best taste", "Freeze them and they taste best within three to four months."),
+            ("Thawed?", "Use within 3 to 4 days", "Once thawed, eat them within three to four days.")],
+           "USDA FSIS: leftovers keep 3 to 4 days in the fridge or 3 to 4 months frozen; frozen leftovers stay safe "
+           "but lose quality; use thawed leftovers within 3 to 4 days.", "Leftovers 3-4 days, freeze 3-4 months",
+           FS13["left"])
+
+# ---- Moves (Dec 13): H-E-B posts wait for a store re-check; gapped posts go to the end.
+_MOVES13 = {"f01-tags-heb-breakfast": 20, "f03-tiers-heb-breakfast": 24, "g02-clean-taco-math": 21,
+            "d09a-grass-fed": 33, "v19-wtf-terms": 37, "d15b-peanut-butter-labels": 35, "d14a-two-week-recap": 36,
+            "d12a-brown-vs-white": 24}
+for _p in POSTS:
+    if _p["id"] in _MOVES13:
+        _p["day"] = _MOVES13[_p["id"]]
 
 
 def write():

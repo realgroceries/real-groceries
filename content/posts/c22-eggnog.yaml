@@ -1,0 +1,59 @@
+id: c22-eggnog
+day: 22
+slot: C
+format: reel
+series: smart_tip
+topic: 'Homemade eggnog: how long it lasts and the egg rule'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: Homemade eggnog lasts 2 to 4 days.
+  screen: 'Homemade eggnog: 2-4 days'
+- style: question
+  say: Making eggnog from scratch this year?
+  screen: Making eggnog from scratch?
+- style: warning
+  say: Don't freeze homemade eggnog.
+  screen: Don't freeze homemade eggnog
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Homemade eggnog: how long it lasts and the egg rule'
+- visual: fact
+  kicker: Raw-egg recipe?
+  screen: Use pasteurized eggs
+  say: If the recipe uses raw eggs, use pasteurized eggs.
+- visual: fact
+  kicker: Or cook it
+  screen: Egg mix to 160°F
+  say: Or cook the egg mixture to one sixty.
+- visual: fact
+  kicker: Fridge
+  screen: 2 to 4 days
+  say: Then it keeps two to four days. Don't freeze it.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS and FoodSafety.gov: use pasteurized eggs for raw-egg recipes or cook the egg mixture to 160°F;
+  homemade eggnog keeps 2 to 4 days in the fridge and shouldn''t be frozen.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Pasteurized eggs or 160F; homemade eggnog 2-4 days
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'FSIS shell eggs: use pasteurized eggs or egg products for recipes that call for raw or undercooked
+      eggs; egg mixtures are safe at 160°F. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

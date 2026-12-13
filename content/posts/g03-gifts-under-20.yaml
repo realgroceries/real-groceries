@@ -1,0 +1,103 @@
+id: g03-gifts-under-20
+day: 14
+slot: B
+format: carousel
+style: clean
+series: farm_price
+series_label: LOCAL FOOD
+cta_keyword: GUIDE
+topic: Last-minute Austin food gifts under $20 from a local beekeeper and farms
+hooks:
+- style: local
+  say: Austin food gifts under $20, from real farms.
+  screen: austin food gifts under $20
+- style: number
+  say: Four local food gifts, all under $20.
+  screen: 4 local gifts under $20
+- style: question
+  say: Need a last-minute gift that's actually local?
+  screen: last-minute local gift?
+chosen_hook: 0
+slides:
+- type: gen_photo
+  photo: pecans-and-honey
+  sub: Austin food gifts under $20
+- type: clean_photo
+  title: a pound of local honey
+  tag: Round Rock Honey · from $14
+  photo_query: honey jar dipper
+- type: clean_photo
+  title: vanilla bean honey
+  tag: Round Rock Honey · $5 for 4 oz
+  photo_query: honey spoon
+- type: clean_photo
+  title: a pound of farm bacon
+  tag: Richardson Farms · $15.50
+  photo_query: raw bacon slices
+- type: clean_photo
+  title: 2.5 dozen farm eggs
+  tag: Coyote Creek Farm · $15
+  photo_query: brown eggs basket
+- type: where
+  title: where to get it in austin
+  rows:
+  - name: Round Rock Honey
+    detail: Store in Round Rock, Mon-Fri 10-5, Sat 10-1. Free Austin delivery over $25.
+    price: from $14
+    unit: 1 lb honey
+  - name: Richardson Farms
+    detail: Order by Friday noon, pick up Saturday at Barton Creek market.
+    price: $15.50
+    unit: 1 lb bacon
+  - name: Coyote Creek Farm
+    detail: Order online, pick up Friday at the farm in Elgin.
+    price: $15.00
+    unit: 2.5 dozen
+  source: Prices from each seller's own site, Dec 13, 2026.
+caption: 'Four food gifts under $20 from around Austin, priced on each seller''s own site on Dec 13, 2026.
+
+
+  Round Rock Honey: 1 lb honey from $14, vanilla bean honey 4 oz $5
+
+  Richardson Farms: smoked bacon $15.50/lb (order by Friday noon, Saturday pickup at Barton Creek)
+
+  Coyote Creek Farm: 2.5 dozen eggs $15 (Friday pickup in Elgin)'
+cta: Send this to whoever still needs a gift.
+first_comment: 'Sources: roundrockhoney.com, richardsonfarms.com/order-form and coyotecreekfarm.com, read Dec 13,
+  2026.'
+claims:
+- id: honey
+  text: Round Rock Honey 1 lb from $14, vanilla bean 4 oz $5
+  type: price
+  sources:
+  - url: https://www.roundrockhoney.com/
+    checked: '2026-12-13'
+    kind: retailer_listing
+    evidence: 'Round Rock Honey''s own site, read 2026-12-13: Honey (1lb) From $14; Vanilla Bean Honey (4oz) $5;
+      Miel Picante Honey (Hot Honey) (4oz) From $5. Store at 1308 Chisholm Trail Rd, Round Rock; free home delivery
+      in the Austin area with $25+ purchase.'
+- id: bacon
+  text: Richardson Farms bacon $15.50/lb; order by Friday noon
+  type: price
+  sources:
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1
+      lb), both available.'
+- id: eggs
+  text: Coyote Creek 2.5 dozen eggs $15.00, Friday pickup
+  type: price
+  sources:
+  - url: https://coyotecreekfarm.com/collections/all
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Eggs 1 Dozen - Large $7.50; Eggs - 2.5 Dozen - Large $15.00.
+      Online orders pick up Friday only.'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

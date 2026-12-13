@@ -1,0 +1,60 @@
+id: c19-reheat-ham
+day: 19
+slot: C
+format: reel
+series: smart_tip
+topic: What temperature to reheat a cooked ham
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: A fully cooked ham only needs 140°F.
+  screen: 'Cooked ham: 140°F'
+- style: question
+  say: Reheating the Christmas ham? Here's the number.
+  screen: Reheating the ham?
+- style: warning
+  say: Not every ham stops at 140°F.
+  screen: Not every ham stops at 140°F
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: What temperature to reheat a cooked ham
+- visual: fact
+  kicker: Plant-packaged
+  screen: 140°F
+  say: A cooked ham packaged in a USDA-inspected plant? Reheat it to one forty.
+- visual: fact
+  kicker: Any other cooked ham
+  screen: 165°F
+  say: Any other precooked ham goes to one sixty-five.
+- visual: fact
+  kicker: How to tell
+  screen: Thermometer in the thickest part
+  say: Check it with a thermometer in the thickest part.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: reheat cooked hams packaged in USDA-inspected plants to 140°F; other precooked ham to
+  165°F.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Reheat plant-packaged cooked ham to 140F; other precooked ham to 165F
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'Safe minimum internal temperatures: beef and pork roasts, steaks, chops 145°F, rest 3 minutes; raw
+      (fresh) ham 145°F, rest 3 minutes; precooked ham to reheat 165°F, and ''Reheat cooked hams packaged in USDA-inspected
+      plants to 140°F''; leftovers 165°F. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

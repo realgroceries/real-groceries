@@ -1,0 +1,101 @@
+id: v26-store-christmas-leftovers
+day: 23
+slot: B
+format: carousel
+series: smart_tip
+topic: 'Store it right: ham, roast and eggnog leftovers (FoodSafety.gov, FSIS)'
+hooks:
+- style: number
+  say: 'Spiral ham leftovers: 3 to 5 days.'
+  screen: 'Spiral ham: 3 to 5 days'
+- style: question
+  say: How long does the Christmas ham last?
+  screen: How long does the ham last?
+- style: warning
+  say: Slice the ham before it goes in the fridge.
+  screen: Slice it before the fridge
+chosen_hook: 0
+slideshow: false
+slides:
+- type: gen_photo
+  photo: holiday-ham-dinner
+  sub: How long Christmas leftovers last
+- type: store
+  title: Spiral, sliced or half ham
+  fridge: 3 to 5 days
+  freezer: 1 to 2 months
+  tip: Cooked, store-wrapped.
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Whole cooked ham
+  fridge: 1 week
+  freezer: 1 to 2 months
+  tip: 'Vacuum sealed and unopened: 2 weeks or the use-by date.'
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Roast, turkey and other cooked meat
+  fridge: 3 to 4 days
+  freezer: 2 to 6 months
+  source: FoodSafety.gov cold food storage chart
+- type: store
+  title: Homemade eggnog
+  fridge: 2 to 4 days
+  freezer: Don't freeze
+  tip: 'Store-bought eggnog: 3 to 5 days in the fridge.'
+  source: FoodSafety.gov cold food storage chart
+- type: text
+  title: Fridge it within 2 hours
+  body: Split big batches into shallow containers. Slice whole roasts and hams into smaller parts first.
+  source: USDA FSIS leftovers guide
+- type: cta
+  title: Which leftover should we do next?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'How long Christmas leftovers last in the fridge and freezer.
+
+
+  4 storage times worth knowing:
+
+  • Spiral, sliced or half ham: 3 to 5 days in the fridge, 1 to 2 months frozen.
+
+  • Whole cooked ham: 1 week in the fridge; vacuum sealed and unopened, 2 weeks or the use-by date.
+
+  • Cooked meat: 3 to 4 days in the fridge, 2 to 6 months frozen.
+
+  • Homemade eggnog: 2 to 4 days; don''t freeze it.
+
+
+  Get leftovers in the fridge within 2 hours, in shallow containers. Freezer times are for quality.'
+cta: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+first_comment: 'Sources: FoodSafety.gov Cold Food Storage Chart and USDA FSIS Leftovers and Food Safety, checked
+  Dec 13, 2026.'
+claims:
+- id: store
+  text: Fridge and freezer times for ham, cooked meat and eggnog
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'Cold food storage chart (fridge / freezer): ham, cooked, store-wrapped, slices, half or spiral cut
+      3 to 5 days / 1 to 2 months; cooked store-wrapped whole 1 week / 1 to 2 months; fully cooked, vacuum sealed
+      at plant, unopened 2 weeks or use-by / 1 to 2 months; fresh uncured uncooked 3 to 5 days / 6 months; cooked
+      meat or poultry 3 to 4 days / 2 to 6 months; eggnog homemade 2 to 4 days / do not freeze; eggnog commercial
+      3 to 5 days / 6 months. Freezer times are for quality. Read 2026-12-13'
+- id: left
+  text: Refrigerate within 2 hours, shallow containers, slice hams
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; ''For whole
+      roasts or hams, slice or cut them into smaller parts''; keep 3 to 4 days in the fridge or freeze 3 to 4 months;
+      reheat to 165°F; bring sauces, soups and gravies to a rolling boil. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

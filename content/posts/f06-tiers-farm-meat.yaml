@@ -1,0 +1,107 @@
+id: f06-tiers-farm-meat
+day: 17
+slot: B
+format: carousel
+style: tiers
+series: farm_price
+series_label: AUSTIN FARM PRICES
+cta_keyword: MEAT
+topic: 'Budget, middle or splurge from Austin-area farms: eggs and ground beef by unit price'
+hooks:
+- style: number
+  say: 'Farm eggs and beef: budget, middle or splurge?'
+  screen: 'Farm food: budget or splurge?'
+- style: question
+  say: Is farm beef always $15 a pound?
+  screen: Is farm beef always $15/lb?
+- style: local
+  say: Three farm prices for eggs and beef near Austin.
+  screen: 3 farm prices near Austin
+chosen_hook: 0
+source: Each farm's own site, Dec 13, 2026
+slides:
+- type: gen_photo
+  photo: raw-ground-beef-bacon-chicken
+  sub: Budget, middle or splurge? Farm eggs and beef near Austin
+- type: tiers
+  title: Farm eggs
+  photo_query: brown eggs
+  columns:
+  - photo_query: brown eggs carton
+    price: $6.00
+    unit: per dozen
+    name: Coyote Creek Farm, 2.5 dozen large, $15.00
+  - photo_query: brown eggs
+    price: $7.50
+    unit: per dozen
+    name: Coyote Creek Farm, 1 dozen large
+  - photo_query: brown eggs basket
+    price: $8.00
+    unit: per dozen
+    name: Richardson Farms, 1 dozen large brown
+  takeaway: Buy the 2.5 dozen and save $1.50 a dozen
+- type: tiers
+  title: Ground beef
+  photo_query: raw ground beef
+  columns:
+  - photo_query: raw ground beef
+    price: $8.99
+    unit: per lb
+    name: Farmhouse Delivery, Dean & Peeler Angus, 1 lb
+  - photo_query: ground beef bowl
+    price: $10.99
+    unit: per lb
+    name: Farmhouse Delivery, Chisholm Trail grass-fed, 1 lb
+  - photo_query: raw minced beef
+    price: $15.50
+    unit: per lb
+    name: Richardson Farms grass-fed, 1 lb
+  takeaway: Grass-fed ranges from $10.99 to $15.50 a pound
+- type: cta
+  title: Want every farm price?
+  body: Comment MEAT and we'll send our free Austin meat guide.
+caption: 'Farm eggs and ground beef near Austin, three price tiers each, all read on the farms'' own sites on Dec
+  13, 2026.
+
+
+  Eggs: Coyote Creek 2.5 dozen $15.00 ($6.00 a dozen), Coyote Creek 1 dozen $7.50, Richardson Farms $8.00.
+
+  Ground beef: Farmhouse Delivery Angus $8.99/lb, Chisholm Trail grass-fed $10.99/lb, Richardson Farms grass-fed
+  $15.50/lb.'
+cta: Which one would you splurge on?
+first_comment: 'Sources: coyotecreekfarm.com, farmhousedelivery.com and richardsonfarms.com, read Dec 13, 2026.'
+claims:
+- id: eggs
+  text: Farm eggs $6.00 / $7.50 / $8.00 a dozen
+  type: price
+  sources:
+  - url: https://coyotecreekfarm.com/collections/all
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Eggs 1 Dozen - Large $7.50; Eggs - 2.5 Dozen - Large $15.00.
+      Online orders pick up Friday only.'
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Free Range Chicken Eggs $8.00/dozen (1 dozen large brown), available.
+      Orders by 12 pm Friday for Saturday pickup at Barton Creek Farmer''s Market (Sat 9am-1pm) or Wolf Ranch.'
+- id: beef
+  text: Ground beef $8.99 / $10.99 / $15.50 per lb
+  type: price
+  sources:
+  - url: https://farmhousedelivery.com/p/shop/addons/jumpto/ShopNav-beef-1
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Dean & Peeler Premium Ground Angus Beef, 1 lb, $8.99; Chisholm
+      Trail 100% Grass-Fed Ground Beef, 1 lb, $10.99.'
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Grass-fed Ground Beef $15.50 (1 lb), available.'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

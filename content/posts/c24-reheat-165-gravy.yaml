@@ -1,0 +1,59 @@
+id: c24-reheat-165-gravy
+day: 24
+slot: C
+format: reel
+series: smart_tip
+topic: 'Reheating leftovers: 165°F, and gravy goes to a boil'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Leftovers: reheat to 165°F.'
+  screen: Reheat to 165°F
+- style: question
+  say: Warming up yesterday's gravy?
+  screen: Warming up the gravy?
+- style: warning
+  say: Warm isn't the same as reheated.
+  screen: Warm isn't reheated
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Reheating leftovers: 165°F, and gravy goes to a boil'
+- visual: fact
+  kicker: Leftovers
+  screen: 165°F
+  say: Reheat leftovers to one sixty-five.
+- visual: fact
+  kicker: Gravy, soup, sauce
+  screen: Rolling boil
+  say: Gravy, soups and sauces? Bring them to a rolling boil.
+- visual: fact
+  kicker: Check
+  screen: Use a thermometer
+  say: A thermometer is the only way to know.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: reheat leftovers to 165°F; bring sauces, soups and gravies to a rolling boil.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Reheat to 165F; gravy to a rolling boil
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; ''For whole
+      roasts or hams, slice or cut them into smaller parts''; keep 3 to 4 days in the fridge or freeze 3 to 4 months;
+      reheat to 165°F; bring sauces, soups and gravies to a rolling boil. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

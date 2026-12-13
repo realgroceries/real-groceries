@@ -1,0 +1,59 @@
+id: c20-fresh-ham-roast
+day: 20
+slot: C
+format: reel
+series: smart_tip
+topic: 'Fresh ham or a beef roast: the temperature and the rest'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 145°F, then rest it 3 minutes.
+  screen: 145°F + 3 minute rest
+- style: question
+  say: Cooking a fresh ham or a roast this year?
+  screen: Fresh ham or roast?
+- style: myth
+  say: Pork doesn't need to be cooked gray.
+  screen: Pork doesn't need to be gray
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Fresh ham or a beef roast: the temperature and the rest'
+- visual: fact
+  kicker: Fresh ham
+  screen: 145°F
+  say: A raw, fresh ham is done at one forty-five.
+- visual: fact
+  kicker: Beef or pork roast
+  screen: 145°F
+  say: Same number for a beef or pork roast.
+- visual: fact
+  kicker: Then
+  screen: Rest 3 minutes
+  say: Then let it rest three minutes before you slice.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: fresh (raw) ham and beef or pork roasts are safe at 145°F with a 3-minute rest.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Fresh ham and roasts 145F with 3-minute rest
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'Safe minimum internal temperatures: beef and pork roasts, steaks, chops 145°F, rest 3 minutes; raw
+      (fresh) ham 145°F, rest 3 minutes; precooked ham to reheat 165°F, and ''Reheat cooked hams packaged in USDA-inspected
+      plants to 140°F''; leftovers 165°F. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

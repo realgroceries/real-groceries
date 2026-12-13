@@ -1,0 +1,80 @@
+id: f05-tags-farm-breakfast
+day: 13
+slot: A
+format: reel
+style: tags
+series: farm_price
+series_label: AUSTIN FARM PRICES
+topic: 'Price-tag Reel: a Richardson Farms breakfast priced item by item ($5.08 a plate)'
+hooks:
+- style: number
+  say: A farm breakfast near Austin costs $5.08 a plate.
+  screen: 'Farm breakfast: $5.08'
+- style: question
+  say: What does a breakfast straight from the farm cost?
+  screen: What does a farm breakfast cost?
+- style: local
+  say: I priced breakfast from Richardson Farms' order form.
+  screen: Breakfast from Richardson Farms
+chosen_hook: 0
+cta_keyword: MEAT
+header: Farm breakfast
+subheader: Priced on Richardson Farms' order form
+items:
+- short: 2 eggs
+  cost: $1.33
+  name: Free Range Chicken Eggs, 1 dozen large brown, $8.00
+  photo_query: brown eggs basket farm
+  say: Two farm eggs... a dollar thirty-three.
+- short: 2 oz bacon
+  cost: $1.94
+  name: Smoked and Cured Bacon, 1 lb, $15.50
+  photo_query: cooked bacon strips
+  say: Two ounces of smoked bacon, a dollar ninety-four.
+- short: 2 oz sausage
+  cost: $1.81
+  name: Pan Sausage, 1 lb, $14.50
+  photo_query: sausage patties breakfast
+  say: And two ounces of pan sausage... a dollar eighty-one.
+plate_query: eggs bacon sausage breakfast plate
+plate_line: The whole plate
+total: $5.08
+total_sub: per person, at farm prices
+question: Worth it for a weekend breakfast?
+source: 'Prices: richardsonfarms.com order form, Dec 13, 2026. Cost = price ÷ 12 eggs or ÷ 16 oz.'
+say_intro: I priced a breakfast off Richardson Farms' order form...
+say_plate: The whole plate? Five oh eight. Worth it for a weekend breakfast?
+caption: '2 eggs $1.33 + 2 oz smoked bacon $1.94 + 2 oz pan sausage $1.81 = $5.08 a plate.
+
+
+  Prices from Richardson Farms'' order form on Dec 13, 2026: eggs $8.00 a dozen, bacon $15.50/lb, pan sausage $14.50/lb.
+  Order by Friday noon, pick up Saturday at Barton Creek Farmers Market.'
+cta: Would you pay farm prices for breakfast?
+first_comment: 'Source: richardsonfarms.com/order-form, read Dec 13, 2026. Per-item cost = package price ÷ 12 eggs
+  or ÷ 16 oz.'
+claims:
+- id: eggs
+  text: Richardson Farms eggs $8.00 a dozen, $0.67 an egg
+  type: price
+  sources:
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Free Range Chicken Eggs $8.00/dozen (1 dozen large brown), available.
+      Orders by 12 pm Friday for Saturday pickup at Barton Creek Farmer''s Market (Sat 9am-1pm) or Wolf Ranch.'
+- id: pork
+  text: Richardson Farms smoked bacon $15.50/lb, pan sausage $14.50/lb
+  type: price
+  sources:
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-13'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-13: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1
+      lb), both available.'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

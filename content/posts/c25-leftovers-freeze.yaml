@@ -1,0 +1,60 @@
+id: c25-leftovers-freeze
+day: 25
+slot: C
+format: reel
+series: smart_tip
+topic: 'Leftovers: 3 to 4 days, or freeze them'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Leftovers: 3 to 4 days in the fridge.'
+  screen: 'Leftovers: 3 to 4 days'
+- style: question
+  say: Still eating Christmas leftovers?
+  screen: Still eating leftovers?
+- style: myth
+  say: Freezing leftovers doesn't make them unsafe.
+  screen: Freezing is safe
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Leftovers: 3 to 4 days, or freeze them'
+- visual: fact
+  kicker: Fridge
+  screen: 3 to 4 days
+  say: Leftovers keep three to four days in the fridge.
+- visual: fact
+  kicker: Freezer
+  screen: 3 to 4 months for best taste
+  say: Freeze them and they taste best within three to four months.
+- visual: fact
+  kicker: Thawed?
+  screen: Use within 3 to 4 days
+  say: Once thawed, eat them within three to four days.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: leftovers keep 3 to 4 days in the fridge or 3 to 4 months frozen; frozen leftovers stay safe
+  but lose quality; use thawed leftovers within 3 to 4 days.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Leftovers 3-4 days, freeze 3-4 months
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; ''For whole
+      roasts or hams, slice or cut them into smaller parts''; keep 3 to 4 days in the fridge or freeze 3 to 4 months;
+      reheat to 165°F; bring sauces, soups and gravies to a rolling boil. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

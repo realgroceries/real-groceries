@@ -1,0 +1,60 @@
+id: c23-two-hours-shallow
+day: 23
+slot: C
+format: reel
+series: smart_tip
+topic: 'Christmas dinner leftovers: the 2-hour rule and shallow containers'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: Two hours. Then the leftovers go in the fridge.
+  screen: 2 hours, then the fridge
+- style: question
+  say: Is the ham still sitting on the counter?
+  screen: Ham still on the counter?
+- style: warning
+  say: Don't put the whole roast in the fridge in one piece.
+  screen: Don't fridge the roast whole
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Christmas dinner leftovers: the 2-hour rule and shallow containers'
+- visual: fact
+  kicker: Clock
+  screen: Fridge within 2 hours
+  say: USDA says get leftovers in the fridge within two hours.
+- visual: fact
+  kicker: Big batches
+  screen: Shallow containers
+  say: Split big batches into shallow containers.
+- visual: fact
+  kicker: Roasts and hams
+  screen: Slice them first
+  say: And slice whole roasts and hams into smaller parts first.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: refrigerate leftovers within 2 hours, divide large amounts into shallow containers, and slice
+  whole roasts or hams into smaller parts.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: 2-hour rule, shallow containers, slice hams
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+    checked: '2026-12-13'
+    kind: standard
+    evidence: 'FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; ''For whole
+      roasts or hams, slice or cut them into smaller parts''; keep 3 to 4 days in the fridge or freeze 3 to 4 months;
+      reheat to 165°F; bring sauces, soups and gravies to a rolling boil. Read 2026-12-13'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []
