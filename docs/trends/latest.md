@@ -4,7 +4,7 @@
 
 - TikTok: v06 same cart at 3 stores leads (287 views, 2 comments; median 112).
 - IG Reels: d02a unit price (78 reach, 29.3 s watch) and r02 tortillas, H-E-B beats Walmart (56 reach) lead. Both are one-item price surprises.
-- Losing: guess the price. v05 got 4 reach and 0.9 s watch on IG and sat below the TikTok median; v20 had 2.6 s watch. Two weak posts make it a finding. "wtf is" definitions also lag (2.2 s).
+- Losing: guess the price. v05 got 4 reach and 0.9 s watch on IG and sat below the TikTok median; v20 had 2.6 s watch. "wtf is" definitions also lag (2.2 s).
 - IG carousels are too small to judge (median reach 6).
 
 ## What is spreading and why
@@ -12,8 +12,8 @@
 - Budget text joke: TikTok's "He Wanna Pay Full Price" puts a costly situation in on-screen text, and the text carries the joke (NewEngen, Dec 11).
 - Year-end recaps: one 1 to 2 s clip per month with month labels (NewEngen, Dec 11). IG recap Reels do best at 15 to 30 s with specific details and text that reads on mute (Mean CEO, Dec 9).
 - "Christmas list" gift guide Reels are a December IG format (Mean CEO, Dec 9).
-- How-to promise hooks top food this week ("the only hack you need this holiday", 16.9M views). Virlo lists no grocery or budget formats this week (Virlo, Dec 13).
-- Receipts keep spreading: a 1997 H-E-B receipt vs today passed 400K likes, and 76% of surveyed shoppers compare prices often (Peter A. Mayer, Oct 15). Haul totals pull commenters into sharing their own (The Cool Down, Sep 4).
+- How-to promise hooks top food this week ("the only hack you need this holiday", 16.9M views). (Virlo, Dec 13)
+- Receipts keep spreading: a 1997 H-E-B receipt vs today passed 400K likes, and 76% of surveyed shoppers compare prices often (Peter A. Mayer, Oct 15). Haul totals pull viewers into sharing theirs (The Cool Down, Sep 4).
 - Price news: Christmas ham dinner for 4 estimated at $91.49 nationally, ham about $34.42 (WFTV, Dec 7). Food at home rose 0.6% in November and 3.1% over the year; fruits and vegetables up 6.7% (Shelby Report on BLS CPI, Dec 11).
 
 ## Seasonal hooks, next 2 weeks
@@ -35,7 +35,7 @@ Hook: "POV: you paid $1.40 more for the same black beans at H-E-B." (price to ve
 Measure: avg watch and shares vs r02.
 
 ### 3. "12 months of groceries" recap Reel
-Why: month-by-month recaps are a live year-end format (NewEngen; Mean CEO). Gives last week's Wrapped idea a Reel form.
+Why: month-by-month recaps are a live year-end format (NewEngen; Mean CEO).
 How: 12 beats of 1 to 2 s, month label plus one sourced number (BLS CPI or average price series), stock photo behind each; last card is our December check. Needs a new `month` beat (label band plus big number) or a `headline` variant.
 Hook: "Here's what happened to the price of eggs, every month of 2026." (every number to verify)
 Measure: completion rate, sends per reach. Post Dec 26 to 31.
