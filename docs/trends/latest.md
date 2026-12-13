@@ -1,75 +1,79 @@
-# Trend scout, week of Dec 6, 2026
+# Trend scout, week of Dec 13, 2026
 
-First scout run (no earlier latest.md). Our data is too thin to call winners: what-works.md and review.json (Dec 6) have one post per format group. d02a (unit price Reel) reached 78 views on Instagram and 116 on TikTok at about 48 h.
+## Our results (what-works.md, review.json, Dec 13)
 
-## What is spreading this week and why
+- TikTok: v06 same cart at 3 stores leads (287 views, 2 comments; median 112).
+- IG Reels: d02a unit price (78 reach, 29.3 s watch) and r02 tortillas, H-E-B beats Walmart (56 reach) lead. Both are one-item price surprises.
+- Losing: guess the price. v05 got 4 reach and 0.9 s watch on IG and sat below the TikTok median; v20 had 2.6 s watch. Two weak posts make it a finding. "wtf is" definitions also lag (2.2 s).
+- IG carousels are too small to judge (median reach 6).
 
-- Budget receipt cooking on TikTok: a spending cap shown next to a finished plate, and the receipt becomes the story. TikTok budget-meal searches rose before Thanksgiving. (FODMAP Everyday, Nov 30)
-- Result first: the payoff sits in frame one, then the constraint, then the process. Named, episodic series with a fixed title and a changing payoff ("Dinners That Pay My Rent") keep viewers coming back. (Lightreel weekly report, updated Dec 5)
-- Instagram's text-led December formats: "2026 Wrapped" stat carousels (5 to 8 stat slides, no audio needed) and the wrapping paper tear reveal (6 to 12 s, reveal at the end keeps people watching). (NewEngen Instagram trends, updated Dec 4)
-- Carousels and sends: Mosseri says carousels with music can show in the Reels viewer, a skipped carousel can come back showing slide 2, and sends per reach is the key metric for new creators. (Uppbeat, Nov 3)
-- Price news people are already talking about: AFBF puts Thanksgiving dinner for 10 at $58.63, up 6.3%, South $54.33; Wells Fargo had it slightly cheaper (CBS Austin, Nov 26). A NielsenIQ based analysis says about 11% higher, frozen turkey up 26% (Scripps News, Nov 17).
-- TikTok's top formats this week are lip-sync and outfit audio trends (Virlo, Dec 6). None fit a faceless grocery account.
+## What is spreading and why
 
-Skip: "Most TOXIC product you NEED to avoid" grocery-scan hooks (named in the Lightreel FAQ). They are fear claims and break our no-health-verdict rule.
+- Budget text joke: TikTok's "He Wanna Pay Full Price" puts a costly situation in on-screen text, and the text carries the joke (NewEngen, Dec 11).
+- Year-end recaps: one 1 to 2 s clip per month with month labels (NewEngen, Dec 11). IG recap Reels do best at 15 to 30 s with specific details and text that reads on mute (Mean CEO, Dec 9).
+- "Christmas list" gift guide Reels are a December IG format (Mean CEO, Dec 9).
+- How-to promise hooks top food this week ("the only hack you need this holiday", 16.9M views). Virlo lists no grocery or budget formats this week (Virlo, Dec 13).
+- Receipts keep spreading: a 1997 H-E-B receipt vs today passed 400K likes, and 76% of surveyed shoppers compare prices often (Peter A. Mayer, Oct 15). Haul totals pull commenters into sharing their own (The Cool Down, Sep 4).
+- Price news: Christmas ham dinner for 4 estimated at $91.49 nationally, ham about $34.42 (WFTV, Dec 7). Food at home rose 0.6% in November and 3.1% over the year; fruits and vegetables up 6.7% (Shelby Report on BLS CPI, Dec 11).
 
 ## Seasonal hooks, next 2 weeks
 
-- Armadillo Christmas Bazaar, Dec 12 to 21, Palmer Events Center (Community Impact).
-- Christmas dinner shopping, Dec 19 to 24.
-- Year-end "Wrapped" posts run through Dec 31.
+Christmas dinner shopping Dec 19 to 24 (ham, tamales, sides). New Year's black-eyed peas and greens, Dec 29 to 31. Armadillo Christmas Bazaar through Dec 21.
 
-## Picks for the next 2 weeks
+## Picks
 
-### 1. Holiday dinner receipt (budget cap, plate first)
-Why: receipt plus cap plus finished plate is this week's budget format, and it rides the dinner-cost news (FODMAP Everyday; CBS Austin).
-How: open on a stock photo of the plated dinner with the total, then a `cart` receipt slide per store, then `plate` cost per serving. Sample hook: "Christmas dinner for 10 under $60 at H-E-B SoCo? Here's the receipt." (price to verify)
-Measure: saves and sends per reach vs our carousel median. Fits Format bank #2.
+### 1. Christmas ham dinner for 4, Austin receipt
+Why: same cart is our best TikTok post, and a fresh national number gives it a target (WFTV; Peter A. Mayer).
+How: plated stock photo with "$91.49 national" on frame one, one `cart` slide per store (H-E-B SoCo, Walmart E Ben White, Central Market N Lamar), close on `plate` cost per plate. Existing slides.
+Hook: "The internet says Christmas ham dinner for four is $91. I priced the same list at three Austin stores... one came in way under." (Austin prices to verify)
+Measure: TikTok views vs v06; saves and sends per reach on IG. Post Dec 17 to 21.
 
-### 2. Guess the price, wrapping paper reveal
-Why: the tear reveal holds viewers to the last second (NewEngen), and it is our Format bank #1 with a December skin.
-How: stock photo of a holiday staple, three guesses on screen, a paper-tear wipe reveals the price. Needs a new `tear` transition in render_reel.
-Sample hook: "Guess what a 16 lb frozen turkey costs at H-E-B this week." (price to verify)
-Measure: watch-through to the reveal, comments with guesses.
+### 2. "Paying full price" text Reel
+Why: rising budget text format, no face needed (NewEngen). It wraps our winning one-item price surprise in a relatable line.
+How: product stock photo, one bold text line, then `swap` or `labels` with both prices and unit prices. 8 to 12 s, our own music bed, no trend audio.
+Hook: "POV: you paid $1.40 more for the same black beans at H-E-B." (price to verify)
+Measure: avg watch and shares vs r02.
 
-### 3. Austin Grocery Wrapped 2026
-Why: Wrapped stat carousels are a top Instagram format this month (NewEngen) and they are easy to send.
-How: 6 stat slides in a gradient style, each one sourced number (BLS CPI food at home, AFBF, our own price checks), last slide "what should we track in 2027?". Needs a new `wrapped` slide type or a gradient variant of `headline`.
-Sample hook: "Your 2026 grocery bill, Wrapped." Every stat to verify.
-Measure: sends per reach. Post Dec 18 to 28.
+### 3. "12 months of groceries" recap Reel
+Why: month-by-month recaps are a live year-end format (NewEngen; Mean CEO). Gives last week's Wrapped idea a Reel form.
+How: 12 beats of 1 to 2 s, month label plus one sourced number (BLS CPI or average price series), stock photo behind each; last card is our December check. Needs a new `month` beat (label band plus big number) or a `headline` variant.
+Hook: "Here's what happened to the price of eggs, every month of 2026." (every number to verify)
+Measure: completion rate, sends per reach. Post Dec 26 to 31.
 
-### 4. Named December series: "12 Days of Austin Price Checks"
-Why: owned, numbered series with a fixed promise and a changing payoff are winning December (Lightreel).
-How: put a fixed title band and "Day N/12" on the A-slot Reel for 12 days. Each day checks one holiday item at our Austin stores using existing `store` and `compare` slides.
-Sample hook: "Day 3 of 12: cranberry sauce, can vs fresh, three Austin stores." (prices to verify)
-Measure: follows per post and returning viewers across the series.
+### 4. Then vs now receipt
+Why: the 1997 H-E-B receipt is this season's clearest grocery format proof (Peter A. Mayer).
+How: left column BLS average prices from 2006, labelled as averages, right column today's H-E-B SoCo prices; `cart` in two columns or two `cart` slides. Never reuse anyone's receipt image.
+Hook: "My mom's grocery cart in 2006 vs mine at H-E-B today." (all prices to verify)
+Measure: comments sharing their own then-vs-now, TikTok views.
 
-### 5. Retrofit: slide 2 is a second hook, music on carousels
-Why: skipped carousels resurface on slide 2, and music carousels reach the Reels viewer (Uppbeat, Nov 3).
-How: write slide 2 as a standalone hook (the answer or the shocking number), and attach a music bed when Buffer allows it on IG carousels (check first).
-Measure: carousel reach from non-followers and sends per reach.
+### 5. Austin food gift list under $20
+Why: gift lists are a December format (Mean CEO) and send people to local sellers and our guide.
+How: `clean_photo` slides of local honey, pecans, salsa or farm eggs with seller and checked price, last card `where`.
+Hook: "Last-minute Austin gifts under $20 that come from a real farm." (prices to verify)
+Measure: saves, bio-link taps, GUIDE comments. Post Dec 16 to 20.
 
 ## Ranking vs the Format bank
 
-1. Guess the price (pick 2 gives it a holiday skin)
-2. Same cart / holiday dinner receipt (pick 1)
-3. Cost-per-serving tier list
-4. Decode the code
+1. Same cart at 3 Austin stores (pick 1)
+2. One-item price surprise (pick 2 variant; new)
+3. Then vs now receipt (pick 4; new)
+4. Cost-per-serving tier list
 5. Label comparison carousel
-6. Myth vs fact carousel
-7. "wtf is ..." explainer
-8. New: Grocery Wrapped stat carousel (December only, pick 3)
+6. Grocery Wrapped / 12-month recap (pick 3; December)
+7. Austin food gift list (pick 5; December)
+8. Decode the code
+9. Myth vs fact carousel
+10. "wtf is ..." explainer (lagging)
+11. Guess the price: LOSING (v05, v20). Keep out of rotation.
 
-Losing formats: none yet (no format has 2+ posts at 48 h).
-Do first: picks 1 and 2 (existing slides, live news), then 4 as the series wrapper.
+Do first: picks 1 and 2.
 
 ## Sources
 
-- FODMAP Everyday, Nov 30: https://www.fodmapeveryday.com/tiktoks-budget-chefs-made-the-grocery-receipt-part-of-dinner/
-- Lightreel weekly report, updated Dec 5: https://lightreel.ai/blogs/viral-ugc-trends
-- NewEngen Instagram trends, updated Dec 4: https://newengen.com/insights/instagram-trends/
-- Virlo TikTok trends, updated Dec 6: https://virlo.ai/trends
-- Uppbeat on Mosseri, Nov 3: https://uppbeat.io/blog/creator-news/whats-working-on-instagram-right-now-carousels-and-sends-says-adam-mosseri
-- CBS Austin, Nov 26: https://cbsaustin.com/news/nation-world/fact-check-team-is-thanksgiving-dinner-getting-cheaper-in-2026-the-answer-depends-meal-turkey-shoppers
-- Scripps News, Nov 17: https://www.scrippsnews.com/life/food-and-drink/2026-thanksgiving-grocery-costs-are-up-more-than-10-analysis-finds
-- Community Impact bazaar listing, checked Dec 6: https://communityimpact.com/austin/calendar/armadillo-christmas-bazaar-2026-cmvqulceh0g5401l7k4ra1bys/
+- NewEngen TikTok trends, Dec 11, 2026: https://newengen.com/insights/tiktok-trends/
+- Virlo this week, Dec 13, 2026: https://virlo.ai/trending-on-tiktok-this-week
+- Mean CEO IG Reels trends, Dec 9, 2026: https://blog.mean.ceo/instagram-reels-trends-december-2026/
+- WFTV, Dec 7, 2026: https://www.wftv.com/news/local/christmas-ham-dinner-four-set-cost-91-this-year/XBETS7NJSJDZTHFXRM7AV22UHQ/
+- Shelby Report, Dec 11, 2026: https://theshelbyreport.com/2026/12/11/grocery-prices-rise-0-6-in-november-fmi-cites-energy-and-weather/
+- Peter A. Mayer, Oct 15, 2026: https://brandjoylab.peteramayer.com/reports/got-the-receipts/
+- The Cool Down via Yahoo, Sep 4, 2026: https://www.yahoo.com/news/us/articles/thats-got-95-grocery-haul-114700016.html
