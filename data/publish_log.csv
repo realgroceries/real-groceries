@@ -1630,3 +1630,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-14T11:46:09+00:00,live,2026-12-21,B,e01-pack-date,carousel,evergreen,scheduled,6b1fd70164087945c0fcb3dc,2026-12-22T02:00:00.000Z,,The 3-digit code on your egg carton is a date,fa9bbaebde1358b1,
 2026-12-14T11:46:10+00:00,live,2026-12-21,B,e01-pack-date,,,tiktok_scheduled,6b1fd70291fa284d2f18faf6,2026-12-22T02:00:00.000Z,,,,
 2026-12-14T11:46:11+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,scheduled,6b1fd703a03b72131f77a31a,2026-12-22T00:00:00.000Z,,Cooked ham: 140°F,1acb64c1987cc782,
+2026-12-14T14:34:59+00:00,live,2026-12-14,S2,story-teaser:d12b-preorder-how-it-works,,,published,6b1a8d016f08c9d998708666,,https://www.instagram.com/stories/realgroceries/4051992254860760556,,,
