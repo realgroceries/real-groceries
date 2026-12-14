@@ -23,6 +23,7 @@ slides:
   photo_query: roast beef
 - type: bowls
   title: Lunch-meat pack vs home-roasted
+  photos: true
   sides:
   - tag: PACKAGED
     name: Oscar Mayer Deli Fresh Slow Roasted, 7 oz
@@ -64,7 +65,7 @@ caption: 'Oscar Mayer Deli Fresh Slow Roasted Roast Beef lists 11 ingredients: b
   A basic home roast is beef, salt and pepper.
 
 
-  Bowls are drawn illustrations, one per ingredient, in label order.'
+  Bowl photos are AI images, one per ingredient, in label order.'
 cta: Comment what we should put in bowls next.
 first_comment: 'Source: Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredient list as shown on grocery
   listings (Food Lion, Bashas), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.'

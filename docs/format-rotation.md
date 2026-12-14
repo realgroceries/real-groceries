@@ -79,6 +79,18 @@ the usual verification rules; the photo is an illustration, never evidence.
 Changing the slides of a queued carousel re-queues it on the next daily run (pipeline
 `_slides_changed`), as long as it posts more than 90 minutes later.
 
+### Ingredient photos in bowls and "inside" slides (Dec 14, 2026)
+
+John: "make the ingredients look realistic in the ingredient comparisons." A `bowls` or `inside`
+slide with `photos: true` shows each ingredient as an AI photo of it in a white ramekin (top-down)
+from `content/gen/library/ingredients/<name>.jpg`. `rg/render.py` `ING_PHOTOS` maps label words to
+files (e.g. citric acid, phosphates, starch, casein, carrageenan -> white-powder; dextrose -> sugar;
+vinegar -> water; natural flavor, rosin -> amber-flavor). If any ingredient on the slide has no photo,
+the whole slide stays drawn, so photo and drawn bowls never mix. Missing a food? Generate one ramekin
+(or a 4x2 grid of ramekins in one image, then crop) with the same look, add the file and a map entry.
+Set `photos: true` on every new bowls/inside slide (build_posts.py and the post yaml) and say "Bowl
+photos are AI images" in the caption. Slides carry an "AI images" tag.
+
 ## Sounds on carousels (Dec 10, 2026)
 
 John: "You need to put music on these slideshows", then chose to add sounds himself. Buffer can't attach

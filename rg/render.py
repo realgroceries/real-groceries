@@ -1053,12 +1053,78 @@ BOWL_TINTS = [("red 40", "#C8102E"), ("rosin", "#D9A441"), ("starch", "#F3EEE2")
               ("vitamin", "#F6D77A"), ("carotene", "#F08A2E"), ("glyceride", "#F3E9C9")]
 
 
-def _bowl(d, cx, cy, r, label, f, maxw=None):
-    tint = next((c for k, c in BOWL_TINTS if k in label.lower()), "#EFE6D2")
-    d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=hexrgb("#E9E4DA"), outline=hexrgb("#BDB6A8"), width=4)
-    ri = int(r * 0.74)
-    d.ellipse((cx - ri, cy - ri, cx + ri, cy + ri), fill=hexrgb(tint), outline=hexrgb("#CFC8BA"), width=2)
-    d.ellipse((cx - r * 0.55, cy - r * 0.62, cx - r * 0.2, cy - r * 0.45), fill=(255, 255, 255))  # glass glint
+# Real-looking ingredient photos (Dec 14 2026, John: "make the ingredients look realistic").
+# AI images of each ingredient in a white ramekin, top-down, in content/gen/library/ingredients/.
+# First matching key wins; None = no photo (the slide then stays drawn so photo and drawn bowls never mix).
+ING_PHOTOS = [("hydrogenated", None), ("milkfat", None), ("protein concentrate", "white-powder"),
+              ("red 40", "red-dye"), ("caramel", "caramel-color"), ("rosin", "amber-flavor"), ("flavor", "amber-flavor"),
+              ("oil", "oil"), ("vinegar", "water"), ("water", "water"), ("celery", "celery-juice"),
+              ("cherry", "cherry-powder"), ("honey", "honey"), ("beef", "roast-beef"), ("garlic", "garlic"),
+              ("pepper", "black-pepper"), ("half & half", "half-and-half"), ("cream", "cream"), ("casein", "white-powder"), ("milk", "milk"),
+              ("corn syrup solids", "white-powder"), ("dextrose", "sugar"), ("sugar", "sugar"), ("salt", "salt"),
+              ("acid", "white-powder"), ("citrate", "white-powder"), ("phosphate", "white-powder"),
+              ("starch", "white-powder"), ("glyceride", "white-powder"), ("carrageenan", "white-powder")]
+
+
+def ing_photo(label):
+    """Path of the ramekin photo for an ingredient label, or None."""
+    from .formats import GEN_DIR
+    low = label.lower()
+    name = next((v for k, v in ING_PHOTOS if k in low), None)
+    if not name:
+        return None
+    path = GEN_DIR / "library" / "ingredients" / f"{name}.jpg"
+    return path if path.exists() else None
+
+
+def ing_photos_ok(spec, labels):
+    """Use photos only when the slide asks for them and every ingredient on it has one."""
+    return bool(spec.get("photos")) and all(ing_photo(x) for x in labels)
+
+
+def _ai_tag(d, x_right, y, text="AI images"):
+    fs = font("semi", 22)
+    tw = d.textlength(text, font=fs)
+    d.rounded_rectangle((x_right - tw - 24, y, x_right, y + 36), radius=18, fill=(255, 255, 255))
+    d.text((x_right - tw - 12, y + 5), text, font=fs, fill=PALETTE["ink"])
+
+
+def _paste_ramekin(img, cx, cy, r, label):
+    ph = Image.open(ing_photo(label)).convert("RGB").resize((2 * r, 2 * r), Image.LANCZOS)
+    m = Image.new("L", (8 * r, 8 * r), 0)
+    k = int(8 * r * 0.03)  # crop keeps a thin ring of tablecloth: trim it
+    ImageDraw.Draw(m).ellipse((k, k, 8 * r - 1 - k, 8 * r - 1 - k), fill=255)
+    m = m.resize((2 * r, 2 * r), Image.LANCZOS)
+    pad = 30  # room for the blur, so the shadow never shows a square edge
+    sh = Image.new("L", (2 * r + 2 * pad, 2 * r + 2 * pad), 0)
+    ImageDraw.Draw(sh).ellipse((pad - 2, pad + 4, pad + 2 * r + 2, pad + 2 * r + 8), fill=55)
+    from PIL import ImageFilter
+    sh = sh.filter(ImageFilter.GaussianBlur(6))
+    img.paste((0, 0, 0), (cx - r - pad, cy - r - pad), sh)
+    img.paste(ph, (cx - r, cy - r), m)
+
+
+def _texture(label, w, h):
+    """The ingredient itself (inside of its ramekin photo), cropped to fill a w x h layer."""
+    ph = Image.open(ing_photo(label)).convert("RGB")
+    S = ph.size[0]
+    inner = ph.crop((int(S * 0.3), int(S * 0.3), int(S * 0.7), int(S * 0.7)))
+    iw = inner.size[0]
+    scale = max(w / iw, h / iw)
+    inner = inner.resize((max(w, int(iw * scale) + 1), max(h, int(iw * scale) + 1)), Image.LANCZOS)
+    ox, oy = (inner.size[0] - w) // 2, (inner.size[1] - h) // 2
+    return inner.crop((ox, oy, ox + w, oy + h))
+
+
+def _bowl(d, cx, cy, r, label, f, maxw=None, img=None):
+    if img is not None:
+        _paste_ramekin(img, int(cx), int(cy), int(r), label)
+    else:
+        tint = next((c for k, c in BOWL_TINTS if k in label.lower()), "#EFE6D2")
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=hexrgb("#E9E4DA"), outline=hexrgb("#BDB6A8"), width=4)
+        ri = int(r * 0.74)
+        d.ellipse((cx - ri, cy - ri, cx + ri, cy + ri), fill=hexrgb(tint), outline=hexrgb("#CFC8BA"), width=2)
+        d.ellipse((cx - r * 0.55, cy - r * 0.62, cx - r * 0.2, cy - r * 0.45), fill=(255, 255, 255))  # glass glint
     if len(label) > 28:
         f = font("semi", f.size - 4)
     lines = wrap(d, label, f, maxw or r * 2 + 40)[:5]
@@ -1072,10 +1138,16 @@ def _bowl(d, cx, cy, r, label, f, maxw=None):
 GRAINY = ("sugar", "salt", "dextrose", "acid", "citrate", "phosphate", "starch")
 
 
-def _layer(img, box, label, seed):
-    """One ingredient layer in the clear bottle: its tint, plus speckles for crystals and powders."""
+def _layer(img, box, label, seed, photo=False):
+    """One ingredient layer in the clear bottle: its tint, plus speckles for crystals and powders.
+    With photo, the layer is the ingredient's own photo texture instead."""
     import random
     d = ImageDraw.Draw(img)
+    if photo:
+        x0, y0, x1, y1 = box
+        img.paste(_texture(label, x1 - x0, y1 - y0), (x0, y0))
+        d.line((x0, y1, x1, y1), fill=hexrgb("#FFFFFF"), width=2)
+        return
     tint = next((c for k, c in BOWL_TINTS if k in label.lower()), "#EFE6D2")
     x0, y0, x1, y1 = box
     d.rectangle(box, fill=hexrgb(tint))
@@ -1145,24 +1217,34 @@ def slide_inside(spec, idx, n, post):
     ImageDraw.Draw(mask).polygon(rpts, fill=255)
     fill = Image.new("RGB", SLIDE_SIZE, hexrgb("#F7FBFD"))
     lh = (layer_bot - layer_top) / len(items)
+    photo = ing_photos_ok(spec, items)
     for k, it in enumerate(items):
-        _layer(fill, (rx, int(layer_top + k * lh), rx + bw, int(layer_top + (k + 1) * lh)), it, f"{post['id']}-{k}")
+        _layer(fill, (rx, int(layer_top + k * lh), rx + bw, int(layer_top + (k + 1) * lh)), it, f"{post['id']}-{k}",
+               photo)
     img.paste(fill, (0, 0), mask)
     d = ImageDraw.Draw(img)
     d.polygon(rpts, outline=hexrgb("#8FA3AD"), width=5)
     d.rounded_rectangle((rx + bw / 2 - bw * 0.21, top - 70, rx + bw / 2 + bw * 0.21, top + 6), radius=10,
                         fill=hexrgb(cap))
     d.line((rx + 30, layer_top + 20, rx + 30, layer_bot - 60), fill=hexrgb("#FFFFFF"), width=5)  # glass glint
+    if photo:
+        _ai_tag(d, W - 30, 190)
     # pills, one per layer, joined by a short line
     px = rx + bw + 34
+    rr = int(min(31, lh / 2 - 2))
+    if photo:
+        px += 2 * rr + 14
     fp = font("xbold", 29 if len(items) <= 12 else 25)
     for k, it in enumerate(items):
         cy = int(layer_top + (k + 0.5) * lh)
+        if photo:
+            _paste_ramekin(img, rx + bw + 26 + rr, cy, rr, it)
+            d = ImageDraw.Draw(img)
         fpi = font("xbold", fp.size - 3) if len(it) > 20 else fp
         lines = wrap(d, it.lower(), fpi, W - px - 24)[:2]
         ph = len(lines) * (fpi.size + 2) + 14
         pw = max(d.textlength(ln, font=fpi) for ln in lines) + 28
-        d.line((rx + bw - 4, cy, px, cy), fill=hexrgb(PALETTE["ink"]), width=2)
+        d.line((rx + bw - 4, cy, rx + bw + 26 if photo else px, cy), fill=hexrgb(PALETTE["ink"]), width=2)
         d.rounded_rectangle((px, cy - ph / 2, px + pw, cy + ph / 2), radius=14, fill=(255, 255, 255))
         yy = cy - ph / 2 + 6
         for ln in lines:
@@ -1351,6 +1433,9 @@ def slide_bowls(spec, idx, n, post):
     f, lines, size = fit_text(d, spec["title"], "black", W - 160, 150, start=72)
     y = int(draw_lines(d, (80, 100), lines, f, PALETTE["field"], size)) + 14
     sides = spec["sides"][:2]
+    photo = ing_photos_ok(spec, [it for sd in sides for it in sd["items"]])
+    if photo:
+        _ai_tag(d, W - 60, 52)
     gap = 30
     ncols = [3 if len(sd["items"]) > 8 else 2 for sd in sides]
     widths = [int((W - 120 - gap) * c / sum(ncols)) for c in ncols]
@@ -1381,7 +1466,7 @@ def slide_bowls(spec, idx, n, post):
             row, col = divmod(k, cols)
             cx = x + int(cw / cols * (col + 0.5))
             cy = top + row * cell_h + r + 6
-            _bowl(d, cx, cy, r, it, fl, int(cw / cols) - 14)
+            _bowl(d, cx, cy, r, it, fl, int(cw / cols) - 14, img if photo else None)
     if spec.get("source"):
         sf = font("regular", 24)
         yy = H - 36 - 28 * len(wrap(d, spec["source"], sf, W - 160))

@@ -25,6 +25,7 @@ slides:
   photo_query: coffee cream
 - type: bowls
   title: Creamer vs half & half
+  photos: true
   sides:
   - tag: $3.98
     name: Coffee-mate Original, 32 oz
@@ -64,7 +65,7 @@ caption: 'Better swaps: coffee creamer.
   H-E-B Half & Half 32 oz, $2.54, lists 2: Grade A milk, Grade A cream.
 
 
-  Online prices for H-E-B SoCo, checked Dec 5, 2026. They change. Bowls are drawn illustrations, one per ingredient,
+  Online prices for H-E-B SoCo, checked Dec 5, 2026. They change. Bowl photos are AI images, one per ingredient,
   in label order.'
 cta: Comment what we should swap next.
 first_comment: 'Sources: heb.com listings for the SoCo store (Coffee-mate Original Liquid 32 oz, H-E-B Half & Half
