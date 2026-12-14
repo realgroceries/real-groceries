@@ -2,122 +2,92 @@
  "key": "2026-12-15:A",
  "date": "2026-12-15",
  "slot": "A",
- "post_id": "e05-pack-date-reel",
+ "post_id": "f05-tags-farm-breakfast",
  "format": "reel",
- "series": "evergreen",
- "topic": "Pack date in 20 seconds",
+ "series": "farm_price",
+ "topic": "Price-tag Reel: a Richardson Farms breakfast priced item by item ($5.08 a plate)",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "That 3-digit number on your egg carton is a date.",
-  "screen": "That 3-digit number is a date"
+  "say": "A farm breakfast near Austin costs $5.08 a plate.",
+  "screen": "Farm breakfast: $5.08"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "That 3-digit number on your egg carton is a date.",
-   "screen": "That 3-digit number is a date"
+   "say": "A farm breakfast near Austin costs $5.08 a plate.",
+   "screen": "Farm breakfast: $5.08"
   },
   {
    "style": "question",
-   "say": "How old are the eggs you just bought?",
-   "screen": "How old are your eggs?"
+   "say": "What does a breakfast straight from the farm cost?",
+   "screen": "What does a farm breakfast cost?"
   },
   {
-   "style": "warning",
-   "say": "Check this before you buy eggs.",
-   "screen": "Check this before you buy eggs"
+   "style": "local",
+   "say": "I priced breakfast from Richardson Farms' order form.",
+   "screen": "Breakfast from Richardson Farms"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nThe pack date is the day of the year the eggs were packed (USDA AMS). Sell-by dates are optional; if present, max 30 days after packing (USDA FSIS).\n\nCheck your fridge and follow for more.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.\n\n2 eggs $1.33 + 2 oz smoked bacon $1.94 + 2 oz pan sausage $1.81 = $5.08 a plate.\n\nPrices from Richardson Farms' order form on Dec 13, 2026: eggs $8.00 a dozen, bacon $15.50/lb, pan sausage $14.50/lb. Order by Friday noon, pick up Saturday at Barton Creek Farmers Market.\n\nFeaturing @richardson_farms @bartoncreekfarmersmarket\n\nWould you pay farm prices for breakfast?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": null,
- "cta": "Check your fridge and follow for more.",
- "beats": [
-  {
-   "visual": "title",
-   "say": "",
-   "screen": "",
-   "sub": "Read the pack date",
-   "eggs": [
-    "cream",
-    "cream",
-    "butter"
-   ]
-  },
-  {
-   "visual": "fact",
-   "screen": "001 = January 1. 365 = December 31.",
-   "say": "On USDA-graded cartons, the three-digit code is the day of the year the eggs were packed."
-  },
-  {
-   "visual": "fact",
-   "screen": "Sell-by: optional, max 30 days after packing",
-   "say": "Sell-by dates are optional. When there is one, it can't be more than thirty days after packing."
-  },
-  {
-   "visual": "cta",
-   "screen": "Check your fridge",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Go check your fridge, and follow for more."
-  }
- ],
+ "first_comment": "Source: richardsonfarms.com/order-form, read Dec 13, 2026. Per-item cost = package price \u00f7 12 eggs or \u00f7 16 oz.",
+ "cta": "Would you pay farm prices for breakfast?",
+ "beats": null,
  "slides": null,
  "sources": [
   {
-   "id": "pack",
-   "text": "pack date",
-   "type": "definition",
+   "id": "eggs",
+   "text": "Richardson Farms eggs $8.00 a dozen, $0.67 an egg",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Free Range Chicken Eggs $8.00/dozen (1 dozen large brown), available. Orders by 12 pm Friday for Saturday pickup at Barton Creek Farmer's Market (Sat 9am-1pm) or Wolf Ranch."
     }
    ]
   },
   {
-   "id": "sell",
-   "text": "sell-by",
-   "type": "definition",
+   "id": "pork",
+   "text": "Richardson Farms smoked bacon $15.50/lb, pan sausage $14.50/lb",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1 lb), both available."
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MEAT to receive our free Austin local meat guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/e05-pack-date-reel-el1TpbWa-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/f05-tags-farm-breakfast.mp4"
  ],
  "due_at_utc": "2026-12-15T21:00:00.000Z",
- "content_hash": "facbef51028c0dae",
- "swapped_from": "f01-tags-heb-breakfast",
- "swap_reason": "eggs: price evidence is 8 days old (max 7); bread: price evidence is 8 days old (max 7); avocado: price evidence is 8 days old (max 7); berries: price evidence is 8 days old (max 7)",
+ "content_hash": "26db635d2808d43b",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/e05-pack-date-reel-el1TpbWa-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/f05-tags-farm-breakfast.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/A/cover.jpg",
-  "seconds": 20.6,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
+  "seconds": 21.1,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
   "voice_engine": "elevenlabs",
   "voice_id": "1TpbWaJ30f9Hwyf07tsg",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:7394906",
-   "1": "pixabay:7394920",
-   "2": "pixabay:379406"
-  },
-  "photo_search": true,
-  "music": "bed-02.mp3",
-  "style": "m4"
- }
+  "style": "m4",
+  "format_style": "tags",
+  "photo_search": true
+ },
+ "mentions": [
+  "richardson_farms",
+  "bartoncreekfarmersmarket"
+ ]
 }

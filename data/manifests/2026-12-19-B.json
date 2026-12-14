@@ -2,110 +2,198 @@
  "key": "2026-12-19:B",
  "date": "2026-12-19",
  "slot": "B",
- "post_id": "e02-shell-color",
+ "post_id": "f06-tiers-farm-meat",
  "format": "carousel",
- "series": "evergreen",
- "topic": "Shell color and nutrition",
+ "series": "farm_price",
+ "topic": "Budget, middle or splurge from Austin-area farms: eggs and ground beef by unit price",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "say": "Brown eggs aren't healthier. Here's why.",
-  "screen": "Brown eggs aren't healthier. Here's why."
+  "style": "number",
+  "say": "Farm eggs and beef: budget, middle or splurge?",
+  "screen": "Farm food: budget or splurge?"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "say": "Brown eggs aren't healthier. Here's why.",
-   "screen": "Brown eggs aren't healthier. Here's why."
+   "style": "number",
+   "say": "Farm eggs and beef: budget, middle or splurge?",
+   "screen": "Farm food: budget or splurge?"
   },
   {
    "style": "question",
-   "say": "Brown or white eggs: which is better?",
-   "screen": "Brown or white eggs: which is better?"
+   "say": "Is farm beef always $15 a pound?",
+   "screen": "Is farm beef always $15/lb?"
   },
   {
-   "style": "number",
-   "say": "1 egg myth, 3 slides",
-   "screen": "1 egg myth, 3 slides"
+   "style": "local",
+   "say": "Three farm prices for eggs and beef near Austin.",
+   "screen": "3 farm prices near Austin"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nShell color comes from the hen's breed. Nutrients aren't significantly different (USDA FSIS).\n\nFollow for Austin grocery prices.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.\n\nFarm eggs and ground beef near Austin, three price tiers each, all read on the farms' own sites on Dec 13, 2026.\n\nEggs: Coyote Creek 2.5 dozen $15.00 ($6.00 a dozen), Coyote Creek 1 dozen $7.50, Richardson Farms $8.00.\nGround beef: Farmhouse Delivery Angus $8.99/lb, Chisholm Trail grass-fed $10.99/lb, Richardson Farms grass-fed $15.50/lb.\n\nFeaturing @feedmillatcoyotecreek @richardson_farms @farmhousedelivery\n\nWhich one would you splurge on?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": null,
- "cta": "Follow for Austin grocery prices.",
+ "first_comment": "Sources: coyotecreekfarm.com, farmhousedelivery.com and richardsonfarms.com, read Dec 13, 2026.",
+ "cta": "Which one would you splurge on?",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
-   "title": "",
-   "sub": "What shell color tells you"
+   "type": "gen_photo",
+   "photo": "raw-ground-beef-bacon-chicken",
+   "sub": "Budget, middle or splurge? Farm eggs and beef near Austin"
   },
   {
-   "type": "text",
-   "title": "Breed sets the color",
-   "body": "The hen's breed determines shell color.",
-   "source": "USDA FSIS"
+   "type": "tiers",
+   "title": "Farm eggs",
+   "photo_query": "brown eggs",
+   "columns": [
+    {
+     "photo_query": "brown eggs carton",
+     "price": "$6.00",
+     "unit": "per dozen",
+     "name": "Coyote Creek Farm, 2.5 dozen large, $15.00"
+    },
+    {
+     "photo_query": "brown eggs",
+     "price": "$7.50",
+     "unit": "per dozen",
+     "name": "Coyote Creek Farm, 1 dozen large"
+    },
+    {
+     "photo_query": "brown eggs basket",
+     "price": "$8.00",
+     "unit": "per dozen",
+     "name": "Richardson Farms, 1 dozen large brown"
+    }
+   ],
+   "takeaway": "Buy the 2.5 dozen and save $1.50 a dozen"
   },
   {
-   "type": "text",
-   "title": "Nutrition: no real difference",
-   "body": "Nutrient levels aren't significantly different in white and brown eggs.",
-   "source": "USDA FSIS"
+   "type": "tiers",
+   "title": "Ground beef",
+   "photo_query": "raw ground beef",
+   "columns": [
+    {
+     "photo_query": "raw ground beef",
+     "photo_id": 783564,
+     "price": "$8.99",
+     "unit": "per lb",
+     "name": "Farmhouse Delivery, Dean & Peeler Angus, 1 lb"
+    },
+    {
+     "photo_query": "raw ground beef",
+     "photo_id": 6018373,
+     "price": "$10.99",
+     "unit": "per lb",
+     "name": "Farmhouse Delivery, Chisholm Trail grass-fed, 1 lb"
+    },
+    {
+     "photo_query": "raw minced beef",
+     "photo_id": 1747907,
+     "price": "$15.50",
+     "unit": "per lb",
+     "name": "Richardson Farms grass-fed, 1 lb"
+    }
+   ],
+   "takeaway": "Grass-fed ranges from $10.99 to $15.50 a pound"
   },
   {
    "type": "cta",
-   "title": "Compare price per egg instead",
-   "body": "Follow @realgroceries for Austin grocery prices."
+   "title": "Want every farm price?",
+   "body": "Comment MEAT and we'll send our free Austin meat guide."
   }
  ],
  "sources": [
   {
-   "id": "color",
-   "text": "shell color",
-   "type": "health",
+   "id": "eggs",
+   "text": "Farm eggs $6.00 / $7.50 / $8.00 a dozen",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+     "url": "https://coyotecreekfarm.com/collections/all",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Eggs 1 Dozen - Large $7.50; Eggs - 2.5 Dozen - Large $15.00. Online orders pick up Friday only."
+    },
+    {
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Free Range Chicken Eggs $8.00/dozen (1 dozen large brown), available. Orders by 12 pm Friday for Saturday pickup at Barton Creek Farmer's Market (Sat 9am-1pm) or Wolf Ranch."
     }
    ]
   },
   {
-   "id": "q",
-   "text": "quality",
-   "type": "definition",
+   "id": "beef",
+   "text": "Ground beef $8.99 / $10.99 / $15.50 per lb",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "url": "https://farmhousedelivery.com/p/shop/addons/jumpto/ShopNav-beef-1",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Dean & Peeler Premium Ground Angus Beef, 1 lb, $8.99; Chisholm Trail 100% Grass-Fed Ground Beef, 1 lb, $10.99."
+    },
+    {
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Grass-fed Ground Beef $15.50 (1 lb), available."
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MEAT to receive our free Austin local meat guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-04.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-04.jpg"
  ],
  "due_at_utc": "2026-12-20T03:30:00.000Z",
- "content_hash": "00315a11a0b5661b",
- "swapped_from": "f03-tiers-heb-breakfast",
- "swap_reason": "eggs: price evidence is 12 days old (max 7); avocado: price evidence is 12 days old (max 7); bread: price evidence is 12 days old (max 7); berries: price evidence is 12 days old (max 7)",
+ "content_hash": "c7759a9fba54d3ac",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/e02-shell-color-04.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/B/f06-tiers-farm-meat-04.jpg"
   ]
- }
+ },
+ "mentions": [
+  "feedmillatcoyotecreek",
+  "richardson_farms",
+  "farmhousedelivery"
+ ],
+ "user_tags": [
+  [],
+  [
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "richardson_farms",
+    "x": 0.4,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "farmhousedelivery",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "richardson_farms",
+    "x": 0.4,
+    "y": 0.88
+   }
+  ],
+  []
+ ]
 }

@@ -2,129 +2,201 @@
  "key": "2026-12-16:B",
  "date": "2026-12-16",
  "slot": "B",
- "post_id": "e01-pack-date",
+ "post_id": "g03-gifts-under-20",
  "format": "carousel",
- "series": "evergreen",
- "topic": "Read the pack date on an egg carton",
+ "series": "farm_price",
+ "topic": "Last-minute Austin food gifts under $20 from a local beekeeper and farms",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "The 3-digit code on your egg carton is a date",
-  "screen": "The 3-digit code on your egg carton is a date"
+  "style": "local",
+  "say": "Austin food gifts under $20, from real farms.",
+  "screen": "austin food gifts under $20"
  },
  "hook_options": [
   {
+   "style": "local",
+   "say": "Austin food gifts under $20, from real farms.",
+   "screen": "austin food gifts under $20"
+  },
+  {
    "style": "number",
-   "say": "The 3-digit code on your egg carton is a date",
-   "screen": "The 3-digit code on your egg carton is a date"
+   "say": "Four local food gifts, all under $20.",
+   "screen": "4 local gifts under $20"
   },
   {
    "style": "question",
-   "say": "How old are the eggs in your fridge?",
-   "screen": "How old are the eggs in your fridge?"
-  },
-  {
-   "style": "warning",
-   "say": "Check this number before you buy eggs",
-   "screen": "Check this number before you buy eggs"
+   "say": "Need a last-minute gift that's actually local?",
+   "screen": "last-minute local gift?"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nThe 3-digit number on a USDA-graded egg carton is the pack date: the day of the year the eggs were packed (001 = Jan 1). Sell-by/exp dates are optional; if present, they can't be more than 30 days after packing.\n\nSave this and check your fridge.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFour food gifts under $20 from around Austin, priced on each seller's own site on Dec 13, 2026.\n\nRound Rock Honey: 1 lb honey from $14, vanilla bean honey 4 oz $5\nRichardson Farms: smoked bacon $15.50/lb (order by Friday noon, Saturday pickup at Barton Creek)\nCoyote Creek Farm: 2.5 dozen eggs $15 (Friday pickup in Elgin)\n\nFeaturing @richardson_farms @feedmillatcoyotecreek @bartoncreekfarmersmarket\n\nSend this to whoever still needs a gift.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": null,
- "cta": "Save this and check your fridge.",
+ "first_comment": "Sources: roundrockhoney.com, richardsonfarms.com/order-form and coyotecreekfarm.com, read Dec 13, 2026.",
+ "cta": "Send this to whoever still needs a gift.",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
-   "title": "",
-   "sub": "How to read the pack date"
+   "type": "gen_photo",
+   "photo": "pecans-and-honey",
+   "sub": "Honey, bacon and eggs from around Austin"
   },
   {
-   "type": "text",
-   "title": "Find the 3-digit number",
-   "body": "On USDA-graded cartons, it's the day of the year the eggs were packed. 001 is January 1. 365 is December 31.",
-   "source": "USDA AMS shell egg Q&A"
+   "type": "clean_photo",
+   "title": "a pound of local honey",
+   "tag": "Round Rock Honey \u00b7 from $14",
+   "photo_query": "honey jar dipper"
   },
   {
-   "type": "compare",
-   "title": "Examples",
-   "cards": [
+   "type": "clean_photo",
+   "title": "vanilla bean honey",
+   "tag": "Round Rock Honey \u00b7 $5 for 4 oz",
+   "photo_query": "honey spoon"
+  },
+  {
+   "type": "clean_photo",
+   "title": "a pound of farm bacon",
+   "tag": "Richardson Farms \u00b7 $15.50",
+   "photo_query": "raw bacon slices",
+   "photo_id": 1110577
+  },
+  {
+   "type": "clean_photo",
+   "title": "2.5 dozen farm eggs",
+   "tag": "Coyote Creek Farm \u00b7 $15",
+   "photo_query": "brown eggs basket"
+  },
+  {
+   "type": "where",
+   "title": "where to get it in austin",
+   "rows": [
     {
-     "label": "Code 032",
-     "price": "Feb 1",
-     "unit": "packed"
+     "name": "Round Rock Honey",
+     "detail": "Store in Round Rock, Mon-Fri 10-5, Sat 10-1. Free Austin delivery over $25.",
+     "price": "from $14",
+     "unit": "1 lb honey"
     },
     {
-     "label": "Code 336",
-     "price": "Dec 2",
-     "unit": "packed (2026)",
-     "hi": true
+     "name": "Richardson Farms",
+     "detail": "Order by Friday noon, pick up Saturday at Barton Creek market.",
+     "price": "$15.50",
+     "unit": "1 lb bacon"
+    },
+    {
+     "name": "Coyote Creek Farm",
+     "detail": "Order online, pick up Friday at the farm in Elgin.",
+     "price": "$15.00",
+     "unit": "2.5 dozen"
     }
-   ]
-  },
-  {
-   "type": "text",
-   "title": "Sell-by and exp dates",
-   "body": "They're optional. When a carton has one, it can be no more than 30 days after the pack date.",
-   "source": "USDA FSIS, shell eggs from farm to table"
-  },
-  {
-   "type": "cta",
-   "title": "Save this and check your fridge",
-   "body": "Follow @realgroceries for Austin grocery prices."
+   ],
+   "source": "Prices from each seller's own site, Dec 13, 2026."
   }
  ],
  "sources": [
   {
-   "id": "pack",
-   "text": "pack date day-of-year",
-   "type": "definition",
+   "id": "honey",
+   "text": "Round Rock Honey 1 lb from $14, vanilla bean 4 oz $5",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "url": "https://www.roundrockhoney.com/",
+     "checked": "2026-12-13",
+     "kind": "retailer_listing",
+     "evidence": "Round Rock Honey's own site, read 2026-12-13: Honey (1lb) From $14; Vanilla Bean Honey (4oz) $5; Miel Picante Honey (Hot Honey) (4oz) From $5. Store at 1308 Chisholm Trail Rd, Round Rock; free home delivery in the Austin area with $25+ purchase."
     }
    ]
   },
   {
-   "id": "sellby",
-   "text": "sell-by max 30 days after pack",
-   "type": "definition",
+   "id": "bacon",
+   "text": "Richardson Farms bacon $15.50/lb; order by Friday noon",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1 lb), both available."
+    }
+   ]
+  },
+  {
+   "id": "eggs",
+   "text": "Coyote Creek 2.5 dozen eggs $15.00, Friday pickup",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://coyotecreekfarm.com/collections/all",
+     "checked": "2026-12-13",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-13: Eggs 1 Dozen - Large $7.50; Eggs - 2.5 Dozen - Large $15.00. Online orders pick up Friday only."
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-05.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-06.jpg"
  ],
  "due_at_utc": "2026-12-17T00:00:00.000Z",
- "content_hash": "fa9bbaebde1358b1",
- "swapped_from": "g02-clean-taco-math",
- "swap_reason": "taco: price evidence is 8 days old (max 7)",
+ "content_hash": "fd615966b098fed8",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/e01-pack-date-05.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/B/g03-gifts-under-20-06.jpg"
   ]
- }
+ },
+ "mentions": [
+  "richardson_farms",
+  "feedmillatcoyotecreek",
+  "bartoncreekfarmersmarket"
+ ],
+ "user_tags": [
+  [],
+  [],
+  [],
+  [
+   {
+    "handle": "richardson_farms",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "richardson_farms",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "bartoncreekfarmersmarket",
+    "x": 0.4,
+    "y": 0.88
+   },
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.6,
+    "y": 0.88
+   }
+  ]
+ ]
 }
