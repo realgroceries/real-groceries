@@ -1768,7 +1768,7 @@ post(id="v12-bowls-roast-beef", day=29, slot="B", format="carousel", series="lab
      slideshow=False,
      slides=[
          {"type": "photo_title", "title": "", "sub": "Every ingredient in its own bowl", "photo_query": "roast beef"},
-         {"type": "bowls", "title": "Lunch-meat pack vs home-roasted",
+         {"type": "bowls", "title": "Lunch-meat pack vs home-roasted", "photos": True,
           "sides": [{"tag": "PACKAGED", "name": "Oscar Mayer Deli Fresh Slow Roasted, 7 oz", "items": RB},
                     {"tag": "HOMEMADE", "name": "Basic oven roast", "items": ["Beef", "Salt", "Black pepper"]}],
           "source": "Ingredients in label order from grocery listings, Dec 5, 2026. Homemade = a basic recipe."},
@@ -1782,7 +1782,7 @@ post(id="v12-bowls-roast-beef", day=29, slot="B", format="carousel", series="lab
          {"type": "cta", "title": "What should we put in bowls next?", "body": "Comment a product. " + FOLLOW}],
      caption="Oscar Mayer Deli Fresh Slow Roasted Roast Beef lists 11 ingredients: beef, water, cultured dextrose, then under "
              "2%: salt, honey, cultured celery juice, vinegar, sodium phosphates, cherry powder, dried garlic, caramel color.\n"
-             "A basic home roast is beef, salt and pepper.\n\nBowls are drawn illustrations, one per ingredient, in label order.",
+             "A basic home roast is beef, salt and pepper.\n\nBowl photos are AI images, one per ingredient, in label order.",
      cta="Comment what we should put in bowls next.",
      first_comment="Source: Oscar Mayer Deli Fresh Slow Roasted Roast Beef 7 oz ingredient list as shown on grocery listings "
                    "(Food Lion, Bashas), checked Dec 5, 2026. The product is also sold at H-E-B. Order rule: 21 CFR 101.4.",
@@ -1885,7 +1885,7 @@ post(id="v15-swap-coffee-creamer", day=31, slot="B",
      slideshow=False,
      slides=[
          {"type": "photo_title", "title": "", "sub": "Coffee creamer vs half & half", "photo_query": "coffee cream"},
-         {"type": "bowls", "title": "Creamer vs half & half",
+         {"type": "bowls", "title": "Creamer vs half & half", "photos": True,
           "sides": [{"tag": "$3.98", "name": "Coffee-mate Original, 32 oz", "items": CM},
                     {"tag": "$2.54", "name": "H-E-B Half & Half, 32 oz", "items": ["Grade A milk", "Grade A cream"]}],
           "source": "Ingredients in label order and prices from heb.com (H-E-B SoCo), Dec 5, 2026. Prices change."},
@@ -1900,8 +1900,8 @@ post(id="v15-swap-coffee-creamer", day=31, slot="B",
      caption="Better swaps: coffee creamer.\nCoffee-mate Original 32 oz, $3.98 at H-E-B SoCo, lists 8 ingredients: water, corn "
              "syrup solids, soybean oil, then under 2%: micellar casein (a milk derivative), mono- and diglycerides, "
              "dipotassium phosphate, natural flavor, carrageenan.\nH-E-B Half & Half 32 oz, $2.54, lists 2: Grade A milk, "
-             "Grade A cream.\n\nOnline prices for H-E-B SoCo, checked Dec 5, 2026. They change. Bowls are drawn "
-             "illustrations, one per ingredient, in label order.",
+             "Grade A cream.\n\nOnline prices for H-E-B SoCo, checked Dec 5, 2026. They change. Bowl photos are AI "
+             "images, one per ingredient, in label order.",
      cta="Comment what we should swap next.",
      first_comment="Sources: heb.com listings for the SoCo store (Coffee-mate Original Liquid 32 oz, H-E-B Half & Half 32 oz), "
                    "checked Dec 5, 2026. Order rule: 21 CFR 101.4.",
@@ -1933,12 +1933,12 @@ post(id="v16-inside-gatorade", day=15, slot="B", format="carousel", series="labe
      chosen_hook=1,
      slideshow=False,
      slides=[
-         {"type": "inside", "heading": "what's actually inside:",
+         {"type": "inside", "heading": "what's actually inside:", "photos": True,
           "product": {"name": "Gatorade Thirst Quencher Fruit Punch", "size": "20 fl oz", "liquid": "#D8232A",
                       "cap": "#F47920"},
           "items": GI,
-          "source": "Drawn illustration. Layers follow label order (most first by weight) and are equal size; "
-                    "the label gives no amounts."},
+          "source": "Drawn bottle; ingredient photos are AI images. Layers follow label order (most first by "
+                    "weight) and are equal size; the label gives no amounts."},
          {"type": "text", "title": "Water first, then two sugars",
           "body": "Water leads the list. Sugar and dextrose come next. Labels list ingredients by weight, most first.",
           "source": "Ingredient list from grocery listings, Dec 5, 2026; 21 CFR 101.4"},
@@ -1952,8 +1952,8 @@ post(id="v16-inside-gatorade", day=15, slot="B", format="carousel", series="labe
          {"type": "cta", "title": "What should we look inside next?", "body": "Comment a product. " + FOLLOW}],
      caption="Gatorade Thirst Quencher Fruit Punch, 20 fl oz, lists 12 ingredients: water, sugar, dextrose, citric acid, "
              "salt, sodium citrate, monopotassium phosphate, modified food starch, natural flavor, glycerol ester of rosin, "
-             "red 40, caramel color.\nPer bottle: 140 calories, 34 g added sugars, 270 mg sodium.\n\nThe bottle is a drawn "
-             "illustration. Layers are equal size because the label gives no amounts.",
+             "red 40, caramel color.\nPer bottle: 140 calories, 34 g added sugars, 270 mg sodium.\n\nThe bottle is drawn and the "
+             "ingredient photos are AI images. Layers are equal size because the label gives no amounts.",
      cta="Comment what we should look inside next.",
      first_comment="Sources: Gatorade Fruit Punch 20 fl oz ingredient list and nutrition facts from grocery listings "
                    "(Publix; Brookshire's, Texas), checked Dec 5, 2026. Label order: 21 CFR 101.4. Glycerol ester of rosin: "
