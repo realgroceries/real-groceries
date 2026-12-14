@@ -84,6 +84,7 @@ def main():
     live_files_before = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     cfg = config.load()
     cfg["buffer_tiktok_channel_id"] = None  # Instagram-only by default; test 20 covers TikTok
+    cfg["clips"] = dict(cfg.get("clips") or {}, enabled=False)  # clip slots V1-V4 are covered by tests/test_clips.py
     cfg.update(live_mode=False, paused=False, start_date="2026-12-08")
     # Fixed noon/6 PM times and no Stories by default; test 22 covers weekday times and Stories.
     weekday_times, cfg["slots_by_weekday"], cfg["_tuned_times"] = cfg.get("slots_by_weekday"), {}, {}

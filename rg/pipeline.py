@@ -327,6 +327,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
                 alerts.send("Clip slot empty", f"No verified clip left for {key}. Add clips in content/clips/.",
                             live, "info")
                 continue
+        if slot == "W":
             post = _weekend_post(cfg, date, live, key)
             if post is None:
                 continue

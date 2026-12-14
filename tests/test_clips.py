@@ -122,3 +122,30 @@ def test_instagram_opt_out(tmp_path):
         assert p["id"] != first
     finally:
         clips.load_all = orig
+
+
+def test_prepare_and_schedule_clip_slots(tmp_path):
+    """Full dry run of one Friday: clips land in V1-V4 music-only, W keeps the weekend post,
+    V1/V2 go to Instagram with a TikTok copy, V3/V4 go to TikTok only."""
+    sys.path.insert(0, str(ROOT / "tests"))
+    from test_weekend import FRI, _sandbox
+    from rg import ledger as ledger_mod
+    from rg.publisher import FakeBuffer
+    c = _sandbox(tmp_path)
+    pipeline.prepare(c, FRI, False, "silent", today=dt.date(2026, 12, 8))
+    fb = FakeBuffer()
+    pipeline.schedule(c, FRI, False, fb)
+    led = ledger_mod.Ledger(False)
+    assert led.get(f"{FRI}:W")["post_id"].startswith("wknd-")
+    ids = set()
+    for slot in ("V1", "V2", "V3", "V4"):
+        e = led.get(f"{FRI}:{slot}")
+        assert e and e["state"] == "scheduled" and e["post_id"].startswith("x"), (slot, e)
+        ids.add(e["post_id"])
+        m = pipeline.load_manifest(e["manifest"])
+        assert m["format"] == "reel" and not m["ai_voice"] and m["media"]["voice_engine"] == "none"
+        if slot in ("V1", "V2"):
+            assert e["channel"] == "instagram" and e.get("tiktok_id")
+        else:
+            assert e["channel"] == "tiktok" and not e.get("tiktok_id")
+    assert len(ids) == 4
