@@ -13,3 +13,7 @@ cropped from 4x2 grid generations. Used by bowls/inside slides with `photos: tru
 docs/format-rotation.md). Prompt: "Overhead food photograph, perfectly top-down ... identical small
 round white ceramic ramekins ... plain warm cream linen background, soft even daylight ... No labels,
 no text, no spoons, no packaging, no people, no hands."
+
+`grid/` (Dec 14, 2026): transparent PNG cutouts for `food_grid` slides, one food per file, three-quarter studio
+view, glass bowls or white plates. Cut from 4x3 transparent "contact sheets" with `scripts/cut_grid.py`; prompt
+and settings in docs/format-rotation.md "Food grid carousels".

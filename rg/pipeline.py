@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, basket, budget, clips, hooks, posts, render, stories, tts, verify, weekend
+from . import alerts, basket, budget, clips, grids, hooks, posts, render, stories, tts, verify, weekend
 from . import tags as autotag
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
@@ -43,7 +43,9 @@ def slots_for(cfg, date: dt.date | None = None) -> list[str]:
     bk = date is not None and b.get("enabled") and WEEKDAYS[date.weekday()] == b.get("weekday", "tue")
     # V1, V2, ...: short music-only clip Reels (rg/clips.py, John Dec 14 2026: 5-10 videos a day)
     vs = clips.slots_for(cfg, date) if date is not None else []
-    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else []) + vs
+    # G: the daily 3x3 food photo grid carousel (rg/grids.py, John Dec 14 2026: one a day)
+    g = date is not None and grids.runs_on(cfg, date)
+    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else []) + (["G"] if g else []) + vs
 
 
 def tiktok_only(cfg, slot: str) -> bool:
@@ -87,6 +89,8 @@ def slot_time(cfg, date: dt.date, slot: str) -> str:
     wd = WEEKDAYS[date.weekday()]
     if clips.is_clip_slot(slot):
         return clips.time_for(cfg, date, slot)
+    if slot == grids.SLOT:
+        return grids.time_for(cfg, date)
     t = cfg["slots"][slot]
     t = (cfg.get("slots_by_weekday") or {}).get(wd, {}).get(slot, t)
     return (cfg.get("_tuned_times") or {}).get(wd, {}).get(slot, t)
@@ -101,6 +105,8 @@ def due_at_utc(cfg, date: dt.date, slot: str) -> str:
 def tiktok_due_utc(cfg, date: dt.date, slot: str) -> str:
     """When the TikTok copy of an Instagram post goes out: TikTok's own best hour for that weekday."""
     t = (cfg.get("tiktok_times_by_weekday") or {}).get(WEEKDAYS[date.weekday()], {}).get(slot)
+    if slot == grids.SLOT:
+        t = grids.tiktok_time_for(cfg, date)
     if not t:
         return due_at_utc(cfg, date, slot)
     hh, mm = map(int, t.split(":"))
@@ -319,7 +325,14 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             manifests.append(existing)
             continue
         is_clip = clips.is_clip_slot(slot)
-        post = posts.for_slot(n, slot) if n and slot not in ("W", "K") and not is_clip else None
+        post = posts.for_slot(n, slot) if n and slot not in ("W", "K", grids.SLOT) and not is_clip else None
+        if slot == grids.SLOT:
+            post = grids.pick(cfg, ledger, date, used_today)
+            if post is None:  # no evergreen fallback: an empty grid slot simply doesn't post
+                ledger.log(date=str(date), slot=slot, event="no_post", detail="no verified grid post free")
+                alerts.send("Grid slot empty", f"No verified grid post left for {key}. Add posts in content/grids/.",
+                            live, "info")
+                continue
         if is_clip:
             post = clips.pick(cfg, ledger, date, slot, used_today)
             if post is None:  # no evergreen fallback: an empty clip slot simply doesn't post
@@ -380,7 +393,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         mcfg = cfg.get("music", {})
         track = render.pick_track(f"{date}:{slot}") if mcfg.get("enabled", True) else None
         kind = post["format"]
-        if kind == "carousel" and slot not in ("W", "K") and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
+        if kind == "carousel" and slot not in ("W", "K", grids.SLOT) and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
             kind = "slideshow"
         if kind == "reel":
             media = _render_narrated(cfg, post if post.get("style") in FORMAT_STYLES else with_keyword_end(cfg, post), out_dir, engine, track if mcfg.get("under_voice", True) else None,
@@ -882,7 +895,7 @@ def _slides_changed(key, e, manifest) -> str | None:
     if manifest.get("format") != "carousel" or manifest.get("kind") != "carousel" or key[11:] in ("W", "K"):
         return None
     try:
-        post = posts.find(e.get("post_id"))
+        post = grids.find(e.get("post_id")) if key[11:] == grids.SLOT else posts.find(e.get("post_id"))
     except Exception:  # noqa: BLE001
         return None
     if not post or not manifest.get("slides") or post.get("slides") == manifest.get("slides"):

@@ -1574,6 +1574,9 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
     if kind == "gen_photo":  # generated food photo + labelled spread (rg/formats.py, Dec 10 2026)
         from .formats import slide_gen_photo
         return slide_gen_photo(spec, idx, n, post)
+    if kind == "food_grid":  # 3x3 labelled food cutouts on pastel (rg/formats.py, Dec 14 2026)
+        from .formats import slide_food_grid
+        return slide_food_grid(spec, idx, n, post)
     if kind == "photo_title":
         return slide_photo_title(spec, idx, n, post, swipe)
     if kind == "labels":
@@ -1682,7 +1685,7 @@ def render_carousel(post: dict, out_dir: Path) -> dict:
     paths = []
     for i, s in enumerate(slides, start=1):
         img = slide(s, i, len(slides), post, swipe=i > 1)
-        if post.get("style") != "clean":  # the clean look keeps the photo free of badges
+        if post.get("style") not in ("clean", "grid"):  # clean and grid looks stay free of badges
             img = badge(img, cover=i == 1)
         p = out_dir / f"{post['id']}-{i:02d}.jpg"
         img.save(p, quality=93)

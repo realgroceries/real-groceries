@@ -1,0 +1,58 @@
+# Daily grid post (slot G, rg/grids.py). Dec 14 2026. Seasonal: December only.
+id: gr06-texas-december
+topic: Texas-grown produce available in December (Texas A&M AgriLife produce availability chart)
+priority: 2
+post_from: '2026-12-15'
+post_until: '2026-12-31'
+format: carousel
+style: grid
+series: farm_price
+hooks:
+- style: local
+  say: What Texas farms grow in December
+  screen: Grown In Texas This December
+chosen_hook: 0
+cta_keyword: MAP
+slides:
+- type: food_grid
+  bg: mint
+  sub: On the Texas produce chart for December
+  items:
+  - {photo: grapefruit, label: Grapefruit}
+  - {photo: orange, label: Oranges}
+  - {photo: sweet-potatoes-raw, label: Sweet potatoes}
+  - {photo: broccoli, label: Broccoli}
+  - {photo: cabbage, label: Cabbage}
+  - {photo: carrots, label: Carrots}
+  - {photo: beets, label: Beets}
+  - {photo: spinach-raw, label: Spinach}
+  - {photo: turnips, label: Turnips}
+  source: "Texas A&M AgriLife Extension, Texas produce availability chart"
+- type: food_grid
+  bg: peach
+  title: Also Texas-Grown In December
+  sub: Same chart, December column
+  items:
+  - {photo: tomatoes, label: Tomatoes}
+  - {photo: cucumbers, label: Cucumbers}
+  - {photo: red-bell-pepper, label: Bell peppers}
+  - {photo: cantaloupe, label: Cantaloupes}
+  - {photo: honeydew, label: Honeydew}
+  - {photo: mushrooms, label: Mushrooms}
+  - {photo: celery, label: Celery}
+  - {photo: collard-greens, label: Greens}
+  - {photo: herbs, label: Herbs}
+  source: "Texas A&M AgriLife Extension, Texas produce availability chart"
+caption: 'Grapefruit, oranges, sweet potatoes, broccoli, cabbage, carrots, beets, spinach and turnips are all on the Texas produce availability chart for December.
+
+  Find the Austin farmers markets open this week on our market map. Chart: Texas A&M AgriLife Extension. Food photos are AI images.'
+claims:
+- id: season
+  text: Produce listed as available from Texas in December
+  type: seasonality
+  sources:
+  - url: https://foodsafety.tamu.edu/files/2016/03/English-produce-availability-handout.pdf
+    checked: '2026-12-14'
+    kind: university_extension
+    evidence: 'December column: Beets, Broccoli, Cabbage, Cantaloupes, Carrots, Celery, Cucumbers, Grapefruit, Greens, Herbs, Honeydew, Mushrooms, Oranges, Bell peppers, Spinach, Squash, Sweet potatoes, Tomatoes, Turnips. Footer: "Great Texas vegetables and fruit are available all year long." Texas A&M AgriLife Extension Service.'
+hashtags: ['#austin', '#atx', '#austinfood', '#farmersmarket']

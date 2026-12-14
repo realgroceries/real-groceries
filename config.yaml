@@ -58,6 +58,13 @@ clips:                  # extra short music-only clip Reels (rg/clips.py, conten
     fri: {V1: "12:00", V2: "16:00", V3: "08:00", V4: "14:00"}
     sat: {V1: "10:00", V2: "14:00", V3: "12:00", V4: "08:30"}
     sun: {V1: "11:00", V2: "15:00", V3: "13:00", V4: "17:30"}
+grids:                  # daily 3x3 food photo grid carousel, slot G (rg/grids.py, content/grids/; John Dec 14 2026: one a day)
+  enabled: true           # false = no grid post
+  repeat_after_days: 60   # a grid with no price claim can run again after this many days; price grids run once
+  # Instagram time per weekday (Central), picked to sit 1+ h from the other Instagram posts that day; the TikTok
+  # photo copy goes at tiktok_times_by_weekday. Remove a weekday to skip it.
+  times_by_weekday: {mon: "15:00", tue: "13:00", wed: "10:00", thu: "11:00", fri: "18:30", sat: "17:00", sun: "17:30"}
+  tiktok_times_by_weekday: {mon: "10:00", tue: "10:30", wed: "13:30", thu: "18:30", fri: "19:30", sat: "15:30", sun: "07:00"}
 weekend:                # Friday "Open this weekend" post from the market-day map (rg/weekend.py, Dec 7 2026)
   enabled: true         # adds slot W on Fridays: Instagram carousel at 9 AM + TikTok photo post at 10 AM (John, Dec 7: Friday morning)
   max_age_days: 14      # a spot's hours must have been checked within this many days of the Sunday
