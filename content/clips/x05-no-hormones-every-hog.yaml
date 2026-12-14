@@ -1,0 +1,37 @@
+id: x05-no-hormones-every-hog
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Every package of pork and chicken qualifies for 'no hormones added'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c05-no-hormones-chicken
+claim_ids:
+- ban
+- stmt
+hook:
+  style: myth
+  screen: Every package of pork and chicken qualifies for 'no hormones added'
+beats:
+- photo_query: raw pork chops
+  photo_id: 6961797
+  small: '"No hormones added" pork?'
+  big: EVERY HOG
+  after: Hormones aren't allowed in raising any of them.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: Read the small print. It has to say
+  big: FEDERAL RULES
+  after: ban hormones. So every package qualifies.
+  source: USDA FSIS
+  secs: 3.4
+caption: Hormones aren't allowed in raising hogs or poultry, so 'no hormones added' fits every package. USDA makes
+  the label say federal regulations prohibit them.
+cta: Have you paid extra for this label?
+avoid_near:
+- f02-just-labels-hormones-gluten
+- f04-just-labels-turkey-apples-salmon

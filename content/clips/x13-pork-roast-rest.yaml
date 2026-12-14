@@ -1,0 +1,32 @@
+id: x13-pork-roast-rest
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'Pork roast and fresh ham: 145°F and a 3-minute rest'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c20-fresh-ham-roast
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: 'Pork roast and fresh ham: 145°F and a 3-minute rest'
+beats:
+- photo_query: raw pork chops
+  photo_id: 6961797
+  small: Pork roast or fresh ham?
+  big: 145°F
+  after: Then let it rest 3 minutes.
+  source: FoodSafety.gov
+  secs: 3.4
+- photo_query: raw pork chops
+  photo_id: 6961797
+  small: Same number for beef roasts,
+  big: STEAKS & CHOPS
+  after: 145°F plus the rest.
+  source: FoodSafety.gov
+  secs: 3.2
+caption: Raw pork, fresh ham, and beef roasts, steaks and chops are done at 145°F with a 3-minute rest.
+cta: Do you own a meat thermometer?

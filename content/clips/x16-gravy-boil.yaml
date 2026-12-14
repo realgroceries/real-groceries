@@ -1,0 +1,30 @@
+id: x16-gravy-boil
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'Reheating leftovers: gravy goes to a boil'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c24-reheat-165-gravy
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: 'Reheating leftovers: gravy goes to a boil'
+beats:
+- gen: holiday-ham-dinner
+  small: Reheating gravy?
+  big: ROLLING BOIL
+  after: Warm isn't enough.
+  source: USDA FSIS
+  secs: 3.2
+- gen: holiday-ham-dinner
+  small: 'Every other leftover:'
+  big: 165°F
+  after: Soups and sauces boil too.
+  source: USDA FSIS
+  secs: 3.0
+caption: Reheat leftovers to 165°F, and bring sauces, soups and gravy to a rolling boil.
+cta: Gravy on everything or gravy on nothing?

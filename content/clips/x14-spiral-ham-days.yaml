@@ -1,0 +1,31 @@
+id: x14-spiral-ham-days
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: How long spiral ham lasts
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c21-spiral-ham-days
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: How long spiral ham lasts
+beats:
+- gen: holiday-ham-dinner
+  small: Spiral ham leftovers?
+  big: 3-5 DAYS
+  after: In the fridge.
+  source: FoodSafety.gov storage chart
+  secs: 3.0
+- gen: holiday-ham-dinner
+  small: In the freezer?
+  big: 1-2 MONTHS
+  after: For best quality.
+  source: FoodSafety.gov storage chart
+  secs: 3.0
+caption: Store-wrapped spiral-cut ham keeps 3 to 5 days in the fridge, or 1 to 2 months in the freezer for best
+  quality.
+cta: Ham sandwiches until New Year's?

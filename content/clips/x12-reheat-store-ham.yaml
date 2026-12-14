@@ -1,0 +1,31 @@
+id: x12-reheat-store-ham
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: What temperature to reheat a store ham
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c19-reheat-ham
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: What temperature to reheat a store ham
+beats:
+- gen: holiday-ham-dinner
+  small: Reheating a store-bought ham?
+  big: 140°F
+  after: If it was packaged in a USDA-inspected plant.
+  source: FoodSafety.gov
+  secs: 3.6
+- gen: holiday-ham-dinner
+  small: Any other precooked ham?
+  big: 165°F
+  after: Use a thermometer, not a timer.
+  source: FoodSafety.gov
+  secs: 3.0
+caption: Cooked hams packaged in USDA-inspected plants only need reheating to 140°F. Other precooked hams go to
+  165°F.
+cta: Ham or turkey at your Christmas table?

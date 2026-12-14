@@ -1,0 +1,33 @@
+id: x10-counter-thaw
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Never thaw meat on the counter
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c18-no-counter-thaw
+claim_ids:
+- fsis
+hook:
+  style: myth
+  screen: Never thaw meat on the counter
+beats:
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: Thawing meat on the counter?
+  big: NOT SAFE
+  after: Use the fridge or cold water.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: 'Cold water method:'
+  big: 30 MIN / LB
+  after: Change the water every 30 minutes.
+  source: USDA FSIS
+  secs: 3.2
+caption: Counter and hot-water thawing aren't safe. Thaw in the fridge, or in cold water at about 30 minutes per
+  pound, changing the water every 30 minutes and cooking right away.
+cta: Counter thaw or fridge thaw at your house?

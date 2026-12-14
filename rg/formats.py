@@ -65,10 +65,9 @@ def _alpha_text(img: Image.Image, xy, text, fnt, fill, a: float, stroke=0, strok
     img.paste(layer, (0, 0), layer)
 
 
-def _stock(img: Image.Image):
+def _stock(img: Image.Image, label: str = "Stock photo"):
     d = ImageDraw.Draw(img, "RGBA")
     fl = font("semi", 26)
-    label = "Stock photo"
     lw = d.textlength(label, font=fl)
     d.rounded_rectangle((W - 150 - lw - 30, 150, W - 140, 194), radius=20, fill=(27, 27, 27, 140))
     d.text((W - 150 - lw - 10, 156), label, font=fl, fill=(255, 255, 255, 220))
@@ -108,7 +107,12 @@ def _word_at(words, start, end, target: str) -> float | None:
 
 
 # ------------------------------------------------------------------ "just" Reel
-def _just_base(beat, post, i) -> tuple[Image.Image, bool]:
+def _just_base(beat, post, i) -> tuple[Image.Image, bool | str]:
+    if beat.get("gen"):  # a food photo from our generated library (content/gen/library/<name>.jpg)
+        gp = gen_photo_path(post, beat["gen"])
+        if gp:
+            ph = render._cover(Image.open(gp).convert("RGB"), (round(W * 1.04), round(H * 1.04)))
+            return _dim(ph, 0.42), "ai"
     ph = _photo(beat.get("photo_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-{i}", beat.get("photo_id"))
     if ph is None:
         return new_canvas((round(W * 1.04), round(H * 1.04)), beat.get("bg", "field")), False
@@ -145,7 +149,7 @@ def _just_frame(beat, base, stock, local, dur) -> Image.Image:
     if beat.get("wordmark"):
         wordmark(ImageDraw.Draw(img), 80, 1640, scale=0.75)
     if stock:
-        _stock(img)
+        _stock(img, "AI image" if stock == "ai" else "Stock photo")
     return img
 
 

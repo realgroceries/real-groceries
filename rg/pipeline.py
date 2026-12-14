@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, basket, budget, hooks, posts, render, stories, tts, verify, weekend
+from . import alerts, basket, budget, clips, hooks, posts, render, stories, tts, verify, weekend
 from . import tags as autotag
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
@@ -41,11 +41,16 @@ def slots_for(cfg, date: dt.date | None = None) -> list[str]:
     # K: the weekly Austin grocery basket carousel (rg/basket.py), on basket.weekday (Tuesdays)
     b = cfg.get("basket") or {}
     bk = date is not None and b.get("enabled") and WEEKDAYS[date.weekday()] == b.get("weekday", "tue")
-    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else [])
+    # V1, V2, ...: short music-only clip Reels (rg/clips.py, John Dec 14 2026: 5-10 videos a day)
+    vs = clips.slots_for(cfg, date) if date is not None else []
+    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else []) + vs
 
 
 def tiktok_only(cfg, slot: str) -> bool:
-    """Slot C posts to TikTok only, unless the third post is switched on for Instagram too."""
+    """Slot C posts to TikTok only, unless the third post is switched on for Instagram too.
+    Clip slots (V1, V2, ...) post to TikTok only unless config clips.instagram_slots lists them."""
+    if clips.is_clip_slot(slot):
+        return not clips.on_instagram(cfg, slot) and bool(cfg.get("buffer_tiktok_channel_id"))
     return slot == "C" and not cfg.get("third_post_enabled") and bool(cfg.get("buffer_tiktok_channel_id"))
 
 
@@ -80,6 +85,8 @@ def tuned_times(live: bool = True) -> dict:
 def slot_time(cfg, date: dt.date, slot: str) -> str:
     """HH:MM for a slot on a date: tuned time > weekday schedule > fallback."""
     wd = WEEKDAYS[date.weekday()]
+    if clips.is_clip_slot(slot):
+        return clips.time_for(cfg, date, slot)
     t = cfg["slots"][slot]
     t = (cfg.get("slots_by_weekday") or {}).get(wd, {}).get(slot, t)
     return (cfg.get("_tuned_times") or {}).get(wd, {}).get(slot, t)
@@ -140,6 +147,8 @@ def _render_narrated(cfg, post, out_dir, engine, track, live, today, key) -> dic
     vcfg = dict(cfg["voice"])
     if tts.voice_pool(vcfg):  # rotate Eryn, Wyman, Easton, Jada (John, Dec 8 2026)
         vcfg["elevenlabs_voice_id"] = tts.pick_voice(vcfg, key)
+    if post.get("music_only"):  # clip Reels: music and on-screen text only, never a paid voice
+        return _render_format(cfg, post, out_dir, vcfg, "none", track)
     if post.get("style") in FORMAT_STYLES:
         chosen = tts.resolve_engine(vcfg, engine)
         if chosen in tts.PAID_ENGINES:
@@ -309,7 +318,15 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
                        detail=existing["state"])
             manifests.append(existing)
             continue
-        post = posts.for_slot(n, slot) if n and slot not in ("W", "K") else None
+        is_clip = clips.is_clip_slot(slot)
+        post = posts.for_slot(n, slot) if n and slot not in ("W", "K") and not is_clip else None
+        if is_clip:
+            post = clips.pick(cfg, ledger, date, slot, used_today)
+            if post is None:  # no evergreen fallback: an empty clip slot simply doesn't post
+                ledger.log(date=str(date), slot=slot, event="no_post", detail="no verified clip free")
+                alerts.send("Clip slot empty", f"No verified clip left for {key}. Add clips in content/clips/.",
+                            live, "info")
+                continue
         if slot == "W":
             post = _weekend_post(cfg, date, live, key)
             if post is None:
@@ -328,7 +345,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         if post is not None and c_as_photos(cfg, slot, post):
             post = posts.reel_as_carousel(post)
         swapped_from, swap_reason = None, None
-        if post is not None:
+        if post is not None and not is_clip:
             res = verify.check(post, cfg, today)
             if res.status == "needs_approval":
                 _queue_for_approval(post, res, live)
@@ -377,7 +394,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             media = render.render_carousel(post, out_dir)
             files = media["images"]
         publish_format = "carousel" if kind == "carousel" else "reel"
-        ai_voice = kind == "reel"
+        ai_voice = kind == "reel" and not post.get("music_only")
         mentions = autotag.find(post)
         manifest = {
             "key": key, "date": str(date), "slot": slot, "post_id": post["id"], "format": publish_format,
@@ -771,6 +788,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
             continue
         if e["state"] == "prepared" and not e.get("replaces"):
             continue
+        if clips.is_clip_slot(key[11:]):
+            continue  # clips are music-only on purpose: nothing to re-voice
         manifest = load_manifest(e["manifest"])
         moved = (_weekend_changed(cfg, key, manifest) if key.endswith(":W")
                  else _basket_changed(cfg, key, manifest) if key.endswith(":K")

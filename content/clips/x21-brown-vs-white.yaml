@@ -1,0 +1,32 @@
+id: x21-brown-vs-white
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Brown and white eggs are the same inside
+cta_keyword: EGGS
+priority: 5
+claims_from:
+- d12a-brown-vs-white
+claim_ids:
+- color
+hook:
+  style: myth
+  screen: Brown and white eggs are the same inside
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Brown eggs healthier?
+  big: SAME
+  after: Shell color comes from the hen's breed.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: eggs carton
+  photo_id: 379406
+  small: So buy the
+  big: CHEAPER ONE
+  after: Nutrients aren't significantly different.
+  secs: 3.0
+caption: Shell color comes from the breed of hen. USDA says nutrients aren't significantly different between brown
+  and white eggs.
+cta: Team brown or team white?

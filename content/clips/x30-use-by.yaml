@@ -1,0 +1,36 @@
+id: x30-use-by
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Use-by is a quality date
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c04-sell-by
+- c03-best-if-used-by
+claim_ids:
+  c04-sell-by:
+  - use
+  c03-best-if-used-by:
+  - safe
+hook:
+  style: myth
+  screen: Use-by is a quality date
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"Use by" date?'
+  big: PEAK QUALITY
+  after: Not a safety date, except infant formula.
+  source: USDA FSIS food product dating
+  secs: 3.6
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: Handled right, USDA says food stays safe until
+  big: IT SPOILS
+  after: The date isn't the deadline.
+  source: USDA FSIS food product dating
+  secs: 3.2
+caption: 'USDA: a use-by date is the last date for peak quality. It''s not a safety date, except on infant formula.'
+cta: Do you go by the date or the sniff test?

@@ -1,0 +1,34 @@
+id: x23-natural-meat
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: What 'natural' means on meat
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- d06a-natural-label
+claim_ids:
+- nat
+hook:
+  style: myth
+  screen: What 'natural' means on meat
+beats:
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: '"Natural" chicken?'
+  big: NO ADDED COLOR
+  after: No artificial ingredients. Minimally processed.
+  source: USDA FSIS
+  secs: 3.6
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: That's the whole
+  big: DEFINITION
+  after: That's all the label promises.
+  secs: 3.0
+caption: On meat and poultry, 'natural' means no artificial ingredients or added color, and minimally processed.
+  That's the USDA definition.
+cta: Does 'natural' sway you at the store?
+avoid_near:
+- e03-natural-carousel

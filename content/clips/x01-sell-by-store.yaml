@@ -1,0 +1,32 @@
+id: x01-sell-by-store
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Sell-by dates are for the store, not your kitchen
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c04-sell-by
+claim_ids:
+- sell
+hook:
+  style: myth
+  screen: Sell-by dates are for the store, not your kitchen
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"Sell by" date passed?'
+  big: STILL FINE
+  after: That date was for the store.
+  source: USDA FSIS food product dating
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: It tells the store how long to
+  big: DISPLAY IT
+  after: Not when food goes bad.
+  secs: 3.0
+caption: The sell-by date tells the store how long to keep a product on the shelf for inventory. USDA says it is
+  not a safety date.
+cta: Have you ever tossed something just because of the sell-by date?

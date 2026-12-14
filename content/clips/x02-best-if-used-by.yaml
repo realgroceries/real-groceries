@@ -1,0 +1,34 @@
+id: x02-best-if-used-by
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Best if Used By is about quality, not safety
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c03-best-if-used-by
+claim_ids:
+- bbd
+- req
+hook:
+  style: myth
+  screen: Best if Used By is about quality, not safety
+beats:
+- photo_query: toast bread
+  photo_id: 6774157
+  small: '"Best if used by"?'
+  big: QUALITY
+  after: Not a safety date.
+  source: USDA FSIS food product dating
+  secs: 3.2
+- photo_query: toast bread
+  photo_id: 6774157
+  small: 'The one food that needs a date by federal rules:'
+  big: INFANT FORMULA
+  after: Every other date is optional.
+  source: USDA FSIS food product dating
+  secs: 3.6
+caption: Best if Used By is about flavor and quality, not safety. Outside of infant formula, federal rules don't
+  even require a date on food.
+cta: Did you know the date was optional?

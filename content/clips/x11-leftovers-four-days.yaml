@@ -1,0 +1,31 @@
+id: x11-leftovers-four-days
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Leftovers last 4 days in the fridge
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c13-leftovers-four-days
+claim_ids:
+- fsis
+hook:
+  style: myth
+  screen: Leftovers last 4 days in the fridge
+beats:
+- gen: holiday-ham-dinner
+  small: Holiday leftovers in the fridge?
+  big: 4 DAYS
+  after: Freeze what you won't eat by then.
+  source: USDA FSIS
+  secs: 3.4
+- gen: holiday-ham-dinner
+  small: Reheat them to
+  big: 165°F
+  after: Every time.
+  source: USDA FSIS
+  secs: 2.8
+caption: 'USDA: leftovers keep up to 4 days in the fridge. Freeze them for 2 to 6 months of best quality, and reheat
+  to 165°F.'
+cta: What's the longest a leftover has lasted in your fridge?

@@ -43,6 +43,21 @@ tiktok_times_by_weekday:   # TikTok copies of the Instagram Reel (A) and carouse
   fri: {A: "18:00", B: "21:00", W: "10:00"}
   sat: {A: "17:00", B: "21:30"}
   sun: {A: "09:00", B: "21:30"}
+clips:                  # extra short music-only clip Reels (rg/clips.py, content/clips/; John Dec 14 2026: "post like 5-10 videos a day")
+  enabled: true           # false = back to the old 2 IG / 3 TikTok posts a day
+  instagram_slots: [V1, V2]   # these clip slots post to Instagram and mirror to TikTok at the same time; the rest are TikTok only
+  repeat_after_days: 21   # a clip with no price claim can run again after this many days; price clips run once
+  max_per_series_per_day: 2
+  # Central time. Picked so every Instagram and TikTok post that day stays at least ~1.5 h from the next one
+  # (A, B, C, K, W times above). Adding a slot here (V5, V6...) adds a clip a day; remove one to post less.
+  times_by_weekday:
+    mon: {V1: "08:00", V2: "11:30", V3: "15:30", V4: "22:00"}
+    tue: {V1: "08:30", V2: "21:00", V3: "13:30", V4: "17:00"}
+    wed: {V1: "08:00", V2: "15:00", V3: "10:00", V4: "20:00"}
+    thu: {V1: "17:00", V2: "20:00", V3: "11:00", V4: "15:00"}
+    fri: {V1: "12:00", V2: "16:00", V3: "08:00", V4: "14:00"}
+    sat: {V1: "10:00", V2: "14:00", V3: "12:00", V4: "08:30"}
+    sun: {V1: "11:00", V2: "15:00", V3: "13:00", V4: "17:30"}
 weekend:                # Friday "Open this weekend" post from the market-day map (rg/weekend.py, Dec 7 2026)
   enabled: true         # adds slot W on Fridays: Instagram carousel at 9 AM + TikTok photo post at 10 AM (John, Dec 7: Friday morning)
   max_age_days: 14      # a spot's hours must have been checked within this many days of the Sunday
