@@ -1,0 +1,37 @@
+id: x20-organic-porch
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: 'Organic eggs: porches don''t count as outdoors'
+cta_keyword: EGGS
+priority: 5
+claims_from:
+- v04-wtf-organic-eggs
+claim_ids:
+- org
+- porch
+hook:
+  style: myth
+  screen: 'Organic eggs: porches don''t count as outdoors'
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Organic hens on a screened porch?
+  big: NOT OUTSIDE
+  after: USDA says porches don't count.
+  source: USDA AMS
+  secs: 3.4
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Organic also means
+  big: ORGANIC FEED
+  after: And no antibiotics.
+  source: USDA AMS
+  secs: 3.0
+caption: USDA Organic layers need organic feed, no antibiotics and year-round outdoor access, and a porch doesn't
+  count as outdoors.
+cta: Worth the organic price to you?
+avoid_near:
+- d05a-organic-eggs
+- e06-organic-porch

@@ -1,0 +1,36 @@
+id: x22-pack-date
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Read the 3-digit pack date on an egg carton
+cta_keyword: EGGS
+priority: 5
+claims_from:
+- e01-pack-date
+claim_ids:
+- pack
+- sellby
+hook:
+  style: myth
+  screen: Read the 3-digit pack date on an egg carton
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: That 3-digit number on the carton?
+  big: PACK DATE
+  after: Day of the year. 001 = Jan 1.
+  source: USDA AMS
+  secs: 3.6
+- photo_query: eggs carton
+  photo_id: 379406
+  small: A sell-by date can be at most
+  big: 30 DAYS
+  after: after the pack date.
+  source: USDA FSIS
+  secs: 3.0
+caption: The 3-digit code on an egg carton is the pack date as a day of the year (001 = Jan 1). A sell-by date can't
+  be more than 30 days after it.
+cta: Ever checked the pack date?
+avoid_near:
+- e05-pack-date-reel

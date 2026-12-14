@@ -1,0 +1,31 @@
+id: x06-fresh-chicken
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: What 'fresh' means on chicken
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c08-fresh-chicken
+claim_ids:
+- fresh
+hook:
+  style: myth
+  screen: What 'fresh' means on chicken
+beats:
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: '"Fresh" chicken?'
+  big: 26°F
+  after: It was never chilled below that.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: That's the whole rule behind
+  big: '"FRESH"'
+  after: Now you know what you're paying for.
+  secs: 3.0
+caption: On poultry, 'fresh' means the raw chicken was never held below 26°F. That's the USDA definition.
+cta: Did you think fresh meant something else?

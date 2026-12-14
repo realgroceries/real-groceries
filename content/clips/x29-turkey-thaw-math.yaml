@@ -1,0 +1,35 @@
+id: x29-turkey-thaw-math
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'Fridge thawing a turkey: 24 hours per 4-5 lb'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v22-thaw-turkey-math
+claim_ids:
+- thaw
+hook:
+  style: myth
+  screen: 'Fridge thawing a turkey: 24 hours per 4-5 lb'
+beats:
+- photo_query: raw turkey meat
+  photo_id: 4734514
+  small: Thawing a turkey in the fridge?
+  big: 24 HRS
+  after: for every 4 to 5 pounds.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: raw turkey meat
+  photo_id: 4734514
+  small: A 20 lb bird needs
+  big: 4-5 DAYS
+  after: Start earlier than you think.
+  source: USDA FSIS
+  secs: 3.0
+caption: 'USDA: thaw a turkey in the fridge about 24 hours for every 4 to 5 pounds, so a 20 lb bird takes 4 to 5
+  days.'
+cta: Turkey again for Christmas?
+avoid_near:
+- v22-thaw-turkey-math

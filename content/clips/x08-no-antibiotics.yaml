@@ -1,0 +1,32 @@
+id: x08-no-antibiotics
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: What backs up 'no antibiotics added'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c09-no-antibiotics
+claim_ids:
+- abx
+hook:
+  style: myth
+  screen: What backs up 'no antibiotics added'
+beats:
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: '"No antibiotics added" chicken?'
+  big: PAPERWORK
+  after: The farm has to document it for USDA.
+  source: USDA FSIS
+  secs: 3.6
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: No documents, no
+  big: LABEL
+  after: That's how this one works.
+  secs: 2.8
+caption: USDA allows 'no antibiotics added' on meat and poultry when the producer sends documentation showing the
+  animals were raised without them.
+cta: Does this label change what you buy?

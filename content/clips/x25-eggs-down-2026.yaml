@@ -1,0 +1,37 @@
+id: x25-eggs-down-2026
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Eggs fell 15% in 2026; ground beef barely moved
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v24-eggs-down-beef-flat
+claim_ids:
+- eggs
+- beef
+hook:
+  style: myth
+  screen: Eggs fell 15% in 2026; ground beef barely moved
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: 'A dozen eggs, US average, Dec 2025:'
+  big: $2.71
+  after: 'Nov 2026: $2.30. Down 15%.'
+  source: BLS average prices
+  secs: 3.6
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: 'Ground beef per lb, same year:'
+  big: $6.76
+  after: Up from $6.69. Barely moved.
+  source: BLS average prices
+  secs: 3.4
+caption: 'BLS average prices: a dozen grade A large eggs went from $2.71 (Dec 2025) to $2.30 (Nov 2026). Ground
+  beef went from $6.69 to $6.76 a pound.'
+cta: Did your grocery bill feel cheaper this year?
+avoid_near:
+- v24-eggs-down-beef-flat
+- v25-egg-prices-every-month

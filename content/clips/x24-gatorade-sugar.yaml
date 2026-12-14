@@ -1,0 +1,34 @@
+id: x24-gatorade-sugar
+format: reel
+style: just
+series: better_swaps
+series_label: BETTER SWAPS
+topic: Added sugar in one bottle of Gatorade
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v16-inside-gatorade
+claim_ids:
+- gat_ingr
+- gat_nutr
+hook:
+  style: myth
+  screen: Added sugar in one bottle of Gatorade
+beats:
+- bg: field
+  small: One 20 oz Gatorade Fruit Punch?
+  big: 34 G
+  after: of added sugar.
+  source: Gatorade label (Publix listing)
+  secs: 3.2
+- bg: field
+  small: 'Ingredient #2 is sugar. #3?'
+  big: DEXTROSE
+  after: Another sugar.
+  source: Gatorade label
+  secs: 3.0
+caption: A 20 oz Gatorade Fruit Punch lists 34 g of added sugars. Its first three ingredients are water, sugar and
+  dextrose.
+cta: Gatorade or water after a workout?
+avoid_near:
+- v16-inside-gatorade

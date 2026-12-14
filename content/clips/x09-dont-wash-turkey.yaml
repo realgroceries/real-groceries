@@ -1,0 +1,33 @@
+id: x09-dont-wash-turkey
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Don't rinse a raw turkey
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c10-dont-wash-turkey
+claim_ids:
+- fsis
+hook:
+  style: myth
+  screen: Don't rinse a raw turkey
+beats:
+- photo_query: raw turkey meat
+  photo_id: 4734514
+  small: Rinsing the raw turkey?
+  big: DON'T
+  after: It spreads bacteria around your kitchen.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: raw turkey meat
+  photo_id: 4734514
+  small: Cook it to
+  big: 165°F
+  after: Check the thickest part of the breast.
+  source: USDA FSIS
+  secs: 3.0
+caption: 'USDA says it''s safest not to wash raw turkey: bacteria can spread around the kitchen. Cook it to 165°F
+  instead.'
+cta: Were you raised rinsing the bird?

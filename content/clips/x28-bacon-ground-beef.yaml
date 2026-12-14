@@ -1,0 +1,35 @@
+id: x28-bacon-ground-beef
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: How long bacon and ground beef keep
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- e07-store-it-right
+claim_ids:
+- store
+hook:
+  style: myth
+  screen: How long bacon and ground beef keep
+beats:
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: Raw ground beef?
+  big: 1-2 DAYS
+  after: 'In the fridge. Freezer: 3-4 months.'
+  source: FoodSafety.gov storage chart
+  secs: 3.2
+- photo_query: raw bacon slices
+  photo_id: 1110577
+  small: Bacon?
+  big: 1 WEEK
+  after: 'In the fridge. Freezer: 1 month.'
+  source: FoodSafety.gov storage chart
+  secs: 3.0
+caption: 'FoodSafety.gov: raw ground meat keeps 1 to 2 days in the fridge or 3 to 4 months frozen; bacon keeps 1
+  week in the fridge or 1 month frozen.'
+cta: Which one do you always forget about?
+avoid_near:
+- e07-store-it-right

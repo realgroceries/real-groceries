@@ -1,0 +1,35 @@
+id: x26-freezer-quality
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Freezer times are for quality, not safety
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- e07-store-it-right
+claim_ids:
+- store
+hook:
+  style: myth
+  screen: Freezer times are for quality, not safety
+beats:
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: Food kept at 0°F?
+  big: SAFE INDEFINITELY
+  after: Freezer times are about quality.
+  source: FoodSafety.gov storage chart
+  secs: 3.4
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: Raw chicken pieces in the fridge?
+  big: 1-2 DAYS
+  after: 'In the freezer: up to 9 months.'
+  source: FoodSafety.gov storage chart
+  secs: 3.4
+caption: 'FoodSafety.gov: food kept at 0°F stays safe indefinitely; freezer times are for quality. Raw chicken pieces
+  keep 1 to 2 days in the fridge or 9 months frozen.'
+cta: What's the oldest thing in your freezer?
+avoid_near:
+- e07-store-it-right

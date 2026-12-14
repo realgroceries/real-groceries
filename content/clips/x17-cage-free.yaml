@@ -1,0 +1,31 @@
+id: x17-cage-free
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Cage-free means indoors
+cta_keyword: EGGS
+priority: 5
+claims_from:
+- d01a-egg-labels
+claim_ids:
+- cagefree
+hook:
+  style: myth
+  screen: Cage-free means indoors
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: '"Cage-free" eggs?'
+  big: INDOORS
+  after: No outdoor access required.
+  source: USDA AMS
+  secs: 3.4
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Want hens outside? That's a
+  big: DIFFERENT LABEL
+  after: Free-range or pasture-raised.
+  secs: 3.2
+caption: 'USDA: cage-free hens roam inside a barn. Outdoor access isn''t required for that label.'
+cta: Did you picture cage-free hens outside?

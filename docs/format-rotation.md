@@ -99,3 +99,28 @@ carousel (slots B, W, K and photo-mode C) is queued with Buffer's notification p
 Buffer's phone app pings John, he opens the post in Instagram or TikTok, picks a sound and posts. Reels
 stay automatic. Confirm treats these like reminder Stories: no late alarm, "missed" after 18 hours.
 Already-queued carousels are re-queued as notifications on the next daily run. Set `[]` to go back.
+
+## Clip Reels: extra videos every day (John, Dec 14 2026: "post like 5-10 videos a day")
+
+Short music-only Reels (9-12 s plus the keyword end card) in the `just` look, one fact per beat over a food
+photo. No voice, so no ElevenLabs credits, and Reels post automatically (no sound to add by hand).
+
+- Files: `content/clips/<id>.yaml` (ids `x01`...). Code: `rg/clips.py`. Slots `V1`-`V4`, times per weekday in
+  `config.yaml clips.times_by_weekday`. `V1` and `V2` post to Instagram and mirror to TikTok at the same time
+  (`clips.instagram_slots`); `V3` and `V4` are TikTok only. Result: Instagram 3 Reels + 1 carousel a day,
+  TikTok 5 videos + the B and C photo posts. More or fewer clips = add or remove a `V` time; `clips.enabled: false`
+  turns them all off.
+- Claims come from an already-verified post: `claims_from: [<post id>]` and `claim_ids` (a list, or a map per
+  source post). Write only what that evidence says. `avoid_near: [<post ids>]` keeps a clip 3+ days away from a
+  calendar post on the same topic (its `claims_from` posts count automatically).
+- Each clip: 2 beats (`small` setup line, `big` 1-3 words, `after` one short line, `source`, `secs` ~3-3.6).
+  Lead with the surprise. Pin `photo_id` from the vetted list (raw chicken 7168569, pork 6961797, turkey 4734514,
+  eggs 379406, toast 6774157, bacon 1110577, ground beef 783564 / 6018373, grocery shelves 949913, strawberries
+  3431119, avocado 6999388, apples 8212695) or use `gen: <file>` for a library image from `content/gen/library/`
+  (labelled "AI image"). A plain `bg: field` beat works for numbers with no good photo.
+- Picking: a clip must pass verification on the post date; non-price clips can run again after
+  `clips.repeat_after_days` (21), price clips run once; at most 2 of one series a day. An empty slot just skips
+  (no evergreen fallback) and alerts once.
+- Supply: 4 clips a day = 28 a week. `python -m rg clips` lists free clips per day for the next 14 days.
+  The Sunday content run writes about 20 new clips a week so every day 14 days out has 4 free clips.
+- Preview: dispatch `controls` with `action=format-samples` and `date=<clip ids>`.

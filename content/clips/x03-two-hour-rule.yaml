@@ -1,0 +1,30 @@
+id: x03-two-hour-rule
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: The 2-hour rule for food left out
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c12-two-hour-rule
+claim_ids:
+- fsis
+hook:
+  style: myth
+  screen: The 2-hour rule for food left out
+beats:
+- gen: holiday-ham-dinner
+  small: Food sitting out at the party?
+  big: 2 HOURS
+  after: Then it goes in the fridge.
+  source: USDA FSIS
+  secs: 3.4
+- gen: holiday-ham-dinner
+  small: Hotter than 90°F out?
+  big: 1 HOUR
+  after: Austin patio parties, this one's for you.
+  source: USDA FSIS
+  secs: 3.2
+caption: 'USDA''s rule for perishable food: don''t leave it out more than 2 hours, or 1 hour when it''s above 90°F.'
+cta: Who's guilty of the all-afternoon snack table?

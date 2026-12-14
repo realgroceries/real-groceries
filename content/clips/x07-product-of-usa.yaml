@@ -1,0 +1,34 @@
+id: x07-product-of-usa
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: The Product of USA rule for meat
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c07-product-of-usa
+claim_ids:
+- pusa
+- vol
+hook:
+  style: myth
+  screen: The Product of USA rule for meat
+beats:
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: '"Product of USA" beef?'
+  big: BORN HERE
+  after: Raised, slaughtered and processed here too.
+  source: USDA FSIS
+  secs: 3.4
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: Since Jan 1, 2026 that's
+  big: THE RULE
+  after: And the label itself is optional.
+  source: USDA FSIS final rule
+  secs: 3.2
+caption: Since Jan 1, 2026, 'Product of USA' on meat, poultry and eggs means born, raised, slaughtered and processed
+  in the US. Brands don't have to use the label at all.
+cta: Do you check where your meat comes from?

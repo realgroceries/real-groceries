@@ -1,0 +1,34 @@
+id: x04-eggs-fridge-door
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Eggs don't belong in the fridge door
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c06-eggs-fridge-door
+claim_ids:
+- door
+- carton
+hook:
+  style: myth
+  screen: Eggs don't belong in the fridge door
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Eggs in the fridge door?
+  big: MOVE THEM
+  after: Keep them in the coldest part.
+  source: USDA FSIS, FDA
+  secs: 3.2
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Leave them in the
+  big: CARTON
+  after: 40°F or below. Best within 3 weeks.
+  source: FDA egg safety
+  secs: 3.2
+caption: Store eggs in the coldest part of the fridge, not the door, in their original carton at 40°F or below.
+  FDA says use them within 3 weeks for best quality.
+cta: Where do your eggs live right now?

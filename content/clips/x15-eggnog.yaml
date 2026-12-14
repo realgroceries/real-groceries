@@ -1,0 +1,37 @@
+id: x15-eggnog
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'Homemade eggnog: pasteurized eggs and 2-4 days'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c22-eggnog
+- c21-spiral-ham-days
+claim_ids:
+  c22-eggnog:
+  - fs
+  c21-spiral-ham-days:
+  - fs
+hook:
+  style: myth
+  screen: 'Homemade eggnog: pasteurized eggs and 2-4 days'
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Homemade eggnog with raw eggs?
+  big: PASTEURIZED
+  after: Use those, or cook the mix to 160°F.
+  source: USDA FSIS
+  secs: 3.6
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Homemade eggnog keeps
+  big: 2-4 DAYS
+  after: And don't freeze it.
+  source: FoodSafety.gov storage chart
+  secs: 3.0
+caption: 'USDA: use pasteurized eggs in recipes with raw eggs, or heat the egg mixture to 160°F. Homemade eggnog
+  keeps 2 to 4 days in the fridge.'
+cta: Store-bought or homemade eggnog?

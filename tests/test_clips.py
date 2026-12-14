@@ -1,0 +1,124 @@
+"""Clip Reels (rg/clips.py, slots V1-V4). Run: python -m pytest tests/test_clips.py"""
+import copy
+import datetime as dt
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT))
+
+from rg import clips, config, pipeline, verify  # noqa: E402
+from rg.ledger import Ledger  # noqa: E402
+
+MON = dt.date(2026, 12, 21)
+
+
+def cfg():
+    c = copy.deepcopy(config.load())
+    c["_tuned_times"] = {}
+    c["buffer_tiktok_channel_id"] = c.get("buffer_tiktok_channel_id") or "tt"
+    return c
+
+
+def _mins(hhmm):
+    h, m = map(int, hhmm.split(":"))
+    return h * 60 + m
+
+
+def test_every_clip_loads_and_verifies():
+    c = cfg()
+    all_clips = clips.load_all()
+    assert len(all_clips) >= 28
+    ids = [x["id"] for x in all_clips]
+    assert len(ids) == len(set(ids))
+    for x in all_clips:
+        assert x["style"] == "just" and x["music_only"] and x["claims"], x["id"]
+        assert len(x["beats"]) >= 2 and all(b.get("big") for b in x["beats"]), x["id"]
+        r = verify.check(x, c, MON)
+        assert r.ok, (x["id"], r.errors)
+
+
+def test_slots_and_networks():
+    c = cfg()
+    slots = pipeline.slots_for(c, MON)
+    assert slots[:3] == ["A", "B", "C"] and [s for s in slots if s.startswith("V")] == ["V1", "V2", "V3", "V4"]
+    assert not pipeline.tiktok_only(c, "V1") and not pipeline.tiktok_only(c, "V2")
+    assert pipeline.tiktok_only(c, "V3") and pipeline.tiktok_only(c, "V4")
+    c["clips"]["enabled"] = False
+    assert not any(s.startswith("V") for s in pipeline.slots_for(c, MON))
+
+
+def test_times_keep_posts_apart():
+    """Every weekday: no two posts on the same network within 75 minutes."""
+    c = cfg()
+    for i in range(7):
+        d = MON + dt.timedelta(days=i)
+        ig, tt = [], []
+        for s in pipeline.slots_for(c, d):
+            t = pipeline.slot_time(c, d, s)
+            if pipeline.tiktok_only(c, s):
+                tt.append(_mins(t))
+            else:
+                ig.append(_mins(t))
+                tt.append(_mins((c.get("tiktok_times_by_weekday") or {}).get(pipeline.WEEKDAYS[d.weekday()], {}).get(s, t)))
+        for name, times in (("instagram", ig), ("tiktok", tt)):
+            times.sort()
+            gaps = [b - a for a, b in zip(times, times[1:])]
+            assert min(gaps) >= 75, (d, name, times)
+        assert len(tt) >= 7  # TikTok: A + 4 clips (5 videos) beside the B and C photo posts
+
+
+def test_pick_rotates_and_respects_repeat(tmp_path):
+    c = cfg()
+    led = Ledger(False, base=tmp_path)
+    used = set()
+    picked = []
+    for slot in ("V1", "V2", "V3", "V4"):
+        p = clips.pick(c, led, MON, slot, used)
+        assert p is not None
+        used.add(p["id"])
+        picked.append(p)
+        led.put(f"{MON}:{slot}", state="scheduled", post_id=p["id"])
+    assert len({p["id"] for p in picked}) == 4
+    series = [p["series"] for p in picked]
+    assert max(series.count(s) for s in series) <= c["clips"]["max_per_series_per_day"]
+    # next day: none of yesterday's clips come back (28-day repeat)
+    nxt = MON + dt.timedelta(days=1)
+    p = clips.pick(c, led, nxt, "V1", set())
+    assert p["id"] not in used
+
+
+def test_repeat_window(tmp_path):
+    c = cfg()
+    rep = c["clips"]["repeat_after_days"]
+    for back, expect in ((rep, True), (rep - 1, False)):
+        led = Ledger(False, base=tmp_path / str(back))
+        old = MON - dt.timedelta(days=back)
+        for i, x in enumerate(clips.load_all()):
+            led.entries[f"{old}:V{i + 1}"] = {"state": "published", "post_id": x["id"]}
+        assert (clips.pick(c, led, MON, "V1", set()) is not None) is expect, back
+
+
+def test_source_post_nearby_blocks_clip(tmp_path):
+    c = cfg()
+    led = Ledger(False, base=tmp_path)
+    led.put(f"{MON}:A", state="scheduled", post_id="c12-two-hour-rule")
+    seen = set()
+    for slot in ("V1", "V2", "V3", "V4"):
+        p = clips.pick(c, led, MON + dt.timedelta(days=1), slot, seen)
+        seen.add(p["id"])
+    assert "x03-two-hour-rule" not in seen
+
+
+def test_instagram_opt_out(tmp_path):
+    c = cfg()
+    led = Ledger(False, base=tmp_path)
+    pool = clips.load_all()
+    first = pool[0]["id"]
+    orig = clips.load_all
+    try:
+        clips.load_all = lambda: [dict(x, instagram=False) if x["id"] == first else x for x in orig()]
+        p = clips.pick(c, led, MON, "V1", set())
+        assert p["id"] != first
+    finally:
+        clips.load_all = orig

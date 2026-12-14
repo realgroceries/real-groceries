@@ -14,7 +14,8 @@
   revoice                        mark queued Reels with an old voice for re-render (prints dates)
   voices                         list ElevenLabs voices (needs ELEVENLABS_API_KEY)
   voice-samples [--post ID] [--all]  render one Reel in 4 library voices (--all: premade) into out/voice-samples/
-  format-samples [--post ID]      render content/samples/*.yaml (new formats) into out/format-samples/
+  format-samples [--post ID]      render content/samples/*.yaml and content/clips/*.yaml (music-only) into out/format-samples/
+  clips                          how many verified clip Reels are free for each of the next 14 days
   make-music [--count N]         compose N instrumental beds into brand/music/ (ElevenLabs Music)
   comments fetch|sync|send|cta   Instagram comments: fetch + keyword DMs + auto-thank, drafts issue, ticked replies, CTA comment on old posts
   basket check                   validate site/basket/basket.json and list prices to double-check (docs/basket.md)
@@ -150,7 +151,7 @@ def main(argv=None):
         from . import formats
         root = Path(__file__).resolve().parent.parent / "content"
         # samples, plus calendar posts in the new formats (rendered music-only here, so no voice credits)
-        files = sorted((root / "samples").glob("*.yaml")) + [
+        files = sorted((root / "samples").glob("*.yaml")) + sorted((root / "clips").glob("*.yaml")) + [
             f for f in sorted((root / "posts").glob("*.yaml")) if "\nstyle:" in f.read_text()]
         for f in files:
             p = yaml.safe_load(f.read_text())
@@ -169,6 +170,16 @@ def main(argv=None):
                 db = cfg["music"]["under_voice_db"] if p.get("voice") else -4.0
                 print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]), db,
                                                 dict(cfg["voice"], **({"elevenlabs_voice_id": p["voice_id"]} if p.get("voice_id") else {})))))
+    elif a.cmd == "clips":
+        from . import clips
+        from .ledger import Ledger
+        for c in clips.load_all():
+            r = verify.check(c, cfg, date)
+            if not r.ok:
+                print("NOT READY", c["id"], "; ".join(r.errors + r.needs_approval))
+        rows = clips.supply(cfg, Ledger(live), date)
+        for d, v in rows.items():
+            print(d, f"free {v['free']:>3}  slots {v['need']}")
     elif a.cmd == "make-music":
         prompts = [
             "Warm upbeat acoustic guitar and soft hand percussion, friendly farmers-market morning, light and"
