@@ -999,14 +999,15 @@
   "channel": "instagram",
   "content_hash": "4ea9c25a8ecea1a2",
   "due_at_utc": "2026-12-15T19:00:00.000Z",
+  "error": "Whoops! We are having trouble sending notifications to your mobile device. Please try linking a mobile device to your account!",
   "manifest": "data/manifests/2026-12-15-G.json",
   "post_id": "gr06-texas-december",
-  "state": "scheduled",
+  "state": "failed",
   "tiktok_by_hand": true,
   "tiktok_due_utc": "2026-12-15T16:30:00.000Z",
   "tiktok_id": "6b21258e6e47835656cea6dc",
   "tiktok_permalink": "failed",
-  "updated_at_utc": "2026-12-15T17:02:56+00:00"
+  "updated_at_utc": "2026-12-15T20:50:48+00:00"
  },
  "2026-12-15:K": {
   "buffer_id": "6b21258cbc6befd01e36712d",
@@ -1106,9 +1107,11 @@
   "content_hash": "014eac37335ae1a5",
   "due_at_utc": "2026-12-15T19:30:00.000Z",
   "manifest": "data/manifests/2026-12-15-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7719615619838102797",
   "post_id": "x03-two-hour-rule",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-15T11:33:37+00:00"
+  "sent_at": "2026-12-15T19:32:30.216Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-15T20:50:49+00:00"
  },
  "2026-12-15:V4": {
   "buffer_id": "6b212592253ea766a86d3884",
