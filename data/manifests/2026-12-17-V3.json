@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-17:V3",
+ "date": "2026-12-17",
+ "slot": "V3",
+ "post_id": "x13-pork-roast-rest",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest",
+  "say": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest",
+   "say": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest"
+  },
+  {
+   "style": "myth",
+   "screen": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest",
+   "say": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest"
+  },
+  {
+   "style": "myth",
+   "screen": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest",
+   "say": "Pork roast and fresh ham: 145\u00b0F and a 3-minute rest"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nRaw pork, fresh ham, and beef roasts, steaks and chops are done at 145\u00b0F with a 3-minute rest.\n\nDo you own a meat thermometer?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Do you own a meat thermometer?",
+ "beats": [
+  {
+   "photo_query": "raw pork chops",
+   "photo_id": 6961797,
+   "small": "Pork roast or fresh ham?",
+   "big": "145\u00b0F",
+   "after": "Then let it rest 3 minutes.",
+   "source": "FoodSafety.gov",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw pork chops",
+   "photo_id": 6961797,
+   "small": "Same number for beef roasts,",
+   "big": "STEAKS & CHOPS",
+   "after": "145\u00b0F plus the rest.",
+   "source": "FoodSafety.gov",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Fresh ham and roasts 145F with 3-minute rest",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "Safe minimum internal temperatures: beef and pork roasts, steaks, chops 145\u00b0F, rest 3 minutes; raw (fresh) ham 145\u00b0F, rest 3 minutes; precooked ham to reheat 165\u00b0F, and 'Reheat cooked hams packaged in USDA-inspected plants to 140\u00b0F'; leftovers 165\u00b0F. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/V3/x13-pork-roast-rest.mp4"
+ ],
+ "due_at_utc": "2026-12-17T17:00:00.000Z",
+ "content_hash": "0fea41b0241f0ca5",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/V3/x13-pork-roast-rest.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/V3/cover.jpg",
+  "seconds": 9.6,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

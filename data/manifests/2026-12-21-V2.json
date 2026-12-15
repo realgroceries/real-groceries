@@ -1,0 +1,112 @@
+{
+ "key": "2026-12-21:V2",
+ "date": "2026-12-21",
+ "slot": "V2",
+ "post_id": "x24-gatorade-sugar",
+ "format": "reel",
+ "series": "better_swaps",
+ "topic": "Added sugar in one bottle of Gatorade",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Added sugar in one bottle of Gatorade",
+  "say": "Added sugar in one bottle of Gatorade"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Added sugar in one bottle of Gatorade",
+   "say": "Added sugar in one bottle of Gatorade"
+  },
+  {
+   "style": "myth",
+   "screen": "Added sugar in one bottle of Gatorade",
+   "say": "Added sugar in one bottle of Gatorade"
+  },
+  {
+   "style": "myth",
+   "screen": "Added sugar in one bottle of Gatorade",
+   "say": "Added sugar in one bottle of Gatorade"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nA 20 oz Gatorade Fruit Punch lists 34 g of added sugars. Its first three ingredients are water, sugar and dextrose.\n\nGatorade or water after a workout?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: Gatorade Fruit Punch 20 fl oz ingredient list and nutrition facts from grocery listings (Publix; Brookshire's, Texas), checked Dec 5, 2026. Label order: 21 CFR 101.4. Glycerol ester of rosin: 21 CFR 172.735.",
+ "cta": "Gatorade or water after a workout?",
+ "beats": [
+  {
+   "bg": "field",
+   "small": "One 20 oz Gatorade Fruit Punch?",
+   "big": "34 G",
+   "after": "of added sugar.",
+   "source": "Gatorade label (Publix listing)",
+   "secs": 3.2
+  },
+  {
+   "bg": "field",
+   "small": "Ingredient #2 is sugar. #3?",
+   "big": "DEXTROSE",
+   "after": "Another sugar.",
+   "source": "Gatorade label",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "gat_ingr",
+   "text": "Ingredient list in label order",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://delivery.publix.com/store/publix/products/34848-gatorade-fruit-punch-thirst-quencher-20-fl-oz",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "Publix listing, Gatorade Thirst Quencher, Fruit Punch, 20 fl oz: ingredients Water, Sugar, Dextrose, Citric Acid, Salt, Sodium Citrate, Monopotassium Phosphate, Modified Food Starch, Natural Flavor, Glycerol Ester Of Rosin, Red 40, Caramel Color; serving 591 mL, 140 calories, sodium 270 mg, 34 g added sugars"
+    },
+    {
+     "url": "https://www.brookshires.com/product/gatorade-thirst-quencher-fruit-punch-id-00052000328660/",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "Brookshire's (Texas grocer) listing, Gatorade Thirst Quencher Fruit Punch 20 fl oz: same 12 ingredients in the same order"
+    }
+   ]
+  },
+  {
+   "id": "gat_nutr",
+   "text": "140 calories, 34 g added sugars, 270 mg sodium per bottle",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://delivery.publix.com/store/publix/products/34848-gatorade-fruit-punch-thirst-quencher-20-fl-oz",
+     "checked": "2026-12-05",
+     "kind": "retailer_listing",
+     "evidence": "Publix listing, Gatorade Thirst Quencher, Fruit Punch, 20 fl oz: ingredients Water, Sugar, Dextrose, Citric Acid, Salt, Sodium Citrate, Monopotassium Phosphate, Modified Food Starch, Natural Flavor, Glycerol Ester Of Rosin, Red 40, Caramel Color; serving 591 mL, 140 calories, sodium 270 mg, 34 g added sugars"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V2/x24-gatorade-sugar.mp4"
+ ],
+ "due_at_utc": "2026-12-21T17:30:00.000Z",
+ "content_hash": "c19d1d3b2cd20a2e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V2/x24-gatorade-sugar.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V2/cover.jpg",
+  "seconds": 9.2,
+  "music": "bed-04.mp3",
+  "stock_photos": false,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

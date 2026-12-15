@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-21:V1",
+ "date": "2026-12-21",
+ "slot": "V1",
+ "post_id": "x05-no-hormones-every-hog",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Every package of pork and chicken qualifies for 'no hormones added'",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Every package of pork and chicken qualifies for 'no hormones added'",
+  "say": "Every package of pork and chicken qualifies for 'no hormones added'"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Every package of pork and chicken qualifies for 'no hormones added'",
+   "say": "Every package of pork and chicken qualifies for 'no hormones added'"
+  },
+  {
+   "style": "myth",
+   "screen": "Every package of pork and chicken qualifies for 'no hormones added'",
+   "say": "Every package of pork and chicken qualifies for 'no hormones added'"
+  },
+  {
+   "style": "myth",
+   "screen": "Every package of pork and chicken qualifies for 'no hormones added'",
+   "say": "Every package of pork and chicken qualifies for 'no hormones added'"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nHormones aren't allowed in raising hogs or poultry, so 'no hormones added' fits every package. USDA makes the label say federal regulations prohibit them.\n\nHave you paid extra for this label?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+ "cta": "Have you paid extra for this label?",
+ "beats": [
+  {
+   "photo_query": "raw pork chops",
+   "photo_id": 6961797,
+   "small": "\"No hormones added\" pork?",
+   "big": "EVERY HOG",
+   "after": "Hormones aren't allowed in raising any of them.",
+   "source": "USDA FSIS",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "Read the small print. It has to say",
+   "big": "FEDERAL RULES",
+   "after": "ban hormones. So every package qualifies.",
+   "source": "USDA FSIS",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "ban",
+   "text": "Hormones not allowed in raising poultry or hogs",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  },
+  {
+   "id": "stmt",
+   "text": "'No hormones added' on poultry/pork must state federal prohibition",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V1/x05-no-hormones-every-hog.mp4"
+ ],
+ "due_at_utc": "2026-12-21T14:00:00.000Z",
+ "content_hash": "7d9d9d06f1fb770b",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V1/x05-no-hormones-every-hog.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V1/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-20:V1",
+ "date": "2026-12-20",
+ "slot": "V1",
+ "post_id": "x25-eggs-down-2026",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Eggs fell 15% in 2026; ground beef barely moved",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Eggs fell 15% in 2026; ground beef barely moved",
+  "say": "Eggs fell 15% in 2026; ground beef barely moved"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Eggs fell 15% in 2026; ground beef barely moved",
+   "say": "Eggs fell 15% in 2026; ground beef barely moved"
+  },
+  {
+   "style": "myth",
+   "screen": "Eggs fell 15% in 2026; ground beef barely moved",
+   "say": "Eggs fell 15% in 2026; ground beef barely moved"
+  },
+  {
+   "style": "myth",
+   "screen": "Eggs fell 15% in 2026; ground beef barely moved",
+   "say": "Eggs fell 15% in 2026; ground beef barely moved"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: a dozen grade A large eggs went from $2.71 (Dec 2025) to $2.30 (Nov 2026). Ground beef went from $6.69 to $6.76 a pound.\n\nDid your grocery bill feel cheaper this year?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED (series APU0000708111 and APU0000703112), updated Dec 10, 2026.",
+ "cta": "Did your grocery bill feel cheaper this year?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "A dozen eggs, US average, Dec 2025:",
+   "big": "$2.71",
+   "after": "Nov 2026: $2.30. Down 15%.",
+   "source": "BLS average prices",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "Ground beef per lb, same year:",
+   "big": "$6.76",
+   "after": "Up from $6.69. Barely moved.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "eggs",
+   "text": "US average grade A large eggs $2.712 Dec 2025, $2.301 Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-13",
+     "kind": "government_data",
+     "evidence": "BLS average price, eggs, grade A large, per dozen, US city average (via FRED, updated 2026-12-10): Dec 2025 2.712, Feb 2026 2.500, Apr 2.250, Jun 2.141, Aug 2.272, Oct 2.320, Nov 2.301."
+    }
+   ]
+  },
+  {
+   "id": "beef",
+   "text": "US average ground beef $6.687/lb Dec 2025, $6.761/lb Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
+     "checked": "2026-12-13",
+     "kind": "government_data",
+     "evidence": "BLS average price, ground beef, 100% beef, per lb, US city average (via FRED, updated 2026-12-10): Dec 2025 6.687, Jun 2026 6.825, Aug 6.923, Nov 6.761."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/V1/x25-eggs-down-2026.mp4"
+ ],
+ "due_at_utc": "2026-12-20T17:00:00.000Z",
+ "content_hash": "fd169377956ac03e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/V1/x25-eggs-down-2026.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-20/V1/cover.jpg",
+  "seconds": 10.0,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

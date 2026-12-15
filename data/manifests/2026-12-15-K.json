@@ -1,0 +1,363 @@
+{
+ "key": "2026-12-15:K",
+ "date": "2026-12-15",
+ "slot": "K",
+ "post_id": "basket-2026-12-14",
+ "format": "carousel",
+ "series": "basket",
+ "topic": "Weekly Austin grocery basket, 4 stores",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "The same Austin groceries cost $0.69 more this week",
+  "screen": "Austin grocery basket: +$0.69 this week"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "The same Austin groceries cost $0.69 more this week",
+   "screen": "Austin grocery basket: +$0.69 this week"
+  },
+  {
+   "style": "local",
+   "say": "Cheapest Austin basket this week: Walmart",
+   "screen": "Cheapest Austin basket this week: Walmart"
+  },
+  {
+   "style": "question",
+   "say": "Did your grocery bill go up this week?",
+   "screen": "Did Austin groceries go up this week?"
+  }
+ ],
+ "caption": "Comment BASKET to receive our free Austin grocery basket tracker. It's also the link in our bio.\n\nAustin grocery basket, week of Dec 14: the same 15 groceries at 4 stores, online prices checked Dec 14.\n\n\u2022 Walmart E Ben White: $37.84 (+$0.16 vs last week)\n\u2022 H-E-B South Congress: $44.74 (-$0.60 vs last week)\n\u2022 Central Market North Lamar: $54.64 (-$0.30 vs last week)\n\u2022 Whole Foods East Austin: $60.87 (+$3.51 vs last week)\n\nWalmart was $23.03 cheaper than Whole Foods for the all 15 items.\n\nBiggest moves: Rice at Whole Foods $1.68 to $4.19; Onions at Whole Foods $1.49 to $2.49; Eggs at H-E-B $2.66 to $1.97.\n\nThe basket: Large eggs, 12; Whole milk, 1 gal; Butter, 1 lb; White bread, 20 oz; Bananas, 1 lb; Chicken breast, 1 lb; Ground beef 80/20, 1 lb; White rice, 2 lb; Pinto beans, dry, 1 lb; Russet potatoes, 5 lb; Yellow onions, 1 lb; Shredded cheddar, 8 oz; Peanut butter, 16 oz; Flour tortillas, 10 ct; Ground coffee, 12 oz. Cheapest store brand of each, same product every week. Online prices with each Austin store selected; sale prices count when everyone gets them. Prices change.\n\nSources in the first comment.\n\n#austin #atx #groceryprices #austintx #heb",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: heb.com (South Congress), walmart.com (E Ben White), wholefoodsmarket.com (East Austin), centralmarket.com (North Lamar), checked Dec 14. Every product, size and link: realgroceries.github.io/real-groceries/basket/",
+ "cta": "Which item should we add to the basket? Comment BASKET for the week-by-week chart. It's the link in our bio too.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "15 groceries, 4 Austin stores. Online prices checked Dec 14."
+  },
+  {
+   "type": "basket",
+   "title": "This week's basket",
+   "sub": "All 15 items, cheapest first. Change vs last week",
+   "rows": [
+    {
+     "store": "Walmart",
+     "where": "E Ben White",
+     "total": "$37.84",
+     "change": "+$0.16",
+     "delta": 0.16,
+     "best": true
+    },
+    {
+     "store": "H-E-B",
+     "where": "South Congress",
+     "total": "$44.74",
+     "change": "-$0.60",
+     "delta": -0.6,
+     "best": false
+    },
+    {
+     "store": "Central Mkt",
+     "where": "North Lamar",
+     "total": "$54.64",
+     "change": "-$0.30",
+     "delta": -0.3,
+     "best": false
+    },
+    {
+     "store": "Whole Foods",
+     "where": "East Austin",
+     "total": "$60.87",
+     "change": "+$3.51",
+     "delta": 3.51,
+     "best": false
+    }
+   ],
+   "source": "Online prices with each Austin store selected on its own site, Dec 14. Bigger packs scaled to the same amount by unit price. Prices change."
+  },
+  {
+   "type": "cart",
+   "title": "Item by item (1/2)",
+   "stores": [
+    "H-E-B",
+    "Walmart",
+    "Whole Foods",
+    "Central Mkt"
+   ],
+   "rows": [
+    {
+     "item": "Large eggs, 12",
+     "prices": [
+      "$1.97",
+      "$1.97",
+      "$3.99",
+      "$2.66"
+     ]
+    },
+    {
+     "item": "Whole milk, 1 gal",
+     "prices": [
+      "$4.08",
+      "$3.90",
+      "$5.69",
+      "$3.99"
+     ]
+    },
+    {
+     "item": "Butter, 1 lb",
+     "prices": [
+      "$3.58",
+      "$2.48",
+      "$3.69",
+      "$3.58"
+     ]
+    },
+    {
+     "item": "White bread, 20 oz",
+     "prices": [
+      "$2.48",
+      "$1.52",
+      "$2.74",
+      "$2.48"
+     ]
+    },
+    {
+     "item": "Bananas, 1 lb",
+     "prices": [
+      "$0.50",
+      "$0.50",
+      "$0.59",
+      "$0.55"
+     ]
+    },
+    {
+     "item": "Chicken breast, 1 lb",
+     "prices": [
+      "$4.29",
+      "$2.23",
+      "$5.99",
+      "$6.99"
+     ]
+    },
+    {
+     "item": "Ground beef 80/20, 1 lb",
+     "prices": [
+      "$6.49",
+      "$6.93",
+      "$6.99",
+      "$7.99"
+     ]
+    },
+    {
+     "item": "White rice, 2 lb",
+     "prices": [
+      "$1.82",
+      "$1.82",
+      "$4.19",
+      "$2.98"
+     ]
+    }
+   ],
+   "source": "Online prices with each Austin store selected on its own site, Dec 14. Bigger packs scaled to the same amount by unit price. Prices change.",
+   "show_totals": false
+  },
+  {
+   "type": "cart",
+   "title": "Item by item (2/2)",
+   "stores": [
+    "H-E-B",
+    "Walmart",
+    "Whole Foods",
+    "Central Mkt"
+   ],
+   "rows": [
+    {
+     "item": "Pinto beans, dry, 1 lb",
+     "prices": [
+      "$1.13",
+      "$0.99",
+      "$2.79",
+      "$1.24"
+     ]
+    },
+    {
+     "item": "Russet potatoes, 5 lb",
+     "prices": [
+      "$1.97",
+      "$2.47",
+      "$4.49",
+      "$4.10"
+     ]
+    },
+    {
+     "item": "Yellow onions, 1 lb",
+     "prices": [
+      "$1.18",
+      "$1.18",
+      "$2.49",
+      "$1.18"
+     ]
+    },
+    {
+     "item": "Shredded cheddar, 8 oz",
+     "prices": [
+      "$2.98",
+      "$1.97",
+      "$3.19",
+      "$2.98"
+     ]
+    },
+    {
+     "item": "Peanut butter, 16 oz",
+     "prices": [
+      "$1.95",
+      "$1.52",
+      "$2.49",
+      "$1.95"
+     ]
+    },
+    {
+     "item": "Flour tortillas, 10 ct",
+     "prices": [
+      "$1.34",
+      "$1.98",
+      "$3.05",
+      "$2.99"
+     ]
+    },
+    {
+     "item": "Ground coffee, 12 oz",
+     "prices": [
+      "$8.98",
+      "$6.38",
+      "$8.50",
+      "$8.98"
+     ]
+    }
+   ],
+   "source": "Online prices with each Austin store selected on its own site, Dec 14. Bigger packs scaled to the same amount by unit price. Prices change.",
+   "show_totals": true,
+   "totals": [
+    "$44.74",
+    "$37.84",
+    "$60.87",
+    "$54.64"
+   ],
+   "totals_label": "Total"
+  },
+  {
+   "type": "list",
+   "title": "Biggest moves this week",
+   "items": [
+    {
+     "mark": "x",
+     "text": "Rice at Whole Foods: $1.68 to $4.19"
+    },
+    {
+     "mark": "x",
+     "text": "Onions at Whole Foods: $1.49 to $2.49"
+    },
+    {
+     "mark": "check",
+     "text": "Eggs at H-E-B: $2.66 to $1.97"
+    },
+    {
+     "mark": "check",
+     "text": "Butter at Central Market: $3.98 to $3.58"
+    }
+   ],
+   "source": "Same product and size both weeks. Checked Dec 14."
+  },
+  {
+   "type": "cta",
+   "title": "Every week, on one chart",
+   "body": "Our free basket tracker shows all 4 stores week by week. Comment BASKET and we'll DM it, or tap the link in our bio."
+  }
+ ],
+ "sources": [
+  {
+   "id": "basket-heb",
+   "text": "H-E-B basket total $44.74",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.heb.com/product-detail/h-e-b-grade-aa-cage-free-large-brown-eggs-12-ct/1011641",
+     "checked": "2026-12-14",
+     "kind": "retailer_listing",
+     "evidence": "heb.com, South Congress: H-E-B Grade AA Cage Free Large Brown Eggs, 12 ct $1.97 (12 ct); H-E-B Whole Milk, 1 gal $4.08 (1 gal); H-E-B Sweet Cream Salted Butter Sticks, 4 ct (1 lb) $3.58 (16 oz); H-E-B Round Top Large White Enriched Sliced Bread, 20 oz $2.48 (20 oz); Fresh Bunch of Bananas ($0.50/lb) $0.50 (1 lb); H-E-B Natural Boneless Chicken Breasts, Avg. 1.39 lbs ($4.29/lb) $4.29 (1 lb); H-E-B 100% Pure Ground Beef Chuck, 80% Lean, 1 lb $6.49 (1 lb); H-E-B Enriched Long Grain White Rice, 2 lbs $1.82 (2 lb); H-E-B Pinto Beans (dried), 32 oz $2.25 (32 oz); H-E-B Texas Roots Fresh Russet Potatoes, 5 lb bag $1.97 (5 lb); Fresh Yellow Onion ($1.18/lb) $1.18 (1 lb); H-E-B Mild Cheddar Shredded Cheese, 8 oz $2.98 (8 oz); H-E-B Natural 7g Protein Creamy Peanut Butter, 16 oz $1.95 (16 oz); H-E-B Original Fajita Flour Tortillas, 10 ct $1.34 (10 ct); CAFE Ol\u00e9 by H-E-B Medium Roast Breakfast Blend Ground Coffee, 12 oz $8.98 (12 oz)"
+    }
+   ]
+  },
+  {
+   "id": "basket-walmart",
+   "text": "Walmart basket total $37.84",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.walmart.com/ip/Great-Value-Large-White-Eggs-12-Count/145051970",
+     "checked": "2026-12-14",
+     "kind": "retailer_listing",
+     "evidence": "walmart.com, E Ben White: Great Value Large White Eggs, 12 Count $1.97 (12 ct); Great Value Whole Vitamin D Milk, Gallon $3.90 (1 gal); Great Value Sweet Cream Salted Butter, 16 oz, 4 Sticks $2.48 (16 oz); Great Value White Sandwich Bread, 20 oz $1.52 (20 oz); Fresh Banana (50.0 cents/lb, sold by weight) $0.50 (1 lb); Freshness Guaranteed Boneless Skinless Chicken Breasts, tray (avg $2.23/lb) $2.23 (1 lb); All Natural 80% Lean/20% Fat Ground Beef Chuck, 1 lb Tray $6.93 (1 lb); Great Value Long Grain Enriched Rice, 32 oz $1.82 (32 oz); Great Value Pinto Beans, 32 oz $1.98 (32 oz); Fresh Whole Russet Potatoes, 5 lb Bag $2.47 (5 lb); Fresh Whole Yellow Onion ($1.18/lb, sold by weight) $1.18 (1 lb); Great Value Mild Cheddar Finely Shredded Cheese, 8 oz $1.97 (8 oz); Great Value Natural No Stir Creamy Peanut Butter, 16 oz $1.52 (16 oz); Great Value Medium Soft Taco Flour Tortillas, 10 Count $1.98 (10 ct); Great Value Donut Shop Medium Roast Ground Coffee, 12 oz $6.38 (12 oz)"
+    }
+   ]
+  },
+  {
+   "id": "basket-wf",
+   "text": "Whole Foods basket total $60.87",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.wholefoodsmarket.com/grocery/product/365-by-whole-foods-market-large-white-grade-a-eggs-12-ct-b074h73hvj",
+     "checked": "2026-12-14",
+     "kind": "retailer_listing",
+     "evidence": "wholefoodsmarket.com, East Austin: 365 by Whole Foods Market Large White Grade A Eggs, 12ct $3.99 (12 ct); 365 Whole Milk, 128 fl oz $5.69 (1 gal); 365 Salted Butter, 16oz $3.69 (16 oz); 365 Classic White Bread, 24oz $3.29 (24 oz); Banana ($0.59/lb) $0.59 (1 lb); 365 Boneless Skinless Chicken Breast ($5.99/lb) $5.99 (1 lb); 365 80/20 Ground Beef, 16oz $6.99 (16 oz); 365 Organic Pinto Beans (dried), 16oz $2.79 (16 oz); Russet Potato Bag, 80oz (5 lb) $4.49 (80 oz); 365 Shredded Mild Cheddar, 8oz $3.19 (8 oz); 365 Creamy Peanut Butter, 16oz $2.49 (16 oz); 365 Flour Tortillas, 18ct $5.49 (18 ct); 365 Medium-Dark Ground Coffee, 24oz $16.99 (24 oz); 365 Organic Long Grain White Rice, 32oz $4.19 (32 oz); Organic Yellow Onion ($2.49/lb) $2.49 (1 lb)"
+    }
+   ]
+  },
+  {
+   "id": "basket-cm",
+   "text": "Central Market basket total $54.64",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.centralmarket.com/product/h-e-b-grade-aa-cage-free-large-brown-eggs-12-ct/1011641",
+     "checked": "2026-12-14",
+     "kind": "retailer_listing",
+     "evidence": "centralmarket.com, North Lamar: H-E-B Grade AA Cage Free Large Brown Eggs, 12 ct $2.66 (12 ct); H-E-B Whole Milk, 1 gal $3.99 (1 gal); H-E-B Sweet Cream Salted Butter Sticks, 4 ct (1 lb) $3.58 (16 oz); H-E-B Round Top Large White Enriched Sliced Bread, 20 oz $2.48 (20 oz); Fresh Bunch of Bananas ($0.55/lb) $0.55 (1 lb); Central Market Air-Chilled Boneless Skinless Chicken Breast ($6.99/lb) $6.99 (1 lb); Central Market Natural Angus Beef Ground Chuck 80% Lean, per lb $7.99 (1 lb); H-E-B Organics Long Grain White Rice, 2 lbs $2.98 (2 lb); H-E-B Pinto Beans (dried), 16 oz $1.24 (16 oz); Russet Baking Potatoes, loose ($0.82/lb) $0.82 (1 lb); Fresh Yellow Onion ($1.18/lb) $1.18 (1 lb); H-E-B Sharp Cheddar Shredded Cheese, 8 oz $2.98 (8 oz); H-E-B Natural 7g Protein Creamy Peanut Butter, 16 oz $1.95 (16 oz); Central Market All Natural Flour Tortillas, 10 ct $2.99 (10 ct); CAFE Ol\u00e9 by H-E-B Texas Pecan Medium Roast Ground Coffee, 12 oz $8.98 (12 oz)"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment BASKET to receive our free Austin grocery basket tracker. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment BASKET to receive our free Austin grocery basket tracker.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-06.jpg"
+ ],
+ "due_at_utc": "2026-12-15T17:00:00.000Z",
+ "content_hash": "7ee1680703fa3dbb",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/K/basket-2026-12-14-06.jpg"
+  ]
+ },
+ "tiktok_text": "Austin grocery basket this week: same 15 groceries, 4 stores (online prices, Dec 14).\n\u2022 Walmart: $37.84 (+$0.16)\n\u2022 H-E-B: $44.74 (-$0.60)\n\u2022 Central Market: $54.64 (-$0.30)\n\u2022 Whole Foods: $60.87 (+$3.51)\n\n#austin #atx #groceryprices #austintx #budget"
+}

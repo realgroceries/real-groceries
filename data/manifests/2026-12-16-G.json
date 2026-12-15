@@ -1,0 +1,156 @@
+{
+ "key": "2026-12-16:G",
+ "date": "2026-12-16",
+ "slot": "G",
+ "post_id": "gr04-safe-temps",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Safe minimum cooking temperatures for meat, fish, eggs and leftovers (FoodSafety.gov)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Safe cooking temps, one chart",
+  "screen": "Safe Cooking Temps For Every Meat"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Safe cooking temps, one chart",
+   "screen": "Safe Cooking Temps For Every Meat"
+  },
+  {
+   "style": "number",
+   "say": "Safe cooking temps, one chart",
+   "screen": "Safe Cooking Temps For Every Meat"
+  },
+  {
+   "style": "number",
+   "say": "Safe cooking temps, one chart",
+   "screen": "Safe Cooking Temps For Every Meat"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nSteaks, chops and fish: 145\u00b0F (steaks and chops rest 3 minutes). Ground beef and egg dishes: 160\u00b0F. Chicken, turkey, casseroles and leftovers: 165\u00b0F.\nFrom the FoodSafety.gov safe minimum internal temperature chart. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "peach",
+   "sub": "Check the thickest part with a food thermometer",
+   "items": [
+    {
+     "photo": "steak-cooked",
+     "label": "Beef steaks & roasts",
+     "value": "145\u00b0F",
+     "note": "+ 3 min rest"
+    },
+    {
+     "photo": "pork-chop",
+     "label": "Pork chops & roasts",
+     "value": "145\u00b0F",
+     "note": "+ 3 min rest"
+    },
+    {
+     "photo": "salmon-cooked",
+     "label": "Fish fillets",
+     "value": "145\u00b0F"
+    },
+    {
+     "photo": "burger-patty",
+     "label": "Ground beef",
+     "value": "160\u00b0F"
+    },
+    {
+     "photo": "sausage-links",
+     "label": "Pork sausage",
+     "value": "160\u00b0F"
+    },
+    {
+     "photo": "quiche",
+     "label": "Egg dishes",
+     "value": "160\u00b0F"
+    },
+    {
+     "photo": "roast-chicken",
+     "label": "Chicken & turkey",
+     "value": "165\u00b0F"
+    },
+    {
+     "photo": "casserole",
+     "label": "Casseroles",
+     "value": "165\u00b0F"
+    },
+    {
+     "photo": "leftovers-container",
+     "label": "Reheated leftovers",
+     "value": "165\u00b0F"
+    }
+   ],
+   "source": "FoodSafety.gov Safe Minimum Internal Temperatures chart"
+  },
+  {
+   "type": "food_grid",
+   "bg": "sky",
+   "title": "No Number? Done When...",
+   "sub": "The same chart's signs for seafood and eggs",
+   "items": [
+    {
+     "photo": "shrimp-cooked",
+     "label": "Shrimp",
+     "value": "Pearly & opaque"
+    },
+    {
+     "photo": "mussels",
+     "label": "Mussels & clams",
+     "value": "Shells open"
+    },
+    {
+     "photo": "fried-eggs",
+     "label": "Eggs",
+     "value": "Yolk & white firm"
+    },
+    {
+     "photo": "salmon-cooked",
+     "label": "Fish",
+     "value": "Flakes with a fork"
+    }
+   ],
+   "source": "FoodSafety.gov Safe Minimum Internal Temperatures chart"
+  }
+ ],
+ "sources": [
+  {
+   "id": "temps",
+   "text": "Safe minimum internal temperatures and doneness signs",
+   "type": "food_safety",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+     "checked": "2026-12-14",
+     "kind": "government",
+     "evidence": "Beef/veal/lamb steaks, roasts, chops 145\u00b0F + rest 3 min; ground meat and sausage 160\u00b0F; pork steaks, roasts, chops 145\u00b0F + rest 3 min; ground pork and sausage 160\u00b0F; chicken, turkey, all poultry 165\u00b0F; egg dishes 160\u00b0F; raw eggs cook until yolk and white are firm; casseroles 165\u00b0F; leftovers 165\u00b0F; fish 145\u00b0F or until flesh is opaque and flakes easily with a fork; shrimp, lobster, crab, scallops until pearly or white and opaque; clams, oysters, mussels until shells open. \"Always use a food thermometer.\""
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/G/gr04-safe-temps-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/G/gr04-safe-temps-02.jpg"
+ ],
+ "due_at_utc": "2026-12-16T16:00:00.000Z",
+ "content_hash": "64bf111ef7b7bddb",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/G/gr04-safe-temps-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/G/gr04-safe-temps-02.jpg"
+  ]
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "key": "2026-12-18:G",
+ "date": "2026-12-18",
+ "slot": "G",
+ "post_id": "gr02-fridge-freezer",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "How long eggs, meats and leftovers last in the fridge and freezer (FoodSafety.gov)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "How long it lasts in your fridge",
+  "screen": "How Long It Lasts In Your Fridge"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "How long it lasts in your fridge",
+   "screen": "How Long It Lasts In Your Fridge"
+  },
+  {
+   "style": "number",
+   "say": "How long it lasts in your fridge",
+   "screen": "How Long It Lasts In Your Fridge"
+  },
+  {
+   "style": "number",
+   "say": "How long it lasts in your fridge",
+   "screen": "How Long It Lasts In Your Fridge"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nRaw chicken: 1 to 2 days in the fridge, 9 months in the freezer. Raw eggs in the shell: 3 to 5 weeks in the fridge.\nFoodSafety.gov says freezer times are for quality only: food kept at 0\u00b0F stays safe indefinitely. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "sky",
+   "sub": "At 40\u00b0F or below, per FoodSafety.gov",
+   "items": [
+    {
+     "photo": "eggs-carton",
+     "label": "Raw eggs in shell",
+     "value": "3-5 weeks"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Bacon",
+     "value": "1 week"
+    },
+    {
+     "photo": "hot-dogs",
+     "label": "Hot dogs",
+     "value": "1 week",
+     "note": "opened"
+    },
+    {
+     "photo": "deli-turkey",
+     "label": "Deli lunch meat",
+     "value": "3-5 days",
+     "note": "opened"
+    },
+    {
+     "photo": "raw-steak",
+     "label": "Raw steaks",
+     "value": "3-5 days"
+    },
+    {
+     "photo": "leftovers-container",
+     "label": "Cooked leftovers",
+     "value": "3-4 days"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Raw ground beef",
+     "value": "1-2 days"
+    },
+    {
+     "photo": "raw-chicken-thighs",
+     "label": "Raw chicken pieces",
+     "value": "1-2 days"
+    }
+   ],
+   "source": "FoodSafety.gov Cold Food Storage Chart"
+  },
+  {
+   "type": "food_grid",
+   "bg": "lavender",
+   "title": "How Long It Lasts In Your Freezer",
+   "sub": "At 0\u00b0F. Times are for quality; frozen food stays safe.",
+   "items": [
+    {
+     "photo": "raw-steak",
+     "label": "Raw steaks",
+     "value": "4-12 months"
+    },
+    {
+     "photo": "raw-chicken-thighs",
+     "label": "Raw chicken pieces",
+     "value": "9 months"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Raw ground beef",
+     "value": "3-4 months"
+    },
+    {
+     "photo": "leftovers-container",
+     "label": "Cooked leftovers",
+     "value": "2-6 months"
+    },
+    {
+     "photo": "hot-dogs",
+     "label": "Hot dogs",
+     "value": "1-2 months"
+    },
+    {
+     "photo": "deli-turkey",
+     "label": "Deli lunch meat",
+     "value": "1-2 months"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Bacon",
+     "value": "1 month"
+    },
+    {
+     "photo": "eggs-carton",
+     "label": "Eggs in shell",
+     "value": "Don't freeze"
+    }
+   ],
+   "source": "FoodSafety.gov Cold Food Storage Chart. Beat raw eggs before freezing."
+  }
+ ],
+ "sources": [
+  {
+   "id": "storage",
+   "text": "Fridge (40\u00b0F) and freezer (0\u00b0F) times for eggs, bacon, hot dogs, lunch meat, steaks, ground meat, chicken pieces, cooked leftovers",
+   "type": "food_safety",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-14",
+     "kind": "government",
+     "evidence": "Refrigerator 40\u00b0F or below, freezer 0\u00b0F or below; \"The guidelines for freezer storage are for quality only\"; frozen foods at 0\u00b0F \"can be kept indefinitely\". Raw eggs in shell 3 to 5 weeks / do not freeze in shell, beat yolks and whites together then freeze; Bacon 1 week / 1 month; Hot dogs opened 1 week / 1 to 2 months; Luncheon meat opened or deli sliced 3 to 5 days / 1 to 2 months; Raw ground meat 1 to 2 days / 3 to 4 months; Raw steaks 3 to 5 days / 4 to 12 months; Raw chicken pieces 1 to 2 days / 9 months; Cooked leftovers (meat or poultry) 3 to 4 days / 2 to 6 months"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/G/gr02-fridge-freezer-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/G/gr02-fridge-freezer-02.jpg"
+ ],
+ "due_at_utc": "2026-12-19T00:30:00.000Z",
+ "content_hash": "07b2daabed00efbd",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/G/gr02-fridge-freezer-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/G/gr02-fridge-freezer-02.jpg"
+  ]
+ }
+}

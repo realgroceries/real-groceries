@@ -30,7 +30,7 @@
    "screen": "Sports drinks are just water and salt"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nGatorade Thirst Quencher Fruit Punch, 20 fl oz, lists 12 ingredients: water, sugar, dextrose, citric acid, salt, sodium citrate, monopotassium phosphate, modified food starch, natural flavor, glycerol ester of rosin, red 40, caramel color.\nPer bottle: 140 calories, 34 g added sugars, 270 mg sodium.\n\nThe bottle is a drawn illustration. Layers are equal size because the label gives no amounts.\n\nComment what we should look inside next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nGatorade Thirst Quencher Fruit Punch, 20 fl oz, lists 12 ingredients: water, sugar, dextrose, citric acid, salt, sodium citrate, monopotassium phosphate, modified food starch, natural flavor, glycerol ester of rosin, red 40, caramel color.\nPer bottle: 140 calories, 34 g added sugars, 270 mg sodium.\n\nThe bottle is drawn and the ingredient photos are AI images. Layers are equal size because the label gives no amounts.\n\nComment what we should look inside next.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
  "first_comment": "Sources: Gatorade Fruit Punch 20 fl oz ingredient list and nutrition facts from grocery listings (Publix; Brookshire's, Texas), checked Dec 5, 2026. Label order: 21 CFR 101.4. Glycerol ester of rosin: 21 CFR 172.735.",
@@ -40,6 +40,7 @@
   {
    "type": "inside",
    "heading": "what's actually inside:",
+   "photos": true,
    "product": {
     "name": "Gatorade Thirst Quencher Fruit Punch",
     "size": "20 fl oz",
@@ -60,7 +61,7 @@
     "Red 40",
     "Caramel color"
    ],
-   "source": "Drawn illustration. Layers follow label order (most first by weight) and are equal size; the label gives no amounts."
+   "source": "Drawn bottle; ingredient photos are AI images. Layers follow label order (most first by weight) and are equal size; the label gives no amounts."
   },
   {
    "type": "text",
@@ -156,7 +157,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/B/v16-inside-gatorade-05.jpg"
  ],
  "due_at_utc": "2026-12-17T19:00:00.000Z",
- "content_hash": "2736f2e6d2012015",
+ "content_hash": "ec05bb8402066b70",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

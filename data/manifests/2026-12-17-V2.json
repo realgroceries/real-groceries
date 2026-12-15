@@ -1,0 +1,93 @@
+{
+ "key": "2026-12-17:V2",
+ "date": "2026-12-17",
+ "slot": "V2",
+ "post_id": "x12-reheat-store-ham",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "What temperature to reheat a store ham",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "What temperature to reheat a store ham",
+  "say": "What temperature to reheat a store ham"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "What temperature to reheat a store ham",
+   "say": "What temperature to reheat a store ham"
+  },
+  {
+   "style": "myth",
+   "screen": "What temperature to reheat a store ham",
+   "say": "What temperature to reheat a store ham"
+  },
+  {
+   "style": "myth",
+   "screen": "What temperature to reheat a store ham",
+   "say": "What temperature to reheat a store ham"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nCooked hams packaged in USDA-inspected plants only need reheating to 140\u00b0F. Other precooked hams go to 165\u00b0F.\n\nHam or turkey at your Christmas table?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Ham or turkey at your Christmas table?",
+ "beats": [
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Reheating a store-bought ham?",
+   "big": "140\u00b0F",
+   "after": "If it was packaged in a USDA-inspected plant.",
+   "source": "FoodSafety.gov",
+   "secs": 3.6
+  },
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Any other precooked ham?",
+   "big": "165\u00b0F",
+   "after": "Use a thermometer, not a timer.",
+   "source": "FoodSafety.gov",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Reheat plant-packaged cooked ham to 140F; other precooked ham to 165F",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "Safe minimum internal temperatures: beef and pork roasts, steaks, chops 145\u00b0F, rest 3 minutes; raw (fresh) ham 145\u00b0F, rest 3 minutes; precooked ham to reheat 165\u00b0F, and 'Reheat cooked hams packaged in USDA-inspected plants to 140\u00b0F'; leftovers 165\u00b0F. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/V2/x12-reheat-store-ham.mp4"
+ ],
+ "due_at_utc": "2026-12-18T02:00:00.000Z",
+ "content_hash": "6e8b796d449169c4",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/V2/x12-reheat-store-ham.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/V2/cover.jpg",
+  "seconds": 9.6,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

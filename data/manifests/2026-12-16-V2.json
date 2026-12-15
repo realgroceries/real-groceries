@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-16:V2",
+ "date": "2026-12-16",
+ "slot": "V2",
+ "post_id": "x07-product-of-usa",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "The Product of USA rule for meat",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "The Product of USA rule for meat",
+  "say": "The Product of USA rule for meat"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "The Product of USA rule for meat",
+   "say": "The Product of USA rule for meat"
+  },
+  {
+   "style": "myth",
+   "screen": "The Product of USA rule for meat",
+   "say": "The Product of USA rule for meat"
+  },
+  {
+   "style": "myth",
+   "screen": "The Product of USA rule for meat",
+   "say": "The Product of USA rule for meat"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nSince Jan 1, 2026, 'Product of USA' on meat, poultry and eggs means born, raised, slaughtered and processed in the US. Brands don't have to use the label at all.\n\nDo you check where your meat comes from?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: Federal Register, Mar 18, 2024, Voluntary Labeling of FSIS-Regulated Products With U.S.-Origin Claims. Checked Dec 3, 2026.",
+ "cta": "Do you check where your meat comes from?",
+ "beats": [
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "\"Product of USA\" beef?",
+   "big": "BORN HERE",
+   "after": "Raised, slaughtered and processed here too.",
+   "source": "USDA FSIS",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "Since Jan 1, 2026 that's",
+   "big": "THE RULE",
+   "after": "And the label itself is optional.",
+   "source": "USDA FSIS final rule",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "pusa",
+   "text": "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS final rule, Mar 18, 2024: 'Product of USA' and 'Made in the USA' on meat, poultry and egg products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026"
+    }
+   ]
+  },
+  {
+   "id": "vol",
+   "text": "The claim is voluntary",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS final rule, Mar 18, 2024: 'Product of USA' and 'Made in the USA' on meat, poultry and egg products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/V2/x07-product-of-usa.mp4"
+ ],
+ "due_at_utc": "2026-12-16T21:00:00.000Z",
+ "content_hash": "6c17df3cebee4f94",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/V2/x07-product-of-usa.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/V2/cover.jpg",
+  "seconds": 9.6,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

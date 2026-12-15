@@ -1,0 +1,198 @@
+{
+ "key": "2026-12-19:G",
+ "date": "2026-12-19",
+ "slot": "G",
+ "post_id": "gr05-counter-or-fridge",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Which produce goes on the counter, which ripens first, which goes in the fridge (OSU Extension)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Stop putting these in the fridge",
+  "screen": "Keep These Out Of The Fridge"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Stop putting these in the fridge",
+   "screen": "Keep These Out Of The Fridge"
+  },
+  {
+   "style": "number",
+   "say": "Stop putting these in the fridge",
+   "screen": "Keep These Out Of The Fridge"
+  },
+  {
+   "style": "number",
+   "say": "Stop putting these in the fridge",
+   "screen": "Keep These Out Of The Fridge"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nTomatoes, bananas, onions and potatoes keep their best flavor out of the fridge. Avocados, kiwi, peaches, pears and plums ripen on the counter first, then go in.\nFrom Oklahoma State University Extension's produce storage guide. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "mint",
+   "sub": "Room temperature only, for best flavor",
+   "items": [
+    {
+     "photo": "tomatoes",
+     "label": "Tomatoes"
+    },
+    {
+     "photo": "bananas",
+     "label": "Bananas"
+    },
+    {
+     "photo": "potatoes-raw",
+     "label": "Potatoes",
+     "note": "cool & dark"
+    },
+    {
+     "photo": "onions",
+     "label": "Onions",
+     "note": "cool & dark"
+    },
+    {
+     "photo": "garlic",
+     "label": "Garlic",
+     "note": "cool & dark"
+    },
+    {
+     "photo": "sweet-potatoes-raw",
+     "label": "Sweet potatoes",
+     "note": "cool & dark"
+    },
+    {
+     "photo": "pineapple",
+     "label": "Pineapple"
+    },
+    {
+     "photo": "cantaloupe",
+     "label": "Whole melons"
+    },
+    {
+     "photo": "basil-in-water",
+     "label": "Basil",
+     "note": "in water"
+    }
+   ],
+   "source": "Oklahoma State University Extension, Storing Fresh Produce for Best Flavor"
+  },
+  {
+   "type": "food_grid",
+   "bg": "butter",
+   "title": "Ripen On The Counter, Then Fridge",
+   "sub": "Leave out until ripe, then refrigerate",
+   "items": [
+    {
+     "photo": "avocado",
+     "label": "Avocados"
+    },
+    {
+     "photo": "kiwi",
+     "label": "Kiwi"
+    },
+    {
+     "photo": "peaches",
+     "label": "Peaches"
+    },
+    {
+     "photo": "pears",
+     "label": "Pears"
+    },
+    {
+     "photo": "plums",
+     "label": "Plums"
+    }
+   ],
+   "source": "Oklahoma State University Extension, Storing Fresh Produce for Best Flavor"
+  },
+  {
+   "type": "food_grid",
+   "bg": "sky",
+   "title": "These Go Straight In The Fridge",
+   "sub": "Store only in the refrigerator",
+   "items": [
+    {
+     "photo": "broccoli",
+     "label": "Broccoli"
+    },
+    {
+     "photo": "carrots",
+     "label": "Carrots"
+    },
+    {
+     "photo": "celery",
+     "label": "Celery"
+    },
+    {
+     "photo": "mushrooms",
+     "label": "Mushrooms"
+    },
+    {
+     "photo": "spinach-raw",
+     "label": "Spinach"
+    },
+    {
+     "photo": "cabbage",
+     "label": "Cabbage"
+    },
+    {
+     "photo": "beets",
+     "label": "Beets"
+    },
+    {
+     "photo": "collard-greens",
+     "label": "Leafy greens"
+    },
+    {
+     "photo": "herbs",
+     "label": "Herbs",
+     "note": "not basil"
+    }
+   ],
+   "source": "Oklahoma State University Extension, Storing Fresh Produce for Best Flavor"
+  }
+ ],
+ "sources": [
+  {
+   "id": "storage",
+   "text": "Produce storage for best flavor (room temp only / ripen then refrigerate / refrigerator only)",
+   "type": "food_storage",
+   "sources": [
+    {
+     "url": "https://extension.okstate.edu/programs/oklahoma-gardening/recipes/storing-fresh-produce-for-best-flavor.html",
+     "checked": "2026-12-14",
+     "kind": "university_extension",
+     "evidence": "Store only at room temperature: bananas, citrus, melons, pineapple, basil (in water), garlic**, onions**, potatoes**, sweet potatoes**, tomatoes, winter squash (** = cool, dark place). Ripen on the counter, then refrigerate: avocado, kiwi, peaches, pears, plums. Store only in the refrigerator: beets, broccoli, cabbage, carrots, celery, herbs, leafy vegetables, mushrooms, spinach (and others)."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/G/gr05-counter-or-fridge-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/G/gr05-counter-or-fridge-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/G/gr05-counter-or-fridge-03.jpg"
+ ],
+ "due_at_utc": "2026-12-19T23:00:00.000Z",
+ "content_hash": "f19256153a7777b9",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/G/gr05-counter-or-fridge-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/G/gr05-counter-or-fridge-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/G/gr05-counter-or-fridge-03.jpg"
+  ]
+ }
+}

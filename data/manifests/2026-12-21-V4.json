@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-21:V4",
+ "date": "2026-12-21",
+ "slot": "V4",
+ "post_id": "x28-bacon-ground-beef",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "How long bacon and ground beef keep",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "How long bacon and ground beef keep",
+  "say": "How long bacon and ground beef keep"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "How long bacon and ground beef keep",
+   "say": "How long bacon and ground beef keep"
+  },
+  {
+   "style": "myth",
+   "screen": "How long bacon and ground beef keep",
+   "say": "How long bacon and ground beef keep"
+  },
+  {
+   "style": "myth",
+   "screen": "How long bacon and ground beef keep",
+   "say": "How long bacon and ground beef keep"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov: raw ground meat keeps 1 to 2 days in the fridge or 3 to 4 months frozen; bacon keeps 1 week in the fridge or 1 month frozen.\n\nWhich one do you always forget about?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
+ "cta": "Which one do you always forget about?",
+ "beats": [
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "Raw ground beef?",
+   "big": "1-2 DAYS",
+   "after": "In the fridge. Freezer: 3-4 months.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.2
+  },
+  {
+   "photo_query": "raw bacon slices",
+   "photo_id": 1110577,
+   "small": "Bacon?",
+   "big": "1 WEEK",
+   "after": "In the fridge. Freezer: 1 month.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "store",
+   "text": "Fridge and freezer times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-05",
+     "kind": "standard",
+     "evidence": "FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in shell 3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2 days / 9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to 2 months; freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V4/x28-bacon-ground-beef.mp4"
+ ],
+ "due_at_utc": "2026-12-22T04:00:00.000Z",
+ "content_hash": "33da3644b815f2a2",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V4/x28-bacon-ground-beef.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V4/cover.jpg",
+  "seconds": 9.2,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

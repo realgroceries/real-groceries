@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-21:V3",
+ "date": "2026-12-21",
+ "slot": "V3",
+ "post_id": "x27-eggs-weeks",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Raw eggs keep 3 to 5 weeks",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Raw eggs keep 3 to 5 weeks",
+  "say": "Raw eggs keep 3 to 5 weeks"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Raw eggs keep 3 to 5 weeks",
+   "say": "Raw eggs keep 3 to 5 weeks"
+  },
+  {
+   "style": "myth",
+   "screen": "Raw eggs keep 3 to 5 weeks",
+   "say": "Raw eggs keep 3 to 5 weeks"
+  },
+  {
+   "style": "myth",
+   "screen": "Raw eggs keep 3 to 5 weeks",
+   "say": "Raw eggs keep 3 to 5 weeks"
+  }
+ ],
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nFoodSafety.gov: raw eggs in the shell keep 3 to 5 weeks in the fridge. Don't freeze them in the shell.\n\nHow fast does a carton go at your house?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
+ "cta": "How fast does a carton go at your house?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Raw eggs in the shell?",
+   "big": "3-5 WEEKS",
+   "after": "In the fridge.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.0
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "In the freezer?",
+   "big": "NOT IN SHELL",
+   "after": "Crack them first.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "store",
+   "text": "Fridge and freezer times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-05",
+     "kind": "standard",
+     "evidence": "FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in shell 3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2 days / 9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to 2 months; freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V3/x27-eggs-weeks.mp4"
+ ],
+ "due_at_utc": "2026-12-21T21:30:00.000Z",
+ "content_hash": "ba02a7bafdb7e299",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V3/x27-eggs-weeks.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/V3/cover.jpg",
+  "seconds": 9.0,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

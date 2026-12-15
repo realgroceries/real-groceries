@@ -1637,3 +1637,177 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-15T02:18:44+00:00,live,2026-12-14,C,c12-two-hour-rule,,,failed,6b1fd6e7799ad0f88f339151,,,,,
 2026-12-15T02:18:45+00:00,live,2026-12-14,S1,story-reel:r04-milk-same-gallon,,,failed,6b1a8d006f08c9d998708665,,,,,
 2026-12-15T02:18:45+00:00,live,2026-12-14,S3,story-new:d12b-preorder-how-it-works,,,published,6b1a8d0266e1be5098ece586,,https://www.instagram.com/stories/realgroceries/4052373648299336209,,,
+2026-12-15T11:24:03+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_marked,6b1fd6ebaad08345ffcf10fb,,,,,calendar now has c13-leftovers-four-days (slides changed)
+2026-12-15T11:24:05+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_marked,6b1fd6ee48491a1b49a6096a,,,,,calendar now has c14-thermometer-spots (slides changed)
+2026-12-15T11:24:06+00:00,live,2026-12-17,B,v16-inside-gatorade,,,revoice_marked,6b1fd6f1799ad0f88f339166,,,,,calendar now has v16-inside-gatorade (slides changed)
+2026-12-15T11:24:07+00:00,live,2026-12-17,C,c15-stuffing-inside,,,revoice_marked,6b1fd6f291fa284d2f18f9dd,,,,,calendar now has c15-stuffing-inside (slides changed)
+2026-12-15T11:24:09+00:00,live,2026-12-18,C,c16-after-thawing,,,revoice_marked,6b1fd6f564087945c0fcb320,,,,,calendar now has c16-after-thawing (slides changed)
+2026-12-15T11:24:10+00:00,live,2026-12-19,C,c17-egg-prices-2026,,,revoice_marked,6b1fd6fa799ad0f88f3392e3,,,,,calendar now has c17-egg-prices-2026 (slides changed)
+2026-12-15T11:24:12+00:00,live,2026-12-20,C,c18-no-counter-thaw,,,revoice_marked,6b1fd6fea03b72131f77a30e,,,,,calendar now has c18-no-counter-thaw (slides changed)
+2026-12-15T11:24:14+00:00,live,2026-12-21,C,c19-reheat-ham,,,revoice_marked,6b1fd703a03b72131f77a31a,,,,,calendar now has c19-reheat-ham (slides changed)
+2026-12-15T11:24:14+00:00,live,2026-12-15,A,f05-tags-farm-breakfast,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:24:14+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:24:15+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,prepared,,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-15T11:24:15+00:00,live,2026-12-15,K,basket-2026-12-14,carousel,basket,prepared,,2026-12-15T17:00:00.000Z,,Austin grocery basket: +$0.69 this week,7ee1680703fa3dbb,
+2026-12-15T11:24:15+00:00,live,2026-12-15,G,gr06-texas-december,carousel,farm_price,prepared,,2026-12-15T19:00:00.000Z,,Grown In Texas This December,4ea9c25a8ecea1a2,
+2026-12-15T11:24:33+00:00,live,2026-12-15,V1,x01-sell-by-store,reel,label_breakdown,prepared,,2026-12-15T14:30:00.000Z,,"Sell-by dates are for the store, not your kitchen",834a8d62b47ddc13,
+2026-12-15T11:24:52+00:00,live,2026-12-15,V2,x02-best-if-used-by,reel,label_breakdown,prepared,,2026-12-16T03:00:00.000Z,,"Best if Used By is about quality, not safety",45ddaec1306282a1,
+2026-12-15T11:25:08+00:00,live,2026-12-15,V3,x03-two-hour-rule,reel,smart_tip,prepared,,2026-12-15T19:30:00.000Z,,The 2-hour rule for food left out,014eac37335ae1a5,
+2026-12-15T11:25:25+00:00,live,2026-12-15,V4,x04-eggs-fridge-door,reel,smart_tip,prepared,,2026-12-15T23:00:00.000Z,,Eggs don't belong in the fridge door,b98f5c01c6e9be1f,
+2026-12-15T11:25:25+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:25:25+00:00,live,2026-12-16,B,g03-gifts-under-20,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:25:25+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,prepared,,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-15T11:25:26+00:00,live,2026-12-16,G,gr04-safe-temps,carousel,smart_tip,prepared,,2026-12-16T16:00:00.000Z,,Safe Cooking Temps For Every Meat,64bf111ef7b7bddb,
+2026-12-15T11:25:41+00:00,live,2026-12-16,V1,x06-fresh-chicken,reel,label_breakdown,prepared,,2026-12-16T14:00:00.000Z,,What 'fresh' means on chicken,0a27b703e321f93e,
+2026-12-15T11:25:58+00:00,live,2026-12-16,V2,x07-product-of-usa,reel,label_breakdown,prepared,,2026-12-16T21:00:00.000Z,,The Product of USA rule for meat,6c17df3cebee4f94,
+2026-12-15T11:26:15+00:00,live,2026-12-16,V3,x09-dont-wash-turkey,reel,smart_tip,prepared,,2026-12-16T16:00:00.000Z,,Don't rinse a raw turkey,07813eb5e4313c5d,
+2026-12-15T11:26:32+00:00,live,2026-12-16,V4,x10-counter-thaw,reel,smart_tip,prepared,,2026-12-17T02:00:00.000Z,,Never thaw meat on the counter,122238258a3cd97c,
+2026-12-15T11:26:33+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:26:33+00:00,live,2026-12-17,B,v16-inside-gatorade,carousel,label_breakdown,prepared,,2026-12-17T19:00:00.000Z,,What's actually inside a Gatorade?,ec05bb8402066b70,
+2026-12-15T11:26:33+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,prepared,,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-15T11:26:34+00:00,live,2026-12-17,G,gr01-more-than-banana,carousel,smart_tip,prepared,,2026-12-17T17:00:00.000Z,,More Potassium Than A Banana,260b70b9f33d9f15,
+2026-12-15T11:26:50+00:00,live,2026-12-17,V1,x08-no-antibiotics,reel,label_breakdown,prepared,,2026-12-17T23:00:00.000Z,,What backs up 'no antibiotics added',7be47fcb2dfad882,
+2026-12-15T11:27:07+00:00,live,2026-12-17,V2,x12-reheat-store-ham,reel,smart_tip,prepared,,2026-12-18T02:00:00.000Z,,What temperature to reheat a store ham,6e8b796d449169c4,
+2026-12-15T11:27:24+00:00,live,2026-12-17,V3,x13-pork-roast-rest,reel,smart_tip,prepared,,2026-12-17T17:00:00.000Z,,Pork roast and fresh ham: 145°F and a 3-minute rest,0fea41b0241f0ca5,
+2026-12-15T11:27:41+00:00,live,2026-12-17,V4,x17-cage-free,reel,label_breakdown,prepared,,2026-12-17T21:00:00.000Z,,Cage-free means indoors,445500c1bd04a5c0,
+2026-12-15T11:27:41+00:00,live,2026-12-18,A,d06a-natural-label,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:27:41+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:27:41+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,prepared,,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-15T11:27:41+00:00,live,2026-12-18,W,wknd-2026-12-19,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:27:41+00:00,live,2026-12-18,G,gr02-fridge-freezer,carousel,smart_tip,prepared,,2026-12-19T00:30:00.000Z,,How Long It Lasts In Your Fridge,07b2daabed00efbd,
+2026-12-15T11:27:57+00:00,live,2026-12-18,V1,x14-spiral-ham-days,reel,smart_tip,prepared,,2026-12-18T18:00:00.000Z,,How long spiral ham lasts,14d24e83f6d38cf9,
+2026-12-15T11:28:15+00:00,live,2026-12-18,V2,x15-eggnog,reel,smart_tip,prepared,,2026-12-18T22:00:00.000Z,,Homemade eggnog: pasteurized eggs and 2-4 days,d17cfc7ba4c6950b,
+2026-12-15T11:28:33+00:00,live,2026-12-18,V3,x19-pasture-raised,reel,label_breakdown,prepared,,2026-12-18T14:00:00.000Z,,Pasture-raised has no USDA definition,ee719e41edea5a80,
+2026-12-15T11:28:48+00:00,live,2026-12-18,V4,x21-brown-vs-white,reel,label_breakdown,prepared,,2026-12-18T20:00:00.000Z,,Brown and white eggs are the same inside,ca00224249e45f41,
+2026-12-15T11:28:49+00:00,live,2026-12-19,A,e06-organic-porch,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:28:49+00:00,live,2026-12-19,B,f06-tiers-farm-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:28:49+00:00,live,2026-12-19,C,c17-egg-prices-2026,carousel,smart_tip,prepared,,2026-12-20T02:00:00.000Z,,Eggs: down 29.5%,d52c4b03bd65ee91,
+2026-12-15T11:28:49+00:00,live,2026-12-19,G,gr05-counter-or-fridge,carousel,smart_tip,prepared,,2026-12-19T23:00:00.000Z,,Keep These Out Of The Fridge,f19256153a7777b9,
+2026-12-15T11:29:06+00:00,live,2026-12-19,V1,x11-leftovers-four-days,reel,smart_tip,prepared,,2026-12-19T16:00:00.000Z,,Leftovers last 4 days in the fridge,521147de131d5c0f,
+2026-12-15T11:29:22+00:00,live,2026-12-19,V2,x16-gravy-boil,reel,smart_tip,prepared,,2026-12-19T20:00:00.000Z,,Reheating leftovers: gravy goes to a boil,366ba1480d877b34,
+2026-12-15T11:29:40+00:00,live,2026-12-19,V3,x30-use-by,reel,label_breakdown,prepared,,2026-12-19T18:00:00.000Z,,Use-by is a quality date,6151145c3308d17d,
+2026-12-15T11:29:41+00:00,live,2026-12-19,V4,,,,no_post,,,,,,no verified clip free
+2026-12-15T11:29:42+00:00,live,2026-12-20,A,d03a-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:29:42+00:00,live,2026-12-20,B,d05b-five-checks,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:29:42+00:00,live,2026-12-20,C,c18-no-counter-thaw,carousel,smart_tip,prepared,,2026-12-21T02:00:00.000Z,,Counter thawing isn't safe,9616e0a4c6a077d8,
+2026-12-15T11:29:42+00:00,live,2026-12-20,G,gr03-vitamin-c-iron,carousel,smart_tip,prepared,,2026-12-20T23:30:00.000Z,,Top Vitamin C Foods Per Serving,75b32aac49cebba3,
+2026-12-15T11:30:01+00:00,live,2026-12-20,V1,x25-eggs-down-2026,reel,smart_tip,prepared,,2026-12-20T17:00:00.000Z,,Eggs fell 15% in 2026; ground beef barely moved,fd169377956ac03e,
+2026-12-15T11:30:19+00:00,live,2026-12-20,V2,x26-freezer-quality,reel,smart_tip,prepared,,2026-12-20T21:00:00.000Z,,"Freezer times are for quality, not safety",2ab5c5ae6d4b671e,
+2026-12-15T11:30:19+00:00,live,2026-12-20,V3,,,,no_post,,,,,,no verified clip free
+2026-12-15T11:30:21+00:00,live,2026-12-20,V4,,,,no_post,,,,,,no verified clip free
+2026-12-15T11:30:22+00:00,live,2026-12-21,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:30:22+00:00,live,2026-12-21,B,e01-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-15T11:30:22+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,prepared,,2026-12-22T00:00:00.000Z,,Cooked ham: 140°F,1acb64c1987cc782,
+2026-12-15T11:30:22+00:00,live,2026-12-21,G,,,,no_post,,,,,,no verified grid post free
+2026-12-15T11:30:41+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,reel,label_breakdown,prepared,,2026-12-21T14:00:00.000Z,,Every package of pork and chicken qualifies for 'no hormones added',7d9d9d06f1fb770b,
+2026-12-15T11:30:57+00:00,live,2026-12-21,V2,x24-gatorade-sugar,reel,better_swaps,prepared,,2026-12-21T17:30:00.000Z,,Added sugar in one bottle of Gatorade,c19d1d3b2cd20a2e,
+2026-12-15T11:31:12+00:00,live,2026-12-21,V3,x27-eggs-weeks,reel,smart_tip,prepared,,2026-12-21T21:30:00.000Z,,Raw eggs keep 3 to 5 weeks,ba02a7bafdb7e299,
+2026-12-15T11:31:29+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,reel,smart_tip,prepared,,2026-12-22T04:00:00.000Z,,How long bacon and ground beef keep,33da3644b815f2a2,
+2026-12-15T11:31:56+00:00,live,2026-12-22,A,d05a-organic-eggs,reel,label_breakdown,prepared,,2026-12-22T21:00:00.000Z,,3 things organic eggs require,63990e99a6b6ce9d,swapped_from=f01-tags-heb-breakfast
+2026-12-15T11:31:57+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,carousel,label_breakdown,prepared,,2026-12-23T01:00:00.000Z,,wtf is pasture-raised,2986496e3f58ceee,
+2026-12-15T11:31:57+00:00,live,2026-12-22,C,c20-fresh-ham-roast,carousel,smart_tip,prepared,,2026-12-22T21:00:00.000Z,,145°F + 3 minute rest,0812d0dfdbac3e60,
+2026-12-15T11:31:57+00:00,live,2026-12-22,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-15T11:31:57+00:00,live,2026-12-22,G,,,,no_post,,,,,,no verified grid post free
+2026-12-15T11:32:14+00:00,live,2026-12-22,V1,x23-natural-meat,reel,label_breakdown,prepared,,2026-12-22T14:30:00.000Z,,What 'natural' means on meat,e596034ca11f5806,
+2026-12-15T11:32:31+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,reel,smart_tip,prepared,,2026-12-23T03:00:00.000Z,,Fridge thawing a turkey: 24 hours per 4-5 lb,404daced4bc90a16,
+2026-12-15T11:32:31+00:00,live,2026-12-22,V3,,,,no_post,,,,,,no verified clip free
+2026-12-15T11:32:32+00:00,live,2026-12-22,V4,,,,no_post,,,,,,no verified clip free
+2026-12-15T11:32:33+00:00,live,2026-12-22,S1,story-reel:d05a-organic-eggs,story,,prepared,,2026-12-22T21:20:00.000Z,,,,
+2026-12-15T11:32:33+00:00,live,2026-12-22,S2,story-teaser:d18b-wtf-pasture-raised,story,,prepared,,2026-12-22T13:30:00.000Z,,,,
+2026-12-15T11:32:33+00:00,live,2026-12-22,S3,story-new:d18b-wtf-pasture-raised,story,,prepared,,2026-12-23T01:10:00.000Z,,,,
+2026-12-15T11:33:30+00:00,live,2026-12-15,A,f05-tags-farm-breakfast,,,skip_duplicate,6b1fd6e9799ad0f88f339158,,,,,already in Buffer
+2026-12-15T11:33:30+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,skip_duplicate,6b1fd6ea799ad0f88f33915c,,,,,already in Buffer
+2026-12-15T11:33:30+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,revoice_replaced,6b1fd6ebaad08345ffcf10fb,,,,,old-voice post removed; new render queued next
+2026-12-15T11:33:31+00:00,live,2026-12-15,C,c13-leftovers-four-days,carousel,smart_tip,scheduled,6b21258b6e47835656cea515,2026-12-15T21:00:00.000Z,,Leftovers: 4 days,586849d6f7cf656e,
+2026-12-15T11:33:32+00:00,live,2026-12-15,K,basket-2026-12-14,carousel,basket,scheduled,6b21258cbc6befd01e36712d,2026-12-15T17:00:00.000Z,,Austin grocery basket: +$0.69 this week,7ee1680703fa3dbb,
+2026-12-15T11:33:33+00:00,live,2026-12-15,K,basket-2026-12-14,,,tiktok_scheduled,6b21258dcd457ad548a52235,2026-12-15T18:00:00.000Z,,,,
+2026-12-15T11:33:33+00:00,live,2026-12-15,G,gr06-texas-december,carousel,farm_price,scheduled,6b21258dcd457ad548a5231d,2026-12-15T19:00:00.000Z,,Grown In Texas This December,4ea9c25a8ecea1a2,
+2026-12-15T11:33:34+00:00,live,2026-12-15,G,gr06-texas-december,,,tiktok_scheduled,6b21258e6e47835656cea6dc,2026-12-15T16:30:00.000Z,,,,
+2026-12-15T11:33:35+00:00,live,2026-12-15,V1,x01-sell-by-store,reel,label_breakdown,scheduled,6b21258ecd457ad548a5231f,2026-12-15T14:30:00.000Z,,"Sell-by dates are for the store, not your kitchen",834a8d62b47ddc13,
+2026-12-15T11:33:35+00:00,live,2026-12-15,V1,x01-sell-by-store,,,tiktok_scheduled,6b21258fbc6befd01e367753,2026-12-15T14:30:00.000Z,,,,
+2026-12-15T11:33:36+00:00,live,2026-12-15,V2,x02-best-if-used-by,reel,label_breakdown,scheduled,6b212590cd457ad548a52320,2026-12-16T03:00:00.000Z,,"Best if Used By is about quality, not safety",45ddaec1306282a1,
+2026-12-15T11:33:37+00:00,live,2026-12-15,V2,x02-best-if-used-by,,,tiktok_scheduled,6b212590bc6befd01e367755,2026-12-16T03:00:00.000Z,,,,
+2026-12-15T11:33:37+00:00,live,2026-12-15,V3,x03-two-hour-rule,reel,smart_tip,scheduled,6b212591f7584df732e90243,2026-12-15T19:30:00.000Z,,The 2-hour rule for food left out,014eac37335ae1a5,
+2026-12-15T11:33:38+00:00,live,2026-12-15,V4,x04-eggs-fridge-door,reel,smart_tip,scheduled,6b212592253ea766a86d3884,2026-12-15T23:00:00.000Z,,Eggs don't belong in the fridge door,b98f5c01c6e9be1f,
+2026-12-15T11:33:38+00:00,live,2026-12-16,A,v22-thaw-turkey-math,,,skip_duplicate,6b193d526d02bc7ff130e5c7,,,,,already in Buffer
+2026-12-15T11:33:38+00:00,live,2026-12-16,B,g03-gifts-under-20,,,skip_duplicate,6b1fd6eda03b72131f779bfc,,,,,already in Buffer
+2026-12-15T11:33:38+00:00,live,2026-12-16,C,c14-thermometer-spots,,,revoice_replaced,6b1fd6ee48491a1b49a6096a,,,,,old-voice post removed; new render queued next
+2026-12-15T11:33:39+00:00,live,2026-12-16,C,c14-thermometer-spots,carousel,smart_tip,scheduled,6b212593f7584df732e90297,2026-12-16T18:00:00.000Z,,3 thermometer spots,2d8592612f7fe246,
+2026-12-15T11:33:39+00:00,live,2026-12-16,G,gr04-safe-temps,carousel,smart_tip,scheduled,6b212593e5b7d3c7aa64f395,2026-12-16T16:00:00.000Z,,Safe Cooking Temps For Every Meat,64bf111ef7b7bddb,
+2026-12-15T11:33:40+00:00,live,2026-12-16,G,gr04-safe-temps,,,tiktok_scheduled,6b212594cd457ad548a5238c,2026-12-16T19:30:00.000Z,,,,
+2026-12-15T11:33:40+00:00,live,2026-12-16,V1,x06-fresh-chicken,reel,label_breakdown,scheduled,6b212594253ea766a86d3bcf,2026-12-16T14:00:00.000Z,,What 'fresh' means on chicken,0a27b703e321f93e,
+2026-12-15T11:33:41+00:00,live,2026-12-16,V1,x06-fresh-chicken,,,tiktok_scheduled,6b212595bc6befd01e367783,2026-12-16T14:00:00.000Z,,,,
+2026-12-15T11:33:41+00:00,live,2026-12-16,V2,x07-product-of-usa,reel,label_breakdown,scheduled,6b212595f7584df732e902be,2026-12-16T21:00:00.000Z,,The Product of USA rule for meat,6c17df3cebee4f94,
+2026-12-15T11:33:42+00:00,live,2026-12-16,V2,x07-product-of-usa,,,tiktok_scheduled,6b212596f7584df732e902bf,2026-12-16T21:00:00.000Z,,,,
+2026-12-15T11:33:43+00:00,live,2026-12-16,V3,x09-dont-wash-turkey,reel,smart_tip,scheduled,6b212596bc6befd01e367784,2026-12-16T16:00:00.000Z,,Don't rinse a raw turkey,07813eb5e4313c5d,
+2026-12-15T11:33:43+00:00,live,2026-12-16,V4,x10-counter-thaw,reel,smart_tip,scheduled,6b212597253ea766a86d3bd2,2026-12-17T02:00:00.000Z,,Never thaw meat on the counter,122238258a3cd97c,
+2026-12-15T11:33:43+00:00,live,2026-12-17,A,f02-just-labels-hormones-gluten,,,skip_duplicate,6b1a8d0f17557ea6e9728f2b,,,,,already in Buffer
+2026-12-15T11:33:44+00:00,live,2026-12-17,B,v16-inside-gatorade,,,revoice_replaced,6b1fd6f1799ad0f88f339166,,,,,old-voice post removed; new render queued next
+2026-12-15T11:33:45+00:00,live,2026-12-17,B,v16-inside-gatorade,carousel,label_breakdown,scheduled,6b212598bc6befd01e3679f2,2026-12-17T19:00:00.000Z,,What's actually inside a Gatorade?,ec05bb8402066b70,
+2026-12-15T11:33:45+00:00,live,2026-12-17,B,v16-inside-gatorade,,,tiktok_scheduled,6b212599bc6befd01e367a02,2026-12-18T04:00:00.000Z,,,,
+2026-12-15T11:33:46+00:00,live,2026-12-17,C,c15-stuffing-inside,,,revoice_replaced,6b1fd6f291fa284d2f18f9dd,,,,,old-voice post removed; new render queued next
+2026-12-15T11:33:46+00:00,live,2026-12-17,C,c15-stuffing-inside,carousel,smart_tip,scheduled,6b21259a253ea766a86d3c13,2026-12-17T15:00:00.000Z,,USDA says don't stuff it,8b023aa2e34b7243,
+2026-12-15T11:33:47+00:00,live,2026-12-17,G,gr01-more-than-banana,carousel,smart_tip,scheduled,6b21259af7584df732e90529,2026-12-17T17:00:00.000Z,,More Potassium Than A Banana,260b70b9f33d9f15,
+2026-12-15T11:33:47+00:00,live,2026-12-17,G,gr01-more-than-banana,,,tiktok_scheduled,6b21259be5b7d3c7aa64f3d4,2026-12-18T00:30:00.000Z,,,,
+2026-12-15T11:33:48+00:00,live,2026-12-17,V1,x08-no-antibiotics,reel,label_breakdown,scheduled,6b21259cbc6befd01e367d19,2026-12-17T23:00:00.000Z,,What backs up 'no antibiotics added',7be47fcb2dfad882,
+2026-12-15T11:33:48+00:00,live,2026-12-17,V1,x08-no-antibiotics,,,tiktok_scheduled,6b21259ce5b7d3c7aa64f3d8,2026-12-17T23:00:00.000Z,,,,
+2026-12-15T11:33:49+00:00,live,2026-12-17,V2,x12-reheat-store-ham,reel,smart_tip,scheduled,6b21259d6e47835656ceac84,2026-12-18T02:00:00.000Z,,What temperature to reheat a store ham,6e8b796d449169c4,
+2026-12-15T11:33:49+00:00,live,2026-12-17,V2,x12-reheat-store-ham,,,tiktok_scheduled,6b21259d6e47835656ceac85,2026-12-18T02:00:00.000Z,,,,
+2026-12-15T11:33:50+00:00,live,2026-12-17,V3,x13-pork-roast-rest,reel,smart_tip,scheduled,6b21259ee5b7d3c7aa64f3de,2026-12-17T17:00:00.000Z,,Pork roast and fresh ham: 145°F and a 3-minute rest,0fea41b0241f0ca5,
+2026-12-15T11:33:51+00:00,live,2026-12-17,V4,x17-cage-free,reel,label_breakdown,scheduled,6b21259ecd457ad548a5283f,2026-12-17T21:00:00.000Z,,Cage-free means indoors,445500c1bd04a5c0,
+2026-12-15T11:33:51+00:00,live,2026-12-18,A,d06a-natural-label,,,skip_duplicate,6b1bdce8baead1aa1bff965e,,,,,already in Buffer
+2026-12-15T11:33:51+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,skip_duplicate,6b1fd6f4a03b72131f779f0f,,,,,already in Buffer
+2026-12-15T11:33:51+00:00,live,2026-12-18,C,c16-after-thawing,,,revoice_replaced,6b1fd6f564087945c0fcb320,,,,,old-voice post removed; new render queued next
+2026-12-15T11:33:52+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,scheduled,6b2125a0f7584df732e90620,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-15T11:33:52+00:00,live,2026-12-18,W,wknd-2026-12-19,,,skip_duplicate,6b1fd6f6aad08345ffcf164a,,,,,already in Buffer
+2026-12-15T11:33:52+00:00,live,2026-12-18,G,gr02-fridge-freezer,carousel,smart_tip,scheduled,6b2125a0bc6befd01e367dab,2026-12-19T00:30:00.000Z,,How Long It Lasts In Your Fridge,07b2daabed00efbd,
+2026-12-15T11:33:53+00:00,live,2026-12-18,G,gr02-fridge-freezer,,,tiktok_scheduled,6b2125a1cd457ad548a529ba,2026-12-19T01:30:00.000Z,,,,
+2026-12-15T11:33:54+00:00,live,2026-12-18,V1,x14-spiral-ham-days,reel,smart_tip,scheduled,6b2125a1e5b7d3c7aa64f506,2026-12-18T18:00:00.000Z,,How long spiral ham lasts,14d24e83f6d38cf9,
+2026-12-15T11:33:54+00:00,live,2026-12-18,V1,x14-spiral-ham-days,,,tiktok_scheduled,6b2125a2f7584df732e9065f,2026-12-18T18:00:00.000Z,,,,
+2026-12-15T11:33:55+00:00,live,2026-12-18,V2,x15-eggnog,reel,smart_tip,scheduled,6b2125a2bc6befd01e367dac,2026-12-18T22:00:00.000Z,,Homemade eggnog: pasteurized eggs and 2-4 days,d17cfc7ba4c6950b,
+2026-12-15T11:33:55+00:00,live,2026-12-18,V2,x15-eggnog,,,tiktok_scheduled,6b2125a3f7584df732e90661,2026-12-18T22:00:00.000Z,,,,
+2026-12-15T11:33:56+00:00,live,2026-12-18,V3,x19-pasture-raised,reel,label_breakdown,scheduled,6b2125a46e47835656ceafb1,2026-12-18T14:00:00.000Z,,Pasture-raised has no USDA definition,ee719e41edea5a80,
+2026-12-15T11:33:56+00:00,live,2026-12-18,V4,x21-brown-vs-white,reel,label_breakdown,scheduled,6b2125a4cd457ad548a52a16,2026-12-18T20:00:00.000Z,,Brown and white eggs are the same inside,ca00224249e45f41,
+2026-12-15T11:33:56+00:00,live,2026-12-19,A,e06-organic-porch,,,skip_duplicate,6b1d2781eb81417f3702de3d,,,,,already in Buffer
+2026-12-15T11:33:56+00:00,live,2026-12-19,B,f06-tiers-farm-meat,,,skip_duplicate,6b1fd6f8aad08345ffcf16b8,,,,,already in Buffer
+2026-12-15T11:33:57+00:00,live,2026-12-19,C,c17-egg-prices-2026,,,revoice_replaced,6b1fd6fa799ad0f88f3392e3,,,,,old-voice post removed; new render queued next
+2026-12-15T11:33:57+00:00,live,2026-12-19,C,c17-egg-prices-2026,carousel,smart_tip,scheduled,6b2125a5f7584df732e90a26,2026-12-20T02:00:00.000Z,,Eggs: down 29.5%,d52c4b03bd65ee91,
+2026-12-15T11:33:58+00:00,live,2026-12-19,G,gr05-counter-or-fridge,carousel,smart_tip,scheduled,6b2125a6bc6befd01e367dc6,2026-12-19T23:00:00.000Z,,Keep These Out Of The Fridge,f19256153a7777b9,
+2026-12-15T11:33:58+00:00,live,2026-12-19,G,gr05-counter-or-fridge,,,tiktok_scheduled,6b2125a6253ea766a86d3f38,2026-12-19T21:30:00.000Z,,,,
+2026-12-15T11:33:59+00:00,live,2026-12-19,V1,x11-leftovers-four-days,reel,smart_tip,scheduled,6b2125a7bc6befd01e367dcb,2026-12-19T16:00:00.000Z,,Leftovers last 4 days in the fridge,521147de131d5c0f,
+2026-12-15T11:34:00+00:00,live,2026-12-19,V1,x11-leftovers-four-days,,,tiktok_scheduled,6b2125a7f7584df732e90a2a,2026-12-19T16:00:00.000Z,,,,
+2026-12-15T11:34:01+00:00,live,2026-12-19,V2,x16-gravy-boil,reel,smart_tip,scheduled,6b2125a96e47835656ceb017,2026-12-19T20:00:00.000Z,,Reheating leftovers: gravy goes to a boil,366ba1480d877b34,
+2026-12-15T11:34:01+00:00,live,2026-12-19,V2,x16-gravy-boil,,,tiktok_scheduled,6b2125a9253ea766a86d3f54,2026-12-19T20:00:00.000Z,,,,
+2026-12-15T11:34:02+00:00,live,2026-12-19,V3,x30-use-by,reel,label_breakdown,scheduled,6b2125aabc6befd01e367f9d,2026-12-19T18:00:00.000Z,,Use-by is a quality date,6151145c3308d17d,
+2026-12-15T11:34:03+00:00,live,2026-12-20,A,d03a-free-range,,,skip_duplicate,6b1e7bb44e5641fbccb86f4b,,,,,already in Buffer
+2026-12-15T11:34:03+00:00,live,2026-12-20,B,d05b-five-checks,,,skip_duplicate,6b1fd6fd64087945c0fcb394,,,,,already in Buffer
+2026-12-15T11:34:03+00:00,live,2026-12-20,C,c18-no-counter-thaw,,,revoice_replaced,6b1fd6fea03b72131f77a30e,,,,,old-voice post removed; new render queued next
+2026-12-15T11:34:04+00:00,live,2026-12-20,C,c18-no-counter-thaw,carousel,smart_tip,scheduled,6b2125abf7584df732e90a31,2026-12-21T02:00:00.000Z,,Counter thawing isn't safe,9616e0a4c6a077d8,
+2026-12-15T11:34:04+00:00,live,2026-12-20,G,gr03-vitamin-c-iron,carousel,smart_tip,scheduled,6b2125ac6e47835656ceb16a,2026-12-20T23:30:00.000Z,,Top Vitamin C Foods Per Serving,75b32aac49cebba3,
+2026-12-15T11:34:05+00:00,live,2026-12-20,G,gr03-vitamin-c-iron,,,tiktok_scheduled,6b2125acbc6befd01e367fc4,2026-12-20T13:00:00.000Z,,,,
+2026-12-15T11:34:05+00:00,live,2026-12-20,V1,x25-eggs-down-2026,reel,smart_tip,scheduled,6b2125ad253ea766a86d3f86,2026-12-20T17:00:00.000Z,,Eggs fell 15% in 2026; ground beef barely moved,fd169377956ac03e,
+2026-12-15T11:34:05+00:00,live,2026-12-20,V1,x25-eggs-down-2026,,,tiktok_scheduled,6b2125adf7584df732e90a33,2026-12-20T17:00:00.000Z,,,,
+2026-12-15T11:34:06+00:00,live,2026-12-20,V2,x26-freezer-quality,reel,smart_tip,scheduled,6b2125ae253ea766a86d3f90,2026-12-20T21:00:00.000Z,,"Freezer times are for quality, not safety",2ab5c5ae6d4b671e,
+2026-12-15T11:34:06+00:00,live,2026-12-20,V2,x26-freezer-quality,,,tiktok_scheduled,6b2125aee5b7d3c7aa64f886,2026-12-20T21:00:00.000Z,,,,
+2026-12-15T11:34:07+00:00,live,2026-12-21,A,e05-pack-date-reel,,,skip_duplicate,6b1fd70091fa284d2f18faf4,,,,,already in Buffer
+2026-12-15T11:34:07+00:00,live,2026-12-21,B,e01-pack-date,,,skip_duplicate,6b1fd70164087945c0fcb3dc,,,,,already in Buffer
+2026-12-15T11:34:07+00:00,live,2026-12-21,C,c19-reheat-ham,,,revoice_replaced,6b1fd703a03b72131f77a31a,,,,,old-voice post removed; new render queued next
+2026-12-15T11:34:08+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,scheduled,6b2125b0bc6befd01e367fce,2026-12-22T00:00:00.000Z,,Cooked ham: 140°F,1acb64c1987cc782,
+2026-12-15T11:34:08+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,reel,label_breakdown,scheduled,6b2125b0bc6befd01e367fd1,2026-12-21T14:00:00.000Z,,Every package of pork and chicken qualifies for 'no hormones added',7d9d9d06f1fb770b,
+2026-12-15T11:34:09+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,tiktok_scheduled,6b2125b16e47835656ceb520,2026-12-21T14:00:00.000Z,,,,
+2026-12-15T11:34:10+00:00,live,2026-12-21,V2,x24-gatorade-sugar,reel,better_swaps,scheduled,6b2125b2e5b7d3c7aa64f88e,2026-12-21T17:30:00.000Z,,Added sugar in one bottle of Gatorade,c19d1d3b2cd20a2e,
+2026-12-15T11:34:10+00:00,live,2026-12-21,V2,x24-gatorade-sugar,,,tiktok_scheduled,6b2125b2bc6befd01e367fd3,2026-12-21T17:30:00.000Z,,,,
+2026-12-15T11:34:11+00:00,live,2026-12-21,V3,x27-eggs-weeks,reel,smart_tip,scheduled,6b2125b36e47835656ceb59b,2026-12-21T21:30:00.000Z,,Raw eggs keep 3 to 5 weeks,ba02a7bafdb7e299,
+2026-12-15T11:34:12+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,reel,smart_tip,scheduled,6b2125b3bc6befd01e367fd6,2026-12-22T04:00:00.000Z,,How long bacon and ground beef keep,33da3644b815f2a2,
+2026-12-15T11:34:12+00:00,live,2026-12-21,S1,story-reel:e05-pack-date-reel,story,,scheduled,6b2125b4e5b7d3c7aa64f894,,,,,
+2026-12-15T11:34:13+00:00,live,2026-12-21,S2,story-teaser:e01-pack-date,story,,scheduled,6b2125b4bc6befd01e3680c6,,,,,
+2026-12-15T11:34:14+00:00,live,2026-12-21,S3,story-new:e01-pack-date,story,,scheduled,6b2125b56e47835656ceb59f,,,,,
+2026-12-15T11:34:14+00:00,live,2026-12-22,A,d05a-organic-eggs,reel,label_breakdown,scheduled,6b2125b6bc6befd01e3680c9,2026-12-22T21:00:00.000Z,,3 things organic eggs require,63990e99a6b6ce9d,
+2026-12-15T11:34:15+00:00,live,2026-12-22,A,d05a-organic-eggs,,,tiktok_scheduled,6b2125b7e5b7d3c7aa64f8a6,2026-12-22T12:00:00.000Z,,,,
+2026-12-15T11:34:15+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,carousel,label_breakdown,scheduled,6b2125b7e5b7d3c7aa64f8a9,2026-12-23T01:00:00.000Z,,wtf is pasture-raised,2986496e3f58ceee,
+2026-12-15T11:34:16+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,tiktok_scheduled,6b2125b8bc6befd01e368137,2026-12-23T01:00:00.000Z,,,,
+2026-12-15T11:34:17+00:00,live,2026-12-22,C,c20-fresh-ham-roast,carousel,smart_tip,scheduled,6b2125b9e5b7d3c7aa64f907,2026-12-22T21:00:00.000Z,,145°F + 3 minute rest,0812d0dfdbac3e60,
+2026-12-15T11:34:17+00:00,live,2026-12-22,V1,x23-natural-meat,reel,label_breakdown,scheduled,6b2125b9253ea766a86d414e,2026-12-22T14:30:00.000Z,,What 'natural' means on meat,e596034ca11f5806,
+2026-12-15T11:34:18+00:00,live,2026-12-22,V1,x23-natural-meat,,,tiktok_scheduled,6b2125ba253ea766a86d4150,2026-12-22T14:30:00.000Z,,,,
+2026-12-15T11:34:18+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,reel,smart_tip,scheduled,6b2125bae5b7d3c7aa64f90a,2026-12-23T03:00:00.000Z,,Fridge thawing a turkey: 24 hours per 4-5 lb,404daced4bc90a16,
+2026-12-15T11:34:19+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,,,tiktok_scheduled,6b2125bb253ea766a86d4154,2026-12-23T03:00:00.000Z,,,,
