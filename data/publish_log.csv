@@ -1818,3 +1818,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-15T17:02:58+00:00,live,2026-12-15,K,basket-2026-12-14,,,failed,6b21258cbc6befd01e36712d,,,,,
 2026-12-15T20:50:49+00:00,live,2026-12-15,G,gr06-texas-december,,,failed,6b21258dcd457ad548a5231d,,,,,
 2026-12-15T20:50:49+00:00,live,2026-12-15,V3,x03-two-hour-rule,,,published,6b212591f7584df732e90243,,https://tiktok.com/@realgroceries/video/7719615619838102797,,,
+2026-12-15T22:50:51+00:00,live,2026-12-15,A,f05-tags-farm-breakfast,,,published,6b1fd6e9799ad0f88f339158,,https://www.instagram.com/reel/Dg-8zp3BoLk/,,,
+2026-12-15T22:50:52+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,failed,6b21258b6e47835656cea515,,,,,
+2026-12-15T22:50:53+00:00,live,2026-12-15,S1,story-reel:f05-tags-farm-breakfast,,,published,6b1fd6eca03b72131f779b99,,https://www.instagram.com/stories/realgroceries/4052952457965853518,,,
