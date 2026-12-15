@@ -1005,7 +1005,8 @@
   "tiktok_by_hand": true,
   "tiktok_due_utc": "2026-12-15T16:30:00.000Z",
   "tiktok_id": "6b21258e6e47835656cea6dc",
-  "updated_at_utc": "2026-12-15T11:33:34+00:00"
+  "tiktok_permalink": "failed",
+  "updated_at_utc": "2026-12-15T17:02:56+00:00"
  },
  "2026-12-15:K": {
   "buffer_id": "6b21258cbc6befd01e36712d",
@@ -1013,13 +1014,14 @@
   "channel": "instagram",
   "content_hash": "7ee1680703fa3dbb",
   "due_at_utc": "2026-12-15T17:00:00.000Z",
+  "error": "Whoops! We are having trouble sending notifications to your mobile device. Please try linking a mobile device to your account!",
   "manifest": "data/manifests/2026-12-15-K.json",
   "post_id": "basket-2026-12-14",
-  "state": "scheduled",
+  "state": "failed",
   "tiktok_by_hand": true,
   "tiktok_due_utc": "2026-12-15T18:00:00.000Z",
   "tiktok_id": "6b21258dcd457ad548a52235",
-  "updated_at_utc": "2026-12-15T11:33:33+00:00"
+  "updated_at_utc": "2026-12-15T17:02:58+00:00"
  },
  "2026-12-15:S1": {
   "alt": "New Reel: Farm breakfast: $5.08",

@@ -1815,3 +1815,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-15T15:17:20+00:00,live,2026-12-15,S2,story-teaser:g01-clean-farm-haul,,,published,6b1a8d0708f0356dba3f2efe,,https://www.instagram.com/stories/realgroceries/4052717194420966313,,,
 2026-12-15T15:17:20+00:00,live,2026-12-15,V1,x01-sell-by-store,,,tiktok_published,6b21258fbc6befd01e367753,,https://tiktok.com/@realgroceries/video/7719537961527758094,,,
 2026-12-15T15:17:20+00:00,live,2026-12-15,V1,x01-sell-by-store,,,published,6b21258ecd457ad548a5231f,,https://www.instagram.com/reel/Dg-P1opyjFo/,,,
+2026-12-15T17:02:58+00:00,live,2026-12-15,K,basket-2026-12-14,,,failed,6b21258cbc6befd01e36712d,,,,,
