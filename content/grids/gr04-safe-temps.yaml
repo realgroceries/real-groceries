@@ -1,0 +1,51 @@
+# Daily grid post (slot G, rg/grids.py). Dec 14 2026.
+id: gr04-safe-temps
+topic: Safe minimum cooking temperatures for meat, fish, eggs and leftovers (FoodSafety.gov)
+priority: 3
+format: carousel
+style: grid
+series: smart_tip
+hooks:
+- style: number
+  say: Safe cooking temps, one chart
+  screen: Safe Cooking Temps For Every Meat
+chosen_hook: 0
+cta_keyword: GUIDE
+slides:
+- type: food_grid
+  bg: peach
+  sub: Check the thickest part with a food thermometer
+  items:
+  - {photo: steak-cooked, label: Beef steaks & roasts, value: 145°F, note: + 3 min rest}
+  - {photo: pork-chop, label: Pork chops & roasts, value: 145°F, note: + 3 min rest}
+  - {photo: salmon-cooked, label: Fish fillets, value: 145°F}
+  - {photo: burger-patty, label: Ground beef, value: 160°F}
+  - {photo: sausage-links, label: Pork sausage, value: 160°F}
+  - {photo: quiche, label: Egg dishes, value: 160°F}
+  - {photo: roast-chicken, label: Chicken & turkey, value: 165°F}
+  - {photo: casserole, label: Casseroles, value: 165°F}
+  - {photo: leftovers-container, label: Reheated leftovers, value: 165°F}
+  source: "FoodSafety.gov Safe Minimum Internal Temperatures chart"
+- type: food_grid
+  bg: sky
+  title: No Number? Done When...
+  sub: The same chart's signs for seafood and eggs
+  items:
+  - {photo: shrimp-cooked, label: Shrimp, value: Pearly & opaque}
+  - {photo: mussels, label: Mussels & clams, value: Shells open}
+  - {photo: fried-eggs, label: Eggs, value: Yolk & white firm}
+  - {photo: salmon-cooked, label: Fish, value: Flakes with a fork}
+  source: "FoodSafety.gov Safe Minimum Internal Temperatures chart"
+caption: 'Steaks, chops and fish: 145°F (steaks and chops rest 3 minutes). Ground beef and egg dishes: 160°F. Chicken, turkey, casseroles and leftovers: 165°F.
+
+  From the FoodSafety.gov safe minimum internal temperature chart. Food photos are AI images.'
+claims:
+- id: temps
+  text: Safe minimum internal temperatures and doneness signs
+  type: food_safety
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    checked: '2026-12-14'
+    kind: government
+    evidence: 'Beef/veal/lamb steaks, roasts, chops 145°F + rest 3 min; ground meat and sausage 160°F; pork steaks, roasts, chops 145°F + rest 3 min; ground pork and sausage 160°F; chicken, turkey, all poultry 165°F; egg dishes 160°F; raw eggs cook until yolk and white are firm; casseroles 165°F; leftovers 165°F; fish 145°F or until flesh is opaque and flakes easily with a fork; shrimp, lobster, crab, scallops until pearly or white and opaque; clams, oysters, mussels until shells open. "Always use a food thermometer."'
+hashtags: ['#austin', '#atx', '#austinfood', '#groceryshopping']

@@ -1,0 +1,66 @@
+# Daily grid post (slot G, rg/grids.py). Dec 14 2026.
+id: gr01-more-than-banana
+topic: Foods with more potassium than a banana and more fiber than an apple (USDA FoodData Central)
+priority: 4
+format: carousel
+style: grid
+series: smart_tip
+hooks:
+- style: number
+  say: More potassium than a banana
+  screen: More Potassium Than A Banana
+chosen_hook: 0
+cta_keyword: GUIDE
+slides:
+- type: food_grid
+  bg: peach
+  sub: A medium banana has 451 mg. These have more.
+  items:
+  - {photo: baked-potato, label: Baked potato, value: 926 mg, note: 1 medium}
+  - {photo: acorn-squash, label: Acorn squash, value: 896 mg, note: 1 cup}
+  - {photo: cooked-spinach, label: Cooked spinach, value: 839 mg, note: 1 cup}
+  - {photo: plain-yogurt, label: Plain nonfat yogurt, value: 625 mg, note: 8 oz}
+  - {photo: butternut-squash, label: Butternut squash, value: 582 mg, note: 1 cup}
+  - {photo: sweet-potato-cooked, label: Sweet potato, value: 572 mg, note: 1 cup}
+  - {photo: kiwi, label: Kiwi, value: 562 mg, note: 1 cup}
+  - {photo: canned-pumpkin, label: Canned pumpkin, value: 505 mg, note: 1 cup}
+  - {photo: white-beans, label: White beans, value: 502 mg, note: 1/2 cup}
+  source: "USDA FoodData Central, via DietaryGuidelines.gov Food Sources of Potassium (cooked, standard portions)"
+- type: food_grid
+  bg: mint
+  title: More Fiber Than An Apple
+  sub: A medium apple with skin has 4.8 g. These have more.
+  items:
+  - {photo: green-peas, label: Green peas, value: 8.8 g, note: 1 cup}
+  - {photo: raspberries, label: Raspberries, value: 8.0 g, note: 1 cup}
+  - {photo: lentils, label: Lentils, value: 7.8 g, note: 1/2 cup}
+  - {photo: pinto-beans, label: Pinto beans, value: 7.7 g, note: 1/2 cup}
+  - {photo: blackberries, label: Blackberries, value: 7.6 g, note: 1 cup}
+  - {photo: black-beans, label: Black beans, value: 7.5 g, note: 1/2 cup}
+  - {photo: canned-pumpkin, label: Canned pumpkin, value: 7.1 g, note: 1 cup}
+  - {photo: brussels-sprouts, label: Brussels sprouts, value: 6.4 g, note: 1 cup}
+  - {photo: sweet-potato-cooked, label: Sweet potato, value: 6.3 g, note: 1 cup}
+  source: "USDA FoodData Central, via DietaryGuidelines.gov Food Sources of Dietary Fiber (cooked, standard portions)"
+caption: 'A medium banana has 451 mg of potassium. A baked potato with the skin has 926 mg.
+
+  A medium apple has 4.8 g of fiber. A cup of green peas has 8.8 g.
+
+  Numbers per standard portion from USDA FoodData Central (DietaryGuidelines.gov food source lists). Food photos are AI images.'
+claims:
+- id: potassium
+  text: Potassium per standard portion; banana 451 mg (1 medium) and nine foods above it
+  type: nutrient
+  sources:
+  - url: https://www.dietaryguidelines.gov/food-sources-potassium
+    checked: '2026-12-14'
+    kind: government
+    evidence: 'Standard portion table (USDA ARS FoodData Central 2019): Banana 1 medium 451 mg; Potato, baked, with skin 1 medium 926; Acorn squash, cooked 1 cup 896; Spinach, cooked 1 cup 839; Yogurt, plain, nonfat 8 ounces 625; Butternut squash, cooked 1 cup 582; Sweet potato, cooked 1 cup 572; Kiwifruit 1 cup 562; Pumpkin, canned 1 cup 505; White beans, cooked 1/2 cup 502'
+- id: fiber
+  text: Dietary fiber per standard portion; apple 4.8 g (1 medium, with skin) and nine foods above it
+  type: nutrient
+  sources:
+  - url: https://www.DietaryGuidelines.gov/resources/2020-2025-dietary-guidelines-online-materials/food-sources-select-nutrients/food-0
+    checked: '2026-12-14'
+    kind: government
+    evidence: 'Standard portion table (USDA ARS FoodData Central 2019): Apple, with skin 1 medium 4.8 g; Green peas, cooked 1 cup 8.8; Raspberries 1 cup 8.0; Lentils, cooked 1/2 cup 7.8; Pinto beans, cooked 1/2 cup 7.7; Blackberries 1 cup 7.6; Black beans, cooked 1/2 cup 7.5; Pumpkin, canned 1 cup 7.1; Brussels sprouts, cooked 1 cup 6.4; Sweet potato, cooked 1 cup 6.3'
+hashtags: ['#austin', '#atx', '#austinfood', '#groceryshopping']

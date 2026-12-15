@@ -565,3 +565,154 @@ def slide_gen_photo(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
             yy += 28
     d.text((SW / 2, SH - 40), "@realgroceries", font=font("semi", 24), fill=field, anchor="mm")
     return img
+
+
+# --- 3x3 food photo grid (John, Dec 14 2026: "content like this does well") -------------------------------
+# Format modeled on a cookingimprovement carousel John liked (format only): big two-line title on white pills,
+# a small subtitle, then nine labelled studio food photos floating on a soft pastel background.
+# Our own topics, numbers and AI images. Item photos are RGBA cutouts in content/gen/library/grid/<name>.png,
+# cut from 4x3 "contact sheet" generations with a transparent background (scripts/cut_grid.py).
+
+GRID_BG = {  # soft pastels, picked per slide with `bg`
+    "peach": "#F6DDCF", "lavender": "#E6E0F2", "mint": "#DDEFE3", "butter": "#F7EDCB", "sky": "#DCE9F5",
+    "blush": "#F6DCE2",
+}
+GRID_LIB = GEN_DIR / "library" / "grid"
+
+
+def grid_photo_path(post: dict, name: str) -> Path | None:
+    for key in (post.get("id"), post.get("photo_seed")):
+        if key:
+            p = GEN_DIR / key / f"{name}.png"
+            if p.exists():
+                return p
+    p = GRID_LIB / f"{name}.png"
+    return p if p.exists() else None
+
+
+def _grain(size, rgb, seed: int) -> Image.Image:
+    rng = np.random.default_rng(seed)
+    arr = np.empty((size[1], size[0], 3), dtype=np.float32)
+    arr[:] = rgb
+    ys = np.linspace(-1, 1, size[1], dtype=np.float32)[:, None, None]
+    arr *= 1 - 0.035 * ys ** 2  # faint vignette top and bottom
+    arr += rng.normal(0, 3.2, (size[1], size[0], 1)).astype(np.float32)
+    return Image.fromarray(arr.clip(0, 255).astype(np.uint8))
+
+
+def _shadowed(cut: Image.Image, box_w: int, box_h: int) -> tuple[Image.Image, int]:
+    """Scale an RGBA cutout to fit the box and add a soft contact shadow under it. Returns (layer, item_h)."""
+    from PIL import ImageFilter
+    bb = cut.getbbox() or (0, 0, cut.width, cut.height)
+    cut = cut.crop(bb)
+    k = min(box_w / cut.width, box_h / cut.height)
+    cut = cut.resize((max(1, int(cut.width * k)), max(1, int(cut.height * k))), Image.LANCZOS)
+    pad = 40
+    layer = Image.new("RGBA", (cut.width + 2 * pad, cut.height + 2 * pad), (0, 0, 0, 0))
+    sh = Image.new("L", layer.size, 0)
+    ImageDraw.Draw(sh).ellipse((pad + cut.width * 0.08, pad + cut.height * 0.86,
+                                pad + cut.width * 0.92, pad + cut.height * 1.04), fill=95)
+    sh = sh.filter(ImageFilter.GaussianBlur(16))
+    layer.paste(Image.new("RGBA", layer.size, (60, 40, 30, 255)), (0, 0), sh)
+    layer.alpha_composite(cut, (pad, pad))
+    return layer, cut.height
+
+
+def _pill_title(img: Image.Image, lines: list[str], y: int, size: int) -> int:
+    d = ImageDraw.Draw(img)
+    f = font("black", size)
+    SW = img.width
+    for ln in lines:
+        while d.textlength(ln, font=f) > SW - 120 and f.size > 40:
+            f = font("black", f.size - 4)
+        tw = d.textlength(ln, font=f)
+        h = int(f.size * 1.18)
+        d.rounded_rectangle((SW / 2 - tw / 2 - 26, y, SW / 2 + tw / 2 + 26, y + h), radius=18, fill="#FFFFFF")
+        d.text((SW / 2, y + h / 2 + 2), ln, font=f, fill="#141414", anchor="mm")
+        y += h + 8
+    return y
+
+
+def slide_food_grid(spec: dict, idx: int, n: int, post: dict) -> Image.Image:
+    """Title on white pills, subtitle, 3x3 labelled food cutouts on a pastel background.
+
+    spec: title (str, "|" splits the two pill lines), sub, bg (GRID_BG key or hex), items: up to 9 of
+    {photo, label, value, note}, source, counter (bool, default true). value (e.g. "926 mg") prints bold
+    under the label; note (e.g. "1 medium") prints small after it.
+    """
+    SW, SH = SLIDE_SIZE
+    bg = spec.get("bg", "peach")
+    rgb = hexrgb(GRID_BG.get(bg, bg))
+    img = _grain(SLIDE_SIZE, rgb, idx * 7919 + len(post.get("id", ""))).convert("RGBA")
+    d = ImageDraw.Draw(img)
+    title = spec.get("title") or ""
+    lines = [t.strip() for t in title.split("|")] if "|" in title else None
+    if lines is None:  # split into two balanced pill lines
+        words = title.split()
+        best = None
+        for i in range(1, len(words)):
+            a, b = " ".join(words[:i]), " ".join(words[i:])
+            diff = abs(len(a) - len(b))
+            if best is None or diff < best[0]:
+                best = (diff, [a, b])
+        lines = best[1] if best else [title]
+    y = _pill_title(img, lines, 52, int(spec.get("size", 84)))
+    d = ImageDraw.Draw(img)
+    if spec.get("sub"):
+        d.text((SW / 2, y + 26), spec["sub"], font=font("medium", 34), fill="#262626", anchor="mm")
+        y += 58
+    if spec.get("counter", True) and n > 1:
+        t = f"{idx}/{n}"
+        fc = font("semi", 26)
+        tw = d.textlength(t, font=fc)
+        d.rounded_rectangle((SW - 40 - tw - 28, 40, SW - 40, 88), radius=24, fill=(90, 80, 75, 150))
+        d.text((SW - 40 - (tw + 28) / 2, 64), t, font=fc, fill="#FFFFFF", anchor="mm")
+    items = (spec.get("items") or [])[:9]
+    top = y + 18
+    bottom = SH - (92 if spec.get("source") else 60)
+    cols = 2 if len(items) == 4 else 3  # 4 items read better as 2x2
+    rows = max(1, -(-len(items) // cols))
+    avail = bottom - top
+    ch = min(avail / rows, avail / 3 * 1.25)  # fewer rows: bigger tiles, but not giant
+    top += (avail - ch * rows) / 2           # and the block sits in the middle
+    cw = (SW - 40) / cols
+    has_val = any(it.get("value") for it in items)
+    label_h = 84 if has_val else 50
+    fl, fv, fn = font("medium", 32), font("xbold", 34), font("regular", 24)
+    for k, it in enumerate(items):
+        in_row = min(cols, len(items) - (k // cols) * cols)  # a short last row is centered
+        cx = 20 + (k % cols) * cw + cw / 2 + (cols - in_row) * cw / 2
+        cy0 = top + (k // cols) * ch
+        box_w, box_h = int(min(cw - 34, (SW - 40) / 3 * 1.25)), int(ch - label_h - 14)
+        path = grid_photo_path(post, it["photo"]) if it.get("photo") else None
+        if path:
+            layer, ih = _shadowed(Image.open(path).convert("RGBA"), box_w, box_h)
+            px = int(cx - layer.width / 2)
+            py = int(cy0 + box_h - ih - 40 + 4)  # items sit on a common baseline
+            img.alpha_composite(layer, (max(px, -40), max(py, -40)))
+        d = ImageDraw.Draw(img)
+        ly = cy0 + box_h + 14
+        lab = it.get("label", "")
+        f = fl
+        while d.textlength(lab, font=f) > cw - 12 and f.size > 22:
+            f = font("medium", f.size - 2)
+        d.text((cx, ly + 18), lab, font=f, fill="#1B1B1B", anchor="mm")
+        if it.get("value"):
+            val = it["value"]
+            note = f"  {it['note']}" if it.get("note") else ""
+            vw, nw = d.textlength(val, font=fv), d.textlength(note, font=fn)
+            x0 = cx - (vw + nw) / 2
+            d.text((x0, ly + 56), val, font=fv, fill=PALETTE["tomato"], anchor="lm")
+            if note:
+                d.text((x0 + vw, ly + 58), note, font=fn, fill="#4A4A4A", anchor="lm")
+    if spec.get("source"):
+        sf = font("regular", 21)
+        yy = SH - 74
+        for ln in wrap(d, spec["source"], sf, SW - 300)[:2]:
+            d.text((40, yy), ln, font=sf, fill="#4A4A4A")
+            yy += 26
+    fs = font("semi", 24)
+    d.text((SW - 40, SH - 48), "@realgroceries", font=fs, fill="#2A2A2A", anchor="ra")
+    if any(it.get("photo") for it in items):
+        d.text((SW - 40, SH - 76), "AI images", font=font("regular", 21), fill="#4A4A4A", anchor="ra")
+    return img.convert("RGB")

@@ -7,7 +7,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT))
 
-from rg import clips, config, pipeline, verify  # noqa: E402
+from rg import clips, config, grids, pipeline, verify  # noqa: E402
 from rg.ledger import Ledger  # noqa: E402
 
 MON = dt.date(2026, 12, 21)
@@ -60,7 +60,10 @@ def test_times_keep_posts_apart():
                 tt.append(_mins(t))
             else:
                 ig.append(_mins(t))
-                tt.append(_mins((c.get("tiktok_times_by_weekday") or {}).get(pipeline.WEEKDAYS[d.weekday()], {}).get(s, t)))
+                tt_t = (c.get("tiktok_times_by_weekday") or {}).get(pipeline.WEEKDAYS[d.weekday()], {}).get(s, t)
+                if s == grids.SLOT:
+                    tt_t = grids.tiktok_time_for(c, d) or t
+                tt.append(_mins(tt_t))
         for name, times in (("instagram", ig), ("tiktok", tt)):
             times.sort()
             gaps = [b - a for a, b in zip(times, times[1:])]

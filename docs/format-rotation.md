@@ -124,3 +124,31 @@ photo. No voice, so no ElevenLabs credits, and Reels post automatically (no soun
 - Supply: 4 clips a day = 28 a week. `python -m rg clips` lists free clips per day for the next 14 days.
   The Sunday content run writes about 20 new clips a week so every day 14 days out has 4 free clips.
 - Preview: dispatch `controls` with `action=format-samples` and `date=<clip ids>`.
+
+## Food grid carousels: one a day, slot G (John, Dec 14 2026: "content like this does well ... generate one per day")
+
+Modeled on a @cookingimprovement carousel John liked (format only): a big two-line title on white pills, a small
+subtitle, then up to nine labelled studio food photos floating on a soft pastel background, a value under each label.
+Slide type `food_grid` (rg/formats.py), post `style: grid`. Posts live in `content/grids/<id>.yaml` (ids `gr01`...)
+and `rg/grids.py` picks one per day for slot `G` (Instagram at `grids.times_by_weekday`, TikTok photo copy at
+`grids.tiktok_times_by_weekday`). Like every carousel it goes out as a Buffer notification so John adds a sound.
+
+- Each post: 2-3 `food_grid` slides on one theme (TikTok photo posts: max 6). The first slide's title is the hook
+  screen. Item: `{photo, label, value, note}`; `value` prints bold red under the label (926 mg, 145°F, 3-5 days),
+  `note` small after it (1 cup, opened). `bg`: peach, lavender, mint, butter, sky, blush. 4 items lay out 2x2,
+  5 or 8 center the short row.
+- Topics need a number per item from one checkable source: USDA/NIH tables (DietaryGuidelines.gov food-source lists,
+  NIH ODS fact sheets), FoodSafety.gov charts, university extension guides, Texas A&M produce chart, or Austin store
+  prices (claim `type: price`, which runs once and only while the prices are fresh). Grocery or Austin angle first:
+  prices per serving, what's grown in Texas this month, what keeps longest. No health promises ("lowers blood
+  pressure", "fights migraines"): nutrient amounts and food-safety facts only.
+- `post_from` / `post_until` limit seasonal posts. Non-price posts repeat after `grids.repeat_after_days` (60).
+- Photos: `content/gen/library/grid/<food>.png`, RGBA cutouts. Reuse first. For new foods generate one 4x3 "contact
+  sheet" of 12 foods (ElevenLabs `creative_add_flow_node` + `creative_run_flow_nodes`, gpt-image-2.5-sunburst,
+  `aspect_ratio 4:3`, `resolution 2K`, `background transparent`, ~211 credits with the MCP discount), download it,
+  then `python scripts/cut_grid.py sheet.png name1,...,name12`. Prompt: "Realistic studio food product photography
+  sheet: 12 separate food items arranged in a neat grid of 4 columns and 3 rows, with wide empty space between every
+  item ... same camera angle (slight three-quarter view, 30 degrees above), soft diffused studio light ... Transparent
+  background ... small clear glass bowls / small white plates ... No text, labels, logos, packaging, utensils, hands,
+  people." Slides carry "AI images"; captions say "Food photos are AI images".
+- Supply: the Sunday content run should keep 14+ free grid posts ahead (`grids.supply`).
