@@ -1632,3 +1632,8 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-14T11:46:11+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,scheduled,6b1fd703a03b72131f77a31a,2026-12-22T00:00:00.000Z,,Cooked ham: 140°F,1acb64c1987cc782,
 2026-12-14T14:34:59+00:00,live,2026-12-14,S2,story-teaser:d12b-preorder-how-it-works,,,published,6b1a8d016f08c9d998708666,,https://www.instagram.com/stories/realgroceries/4051992254860760556,,,
 2026-12-14T19:57:15+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,tiktok_published,6b1a8cfaaa3309b93bf328b6,,https://tiktok.com/@realgroceries/video/7719237614905183502,,,
+2026-12-15T02:18:42+00:00,live,2026-12-14,A,r04-milk-same-gallon,,,published,6b1a8cfa087961fbf2a7a93e,,https://www.instagram.com/reel/Dg8sw9niEu-/,,,
+2026-12-15T02:18:44+00:00,live,2026-12-14,B,d12b-preorder-how-it-works,,,failed,6b1fd6e691fa284d2f18f648,,,,,
+2026-12-15T02:18:44+00:00,live,2026-12-14,C,c12-two-hour-rule,,,failed,6b1fd6e7799ad0f88f339151,,,,,
+2026-12-15T02:18:45+00:00,live,2026-12-14,S1,story-reel:r04-milk-same-gallon,,,failed,6b1a8d006f08c9d998708665,,,,,
+2026-12-15T02:18:45+00:00,live,2026-12-14,S3,story-new:d12b-preorder-how-it-works,,,published,6b1a8d0266e1be5098ece586,,https://www.instagram.com/stories/realgroceries/4052373648299336209,,,
