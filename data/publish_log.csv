@@ -1811,3 +1811,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-15T11:34:18+00:00,live,2026-12-22,V1,x23-natural-meat,,,tiktok_scheduled,6b2125ba253ea766a86d4150,2026-12-22T14:30:00.000Z,,,,
 2026-12-15T11:34:18+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,reel,smart_tip,scheduled,6b2125bae5b7d3c7aa64f90a,2026-12-23T03:00:00.000Z,,Fridge thawing a turkey: 24 hours per 4-5 lb,404daced4bc90a16,
 2026-12-15T11:34:19+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,,,tiktok_scheduled,6b2125bb253ea766a86d4154,2026-12-23T03:00:00.000Z,,,,
+2026-12-15T13:04:04+00:00,live,2026-12-15,A,f05-tags-farm-breakfast,,,tiktok_published,6b1fd6e948491a1b49a607e9,,https://tiktok.com/@realgroceries/video/7719500062547594509,,,
