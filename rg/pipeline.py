@@ -809,8 +809,8 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                  else _calendar_moved(cfg, key, e, manifest) or _slides_changed(key, e, manifest))
         if not moved:
             moved = _format_switched(cfg, key, manifest)
-        if not moved and _needs_by_hand(cfg, e, manifest):
-            moved = f"{e.get('post_id')} (add a sound by hand)"
+        if not moved and (why := _needs_by_hand(cfg, e, manifest)):
+            moved = f"{e.get('post_id')} ({why})"
         if not moved:
             if manifest.get("format") != "reel":
                 continue
@@ -860,12 +860,19 @@ def _format_switched(cfg, key, manifest) -> str | None:
     return None
 
 
-def _needs_by_hand(cfg, e, manifest) -> bool:
-    """A queued carousel that went to Buffer as automatic before sound_by_hand was switched on."""
+def _needs_by_hand(cfg, e, manifest) -> str | None:
+    """A queued carousel whose Buffer publishing mode no longer matches music.sound_by_hand.
+
+    Covers both directions: queued automatic before sound_by_hand was switched on, and queued as a
+    notification (reminder) after it was switched off (Dec 15 2026: reminders failed with no phone
+    linked to Buffer). Returns the reason, or None when the mode already matches.
+    """
     net = e.get("channel") or "instagram"
-    if sound_by_hand(cfg, net, manifest) and not e.get("by_hand"):
-        return True
-    return bool(e.get("tiktok_id")) and sound_by_hand(cfg, "tiktok", manifest) and not e.get("tiktok_by_hand")
+    if sound_by_hand(cfg, net, manifest) != bool(e.get("by_hand")):
+        return "add a sound by hand" if sound_by_hand(cfg, net, manifest) else "publish automatically"
+    if e.get("tiktok_id") and sound_by_hand(cfg, "tiktok", manifest) != bool(e.get("tiktok_by_hand")):
+        return "add a sound by hand" if sound_by_hand(cfg, "tiktok", manifest) else "publish automatically"
+    return None
 
 
 def _weekend_changed(cfg, key, manifest) -> str | None:
