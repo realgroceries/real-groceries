@@ -100,6 +100,11 @@ Buffer's phone app pings John, he opens the post in Instagram or TikTok, picks a
 stay automatic. Confirm treats these like reminder Stories: no late alarm, "missed" after 18 hours.
 Already-queued carousels are re-queued as notifications on the next daily run. Set `[]` to go back.
 
+Dec 15, 2026: switched to `[]`. Every reminder failed in Buffer with "Whoops! We are having trouble sending
+notifications to your mobile device" because no phone had the Buffer app signed in. The daily run now
+re-queues carousels in both directions, so flipping the setting fixes the whole queue. To turn sounds back
+on, sign in to the Buffer phone app (realgroceriesatx account, notifications allowed) first.
+
 ## Clip Reels: extra videos every day (John, Dec 14 2026: "post like 5-10 videos a day")
 
 Short music-only Reels (9-12 s plus the keyword end card) in the `just` look, one fact per beat over a food
