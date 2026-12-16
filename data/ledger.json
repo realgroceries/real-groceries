@@ -1172,11 +1172,13 @@
   "content_hash": "2d8592612f7fe246",
   "due_at_utc": "2026-12-16T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7719963894575271181",
   "post_id": "c14-thermometer-spots",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-16T18:04:45.016Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T11:53:26+00:00"
+  "updated_at_utc": "2026-12-16T18:11:48+00:00"
  },
  "2026-12-16:G": {
   "buffer_id": "6b227bb849baafa0cb89160b",
