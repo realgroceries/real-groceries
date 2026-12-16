@@ -1270,12 +1270,15 @@
   "content_hash": "6c17df3cebee4f94",
   "due_at_utc": "2026-12-16T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhBhlsGBYj0/",
   "post_id": "x07-product-of-usa",
-  "state": "scheduled",
+  "sent_at": "2026-12-16T21:04:40.423Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-16T21:00:00.000Z",
   "tiktok_id": "6b212596f7584df732e902bf",
-  "updated_at_utc": "2026-12-15T11:33:42+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7720010156876074253",
+  "updated_at_utc": "2026-12-16T21:17:33+00:00"
  },
  "2026-12-16:V3": {
   "buffer_id": "6b212596bc6befd01e367784",
