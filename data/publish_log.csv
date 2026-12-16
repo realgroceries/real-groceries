@@ -1822,3 +1822,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-15T22:50:52+00:00,live,2026-12-15,C,c13-leftovers-four-days,,,failed,6b21258b6e47835656cea515,,,,,
 2026-12-15T22:50:53+00:00,live,2026-12-15,S1,story-reel:f05-tags-farm-breakfast,,,published,6b1fd6eca03b72131f779b99,,https://www.instagram.com/stories/realgroceries/4052952457965853518,,,
 2026-12-16T00:39:25+00:00,live,2026-12-15,V4,x04-eggs-fridge-door,,,published,6b212592253ea766a86d3884,,https://tiktok.com/@realgroceries/video/7719669709834063117,,,
+2026-12-16T01:46:24+00:00,live,2026-12-15,B,g01-clean-farm-haul,,,failed,6b1fd6ea799ad0f88f33915c,,,,,
+2026-12-16T01:46:25+00:00,live,2026-12-15,S3,story-new:g01-clean-farm-haul,,,published,6b1a8d0766e1be5098ece5d3,,https://www.instagram.com/stories/realgroceries/4053068260181965496,,,

@@ -973,14 +973,16 @@
   "channel": "instagram",
   "content_hash": "adde9eb9095f7a85",
   "due_at_utc": "2026-12-16T01:00:00.000Z",
+  "error": "Whoops! We are having trouble sending notifications to your mobile device. Please try linking a mobile device to your account!",
   "manifest": "data/manifests/2026-12-15-B.json",
   "post_id": "g01-clean-farm-haul",
   "replaces": null,
-  "state": "scheduled",
+  "state": "failed",
   "tiktok_by_hand": true,
   "tiktok_due_utc": "2026-12-16T01:00:00.000Z",
   "tiktok_id": "6b1fd6ea48491a1b49a6081a",
-  "updated_at_utc": "2026-12-14T11:45:47+00:00"
+  "tiktok_permalink": "failed",
+  "updated_at_utc": "2026-12-16T01:46:23+00:00"
  },
  "2026-12-15:C": {
   "buffer_id": "6b21258b6e47835656cea515",
@@ -1065,14 +1067,16 @@
   "buffer_id": "6b1a8d0766e1be5098ece5d3",
   "due_at_utc": "2026-12-16T01:10:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4053068260181965496",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:g01-clean-farm-haul",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-16T01:10:16.860Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-15/S3/story-new-g01-clean-farm-haul.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-15/S3/story-new-g01-clean-farm-haul.jpg",
-  "updated_at_utc": "2026-12-10T11:29:12+00:00"
+  "updated_at_utc": "2026-12-16T01:46:25+00:00"
  },
  "2026-12-15:V1": {
   "buffer_id": "6b21258ecd457ad548a5231f",
