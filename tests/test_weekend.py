@@ -81,7 +81,20 @@ def _sandbox(tmp_path):
     return cfg
 
 
-def test_pipeline_friday_slot(tmp_path):
+class _Dec8(dt.datetime):
+    """Clock frozen at Tue Dec 8, 2026, noon UTC, so FRI's 10 AM TikTok hour is still ahead."""
+    @classmethod
+    def now(cls, tz=None):
+        t = dt.datetime(2026, 12, 8, 12, tzinfo=dt.timezone.utc)
+        return t.astimezone(tz) if tz else t.replace(tzinfo=None)
+
+
+def test_pipeline_friday_slot(tmp_path, monkeypatch):
+    # Without a frozen clock, this test fails after FRI: TikTok's hour has passed, so the copy goes with Instagram.
+    clock = {k: getattr(dt, k) for k in dir(dt) if not k.startswith("_")}
+    clock["datetime"] = _Dec8
+    monkeypatch.setattr(pipeline, "dt", type(dt)("dt_frozen"))
+    pipeline.dt.__dict__.update(clock)
     cfg = _sandbox(tmp_path)
     assert "W" in pipeline.slots_for(cfg, FRI) and "W" not in pipeline.slots_for(cfg, FRI + dt.timedelta(days=1))
     fb = FakeBuffer()
