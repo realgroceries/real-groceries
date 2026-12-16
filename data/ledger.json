@@ -1185,13 +1185,15 @@
   "content_hash": "64bf111ef7b7bddb",
   "due_at_utc": "2026-12-16T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-G.json",
+  "permalink": "https://www.instagram.com/p/DhA_HUJGyMB/",
   "post_id": "gr04-safe-temps",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-16T16:02:30.397Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-16T19:30:00.000Z",
   "tiktok_id": "6b227bb8b0e87a7d3af7cc0b",
-  "updated_at_utc": "2026-12-16T11:53:28+00:00"
+  "updated_at_utc": "2026-12-16T16:14:18+00:00"
  },
  "2026-12-16:S1": {
   "alt": "New Reel: 16 lb turkey = about 4 days",
@@ -1275,9 +1277,11 @@
   "content_hash": "07813eb5e4313c5d",
   "due_at_utc": "2026-12-16T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7719933418179431693",
   "post_id": "x09-dont-wash-turkey",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-15T11:33:43+00:00"
+  "sent_at": "2026-12-16T16:05:28.699Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-16T16:14:19+00:00"
  },
  "2026-12-16:V4": {
   "buffer_id": "6b212597253ea766a86d3bd2",
