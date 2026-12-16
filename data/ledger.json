@@ -1151,8 +1151,8 @@
   "updated_at_utc": "2026-12-09T11:36:50+00:00"
  },
  "2026-12-16:B": {
-  "buffer_id": "6b1fd6eda03b72131f779bfc",
-  "by_hand": true,
+  "buffer_id": "6b227bb55baeb8004f85c333",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "fd615966b098fed8",
   "due_at_utc": "2026-12-17T00:00:00.000Z",
@@ -1160,14 +1160,14 @@
   "post_id": "g03-gifts-under-20",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-17T00:00:00.000Z",
-  "tiktok_id": "6b1fd6ee48491a1b49a6092f",
-  "updated_at_utc": "2026-12-14T11:45:50+00:00"
+  "tiktok_id": "6b227bb5e04d59e611478ea5",
+  "updated_at_utc": "2026-12-16T11:53:25+00:00"
  },
  "2026-12-16:C": {
-  "buffer_id": "6b226a0e2991220855a30267",
-  "by_hand": true,
+  "buffer_id": "6b227bb649baafa0cb891609",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "2d8592612f7fe246",
   "due_at_utc": "2026-12-16T18:00:00.000Z",
@@ -1176,21 +1176,22 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:06+00:00"
+  "updated_at_utc": "2026-12-16T11:53:26+00:00"
  },
  "2026-12-16:G": {
-  "buffer_id": "6b212593e5b7d3c7aa64f395",
-  "by_hand": true,
+  "buffer_id": "6b227bb849baafa0cb89160b",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "64bf111ef7b7bddb",
   "due_at_utc": "2026-12-16T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-G.json",
   "post_id": "gr04-safe-temps",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-16T19:30:00.000Z",
-  "tiktok_id": "6b212594cd457ad548a5238c",
-  "updated_at_utc": "2026-12-15T11:33:40+00:00"
+  "tiktok_id": "6b227bb8b0e87a7d3af7cc0b",
+  "updated_at_utc": "2026-12-16T11:53:28+00:00"
  },
  "2026-12-16:S1": {
   "alt": "New Reel: 16 lb turkey = about 4 days",
@@ -1297,8 +1298,8 @@
   "updated_at_utc": "2026-12-10T11:29:19+00:00"
  },
  "2026-12-17:B": {
-  "buffer_id": "6b212598bc6befd01e3679f2",
-  "by_hand": true,
+  "buffer_id": "6b227bba5baeb8004f85c33b",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "ec05bb8402066b70",
   "due_at_utc": "2026-12-17T19:00:00.000Z",
@@ -1306,14 +1307,14 @@
   "post_id": "v16-inside-gatorade",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T04:00:00.000Z",
-  "tiktok_id": "6b212599bc6befd01e367a02",
-  "updated_at_utc": "2026-12-15T11:33:45+00:00"
+  "tiktok_id": "6b227bbabed70e7abdd4391d",
+  "updated_at_utc": "2026-12-16T11:53:30+00:00"
  },
  "2026-12-17:C": {
-  "buffer_id": "6b226a0f2991220855a30268",
-  "by_hand": true,
+  "buffer_id": "6b227bbbe04d59e611478ef1",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "8b023aa2e34b7243",
   "due_at_utc": "2026-12-17T15:00:00.000Z",
@@ -1322,21 +1323,22 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:07+00:00"
+  "updated_at_utc": "2026-12-16T11:53:31+00:00"
  },
  "2026-12-17:G": {
-  "buffer_id": "6b21259af7584df732e90529",
-  "by_hand": true,
+  "buffer_id": "6b227bbc5baeb8004f85c3ca",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "260b70b9f33d9f15",
   "due_at_utc": "2026-12-17T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-G.json",
   "post_id": "gr01-more-than-banana",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T00:30:00.000Z",
-  "tiktok_id": "6b21259be5b7d3c7aa64f3d4",
-  "updated_at_utc": "2026-12-15T11:33:47+00:00"
+  "tiktok_id": "6b227bbc41a6a8b0dcfe97d3",
+  "updated_at_utc": "2026-12-16T11:53:32+00:00"
  },
  "2026-12-17:S1": {
   "alt": "New Reel: That's just CHICKEN",
@@ -1443,8 +1445,8 @@
   "updated_at_utc": "2026-12-11T11:22:17+00:00"
  },
  "2026-12-18:B": {
-  "buffer_id": "6b1fd6f4a03b72131f779f0f",
-  "by_hand": true,
+  "buffer_id": "6b227bbf5baeb8004f85c3cd",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "ab8432473f6f555c",
   "due_at_utc": "2026-12-19T03:00:00.000Z",
@@ -1452,14 +1454,14 @@
   "post_id": "v23-grocery-wrapped",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-19T03:00:00.000Z",
-  "tiktok_id": "6b1fd6f564087945c0fcb31f",
-  "updated_at_utc": "2026-12-14T11:45:57+00:00"
+  "tiktok_id": "6b227bbf5baeb8004f85c4ab",
+  "updated_at_utc": "2026-12-16T11:53:35+00:00"
  },
  "2026-12-18:C": {
-  "buffer_id": "6b226a10b300b6f9282b8e1d",
-  "by_hand": true,
+  "buffer_id": "6b227bc0bed70e7abdd43c37",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "db275740334570d1",
   "due_at_utc": "2026-12-18T12:00:00.000Z",
@@ -1468,21 +1470,22 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:08+00:00"
+  "updated_at_utc": "2026-12-16T11:53:36+00:00"
  },
  "2026-12-18:G": {
-  "buffer_id": "6b2125a0bc6befd01e367dab",
-  "by_hand": true,
+  "buffer_id": "6b227bc449baafa0cb89182e",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "07b2daabed00efbd",
   "due_at_utc": "2026-12-19T00:30:00.000Z",
   "manifest": "data/manifests/2026-12-18-G.json",
   "post_id": "gr02-fridge-freezer",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-19T01:30:00.000Z",
-  "tiktok_id": "6b2125a1cd457ad548a529ba",
-  "updated_at_utc": "2026-12-15T11:33:53+00:00"
+  "tiktok_id": "6b227bc4bed70e7abdd43fe1",
+  "updated_at_utc": "2026-12-16T11:53:40+00:00"
  },
  "2026-12-18:S1": {
   "alt": "New Reel: 'Natural' is about ingredients",
@@ -1577,8 +1580,8 @@
   "updated_at_utc": "2026-12-15T11:33:56+00:00"
  },
  "2026-12-18:W": {
-  "buffer_id": "6b1fd6f6aad08345ffcf164a",
-  "by_hand": true,
+  "buffer_id": "6b227bc249baafa0cb8917a6",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "e48c77c4114828e9",
   "due_at_utc": "2026-12-18T15:00:00.000Z",
@@ -1586,10 +1589,10 @@
   "post_id": "wknd-2026-12-19",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T16:00:00.000Z",
-  "tiktok_id": "6b1fd6f748491a1b49a60a1b",
-  "updated_at_utc": "2026-12-14T11:45:59+00:00"
+  "tiktok_id": "6b227bc35baeb8004f85c4af",
+  "updated_at_utc": "2026-12-16T11:53:39+00:00"
  },
  "2026-12-19:A": {
   "buffer_id": "6b1d2781eb81417f3702de3d",
@@ -1604,8 +1607,8 @@
   "updated_at_utc": "2026-12-12T10:52:49+00:00"
  },
  "2026-12-19:B": {
-  "buffer_id": "6b1fd6f8aad08345ffcf16b8",
-  "by_hand": true,
+  "buffer_id": "6b227bc6bed70e7abdd43fe5",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "c7759a9fba54d3ac",
   "due_at_utc": "2026-12-20T03:30:00.000Z",
@@ -1613,14 +1616,14 @@
   "post_id": "f06-tiers-farm-meat",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-20T03:30:00.000Z",
-  "tiktok_id": "6b1fd6f964087945c0fcb38e",
-  "updated_at_utc": "2026-12-14T11:46:01+00:00"
+  "tiktok_id": "6b227bc75baeb8004f85c4b4",
+  "updated_at_utc": "2026-12-16T11:53:43+00:00"
  },
  "2026-12-19:C": {
-  "buffer_id": "6b226a112991220855a30270",
-  "by_hand": true,
+  "buffer_id": "6b227bc85baeb8004f85c4b5",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "d52c4b03bd65ee91",
   "due_at_utc": "2026-12-20T02:00:00.000Z",
@@ -1629,21 +1632,22 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:09+00:00"
+  "updated_at_utc": "2026-12-16T11:53:44+00:00"
  },
  "2026-12-19:G": {
-  "buffer_id": "6b2125a6bc6befd01e367dc6",
-  "by_hand": true,
+  "buffer_id": "6b227bc9bed70e7abdd43fe7",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "f19256153a7777b9",
   "due_at_utc": "2026-12-19T23:00:00.000Z",
   "manifest": "data/manifests/2026-12-19-G.json",
   "post_id": "gr05-counter-or-fridge",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-19T21:30:00.000Z",
-  "tiktok_id": "6b2125a6253ea766a86d3f38",
-  "updated_at_utc": "2026-12-15T11:33:58+00:00"
+  "tiktok_id": "6b227bc9b0e87a7d3af7d4a0",
+  "updated_at_utc": "2026-12-16T11:53:45+00:00"
  },
  "2026-12-19:S1": {
   "alt": "New Reel: A porch isn't outdoors",
@@ -1739,8 +1743,8 @@
   "updated_at_utc": "2026-12-13T11:04:21+00:00"
  },
  "2026-12-20:B": {
-  "buffer_id": "6b1fd6fd64087945c0fcb394",
-  "by_hand": true,
+  "buffer_id": "6b227bcb5baeb8004f85c4b8",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "1e17d566a3544fe8",
   "due_at_utc": "2026-12-21T03:30:00.000Z",
@@ -1748,14 +1752,14 @@
   "post_id": "d05b-five-checks",
   "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-21T03:30:00.000Z",
-  "tiktok_id": "6b1fd6fdaad08345ffcf16c6",
-  "updated_at_utc": "2026-12-14T11:46:05+00:00"
+  "tiktok_id": "6b227bcb49baafa0cb891854",
+  "updated_at_utc": "2026-12-16T11:53:47+00:00"
  },
  "2026-12-20:C": {
-  "buffer_id": "6b226a122991220855a302b9",
-  "by_hand": true,
+  "buffer_id": "6b227bcde04d59e611479c79",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "9616e0a4c6a077d8",
   "due_at_utc": "2026-12-21T02:00:00.000Z",
@@ -1764,21 +1768,22 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:10+00:00"
+  "updated_at_utc": "2026-12-16T11:53:49+00:00"
  },
  "2026-12-20:G": {
-  "buffer_id": "6b2125ac6e47835656ceb16a",
-  "by_hand": true,
+  "buffer_id": "6b227bce49baafa0cb891856",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "75b32aac49cebba3",
   "due_at_utc": "2026-12-20T23:30:00.000Z",
   "manifest": "data/manifests/2026-12-20-G.json",
   "post_id": "gr03-vitamin-c-iron",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-20T13:00:00.000Z",
-  "tiktok_id": "6b2125acbc6befd01e367fc4",
-  "updated_at_utc": "2026-12-15T11:34:05+00:00"
+  "tiktok_id": "6b227bceb0e87a7d3af7d4ee",
+  "updated_at_utc": "2026-12-16T11:53:50+00:00"
  },
  "2026-12-20:S1": {
   "alt": "New Reel: Free-range has no minimum time outside",
@@ -1865,22 +1870,23 @@
   "updated_at_utc": "2026-12-14T11:46:09+00:00"
  },
  "2026-12-21:B": {
-  "buffer_id": "6b1fd70164087945c0fcb3dc",
-  "by_hand": true,
+  "buffer_id": "6b227bcfe04d59e611479c85",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "fa9bbaebde1358b1",
   "due_at_utc": "2026-12-22T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-21-B.json",
   "post_id": "e01-pack-date",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-22T02:00:00.000Z",
-  "tiktok_id": "6b1fd70291fa284d2f18faf6",
-  "updated_at_utc": "2026-12-14T11:46:10+00:00"
+  "tiktok_id": "6b227bd0bed70e7abdd43ff4",
+  "updated_at_utc": "2026-12-16T11:53:52+00:00"
  },
  "2026-12-21:C": {
-  "buffer_id": "6b226a1378083b44cb2b4659",
-  "by_hand": true,
+  "buffer_id": "6b227bd1b0e87a7d3af7d50d",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1acb64c1987cc782",
   "due_at_utc": "2026-12-22T00:00:00.000Z",
@@ -1889,21 +1895,22 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:11+00:00"
+  "updated_at_utc": "2026-12-16T11:53:53+00:00"
  },
  "2026-12-21:G": {
-  "buffer_id": "6b226a1315afc7cfb0ae942c",
-  "by_hand": true,
+  "buffer_id": "6b227bd2e04d59e611479c89",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "4ea9c25a8ecea1a2",
   "due_at_utc": "2026-12-21T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-21-G.json",
   "post_id": "gr06-texas-december",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-21T16:00:00.000Z",
-  "tiktok_id": "6b226a13b300b6f9282b8eda",
-  "updated_at_utc": "2026-12-16T10:38:11+00:00"
+  "tiktok_id": "6b227bd3b0e87a7d3af7d519",
+  "updated_at_utc": "2026-12-16T11:53:55+00:00"
  },
  "2026-12-21:S1": {
   "alt": "New Reel: That 3-digit number is a date",
@@ -2012,22 +2019,23 @@
   "updated_at_utc": "2026-12-15T11:34:15+00:00"
  },
  "2026-12-22:B": {
-  "buffer_id": "6b2125b7e5b7d3c7aa64f8a9",
-  "by_hand": true,
+  "buffer_id": "6b227bd4bed70e7abdd444d2",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "2986496e3f58ceee",
   "due_at_utc": "2026-12-23T01:00:00.000Z",
   "manifest": "data/manifests/2026-12-22-B.json",
   "post_id": "d18b-wtf-pasture-raised",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-23T01:00:00.000Z",
-  "tiktok_id": "6b2125b8bc6befd01e368137",
-  "updated_at_utc": "2026-12-15T11:34:16+00:00"
+  "tiktok_id": "6b227bd541a6a8b0dcfe9ff9",
+  "updated_at_utc": "2026-12-16T11:53:57+00:00"
  },
  "2026-12-22:C": {
-  "buffer_id": "6b226a1449a8613af832de58",
-  "by_hand": true,
+  "buffer_id": "6b227bd6e04d59e61147a04e",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "0812d0dfdbac3e60",
   "due_at_utc": "2026-12-22T21:00:00.000Z",
@@ -2036,7 +2044,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-16T10:38:12+00:00"
+  "updated_at_utc": "2026-12-16T11:53:58+00:00"
  },
  "2026-12-22:S1": {
   "alt": "New Reel: 3 things organic eggs require",
@@ -2109,43 +2117,47 @@
   "updated_at_utc": "2026-12-15T11:34:19+00:00"
  },
  "2026-12-23:A": {
-  "buffer_id": "6b226a160a8d40d498d0a846",
-  "by_hand": true,
+  "buffer_id": "6b227bd8e04d59e61147a090",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "00315a11a0b5661b",
   "due_at_utc": "2026-12-23T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-A.json",
   "post_id": "e02-shell-color",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-24T04:00:00.000Z",
-  "tiktok_id": "6b226a162991220855a302c1",
-  "updated_at_utc": "2026-12-16T10:38:14+00:00"
+  "tiktok_id": "6b227bd9e04d59e61147a092",
+  "updated_at_utc": "2026-12-16T11:54:01+00:00"
  },
  "2026-12-23:B": {
-  "buffer_id": "6b226a1778083b44cb2b465f",
-  "by_hand": true,
+  "buffer_id": "6b227bdd49baafa0cb8918cd",
+  "by_hand": false,
   "channel": "instagram",
   "content_hash": "12dbed034ed4b24f",
   "due_at_utc": "2026-12-24T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-B.json",
   "post_id": "e07-store-it-right",
+  "replaces": null,
   "state": "scheduled",
-  "tiktok_by_hand": true,
+  "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-24T00:00:00.000Z",
-  "tiktok_id": "6b226a170a8d40d498d0a847",
-  "updated_at_utc": "2026-12-16T10:38:16+00:00"
+  "tiktok_id": "6b227bde41a6a8b0dcfea13b",
+  "updated_at_utc": "2026-12-16T11:54:06+00:00"
  },
  "2026-12-23:C": {
-  "buffer_id": "6b226a1878083b44cb2b4660",
-  "by_hand": true,
+  "buffer_id": "6b227bdfb0e87a7d3af7de7d",
+  "by_hand": false,
   "channel": "tiktok",
   "content_hash": "8e3fee38dc0876af",
   "due_at_utc": "2026-12-23T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-C.json",
   "post_id": "c21-spiral-ham-days",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-16T10:38:16+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-16T11:54:07+00:00"
  },
  "2026-12-23:S2": {
   "alt": "Tonight at 6 PM: Store it right, waste less",
