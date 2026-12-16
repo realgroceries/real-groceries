@@ -1244,12 +1244,15 @@
   "content_hash": "0a27b703e321f93e",
   "due_at_utc": "2026-12-16T14:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhAxppNBoV5/",
   "post_id": "x06-fresh-chicken",
-  "state": "scheduled",
+  "sent_at": "2026-12-16T14:05:50.023Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-16T14:00:00.000Z",
   "tiktok_id": "6b212595bc6befd01e367783",
-  "updated_at_utc": "2026-12-15T11:33:41+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7719902254194609421",
+  "updated_at_utc": "2026-12-16T14:27:33+00:00"
  },
  "2026-12-16:V2": {
   "buffer_id": "6b212595f7584df732e902be",

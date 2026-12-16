@@ -2153,3 +2153,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-16T11:54:07+00:00,live,2026-12-23,C,c21-spiral-ham-days,,,revoice_replaced,6b226a1878083b44cb2b4660,,,,,old-voice post removed; new render queued next
 2026-12-16T11:54:07+00:00,live,2026-12-23,C,c21-spiral-ham-days,carousel,smart_tip,scheduled,6b227bdfb0e87a7d3af7de7d,2026-12-23T18:00:00.000Z,,Spiral ham: 3 to 5 days,8e3fee38dc0876af,
 2026-12-16T13:36:37+00:00,live,2026-12-16,S2,story-teaser:g03-gifts-under-20,,,published,6b1fd6efa03b72131f779c48,,https://www.instagram.com/stories/realgroceries/4053441530311892441,,,
+2026-12-16T14:27:33+00:00,live,2026-12-16,V1,x06-fresh-chicken,,,tiktok_published,6b212595bc6befd01e367783,,https://tiktok.com/@realgroceries/video/7719902254194609421,,,
+2026-12-16T14:27:33+00:00,live,2026-12-16,V1,x06-fresh-chicken,,,published,6b212594253ea766a86d3bcf,,https://www.instagram.com/reel/DhAxppNBoV5/,,,
