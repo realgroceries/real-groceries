@@ -1,0 +1,161 @@
+{
+ "key": "2026-12-21:G",
+ "date": "2026-12-21",
+ "slot": "G",
+ "post_id": "gr06-texas-december",
+ "format": "carousel",
+ "series": "farm_price",
+ "topic": "Texas-grown produce available in December (Texas A&M AgriLife produce availability chart)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "local",
+  "say": "What Texas farms grow in December",
+  "screen": "Grown In Texas This December"
+ },
+ "hook_options": [
+  {
+   "style": "local",
+   "say": "What Texas farms grow in December",
+   "screen": "Grown In Texas This December"
+  },
+  {
+   "style": "local",
+   "say": "What Texas farms grow in December",
+   "screen": "Grown In Texas This December"
+  },
+  {
+   "style": "local",
+   "say": "What Texas farms grow in December",
+   "screen": "Grown In Texas This December"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nGrapefruit, oranges, sweet potatoes, broccoli, cabbage, carrots, beets, spinach and turnips are all on the Texas produce availability chart for December.\nFind the Austin farmers markets open this week on our market map. Chart: Texas A&M AgriLife Extension. Food photos are AI images.\n\n#austin #atx #austinfood #farmersmarket",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "mint",
+   "sub": "On the Texas produce chart for December",
+   "items": [
+    {
+     "photo": "grapefruit",
+     "label": "Grapefruit"
+    },
+    {
+     "photo": "orange",
+     "label": "Oranges"
+    },
+    {
+     "photo": "sweet-potatoes-raw",
+     "label": "Sweet potatoes"
+    },
+    {
+     "photo": "broccoli",
+     "label": "Broccoli"
+    },
+    {
+     "photo": "cabbage",
+     "label": "Cabbage"
+    },
+    {
+     "photo": "carrots",
+     "label": "Carrots"
+    },
+    {
+     "photo": "beets",
+     "label": "Beets"
+    },
+    {
+     "photo": "spinach-raw",
+     "label": "Spinach"
+    },
+    {
+     "photo": "turnips",
+     "label": "Turnips"
+    }
+   ],
+   "source": "Texas A&M AgriLife Extension, Texas produce availability chart"
+  },
+  {
+   "type": "food_grid",
+   "bg": "peach",
+   "title": "Also Texas-Grown In December",
+   "sub": "Same chart, December column",
+   "items": [
+    {
+     "photo": "tomatoes",
+     "label": "Tomatoes"
+    },
+    {
+     "photo": "cucumbers",
+     "label": "Cucumbers"
+    },
+    {
+     "photo": "red-bell-pepper",
+     "label": "Bell peppers"
+    },
+    {
+     "photo": "cantaloupe",
+     "label": "Cantaloupes"
+    },
+    {
+     "photo": "honeydew",
+     "label": "Honeydew"
+    },
+    {
+     "photo": "mushrooms",
+     "label": "Mushrooms"
+    },
+    {
+     "photo": "celery",
+     "label": "Celery"
+    },
+    {
+     "photo": "collard-greens",
+     "label": "Greens"
+    },
+    {
+     "photo": "herbs",
+     "label": "Herbs"
+    }
+   ],
+   "source": "Texas A&M AgriLife Extension, Texas produce availability chart"
+  }
+ ],
+ "sources": [
+  {
+   "id": "season",
+   "text": "Produce listed as available from Texas in December",
+   "type": "seasonality",
+   "sources": [
+    {
+     "url": "https://foodsafety.tamu.edu/files/2016/03/English-produce-availability-handout.pdf",
+     "checked": "2026-12-14",
+     "kind": "university_extension",
+     "evidence": "December column: Beets, Broccoli, Cabbage, Cantaloupes, Carrots, Celery, Cucumbers, Grapefruit, Greens, Herbs, Honeydew, Mushrooms, Oranges, Bell peppers, Spinach, Squash, Sweet potatoes, Tomatoes, Turnips. Footer: \"Great Texas vegetables and fruit are available all year long.\" Texas A&M AgriLife Extension Service."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/G/gr06-texas-december-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/G/gr06-texas-december-02.jpg"
+ ],
+ "due_at_utc": "2026-12-21T21:00:00.000Z",
+ "content_hash": "4ea9c25a8ecea1a2",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/G/gr06-texas-december-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/G/gr06-texas-december-02.jpg"
+  ]
+ }
+}

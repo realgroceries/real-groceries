@@ -1,0 +1,104 @@
+{
+ "key": "2026-12-23:C",
+ "date": "2026-12-23",
+ "slot": "C",
+ "post_id": "c21-spiral-ham-days",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "How long spiral ham lasts in the fridge",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "Spiral ham: 3 to 5 days in the fridge.",
+  "screen": "Spiral ham: 3 to 5 days"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Spiral ham: 3 to 5 days in the fridge.",
+   "screen": "Spiral ham: 3 to 5 days"
+  },
+  {
+   "style": "question",
+   "say": "How long is the leftover ham good for?",
+   "screen": "How long is leftover ham good?"
+  },
+  {
+   "style": "local",
+   "say": "Bought a spiral ham for Christmas? Read this.",
+   "screen": "Bought a spiral ham?"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFoodSafety.gov cold storage chart: cooked store-wrapped spiral, sliced or half ham 3 to 5 days in the fridge, whole 1 week, 1 to 2 months frozen.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "How long spiral ham lasts in the fridge"
+  },
+  {
+   "type": "text",
+   "title": "Spiral or sliced: 3 to 5 days",
+   "body": "A spiral, sliced or half ham keeps three to five days in the fridge."
+  },
+  {
+   "type": "text",
+   "title": "Whole cooked ham: 1 week",
+   "body": "A whole one keeps a week."
+  },
+  {
+   "type": "text",
+   "title": "Freezer: 1 to 2 months",
+   "body": "Freeze it and it's best within one to two months.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Ham fridge and freezer times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (fridge / freezer): ham, cooked, store-wrapped, slices, half or spiral cut 3 to 5 days / 1 to 2 months; cooked store-wrapped whole 1 week / 1 to 2 months; fully cooked, vacuum sealed at plant, unopened 2 weeks or use-by / 1 to 2 months; fresh uncured uncooked 3 to 5 days / 6 months; cooked meat or poultry 3 to 4 days / 2 to 6 months; eggnog homemade 2 to 4 days / do not freeze; eggnog commercial 3 to 5 days / 6 months. Freezer times are for quality. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-05.jpg"
+ ],
+ "due_at_utc": "2026-12-23T18:00:00.000Z",
+ "content_hash": "8e3fee38dc0876af",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-05.jpg"
+  ]
+ }
+}
