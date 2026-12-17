@@ -1363,13 +1363,15 @@
   "content_hash": "260b70b9f33d9f15",
   "due_at_utc": "2026-12-17T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-G.json",
+  "permalink": "https://www.instagram.com/p/DhDrzUwiayj/",
   "post_id": "gr01-more-than-banana",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-17T17:14:32.231Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T00:30:00.000Z",
   "tiktok_id": "6b227bbc41a6a8b0dcfe97d3",
-  "updated_at_utc": "2026-12-16T11:53:32+00:00"
+  "updated_at_utc": "2026-12-17T17:16:06+00:00"
  },
  "2026-12-17:S1": {
   "alt": "New Reel: That's just CHICKEN",
@@ -1452,9 +1454,11 @@
   "content_hash": "0fea41b0241f0ca5",
   "due_at_utc": "2026-12-17T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7720320829812116749",
   "post_id": "x13-pork-roast-rest",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-15T11:33:50+00:00"
+  "sent_at": "2026-12-17T17:08:51.269Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-17T17:16:06+00:00"
  },
  "2026-12-17:V4": {
   "buffer_id": "6b21259ecd457ad548a5283f",
