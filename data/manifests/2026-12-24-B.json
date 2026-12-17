@@ -1,0 +1,107 @@
+{
+ "key": "2026-12-24:B",
+ "date": "2026-12-24",
+ "slot": "B",
+ "post_id": "e03-natural-carousel",
+ "format": "carousel",
+ "series": "evergreen",
+ "topic": "'Natural' label",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "question",
+  "say": "What does 'natural' mean on meat?",
+  "screen": "What does 'natural' mean on meat?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "What does 'natural' mean on meat?",
+   "screen": "What does 'natural' mean on meat?"
+  },
+  {
+   "style": "myth",
+   "say": "'Natural' says less than you think",
+   "screen": "'Natural' says less than you think"
+  },
+  {
+   "style": "number",
+   "say": "3 things 'natural' means on meat",
+   "screen": "3 things 'natural' means on meat"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\n'Natural' on meat and poultry: no artificial ingredient or added color, minimally processed (USDA FSIS).\n\nSave for your next meat run.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Save for your next meat run.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "USDA FSIS definition"
+  },
+  {
+   "type": "list",
+   "title": "'Natural' means",
+   "items": [
+    {
+     "text": "No artificial ingredients"
+    },
+    {
+     "text": "No added color"
+    },
+    {
+     "text": "Minimally processed"
+    }
+   ],
+   "source": "USDA FSIS meat and poultry labeling terms"
+  },
+  {
+   "type": "text",
+   "title": "For raising practices",
+   "body": "Look for a separate claim like grass-fed or free-range, ideally with a certifier."
+  },
+  {
+   "type": "cta",
+   "title": "Save for your next meat run",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "nat",
+   "text": "natural definition",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-04.jpg"
+ ],
+ "due_at_utc": "2026-12-24T19:00:00.000Z",
+ "content_hash": "5436e56394c73448",
+ "swapped_from": "d08b-farm-eggs-details",
+ "swap_reason": "open verification gap: Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting; open verification gap: Confirm from each farm's own page how its hens are raised so the comparison is like for like; rich: price evidence is 22 days old (max 7); shirt: price evidence is 22 days old (max 7); heb: price evidence is 22 days old (max 7)",
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/B/e03-natural-carousel-04.jpg"
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "key": "2026-12-24:C",
+ "date": "2026-12-24",
+ "slot": "C",
+ "post_id": "c22-eggnog",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Homemade eggnog: how long it lasts and the egg rule",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "Homemade eggnog lasts 2 to 4 days.",
+  "screen": "Homemade eggnog: 2-4 days"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Homemade eggnog lasts 2 to 4 days.",
+   "screen": "Homemade eggnog: 2-4 days"
+  },
+  {
+   "style": "question",
+   "say": "Making eggnog from scratch this year?",
+   "screen": "Making eggnog from scratch?"
+  },
+  {
+   "style": "warning",
+   "say": "Don't freeze homemade eggnog.",
+   "screen": "Don't freeze homemade eggnog"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS and FoodSafety.gov: use pasteurized eggs for raw-egg recipes or cook the egg mixture to 160\u00b0F; homemade eggnog keeps 2 to 4 days in the fridge and shouldn't be frozen.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Homemade eggnog: how long it lasts and the egg rule"
+  },
+  {
+   "type": "text",
+   "title": "Raw-egg recipe?: Use pasteurized eggs",
+   "body": "If the recipe uses raw eggs, use pasteurized eggs."
+  },
+  {
+   "type": "text",
+   "title": "Or cook it: Egg mix to 160\u00b0F"
+  },
+  {
+   "type": "text",
+   "title": "Fridge: 2 to 4 days",
+   "body": "Then it keeps two to four days. Don't freeze it.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Pasteurized eggs or 160F; homemade eggnog 2-4 days",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "FSIS shell eggs: use pasteurized eggs or egg products for recipes that call for raw or undercooked eggs; egg mixtures are safe at 160\u00b0F. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-05.jpg"
+ ],
+ "due_at_utc": "2026-12-24T15:00:00.000Z",
+ "content_hash": "1f7e25d29ff7142f",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-05.jpg"
+  ]
+ }
+}

@@ -75,3 +75,20 @@
 {"at": "2026-12-16T11:52:35+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V2. Add clips in content/clips/."}
 {"at": "2026-12-16T11:52:36+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V3. Add clips in content/clips/."}
 {"at": "2026-12-16T11:52:37+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V4. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:27+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-19:V4. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:29+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-20:V3. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:31+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-20:V4. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:33+00:00", "level": "info", "title": "Grid slot empty", "body": "No verified grid post left for 2026-12-22:G. Add posts in content/grids/."}
+{"at": "2026-12-17T10:29:34+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-22:V3. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:36+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-22:V4. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:37+00:00", "level": "info", "title": "Grid slot empty", "body": "No verified grid post left for 2026-12-23:G. Add posts in content/grids/."}
+{"at": "2026-12-17T10:29:39+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V1. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:40+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V2. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:41+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V3. Add clips in content/clips/."}
+{"at": "2026-12-17T10:29:42+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-23:V4. Add clips in content/clips/."}
+{"at": "2026-12-17T10:30:44+00:00", "level": "info", "title": "Swapped to evergreen", "body": "d08b-farm-eggs-details failed verification for 2026-12-24:B: open verification gap: Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting; open verification gap: Confirm from each farm's own page how its hens are raised so the comparison is like for like; rich: price evidence is 22 days old (max 7); shirt: price evidence is 22 days old (max 7); heb: price evidence is 22 days old (max 7)"}
+{"at": "2026-12-17T10:30:45+00:00", "level": "warning", "title": "Evergreen queue low", "body": "Only 1 verified evergreen posts remain (min 4). Add more in content/evergreen/."}
+{"at": "2026-12-17T10:30:46+00:00", "level": "info", "title": "Grid slot empty", "body": "No verified grid post left for 2026-12-24:G. Add posts in content/grids/."}
+{"at": "2026-12-17T10:31:09+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-24:V2. Add clips in content/clips/."}
+{"at": "2026-12-17T10:31:11+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-24:V3. Add clips in content/clips/."}
+{"at": "2026-12-17T10:31:12+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-24:V4. Add clips in content/clips/."}
