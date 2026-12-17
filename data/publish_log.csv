@@ -2306,3 +2306,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-17T10:32:10+00:00,live,2026-12-24,C,c22-eggnog,carousel,smart_tip,scheduled,6b23ba2a045197249059e6f9,2026-12-24T15:00:00.000Z,,Homemade eggnog: 2-4 days,1f7e25d29ff7142f,
 2026-12-17T10:32:10+00:00,live,2026-12-24,V1,x18-free-range,reel,label_breakdown,scheduled,6b23ba2ae686150189d6b318,2026-12-24T23:00:00.000Z,,Free-range has no outdoor minimum,5463dd1438643254,
 2026-12-17T10:32:11+00:00,live,2026-12-24,V1,x18-free-range,,,tiktok_scheduled,6b23ba2be686150189d6b358,2026-12-24T23:00:00.000Z,,,,
+2026-12-17T13:38:15+00:00,live,2026-12-17,S2,story-teaser:v16-inside-gatorade,,,published,6b1bdce7e028284d39984bfc,,https://www.instagram.com/stories/realgroceries/4054167046951010673,,,
