@@ -1305,9 +1305,11 @@
   "content_hash": "122238258a3cd97c",
   "due_at_utc": "2026-12-17T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-16-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7720087337069251871",
   "post_id": "x10-counter-thaw",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-15T11:33:43+00:00"
+  "sent_at": "2026-12-17T02:02:51.516Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-17T02:21:27+00:00"
  },
  "2026-12-17:A": {
   "buffer_id": "6b1a8d0f17557ea6e9728f2b",
