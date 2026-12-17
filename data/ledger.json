@@ -1318,11 +1318,13 @@
   "content_hash": "ff8d6a802622b43e",
   "due_at_utc": "2026-12-17T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-A.json",
+  "permalink": "https://www.instagram.com/reel/DhDeOHopeMz/",
   "post_id": "f02-just-labels-hormones-gluten",
-  "state": "scheduled",
+  "sent_at": "2026-12-17T15:16:17.902Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-17T19:00:00.000Z",
   "tiktok_id": "6b1a8d0f087961fbf2a7aa75",
-  "updated_at_utc": "2026-12-10T11:29:19+00:00"
+  "updated_at_utc": "2026-12-17T15:21:42+00:00"
  },
  "2026-12-17:B": {
   "buffer_id": "6b227bba5baeb8004f85c33b",
@@ -1346,11 +1348,13 @@
   "content_hash": "8b023aa2e34b7243",
   "due_at_utc": "2026-12-17T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7720288469418773774",
   "post_id": "c15-stuffing-inside",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-17T15:04:11.180Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-17T10:31:55+00:00"
+  "updated_at_utc": "2026-12-17T15:21:42+00:00"
  },
  "2026-12-17:G": {
   "buffer_id": "6b227bbc5baeb8004f85c3ca",
@@ -1372,14 +1376,16 @@
   "buffer_id": "6b1bdce7829a22c579ac37eb",
   "due_at_utc": "2026-12-17T15:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4054220805664421010",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:f02-just-labels-hormones-gluten",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-17T15:20:13.757Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-17/S1/story-reel-f02-just-labels-hormones-gluten.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-17/S1/story-reel-f02-just-labels-hormones-gluten.jpg",
-  "updated_at_utc": "2026-12-11T11:22:15+00:00"
+  "updated_at_utc": "2026-12-17T15:21:43+00:00"
  },
  "2026-12-17:S2": {
   "alt": "Tonight at 1 PM: What's actually inside a Gatorade?",
