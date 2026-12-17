@@ -1431,12 +1431,15 @@
   "content_hash": "7be47fcb2dfad882",
   "due_at_utc": "2026-12-17T23:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhEUHSqByrE/",
   "post_id": "x08-no-antibiotics",
-  "state": "scheduled",
+  "sent_at": "2026-12-17T23:05:25.550Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-17T23:00:00.000Z",
   "tiktok_id": "6b21259ce5b7d3c7aa64f3d8",
-  "updated_at_utc": "2026-12-15T11:33:48+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7720412196005612813",
+  "updated_at_utc": "2026-12-17T23:06:26+00:00"
  },
  "2026-12-17:V2": {
   "buffer_id": "6b21259d6e47835656ceac84",
