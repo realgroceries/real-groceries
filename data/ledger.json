@@ -1240,14 +1240,16 @@
   "buffer_id": "6b1fd6f0aad08345ffcf10ff",
   "due_at_utc": "2026-12-17T00:10:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4053762844793255150",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:g03-gifts-under-20",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-17T00:10:17.168Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-16/S3/story-new-g03-gifts-under-20.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-16/S3/story-new-g03-gifts-under-20.jpg",
-  "updated_at_utc": "2026-12-14T11:45:52+00:00"
+  "updated_at_utc": "2026-12-17T01:36:55+00:00"
  },
  "2026-12-16:V1": {
   "buffer_id": "6b212594253ea766a86d3bcf",
