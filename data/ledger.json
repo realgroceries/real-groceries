@@ -1449,12 +1449,15 @@
   "content_hash": "6e8b796d449169c4",
   "due_at_utc": "2026-12-18T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-17-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhEoofGKocG/",
   "post_id": "x12-reheat-store-ham",
-  "state": "scheduled",
+  "sent_at": "2026-12-18T02:04:12.264Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T02:00:00.000Z",
   "tiktok_id": "6b21259d6e47835656ceac85",
-  "updated_at_utc": "2026-12-15T11:33:49+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7720458582373797133",
+  "updated_at_utc": "2026-12-18T02:22:21+00:00"
  },
  "2026-12-17:V3": {
   "buffer_id": "6b21259ee5b7d3c7aa64f3de",
