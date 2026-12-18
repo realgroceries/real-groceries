@@ -1550,14 +1550,16 @@
   "buffer_id": "6b1d277ff30f22d706be78b6",
   "due_at_utc": "2026-12-18T12:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4054854981005912301",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:d06a-natural-label",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-18T12:20:14.753Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-18/S1/story-reel-d06a-natural-label.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-18/S1/story-reel-d06a-natural-label.jpg",
-  "updated_at_utc": "2026-12-12T10:52:47+00:00"
+  "updated_at_utc": "2026-12-18T13:33:12+00:00"
  },
  "2026-12-18:S2": {
   "alt": "Tonight at 9 PM: Your 2026 grocery bill, wrapped",

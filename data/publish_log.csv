@@ -2460,3 +2460,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-18T10:31:15+00:00,live,2026-12-25,V1,x22-pack-date,,,tiktok_scheduled,6b250b73d38ef6b53932eda0,2026-12-25T18:00:00.000Z,,,,
 2026-12-18T12:14:37+00:00,live,2026-12-18,A,d06a-natural-label,,,published,6b1bdce8baead1aa1bff965e,,https://www.instagram.com/reel/DhFt6BbSm5P/,,,
 2026-12-18T12:14:38+00:00,live,2026-12-18,C,c16-after-thawing,,,published,6b250b6247b7af4606795000,,https://tiktok.com/@realgroceries/video/7720612621501598989,,,
+2026-12-18T13:33:12+00:00,live,2026-12-18,S1,story-reel:d06a-natural-label,,,published,6b1d277ff30f22d706be78b6,,https://www.instagram.com/stories/realgroceries/4054854981005912301,,,
