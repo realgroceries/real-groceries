@@ -1615,12 +1615,15 @@
   "content_hash": "d17cfc7ba4c6950b",
   "due_at_utc": "2026-12-18T22:00:00.000Z",
   "manifest": "data/manifests/2026-12-18-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhGyQtpgAeG/",
   "post_id": "x15-eggnog",
-  "state": "scheduled",
+  "sent_at": "2026-12-18T22:07:38.994Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T22:00:00.000Z",
   "tiktok_id": "6b2125a3f7584df732e90661",
-  "updated_at_utc": "2026-12-15T11:33:55+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7720768014399900942",
+  "updated_at_utc": "2026-12-18T22:08:58+00:00"
  },
  "2026-12-18:V3": {
   "buffer_id": "6b2125a46e47835656ceafb1",
