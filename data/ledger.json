@@ -1650,13 +1650,15 @@
   "content_hash": "e48c77c4114828e9",
   "due_at_utc": "2026-12-18T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-18-W.json",
+  "permalink": "https://www.instagram.com/p/DhGCdBWGzKd/",
   "post_id": "wknd-2026-12-19",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-18T15:09:59.757Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-18T16:00:00.000Z",
   "tiktok_id": "6b227bc35baeb8004f85c4af",
-  "updated_at_utc": "2026-12-16T11:53:39+00:00"
+  "updated_at_utc": "2026-12-18T15:20:41+00:00"
  },
  "2026-12-19:A": {
   "buffer_id": "6b1d2781eb81417f3702de3d",
