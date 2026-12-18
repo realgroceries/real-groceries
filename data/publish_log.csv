@@ -2458,3 +2458,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-18T10:31:15+00:00,live,2026-12-25,C,c23-two-hours-shallow,carousel,smart_tip,scheduled,6b250b73d38ef6b53932ed9f,2026-12-25T12:00:00.000Z,,"2 hours, then the fridge",e35ffdae50deadae,
 2026-12-18T10:31:15+00:00,live,2026-12-25,V1,x22-pack-date,reel,smart_tip,scheduled,6b250b73ca3630c14d77f86b,2026-12-25T18:00:00.000Z,,Read the 3-digit pack date on an egg carton,cc76a44cb4cf1723,
 2026-12-18T10:31:15+00:00,live,2026-12-25,V1,x22-pack-date,,,tiktok_scheduled,6b250b73d38ef6b53932eda0,2026-12-25T18:00:00.000Z,,,,
+2026-12-18T12:14:37+00:00,live,2026-12-18,A,d06a-natural-label,,,published,6b1bdce8baead1aa1bff965e,,https://www.instagram.com/reel/DhFt6BbSm5P/,,,
+2026-12-18T12:14:38+00:00,live,2026-12-18,C,c16-after-thawing,,,published,6b250b6247b7af4606795000,,https://tiktok.com/@realgroceries/video/7720612621501598989,,,
