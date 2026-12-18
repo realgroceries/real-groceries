@@ -1,0 +1,140 @@
+{
+ "key": "2026-12-25:A",
+ "date": "2026-12-25",
+ "slot": "A",
+ "post_id": "v24-eggs-down-beef-flat",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "2026 in grocery prices: eggs fell 15%, ground beef barely moved (BLS averages)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "say": "Eggs got cheaper this year. Beef didn't.",
+  "screen": "Eggs got cheaper. Beef didn't."
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "Eggs got cheaper this year. Beef didn't.",
+   "screen": "Eggs got cheaper. Beef didn't."
+  },
+  {
+   "style": "number",
+   "say": "Eggs: down 41 cents a dozen in 2026.",
+   "screen": "Eggs: down 41\u00a2 a dozen"
+  },
+  {
+   "style": "question",
+   "say": "Did groceries get cheaper this year?",
+   "screen": "Did groceries get cheaper?"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:\n\nEggs, grade A large: $2.71 to $2.30 a dozen (down 15%)\nGround beef, 100% beef: $6.69 to $6.76 a pound (up 1%)\n\nThese are national averages, not Austin shelf prices.\n\nWhich price did you notice most this year?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: BLS average price data via FRED (series APU0000708111 and APU0000703112), updated Dec 10, 2026.",
+ "cta": "Which price did you notice most this year?",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "US average prices, Dec 2025 vs Nov 2026"
+  },
+  {
+   "visual": "bars",
+   "screen": "Eggs, a dozen",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 2.71
+    },
+    {
+     "label": "Nov 2026",
+     "value": 2.3,
+     "hi": true
+    }
+   ],
+   "source": "BLS average price, grade A large eggs, US city average (FRED)",
+   "say": "Okay so... eggs actually got cheaper this year. Two seventy-one a dozen last December... two thirty now."
+  },
+  {
+   "visual": "bars",
+   "screen": "Ground beef, a pound",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 6.69
+    },
+    {
+     "label": "Nov 2026",
+     "value": 6.76,
+     "hi": true
+    }
+   ],
+   "source": "BLS average price, ground beef 100% beef, US city average (FRED)",
+   "say": "Ground beef? Six sixty-nine... to six seventy-six. It barely moved."
+  },
+  {
+   "visual": "cta",
+   "screen": "Which one did you feel?",
+   "sub": "Eggs or beef?",
+   "say": "So which one did you actually feel this year?"
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "eggs",
+   "text": "US average grade A large eggs $2.712 Dec 2025, $2.301 Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-13",
+     "kind": "government_data",
+     "evidence": "BLS average price, eggs, grade A large, per dozen, US city average (via FRED, updated 2026-12-10): Dec 2025 2.712, Feb 2026 2.500, Apr 2.250, Jun 2.141, Aug 2.272, Oct 2.320, Nov 2.301."
+    }
+   ]
+  },
+  {
+   "id": "beef",
+   "text": "US average ground beef $6.687/lb Dec 2025, $6.761/lb Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
+     "checked": "2026-12-13",
+     "kind": "government_data",
+     "evidence": "BLS average price, ground beef, 100% beef, per lb, US city average (via FRED, updated 2026-12-10): Dec 2025 6.687, Jun 2026 6.825, Aug 6.923, Nov 6.761."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/A/v24-eggs-down-beef-flat-elOF8ayc-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-25T12:00:00.000Z",
+ "content_hash": "bde555d332ab2d5c",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/A/v24-eggs-down-beef-flat-elOF8ayc-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/A/cover.jpg",
+  "seconds": 21.4,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "OF8aycveTXJGiYWzf5IN",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:932135"
+  },
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m4"
+ }
+}

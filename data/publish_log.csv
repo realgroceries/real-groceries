@@ -2322,3 +2322,139 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-18T02:22:21+00:00,live,2026-12-17,V2,x12-reheat-store-ham,,,tiktok_published,6b21259d6e47835656ceac85,,https://tiktok.com/@realgroceries/video/7720458582373797133,,,
 2026-12-18T02:22:21+00:00,live,2026-12-17,V2,x12-reheat-store-ham,,,published,6b21259d6e47835656ceac84,,https://www.instagram.com/reel/DhEoofGKocG/,,,
 2026-12-18T04:24:53+00:00,live,2026-12-17,B,v16-inside-gatorade,,,tiktok_published,6b227bbabed70e7abdd4391d,,https://tiktok.com/@realgroceries/video/7720489165195840799,,,
+2026-12-18T10:28:46+00:00,live,2026-12-18,C,c16-after-thawing,,,revoice_marked,6b23ba1c4cc6ddc72e1591e4,,,,,calendar now has c16-after-thawing (slides changed)
+2026-12-18T10:28:49+00:00,live,2026-12-19,C,c17-egg-prices-2026,,,revoice_marked,6b23ba1e85b585f30fe89243,,,,,calendar now has c17-egg-prices-2026 (slides changed)
+2026-12-18T10:28:53+00:00,live,2026-12-20,C,c18-no-counter-thaw,,,revoice_marked,6b23ba1f4cc6ddc72e159412,,,,,calendar now has c18-no-counter-thaw (slides changed)
+2026-12-18T10:28:56+00:00,live,2026-12-21,C,c19-reheat-ham,,,revoice_marked,6b23ba218bfaf74cf5a8a29f,,,,,calendar now has c19-reheat-ham (slides changed)
+2026-12-18T10:28:59+00:00,live,2026-12-22,C,c20-fresh-ham-roast,,,revoice_marked,6b23ba23950f1e1630962108,,,,,calendar now has c20-fresh-ham-roast (slides changed)
+2026-12-18T10:29:03+00:00,live,2026-12-23,C,c21-spiral-ham-days,,,revoice_marked,6b23ba258bfaf74cf5a8a739,,,,,calendar now has c21-spiral-ham-days (slides changed)
+2026-12-18T10:29:05+00:00,live,2026-12-24,C,c22-eggnog,,,revoice_marked,6b23ba2a045197249059e6f9,,,,,calendar now has c22-eggnog (slides changed)
+2026-12-18T10:29:06+00:00,live,2026-12-18,A,d06a-natural-label,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,prepared,,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-18T10:29:06+00:00,live,2026-12-18,W,wknd-2026-12-19,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,G,gr02-fridge-freezer,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,V1,x14-spiral-ham-days,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,V2,x15-eggnog,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,V3,x19-pasture-raised,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-18,V4,x21-brown-vs-white,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-19,A,e06-organic-porch,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:06+00:00,live,2026-12-19,B,f06-tiers-farm-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:07+00:00,live,2026-12-19,C,c17-egg-prices-2026,carousel,smart_tip,prepared,,2026-12-20T02:00:00.000Z,,Eggs: down 29.5%,d52c4b03bd65ee91,
+2026-12-18T10:29:07+00:00,live,2026-12-19,G,gr05-counter-or-fridge,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:07+00:00,live,2026-12-19,V1,x11-leftovers-four-days,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:07+00:00,live,2026-12-19,V2,x16-gravy-boil,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:07+00:00,live,2026-12-19,V3,x30-use-by,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:08+00:00,live,2026-12-19,V4,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:09+00:00,live,2026-12-20,A,d03a-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:09+00:00,live,2026-12-20,B,d05b-five-checks,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:09+00:00,live,2026-12-20,C,c18-no-counter-thaw,carousel,smart_tip,prepared,,2026-12-21T02:00:00.000Z,,Counter thawing isn't safe,9616e0a4c6a077d8,
+2026-12-18T10:29:09+00:00,live,2026-12-20,G,gr03-vitamin-c-iron,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:09+00:00,live,2026-12-20,V1,x25-eggs-down-2026,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:09+00:00,live,2026-12-20,V2,x26-freezer-quality,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:10+00:00,live,2026-12-20,V3,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:11+00:00,live,2026-12-20,V4,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:12+00:00,live,2026-12-21,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:12+00:00,live,2026-12-21,B,e01-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,prepared,,2026-12-22T00:00:00.000Z,,Cooked ham: 140°F,1acb64c1987cc782,
+2026-12-18T10:29:13+00:00,live,2026-12-21,G,gr06-texas-december,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-21,V2,x24-gatorade-sugar,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-21,V3,x27-eggs-weeks,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-22,A,d05a-organic-eggs,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:13+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:14+00:00,live,2026-12-22,C,c20-fresh-ham-roast,carousel,smart_tip,prepared,,2026-12-22T21:00:00.000Z,,145°F + 3 minute rest,0812d0dfdbac3e60,
+2026-12-18T10:29:14+00:00,live,2026-12-22,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-18T10:29:14+00:00,live,2026-12-22,G,,,,no_post,,,,,,no verified grid post free
+2026-12-18T10:29:14+00:00,live,2026-12-22,V1,x23-natural-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:14+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:15+00:00,live,2026-12-22,V3,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:16+00:00,live,2026-12-22,V4,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:17+00:00,live,2026-12-23,A,e02-shell-color,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:17+00:00,live,2026-12-23,B,e07-store-it-right,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:18+00:00,live,2026-12-23,C,c21-spiral-ham-days,carousel,smart_tip,prepared,,2026-12-23T18:00:00.000Z,,Spiral ham: 3 to 5 days,8e3fee38dc0876af,
+2026-12-18T10:29:18+00:00,live,2026-12-23,G,,,,no_post,,,,,,no verified grid post free
+2026-12-18T10:29:19+00:00,live,2026-12-23,V1,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:21+00:00,live,2026-12-23,V2,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:22+00:00,live,2026-12-23,V3,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:23+00:00,live,2026-12-23,V4,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:25+00:00,live,2026-12-24,A,f04-just-labels-turkey-apples-salmon,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:25+00:00,live,2026-12-24,B,e03-natural-carousel,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:25+00:00,live,2026-12-24,C,c22-eggnog,carousel,smart_tip,prepared,,2026-12-24T15:00:00.000Z,,Homemade eggnog: 2-4 days,1f7e25d29ff7142f,
+2026-12-18T10:29:25+00:00,live,2026-12-24,G,,,,no_post,,,,,,no verified grid post free
+2026-12-18T10:29:26+00:00,live,2026-12-24,V1,x18-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-18T10:29:27+00:00,live,2026-12-24,V2,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:28+00:00,live,2026-12-24,V3,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:29+00:00,live,2026-12-24,V4,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:29:50+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,reel,smart_tip,prepared,,2026-12-25T12:00:00.000Z,,Eggs got cheaper. Beef didn't.,bde555d332ab2d5c,
+2026-12-18T10:29:51+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,carousel,smart_tip,prepared,,2026-12-26T03:00:00.000Z,,Spiral ham: 3 to 5 days,dc5fb30a0026f6c2,
+2026-12-18T10:29:51+00:00,live,2026-12-25,C,c23-two-hours-shallow,carousel,smart_tip,prepared,,2026-12-25T12:00:00.000Z,,"2 hours, then the fridge",e35ffdae50deadae,
+2026-12-18T10:29:51+00:00,live,2026-12-25,W,,,,no_post,,,,,,not enough fresh market-map spots
+2026-12-18T10:29:51+00:00,live,2026-12-25,G,,,,no_post,,,,,,no verified grid post free
+2026-12-18T10:30:14+00:00,live,2026-12-25,V1,x22-pack-date,reel,smart_tip,prepared,,2026-12-25T18:00:00.000Z,,Read the 3-digit pack date on an egg carton,cc76a44cb4cf1723,
+2026-12-18T10:30:15+00:00,live,2026-12-25,V2,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:30:16+00:00,live,2026-12-25,V3,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:30:17+00:00,live,2026-12-25,V4,,,,no_post,,,,,,no verified clip free
+2026-12-18T10:30:18+00:00,live,2026-12-25,S1,story-reel:v24-eggs-down-beef-flat,story,,prepared,,2026-12-25T12:20:00.000Z,,,,
+2026-12-18T10:30:18+00:00,live,2026-12-25,S2,story-teaser:v26-store-christmas-leftovers,story,,prepared,,2026-12-25T13:30:00.000Z,,,,
+2026-12-18T10:30:18+00:00,live,2026-12-25,S3,story-new:v26-store-christmas-leftovers,story,,prepared,,2026-12-26T03:10:00.000Z,,,,
+2026-12-18T10:30:57+00:00,live,2026-12-18,A,d06a-natural-label,,,skip_duplicate,6b1bdce8baead1aa1bff965e,,,,,already in Buffer
+2026-12-18T10:30:57+00:00,live,2026-12-18,B,v23-grocery-wrapped,,,skip_duplicate,6b227bbf5baeb8004f85c3cd,,,,,already in Buffer
+2026-12-18T10:30:58+00:00,live,2026-12-18,C,c16-after-thawing,,,revoice_replaced,6b23ba1c4cc6ddc72e1591e4,,,,,old-voice post removed; new render queued next
+2026-12-18T10:30:58+00:00,live,2026-12-18,C,c16-after-thawing,carousel,smart_tip,scheduled,6b250b6247b7af4606795000,2026-12-18T12:00:00.000Z,,Thawed: 1 to 2 days,db275740334570d1,
+2026-12-18T10:30:58+00:00,live,2026-12-18,W,wknd-2026-12-19,,,skip_duplicate,6b227bc249baafa0cb8917a6,,,,,already in Buffer
+2026-12-18T10:30:58+00:00,live,2026-12-18,G,gr02-fridge-freezer,,,skip_duplicate,6b227bc449baafa0cb89182e,,,,,already in Buffer
+2026-12-18T10:30:58+00:00,live,2026-12-18,V1,x14-spiral-ham-days,,,skip_duplicate,6b2125a1e5b7d3c7aa64f506,,,,,already in Buffer
+2026-12-18T10:30:58+00:00,live,2026-12-18,V2,x15-eggnog,,,skip_duplicate,6b2125a2bc6befd01e367dac,,,,,already in Buffer
+2026-12-18T10:30:58+00:00,live,2026-12-18,V3,x19-pasture-raised,,,skip_duplicate,6b2125a46e47835656ceafb1,,,,,already in Buffer
+2026-12-18T10:30:58+00:00,live,2026-12-18,V4,x21-brown-vs-white,,,skip_duplicate,6b2125a4cd457ad548a52a16,,,,,already in Buffer
+2026-12-18T10:31:00+00:00,live,2026-12-19,A,e06-organic-porch,,,skip_duplicate,6b1d2781eb81417f3702de3d,,,,,already in Buffer
+2026-12-18T10:31:00+00:00,live,2026-12-19,B,f06-tiers-farm-meat,,,skip_duplicate,6b227bc6bed70e7abdd43fe5,,,,,already in Buffer
+2026-12-18T10:31:02+00:00,live,2026-12-19,C,c17-egg-prices-2026,,,revoice_replaced,6b23ba1e85b585f30fe89243,,,,,old-voice post removed; new render queued next
+2026-12-18T10:31:03+00:00,live,2026-12-19,C,c17-egg-prices-2026,carousel,smart_tip,scheduled,6b250b6747b7af46067951fd,2026-12-20T02:00:00.000Z,,Eggs: down 29.5%,d52c4b03bd65ee91,
+2026-12-18T10:31:03+00:00,live,2026-12-19,G,gr05-counter-or-fridge,,,skip_duplicate,6b227bc9bed70e7abdd43fe7,,,,,already in Buffer
+2026-12-18T10:31:03+00:00,live,2026-12-19,V1,x11-leftovers-four-days,,,skip_duplicate,6b2125a7bc6befd01e367dcb,,,,,already in Buffer
+2026-12-18T10:31:03+00:00,live,2026-12-19,V2,x16-gravy-boil,,,skip_duplicate,6b2125a96e47835656ceb017,,,,,already in Buffer
+2026-12-18T10:31:03+00:00,live,2026-12-19,V3,x30-use-by,,,skip_duplicate,6b2125aabc6befd01e367f9d,,,,,already in Buffer
+2026-12-18T10:31:03+00:00,live,2026-12-20,A,d03a-free-range,,,skip_duplicate,6b1e7bb44e5641fbccb86f4b,,,,,already in Buffer
+2026-12-18T10:31:03+00:00,live,2026-12-20,B,d05b-five-checks,,,skip_duplicate,6b227bcb5baeb8004f85c4b8,,,,,already in Buffer
+2026-12-18T10:31:04+00:00,live,2026-12-20,C,c18-no-counter-thaw,,,revoice_replaced,6b23ba1f4cc6ddc72e159412,,,,,old-voice post removed; new render queued next
+2026-12-18T10:31:05+00:00,live,2026-12-20,C,c18-no-counter-thaw,carousel,smart_tip,scheduled,6b250b692bc32512fae9a8eb,2026-12-21T02:00:00.000Z,,Counter thawing isn't safe,9616e0a4c6a077d8,
+2026-12-18T10:31:05+00:00,live,2026-12-20,G,gr03-vitamin-c-iron,,,skip_duplicate,6b227bce49baafa0cb891856,,,,,already in Buffer
+2026-12-18T10:31:05+00:00,live,2026-12-20,V1,x25-eggs-down-2026,,,skip_duplicate,6b2125ad253ea766a86d3f86,,,,,already in Buffer
+2026-12-18T10:31:05+00:00,live,2026-12-20,V2,x26-freezer-quality,,,skip_duplicate,6b2125ae253ea766a86d3f90,,,,,already in Buffer
+2026-12-18T10:31:05+00:00,live,2026-12-21,A,e05-pack-date-reel,,,skip_duplicate,6b1fd70091fa284d2f18faf4,,,,,already in Buffer
+2026-12-18T10:31:05+00:00,live,2026-12-21,B,e01-pack-date,,,skip_duplicate,6b227bcfe04d59e611479c85,,,,,already in Buffer
+2026-12-18T10:31:05+00:00,live,2026-12-21,C,c19-reheat-ham,,,revoice_replaced,6b23ba218bfaf74cf5a8a29f,,,,,old-voice post removed; new render queued next
+2026-12-18T10:31:06+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,scheduled,6b250b6a528dc8e76847072e,2026-12-22T00:00:00.000Z,,Cooked ham: 140°F,1acb64c1987cc782,
+2026-12-18T10:31:06+00:00,live,2026-12-21,G,gr06-texas-december,,,skip_duplicate,6b227bd2e04d59e611479c89,,,,,already in Buffer
+2026-12-18T10:31:06+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,skip_duplicate,6b2125b0bc6befd01e367fd1,,,,,already in Buffer
+2026-12-18T10:31:06+00:00,live,2026-12-21,V2,x24-gatorade-sugar,,,skip_duplicate,6b2125b2e5b7d3c7aa64f88e,,,,,already in Buffer
+2026-12-18T10:31:06+00:00,live,2026-12-21,V3,x27-eggs-weeks,,,skip_duplicate,6b2125b36e47835656ceb59b,,,,,already in Buffer
+2026-12-18T10:31:06+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,,,skip_duplicate,6b2125b3bc6befd01e367fd6,,,,,already in Buffer
+2026-12-18T10:31:06+00:00,live,2026-12-22,A,d05a-organic-eggs,,,skip_duplicate,6b2125b6bc6befd01e3680c9,,,,,already in Buffer
+2026-12-18T10:31:06+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,skip_duplicate,6b227bd4bed70e7abdd444d2,,,,,already in Buffer
+2026-12-18T10:31:07+00:00,live,2026-12-22,C,c20-fresh-ham-roast,,,revoice_replaced,6b23ba23950f1e1630962108,,,,,old-voice post removed; new render queued next
+2026-12-18T10:31:07+00:00,live,2026-12-22,C,c20-fresh-ham-roast,carousel,smart_tip,scheduled,6b250b6bd38ef6b53932ec5f,2026-12-22T21:00:00.000Z,,145°F + 3 minute rest,0812d0dfdbac3e60,
+2026-12-18T10:31:07+00:00,live,2026-12-22,V1,x23-natural-meat,,,skip_duplicate,6b2125b9253ea766a86d414e,,,,,already in Buffer
+2026-12-18T10:31:07+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,,,skip_duplicate,6b2125bae5b7d3c7aa64f90a,,,,,already in Buffer
+2026-12-18T10:31:08+00:00,live,2026-12-23,A,e02-shell-color,,,skip_duplicate,6b227bd8e04d59e61147a090,,,,,already in Buffer
+2026-12-18T10:31:08+00:00,live,2026-12-23,B,e07-store-it-right,,,skip_duplicate,6b227bdd49baafa0cb8918cd,,,,,already in Buffer
+2026-12-18T10:31:08+00:00,live,2026-12-23,C,c21-spiral-ham-days,,,revoice_replaced,6b23ba258bfaf74cf5a8a739,,,,,old-voice post removed; new render queued next
+2026-12-18T10:31:08+00:00,live,2026-12-23,C,c21-spiral-ham-days,carousel,smart_tip,scheduled,6b250b6c47b7af4606795222,2026-12-23T18:00:00.000Z,,Spiral ham: 3 to 5 days,8e3fee38dc0876af,
+2026-12-18T10:31:09+00:00,live,2026-12-24,A,f04-just-labels-turkey-apples-salmon,,,skip_duplicate,6b23ba278bfaf74cf5a8a8eb,,,,,already in Buffer
+2026-12-18T10:31:09+00:00,live,2026-12-24,B,e03-natural-carousel,,,skip_duplicate,6b23ba2885b585f30fe89890,,,,,already in Buffer
+2026-12-18T10:31:09+00:00,live,2026-12-24,C,c22-eggnog,,,revoice_replaced,6b23ba2a045197249059e6f9,,,,,old-voice post removed; new render queued next
+2026-12-18T10:31:09+00:00,live,2026-12-24,C,c22-eggnog,carousel,smart_tip,scheduled,6b250b6d47b7af460679523c,2026-12-24T15:00:00.000Z,,Homemade eggnog: 2-4 days,1f7e25d29ff7142f,
+2026-12-18T10:31:09+00:00,live,2026-12-24,V1,x18-free-range,,,skip_duplicate,6b23ba2ae686150189d6b318,,,,,already in Buffer
+2026-12-18T10:31:10+00:00,live,2026-12-24,S1,story-reel:f04-just-labels-turkey-apples-salmon,story,,scheduled,6b250b6ed38ef6b53932ed53,,,,,
+2026-12-18T10:31:11+00:00,live,2026-12-24,S2,story-teaser:e03-natural-carousel,story,,scheduled,6b250b6f528dc8e7684707a1,,,,,
+2026-12-18T10:31:11+00:00,live,2026-12-24,S3,story-new:e03-natural-carousel,story,,scheduled,6b250b6f528dc8e7684707a2,,,,,
+2026-12-18T10:31:12+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,reel,smart_tip,scheduled,6b250b7047b7af4606795240,2026-12-25T12:00:00.000Z,,Eggs got cheaper. Beef didn't.,bde555d332ab2d5c,
+2026-12-18T10:31:12+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,,,tiktok_scheduled,6b250b7056e670e556cdc107,2026-12-26T00:00:00.000Z,,,,
+2026-12-18T10:31:13+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,carousel,smart_tip,scheduled,6b250b7147b7af4606795256,2026-12-26T03:00:00.000Z,,Spiral ham: 3 to 5 days,dc5fb30a0026f6c2,
+2026-12-18T10:31:14+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,,,tiktok_scheduled,6b250b72528dc8e7684707ca,2026-12-26T03:00:00.000Z,,,,
+2026-12-18T10:31:15+00:00,live,2026-12-25,C,c23-two-hours-shallow,carousel,smart_tip,scheduled,6b250b73d38ef6b53932ed9f,2026-12-25T12:00:00.000Z,,"2 hours, then the fridge",e35ffdae50deadae,
+2026-12-18T10:31:15+00:00,live,2026-12-25,V1,x22-pack-date,reel,smart_tip,scheduled,6b250b73ca3630c14d77f86b,2026-12-25T18:00:00.000Z,,Read the 3-digit pack date on an egg carton,cc76a44cb4cf1723,
+2026-12-18T10:31:15+00:00,live,2026-12-25,V1,x22-pack-date,,,tiktok_scheduled,6b250b73d38ef6b53932eda0,2026-12-25T18:00:00.000Z,,,,
