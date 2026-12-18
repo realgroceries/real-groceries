@@ -2461,3 +2461,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-18T12:14:37+00:00,live,2026-12-18,A,d06a-natural-label,,,published,6b1bdce8baead1aa1bff965e,,https://www.instagram.com/reel/DhFt6BbSm5P/,,,
 2026-12-18T12:14:38+00:00,live,2026-12-18,C,c16-after-thawing,,,published,6b250b6247b7af4606795000,,https://tiktok.com/@realgroceries/video/7720612621501598989,,,
 2026-12-18T13:33:12+00:00,live,2026-12-18,S1,story-reel:d06a-natural-label,,,published,6b1d277ff30f22d706be78b6,,https://www.instagram.com/stories/realgroceries/4054854981005912301,,,
+2026-12-18T14:25:35+00:00,live,2026-12-18,S2,story-teaser:v23-grocery-wrapped,,,published,6b1d277ff30f22d706be7a6e,,https://www.instagram.com/stories/realgroceries/4054891799186043487,,,
+2026-12-18T14:25:35+00:00,live,2026-12-18,V3,x19-pasture-raised,,,published,6b2125a46e47835656ceafb1,,https://tiktok.com/@realgroceries/video/7720644654261161229,,,
