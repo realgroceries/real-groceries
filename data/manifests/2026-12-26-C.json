@@ -1,0 +1,103 @@
+{
+ "key": "2026-12-26:C",
+ "date": "2026-12-26",
+ "slot": "C",
+ "post_id": "c24-reheat-165-gravy",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Reheating leftovers: 165\u00b0F, and gravy goes to a boil",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "Leftovers: reheat to 165\u00b0F.",
+  "screen": "Reheat to 165\u00b0F"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Leftovers: reheat to 165\u00b0F.",
+   "screen": "Reheat to 165\u00b0F"
+  },
+  {
+   "style": "question",
+   "say": "Warming up yesterday's gravy?",
+   "screen": "Warming up the gravy?"
+  },
+  {
+   "style": "warning",
+   "say": "Warm isn't the same as reheated.",
+   "screen": "Warm isn't reheated"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS: reheat leftovers to 165\u00b0F; bring sauces, soups and gravies to a rolling boil.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Reheating leftovers: 165\u00b0F, and gravy goes to a boil"
+  },
+  {
+   "type": "text",
+   "title": "Leftovers: 165\u00b0F"
+  },
+  {
+   "type": "text",
+   "title": "Gravy, soup, sauce: Rolling boil",
+   "body": "Gravy, soups and sauces? Bring them to a rolling boil."
+  },
+  {
+   "type": "text",
+   "title": "Check: Use a thermometer",
+   "body": "A thermometer is the only way to know.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Reheat to 165F; gravy to a rolling boil",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; 'For whole roasts or hams, slice or cut them into smaller parts'; keep 3 to 4 days in the fridge or freeze 3 to 4 months; reheat to 165\u00b0F; bring sauces, soups and gravies to a rolling boil. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-05.jpg"
+ ],
+ "due_at_utc": "2026-12-27T02:00:00.000Z",
+ "content_hash": "e78b5c27bdc7938c",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-05.jpg"
+  ]
+ }
+}

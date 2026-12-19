@@ -1,0 +1,114 @@
+{
+ "key": "2026-12-26:V1",
+ "date": "2026-12-26",
+ "slot": "V1",
+ "post_id": "x20-organic-porch",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Organic eggs: porches don't count as outdoors",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Organic eggs: porches don't count as outdoors",
+  "say": "Organic eggs: porches don't count as outdoors"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Organic eggs: porches don't count as outdoors",
+   "say": "Organic eggs: porches don't count as outdoors"
+  },
+  {
+   "style": "myth",
+   "screen": "Organic eggs: porches don't count as outdoors",
+   "say": "Organic eggs: porches don't count as outdoors"
+  },
+  {
+   "style": "myth",
+   "screen": "Organic eggs: porches don't count as outdoors",
+   "say": "Organic eggs: porches don't count as outdoors"
+  }
+ ],
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nUSDA Organic layers need organic feed, no antibiotics and year-round outdoor access, and a porch doesn't count as outdoors.\n\nWorth the organic price to you?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: USDA AMS organic livestock requirements; OLPS fact sheet; Federal Register Nov 2, 2023. Checked Dec 2, 2026.",
+ "cta": "Worth the organic price to you?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Organic hens on a screened porch?",
+   "big": "NOT OUTSIDE",
+   "after": "USDA says porches don't count.",
+   "source": "USDA AMS",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Organic also means",
+   "big": "ORGANIC FEED",
+   "after": "And no antibiotics.",
+   "source": "USDA AMS",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "org",
+   "text": "Organic layers: organic feed, no antibiotics, year-round outdoor access",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"
+    },
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+    }
+   ]
+  },
+  {
+   "id": "porch",
+   "text": "Porches don't count as outdoors",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V1/x20-organic-porch.mp4"
+ ],
+ "due_at_utc": "2026-12-26T16:00:00.000Z",
+ "content_hash": "f4aa561a3f3d9600",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V1/x20-organic-porch.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V1/cover.jpg",
+  "seconds": 9.4,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

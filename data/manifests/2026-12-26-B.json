@@ -1,0 +1,124 @@
+{
+ "key": "2026-12-26:B",
+ "date": "2026-12-26",
+ "slot": "B",
+ "post_id": "e04-vendor-questions",
+ "format": "carousel",
+ "series": "evergreen",
+ "topic": "Questions to ask an egg vendor",
+ "hook_index": 0,
+ "hook_reason": "rotating styles until there is enough data",
+ "hook": {
+  "style": "number",
+  "say": "5 questions to ask an egg vendor",
+  "screen": "5 questions to ask an egg vendor"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "5 questions to ask an egg vendor",
+   "screen": "5 questions to ask an egg vendor"
+  },
+  {
+   "style": "local",
+   "say": "Bring these to your Austin farmers market",
+   "screen": "Bring these to your Austin farmers market"
+  },
+  {
+   "style": "question",
+   "say": "What should you ask before buying farm eggs?",
+   "screen": "What should you ask before buying farm eggs?"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFive questions to ask an egg vendor at the market.\n\nSave this for Saturday.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Save this for Saturday.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Friendly, specific, quick"
+  },
+  {
+   "type": "list",
+   "title": "Ask",
+   "items": [
+    {
+     "mark": "q",
+     "text": "How much time are the hens outside?"
+    },
+    {
+     "mark": "q",
+     "text": "How much space do they have?"
+    },
+    {
+     "mark": "q",
+     "text": "What do they eat?"
+    },
+    {
+     "mark": "q",
+     "text": "Is anyone certifying or auditing it?"
+    },
+    {
+     "mark": "q",
+     "text": "Can I preorder for pickup?"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "title": "Why ask",
+   "body": "Free-range has no USDA minimum outdoor time, and pasture-raised has no USDA definition.",
+   "source": "USDA AMS; FSIS 2024 notice"
+  },
+  {
+   "type": "cta",
+   "title": "Save this for Saturday",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fr",
+   "text": "no USDA minimum",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    },
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-04.jpg"
+ ],
+ "due_at_utc": "2026-12-27T03:30:00.000Z",
+ "content_hash": "b4e90d7705f28abd",
+ "swapped_from": "f03-tiers-heb-breakfast",
+ "swap_reason": "eggs: price evidence is 19 days old (max 7); avocado: price evidence is 19 days old (max 7); bread: price evidence is 19 days old (max 7); berries: price evidence is 19 days old (max 7)",
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/B/e04-vendor-questions-04.jpg"
+  ]
+ }
+}
