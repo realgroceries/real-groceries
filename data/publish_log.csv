@@ -2610,3 +2610,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-19T19:17:24+00:00,live,2026-12-19,V3,x30-use-by,,,published,6b2125aabc6befd01e367f9d,,https://tiktok.com/@realgroceries/video/7721077726265789709,,,
 2026-12-19T21:04:42+00:00,live,2026-12-19,V2,x16-gravy-boil,,,tiktok_published,6b2125a9253ea766a86d3f54,,https://tiktok.com/@realgroceries/video/7721108362825452813,,,
 2026-12-19T21:04:42+00:00,live,2026-12-19,V2,x16-gravy-boil,,,published,6b2125a96e47835656ceb017,,https://www.instagram.com/reel/DhJJRjUqKKU/,,,
+2026-12-19T23:58:41+00:00,live,2026-12-19,A,e06-organic-porch,,,tiktok_published,6b1d2781e4127730e156a1d3,,https://tiktok.com/@realgroceries/video/7721154514589469965,,,
+2026-12-19T23:58:41+00:00,live,2026-12-19,G,gr05-counter-or-fridge,,,published,6b227bc9bed70e7abdd43fe7,,https://www.instagram.com/p/DhJd9saiTf6/,,,

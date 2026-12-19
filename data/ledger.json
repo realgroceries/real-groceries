@@ -1688,7 +1688,8 @@
   "state": "scheduled",
   "tiktok_due_utc": "2026-12-19T23:00:00.000Z",
   "tiktok_id": "6b1d2781e4127730e156a1d3",
-  "updated_at_utc": "2026-12-12T10:52:49+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7721154514589469965",
+  "updated_at_utc": "2026-12-19T23:58:41+00:00"
  },
  "2026-12-19:B": {
   "buffer_id": "6b227bc6bed70e7abdd43fe5",
@@ -1725,14 +1726,16 @@
   "content_hash": "f19256153a7777b9",
   "due_at_utc": "2026-12-19T23:00:00.000Z",
   "manifest": "data/manifests/2026-12-19-G.json",
+  "permalink": "https://www.instagram.com/p/DhJd9saiTf6/",
   "post_id": "gr05-counter-or-fridge",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-19T23:06:39.793Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-19T21:30:00.000Z",
   "tiktok_id": "6b227bc9b0e87a7d3af7d4a0",
   "tiktok_permalink": "failed",
-  "updated_at_utc": "2026-12-19T22:03:11+00:00"
+  "updated_at_utc": "2026-12-19T23:58:41+00:00"
  },
  "2026-12-19:S1": {
   "alt": "New Reel: A porch isn't outdoors",
