@@ -1784,13 +1784,15 @@
   "content_hash": "521147de131d5c0f",
   "due_at_utc": "2026-12-19T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-19-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhIt8RqzT5Q/",
   "post_id": "x11-leftovers-four-days",
-  "state": "scheduled",
+  "sent_at": "2026-12-19T16:09:40.563Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-19T16:00:00.000Z",
   "tiktok_id": "6b2125a7f7584df732e90a2a",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7721046795391945997",
-  "updated_at_utc": "2026-12-19T16:07:19+00:00"
+  "updated_at_utc": "2026-12-19T17:09:55+00:00"
  },
  "2026-12-19:V2": {
   "buffer_id": "6b2125a96e47835656ceb017",
