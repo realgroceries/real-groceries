@@ -1,0 +1,372 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Real Groceries Austin | Free grocery guide</title>
+<meta name="description" content="Free Austin grocery guide: the same cart priced at 3 Austin stores, cheapest protein at H-E-B, egg labels decoded, and this weekend's farmers markets. Every price dated.">
+<meta name="theme-color" content="#1F5E3B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Real Groceries | Austin">
+<meta property="og:description" content="Same cart, 3 Austin stores. Real prices with dates, egg labels decoded, and this weekend's farmers markets. Free, no signup.">
+<meta property="og:image" content="https://realgroceries.github.io/real-groceries/avatar.png">
+<link rel="icon" href="avatar.png">
+<link rel="apple-touch-icon" href="avatar.png">
+<link rel="preload" href="fonts/InterDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Inter Display"; font-weight: 900; font-display: swap; src: url(fonts/InterDisplay-Black.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(fonts/Inter-Regular.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 600 700; font-display: swap; src: url(fonts/Inter-SemiBold.woff2) format("woff2"); }
+  :root {
+    --field: #1F5E3B; --field-2: #184C30; --cream: #FFF6E5; --tomato: #E2482D; --butter: #F6C94C;
+    --ink: #1B1B1B; --sage: #DCE8D2; --muted: #5a5a52; --line: rgba(27,27,27,.1);
+    --display: "Inter Display", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --r: 20px;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--cream); color: var(--ink);
+         font: 400 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+         padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+  a { color: inherit; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 18px; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  /* Top bar */
+  .top { position: sticky; top: 0; z-index: 10; background: var(--field); color: var(--cream);
+         border-bottom: 1px solid rgba(255,246,229,.08); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 15px; letter-spacing: .01em; }
+  .brand img { width: 34px; height: 34px; border-radius: 50%; }
+  .brand small { display: block; font-weight: 400; font-size: 12px; opacity: .75; line-height: 1.1; }
+  .pill-btn { display: inline-flex; align-items: center; gap: 6px; background: var(--butter); color: var(--ink);
+              font-weight: 700; font-size: 14px; text-decoration: none; padding: 8px 14px; border-radius: 999px; }
+
+  /* Hero */
+  .hero { background: var(--field); color: var(--cream); padding: 16px 0 26px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; width: 220px; height: 220px; border-radius: 50%;
+                 background: var(--tomato); right: -90px; top: -110px; opacity: .95; }
+  .tag { display: inline-block; background: var(--butter); color: var(--ink); font: 900 12px/1 var(--display);
+         letter-spacing: .06em; text-transform: uppercase; padding: 8px 12px; border-radius: 999px; }
+  h1 { font: 900 clamp(32px, 9.4vw, 52px)/1 var(--display); letter-spacing: -.02em; margin: 14px 0 10px; position: relative; z-index: 1; }
+  h1 em { font-style: normal; color: var(--butter); }
+  .lede { margin: 0 0 14px; font-size: 16px; opacity: .92; max-width: 30em; }
+
+  .cart { background: var(--cream); color: var(--ink); border-radius: var(--r); padding: 6px 16px 12px; position: relative; z-index: 1;
+          box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+  .row { display: grid; grid-template-columns: 26px 1fr auto; align-items: center; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); }
+  .row:last-of-type { border-bottom: 0; }
+  .rank { width: 26px; height: 26px; border-radius: 50%; display: grid; place-items: center; font: 900 13px/1 var(--display);
+          background: var(--sage); color: var(--field); }
+  .row.win .rank { background: var(--field); color: var(--cream); }
+  .store b { display: block; font-weight: 700; font-size: 16px; line-height: 1.2; }
+  .store span { font-size: 13px; color: var(--muted); }
+  .price { text-align: right; font: 900 24px/1 var(--display); }
+  .price small { display: block; font: 600 12px/1.4 Inter, sans-serif; color: var(--tomato); }
+  .row.win .price small { color: var(--field); }
+  .cart-foot { font-size: 12.5px; color: var(--muted); margin: 4px 0 0; }
+  .cart-foot b { color: var(--ink); }
+  .cart-foot details { border: 0; padding: 0; background: none; display: inline; }
+  .cart-foot summary { display: inline; padding: 0; font-size: inherit; font-weight: 600; color: var(--field); text-decoration: underline; }
+  .cart-foot summary::after { content: none; }
+  .cart-foot details p { margin: 6px 0 0; font-size: inherit; }
+
+  .ctas { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; position: relative; z-index: 1; }
+  .btn { display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 50px; border-radius: 14px;
+         text-decoration: none; font-weight: 700; font-size: 16px; }
+  .btn svg { width: 20px; height: 20px; flex: none; }
+  .btn.primary { grid-column: 1 / -1; background: var(--butter); color: var(--ink); font-size: 17px; }
+  .btn.ghost { background: rgba(255,246,229,.1); color: var(--cream); border: 1.5px solid rgba(255,246,229,.35); }
+  .btn:active { transform: scale(.98); }
+  .free { text-align: center; font-size: 13px; opacity: .8; margin: 12px 0 0; position: relative; z-index: 1; }
+
+  /* Jump chips */
+  .chips { display: flex; gap: 8px; overflow-x: auto; padding: 16px 18px 4px; margin: 0 auto; max-width: 560px;
+           scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .chips::-webkit-scrollbar { display: none; }
+  .chips a { flex: none; text-decoration: none; font-weight: 600; font-size: 14px; padding: 8px 14px; border-radius: 999px;
+             background: #fff; border: 1px solid var(--line); }
+
+  /* Sections */
+  section.s { padding: 26px 0 6px; }
+  .kicker { font: 900 12px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; color: var(--tomato); margin: 0 0 8px; }
+  h2 { font: 900 28px/1.08 var(--display); letter-spacing: -.01em; margin: 0 0 8px; }
+  .sub { margin: 0 0 14px; color: var(--muted); }
+  .card { background: #fff; border-radius: var(--r); padding: 16px; border: 1px solid var(--line); }
+  .src { font-size: 12.5px; color: var(--muted); margin: 10px 2px 0; }
+  .src::before { content: "✓ "; color: var(--field); font-weight: 700; }
+
+  /* Latest */
+  .rail { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 2px 18px 6px; margin: 0 -18px;
+          scrollbar-width: none; }
+  .rail::-webkit-scrollbar { display: none; }
+  .post { flex: 0 0 72%; max-width: 260px; scroll-snap-align: start; text-decoration: none; background: var(--field); color: var(--cream);
+          border-radius: 18px; padding: 16px; min-height: 168px; display: flex; flex-direction: column; justify-content: space-between; }
+  .post:nth-child(3n+2) { background: var(--tomato); }
+  .post:nth-child(3n+3) { background: var(--butter); color: var(--ink); }
+  .post .k { font: 900 11px/1 var(--display); letter-spacing: .08em; text-transform: uppercase; opacity: .85; }
+  .post b { font: 900 21px/1.12 var(--display); margin: 10px 0; }
+  .post span { font-size: 13px; font-weight: 600; }
+  .follow-card { background: #fff; color: var(--ink); border: 1.5px dashed rgba(27,27,27,.25); justify-content: center; gap: 10px; }
+  .follow-card b { margin: 0; }
+
+  /* Protein bars */
+  .bars { display: grid; gap: 9px; }
+  .bar { display: grid; grid-template-columns: 1fr auto; gap: 2px 10px; align-items: baseline; }
+  .bar .name { font-weight: 600; font-size: 15px; }
+  .bar .val { font: 900 17px/1 var(--display); }
+  .bar .track { grid-column: 1 / -1; height: 10px; border-radius: 99px; background: var(--sage); overflow: hidden; }
+  .bar .fill { height: 100%; border-radius: 99px; background: var(--field); width: 0; transition: width .9s cubic-bezier(.2,.8,.2,1); }
+  .bar:first-child .fill { background: var(--tomato); }
+  .bars.go .fill { width: var(--w); }
+
+  /* Egg labels */
+  .labels { display: grid; gap: 10px; }
+  details { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 0 16px; }
+  summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+            padding: 14px 0; font-weight: 700; font-size: 16px; }
+  summary::-webkit-details-marker { display: none; }
+  summary .short { font-weight: 400; color: var(--muted); font-size: 14px; display: block; }
+  summary::after { content: "+"; font: 900 22px/1 var(--display); color: var(--field); flex: none; }
+  details[open] summary::after { content: "–"; }
+  details p { margin: 0 0 14px; font-size: 15px; }
+
+  .tip { background: var(--butter); border-radius: var(--r); padding: 18px; }
+  .tip h3 { font: 900 22px/1.1 var(--display); margin: 0 0 6px; }
+  .tip p { margin: 0; }
+
+  .map-cta { margin-top: 12px; background: var(--field); color: var(--cream); font-size: 16px; }
+  /* Markets */
+  .markets { display: grid; gap: 10px; }
+  .market { display: grid; grid-template-columns: 58px 1fr; gap: 12px; align-items: start; background: #fff; border: 1px solid var(--line);
+            border-radius: 16px; padding: 14px; }
+  .day { background: var(--field); color: var(--cream); border-radius: 12px; text-align: center; padding: 8px 0; font: 900 15px/1.1 var(--display); }
+  .day small { display: block; font: 600 11px/1.3 Inter, sans-serif; opacity: .85; }
+  .day.sun { background: var(--tomato); }
+  .market b { display: block; font-size: 16px; line-height: 1.25; }
+  .market span { display: block; font-size: 14px; color: var(--muted); }
+  .market .new { display: inline-block; font-size: 11px; font-weight: 700; color: var(--tomato); }
+
+  /* DM block */
+  .dm { background: var(--field); color: var(--cream); border-radius: 24px; padding: 24px 20px; margin: 28px 0 8px; text-align: center; position: relative; overflow: hidden; }
+  .dm::before { content: ""; position: absolute; width: 120px; height: 120px; border-radius: 50%; background: var(--tomato); left: -50px; bottom: -60px; }
+  .dm h2 { font-size: 30px; position: relative; }
+  .dm h2 em { font-style: normal; color: var(--butter); }
+  .dm p { margin: 0 0 16px; opacity: .9; position: relative; }
+  .dm .btn { position: relative; }
+
+  footer { padding: 20px 0 12px; font-size: 13px; color: var(--muted); }
+  footer p { margin: 0 0 8px; }
+
+  /* Sticky bottom bar */
+  .dock { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: rgba(255,246,229,.94);
+          -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border-top: 1px solid var(--line);
+          padding: 10px 0 calc(10px + env(safe-area-inset-bottom)); transform: translateY(110%); transition: transform .25s ease; }
+  .dock.show { transform: none; }
+  .dock .wrap { display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 8px; }
+  .dock .btn { min-height: 46px; font-size: 15px; border-radius: 12px; }
+  .dock .b1 { background: var(--field); color: var(--cream); }
+  .dock .b2 { background: #fff; border: 1px solid var(--line); }
+
+  @media (min-width: 700px) {
+    .hero { padding: 40px 0 44px; }
+    .dock { display: none; }
+    body { padding-bottom: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .bar .fill, .dock { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="ig" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 1 0 0 10.2 5.1 5.1 0 0 0 0-10.2zm0 8.4a3.3 3.3 0 1 1 0-6.6 3.3 3.3 0 0 1 0 6.6zm5.3-9.8a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></symbol>
+  <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.6 2h-3.3v13.3a2.9 2.9 0 1 1-2-2.8V9.1a6.3 6.3 0 1 0 5.3 6.2V8.6a8 8 0 0 0 4.6 1.5V6.8a4.7 4.7 0 0 1-4.6-4.8z"/></symbol>
+  <symbol id="dm" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></symbol>
+</svg>
+
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="avatar.png" alt="" width="34" height="34"><span>Real Groceries<small>Austin, TX</small></span></a>
+    <a class="pill-btn" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="top-follow">Follow</a>
+  </div>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <span class="tag">Free Austin grocery guide</span>
+    <h1>Same cart.<br>3 Austin stores.<br><em>Who's cheapest?</em></h1>
+    <p class="lede">Real prices with dates, labels decoded, and this weekend's markets. Free, no signup.</p>
+
+    <div class="cart" aria-label="Same 5-item cart priced at three Austin stores">
+      <div class="row win">
+        <span class="rank">1</span>
+        <span class="store"><b>Walmart</b><span>E Ben White Blvd</span></span>
+        <span class="price num">$19.75<small>Cheapest</small></span>
+      </div>
+      <div class="row">
+        <span class="rank">2</span>
+        <span class="store"><b>H-E-B</b><span>SoCo</span></span>
+        <span class="price num">$20.02<small>+27&cent;</small></span>
+      </div>
+      <div class="row">
+        <span class="rank">3</span>
+        <span class="store"><b>Central Market</b><span>North Lamar</span></span>
+        <span class="price num">$20.86<small>+$1.11</small></span>
+      </div>
+      <div class="cart-foot">Same 5 items, online prices, checked <b>Dec 4, 2026</b>. <details><summary>See the cart</summary>
+        <p>Jif Creamy 16 oz, Vital Farms pasture-raised eggs (12), Horizon Organic whole milk &frac12; gal, store-brand whole milk 1 gal, 1 lb bananas. Each Austin store selected on its own website; Walmart shows its online price. H-E-B had the Vital Farms eggs on a price cut ($6.57, regular $7.46). Central Market's H-E-B gallon of milk was $3.89, 10&cent; less than at H-E-B SoCo. Prices change.</p></details>
+        <a href="basket/" data-tap="hero-basket" style="display:block;margin-top:6px;font-weight:700">Now tracking 15 items at 4 stores, every week &rarr;</a></div>
+    </div>
+
+    <div class="ctas">
+      <a class="btn primary" href="https://ig.me/m/realgroceries" rel="noopener" data-tap="hero-dm"><svg><use href="#dm"/></svg>DM us &ldquo;GUIDE&rdquo;</a>
+      <a class="btn ghost" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="hero-ig"><svg><use href="#ig"/></svg>Instagram</a>
+      <a class="btn ghost" href="https://www.tiktok.com/@realgroceries" rel="noopener" data-tap="hero-tt"><svg><use href="#tt"/></svg>TikTok</a>
+    </div>
+    <p class="free">Tell us what you want found locally and we'll add it here.</p>
+  </div>
+</header>
+
+<nav class="chips" aria-label="Jump to">
+  <a href="#latest">Latest posts</a>
+  <a href="#protein">Cheapest protein</a>
+  <a href="#eggs">Egg labels</a>
+  <a href="basket/" data-tap="chip-basket">Weekly basket</a>
+  <a href="eggs/" data-tap="chip-eggs">Local eggs</a>
+  <a href="meat/" data-tap="chip-meat">Local meat</a>
+  <a href="farms/" data-tap="chip-farms">Farm finder</a>
+  <a href="map/" data-tap="chip-map">Market-day map</a>
+  <a href="#markets">Markets this weekend</a>
+</nav>
+
+<main class="wrap">
+
+  <section class="s" id="latest">
+    <p class="kicker">New every day</p>
+    <h2>Latest posts</h2>
+    <div class="rail" id="latest-rail">
+      <a class="post follow-card" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="latest-follow">
+        <span class="k">@realgroceries</span><b>See every post on Instagram</b><span>Also on TikTok &rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="s" id="protein">
+    <p class="kicker">H-E-B SoCo</p>
+    <h2>Cheapest protein per 20&nbsp;g</h2>
+    <p class="sub">Price divided by protein on each item's Nutrition Facts label.</p>
+    <div class="card">
+      <div class="bars" id="bars">
+        <div class="bar" style="--w:16.8%"><span class="name">Dry pinto beans</span><span class="val num">25&cent;</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:24.8%"><span class="name">Dry lentils</span><span class="val num">37&cent;</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:26.8%"><span class="name">Peanut butter</span><span class="val num">40&cent;</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:41.6%"><span class="name">Whole milk</span><span class="val num">62&cent;</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:53%"><span class="name">Eggs</span><span class="val num">79&cent;</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:58.4%"><span class="name">Canned tuna</span><span class="val num">87&cent;</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:69.8%"><span class="name">Chicken breast</span><span class="val num">$1.04</span><span class="track"><span class="fill"></span></span></div>
+        <div class="bar" style="--w:100%"><span class="name">Plain Greek yogurt</span><span class="val num">$1.49</span><span class="track"><span class="fill"></span></span></div>
+      </div>
+    </div>
+    <p class="src">heb.com, SoCo store, Dec 4, 2026. Price only, not a health ranking.</p>
+    <a class="btn primary map-cta" href="meat/" data-tap="meat-guide">Local beef, chicken and pork, price per lb &rarr;</a>
+  </section>
+
+  <section class="s" id="eggs">
+    <p class="kicker">Cheat sheet</p>
+    <h2>Egg labels, decoded</h2>
+    <p class="sub">Tap a label to see what it requires.</p>
+    <div class="labels">
+      <details><summary><span>Cage-free<span class="short">Inside a barn</span></span></summary>
+        <p>Hens roam inside a barn. No outdoor access required (USDA AMS).</p></details>
+      <details><summary><span>Free-range<span class="short">Some outdoor access</span></span></summary>
+        <p>Cage-free plus access to the outdoors. USDA sets no minimum time or space.</p></details>
+      <details><summary><span>Pasture-raised<span class="short">No USDA definition</span></span></summary>
+        <p>Look for a certifier. Certified Humane's standard is 108 sq ft per hen, rotated.</p></details>
+      <details><summary><span>USDA Organic<span class="short">Organic feed, outdoor access</span></span></summary>
+        <p>Organic feed, no antibiotics, year-round outdoor access. Porches don't count.</p></details>
+      <details><summary><span>Brown vs white<span class="short">Breed, not nutrition</span></span></summary>
+        <p>The hen's breed sets shell color. Nutrients aren't significantly different (USDA FSIS).</p></details>
+    </div>
+    <a class="btn primary map-cta" href="eggs/" data-tap="eggs-guide">Where to buy local eggs, with prices &rarr;</a>
+    <div class="tip" style="margin-top:14px">
+      <h3>Read the unit price</h3>
+      <p>The small number on the shelf tag (per oz, per lb, per count) is the fair way to compare sizes and brands. A bigger pack isn't always cheaper per unit.</p>
+    </div>
+  </section>
+
+  <section class="s" id="markets">
+    <p class="kicker">This weekend</p>
+    <h2>Austin farmers markets</h2>
+    <div class="markets">
+      <div class="market"><span class="day">SAT<small>9a&ndash;1p</small></span>
+        <span><b>SFC Farmers' Market</b><span>Toney Burger Center, 3200 Jones Rd</span><span class="new">Combined market from Dec 5, 2026</span></span></div>
+      <div class="market"><span class="day">SAT<small>9a&ndash;1p</small></span>
+        <span><b>Barton Creek Farmers Market</b><span>2901 S Capital of Texas Hwy</span></span></div>
+      <div class="market"><span class="day">SAT<small>9a&ndash;1p</small></span>
+        <span><b>Texas Farmers' Market at Bell</b><span>200 S Bell Blvd, Cedar Park</span></span></div>
+      <div class="market"><span class="day sun">SUN<small>10a&ndash;2p</small></span>
+        <span><b>Texas Farmers' Market at Mueller</b><span>2006 Philomena St</span></span></div>
+    </div>
+    <p class="src">Checked with each organizer on Dec 2, 2026. Confirm on the organizer's site before you go.</p>
+    <a class="btn primary map-cta" href="map/" data-tap="markets-map">See what's open any day: market-day map &rarr;</a>
+    <a class="btn primary map-cta" href="farms/" data-tap="markets-farms">Search farms by item and day: farm finder &rarr;</a>
+  </section>
+
+  <section class="dm">
+    <h2>Want something <em>found locally?</em></h2>
+    <p>DM <b>GUIDE</b> and tell us what you're looking for. We check prices and sources, then post it here.</p>
+    <a class="btn primary" style="background:var(--butter);color:var(--ink)" href="https://ig.me/m/realgroceries" rel="noopener" data-tap="bottom-dm"><svg><use href="#dm"/></svg>DM &ldquo;GUIDE&rdquo; on Instagram</a>
+  </section>
+
+  <footer>
+    <p>Every price on this page shows the store and the date we checked it. Prices change, so check before you shop.</p>
+    <p>Independent. Not affiliated with any store or market. Follow <a href="https://www.instagram.com/realgroceries/" rel="noopener">@realgroceries</a> on Instagram and <a href="https://www.tiktok.com/@realgroceries" rel="noopener">TikTok</a>.</p>
+  </footer>
+</main>
+
+<div class="dock" id="dock" aria-hidden="true">
+  <div class="wrap">
+    <a class="btn b1" href="https://ig.me/m/realgroceries" rel="noopener" data-tap="dock-dm" tabindex="-1"><svg><use href="#dm"/></svg>DM GUIDE</a>
+    <a class="btn b2" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="dock-ig" tabindex="-1" aria-label="Instagram"><svg><use href="#ig"/></svg>IG</a>
+    <a class="btn b2" href="https://www.tiktok.com/@realgroceries" rel="noopener" data-tap="dock-tt" tabindex="-1" aria-label="TikTok"><svg><use href="#tt"/></svg>TikTok</a>
+  </div>
+</div>
+
+<script>
+  // Latest posts: pages/latest.json is written by scripts/publish_pages.sh on each daily run.
+  fetch("latest.json").then(function (r) { return r.ok ? r.json() : []; }).then(function (rows) {
+    if (!rows || !rows.length) return;
+    var rail = document.getElementById("latest-rail"), follow = rail.firstElementChild;
+    rows.forEach(function (p) {
+      var a = document.createElement("a"); a.className = "post"; a.href = p.url; a.rel = "noopener";
+      var k = document.createElement("span"); k.className = "k"; k.textContent = p.kind; a.appendChild(k);
+      var b = document.createElement("b"); b.textContent = p.title; a.appendChild(b);
+      var s = document.createElement("span"); s.textContent = "Watch on Instagram →"; a.appendChild(s);
+      rail.insertBefore(a, follow);
+    });
+  }).catch(function () {});
+
+  // Animate protein bars when they scroll into view.
+  var bars = document.getElementById("bars");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es, o) {
+      es.forEach(function (e) { if (e.isIntersecting) { bars.classList.add("go"); o.disconnect(); } });
+    }, { threshold: .3 }).observe(bars);
+  } else { bars.classList.add("go"); }
+
+  // Show the bottom bar once the hero buttons scroll away.
+  var dock = document.getElementById("dock"), ctas = document.querySelector(".ctas");
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) {
+      var hidden = !es[0].isIntersecting && es[0].boundingClientRect.top < 0;
+      dock.classList.toggle("show", hidden); dock.setAttribute("aria-hidden", hidden ? "false" : "true");
+      dock.querySelectorAll("a").forEach(function (a) { a.tabIndex = hidden ? 0 : -1; });
+    }).observe(ctas);
+  }
+</script>
+<script src="tap.js"></script>
+</body>
+</html>

@@ -1,0 +1,2 @@
+Inter and Inter Display by Rasmus Andersson, SIL Open Font License 1.1 (https://rsms.me/inter/, full text in brand/fonts of the repo).
+These files are Latin subsets converted to WOFF2 from brand/fonts.
