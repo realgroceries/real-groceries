@@ -1538,13 +1538,16 @@
   "content_hash": "07b2daabed00efbd",
   "due_at_utc": "2026-12-19T00:30:00.000Z",
   "manifest": "data/manifests/2026-12-18-G.json",
+  "permalink": "https://www.instagram.com/p/DhHDLZ2G4ea/",
   "post_id": "gr02-fridge-freezer",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-19T00:33:45.923Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-19T01:30:00.000Z",
   "tiktok_id": "6b227bc4bed70e7abdd43fe1",
-  "updated_at_utc": "2026-12-16T11:53:40+00:00"
+  "tiktok_permalink": "failed",
+  "updated_at_utc": "2026-12-19T01:36:10+00:00"
  },
  "2026-12-18:S1": {
   "alt": "New Reel: 'Natural' is about ingredients",
