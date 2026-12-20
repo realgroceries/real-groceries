@@ -1,0 +1,80 @@
+id: f10-just-date-labels
+day: 29
+slot: A
+format: reel
+style: just
+series: label_breakdown
+cta_keyword: GUIDE
+topic: 'Label Reel: "sell by", "best if used by" and "freeze by" dates (USDA FSIS)'
+hooks:
+- style: myth
+  say: '"Sell by" date? That''s just for the store.'
+  screen: That's just for the STORE
+- style: question
+  say: Tossing food the day after the date?
+  screen: Tossing food on the date?
+- style: number
+  say: Three dates on your food that aren't safety dates.
+  screen: 3 dates that aren't about safety
+chosen_hook: 0
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"Sell by" date?'
+  big: STORE
+  after: It tells the store how long to display it.
+  source: USDA FSIS food product dating
+  secs: 3.4
+  say: '"Sell by" date? That''s just for the store. It says how long to keep it on the shelf.'
+- photo_query: eggs carton
+  photo_id: 379406
+  small: '"Best if used by"?'
+  big: FLAVOR
+  after: Not a purchase or safety date.
+  source: USDA FSIS food product dating
+  secs: 3.0
+  say: '"Best if used by"? That''s about flavor. Not safety.'
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: '"Freeze by"?'
+  big: QUALITY
+  after: Freeze it by then for peak quality.
+  source: USDA FSIS food product dating
+  secs: 3.0
+  say: '"Freeze by"? Same thing... it''s about quality.'
+- bg: field
+  small: 'Only one date is about safety:'
+  big: FORMULA
+  after: Don't use infant formula after its use-by date.
+  wordmark: true
+  secs: 3.4
+  say: The one real exception? Infant formula. Don't use it after the use-by date.
+caption: 'USDA FSIS: a sell-by date tells the store how long to display a product. Best if used by is about flavor
+  or quality, and freeze by is about peak quality. None of them are safety dates. The exception: infant formula,
+  which you shouldn''t buy or use after its use-by date.
+
+
+  Food past its date should still be safe if handled properly until spoilage shows.'
+cta: Which date have you been tossing food over?
+first_comment: 'Source: USDA FSIS, Food Product Dating (fsis.usda.gov), read Dec 20, 2026.'
+claims:
+- id: dating
+  text: Sell-by, best-if-used-by and freeze-by aren't safety dates; infant formula use-by is
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, ''not a purchase
+      or safety date''; Sell-By ''tells the store how long to display the product''; Use-By is the last date for
+      peak quality, ''not a safety date except for when used on infant formula''; Freeze-By ''not a purchase or
+      safety date''; ''Except for infant formula, product dating is not required by Federal regulations''; past
+      the date, food ''should still be safe and wholesome if handled properly until the time spoilage is evident''.'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

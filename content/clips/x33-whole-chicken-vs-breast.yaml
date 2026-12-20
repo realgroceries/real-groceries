@@ -1,0 +1,33 @@
+id: x33-whole-chicken-vs-breast
+format: reel
+style: just
+series: better_swaps
+series_label: BETTER SWAPS
+topic: Whole chicken costs half what breast does
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v29-countdown-cheapest-protein
+claim_ids:
+- chicken
+hook:
+  style: myth
+  screen: Whole chicken costs half what breast does
+beats:
+- gen: raw-chicken-cuts
+  small: 'Whole chicken, US average per lb:'
+  big: $2.01
+  after: Nov 2026, BLS.
+  source: BLS average prices
+  secs: 3.4
+- gen: raw-chicken-cuts
+  small: 'Boneless breast per lb:'
+  big: $4.02
+  after: Twice the price.
+  source: BLS average prices
+  secs: 3.4
+caption: 'BLS average prices, Nov 2026: whole chicken $2.01 a pound, boneless breast $4.02.'
+cta: Would you cut up a whole bird to save half?
+avoid_near:
+- v29-countdown-cheapest-protein
+- f11-tiers-us-average-meat

@@ -1,0 +1,61 @@
+id: c26-sell-by-store
+day: 26
+slot: C
+format: reel
+series: smart_tip
+topic: What a sell-by date really means
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: myth
+  say: The sell-by date isn't for you.
+  screen: Sell-by isn't for you
+- style: question
+  say: Tossing milk on the sell-by date?
+  screen: Tossing it on the sell-by date?
+- style: number
+  say: 'Sell-by: one date, zero safety meaning.'
+  screen: Sell-by isn't a safety date
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: What a sell-by date really means
+- visual: fact
+  kicker: Sell-by
+  screen: It's for the store
+  say: Sell-by tells the store how long to display it.
+- visual: fact
+  kicker: Safety?
+  screen: Not a safety date
+  say: USDA says it isn't a safety date.
+- visual: fact
+  kicker: At home
+  screen: Handled right, it's fine
+  say: Handled properly, it's still safe until it actually spoils.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: a sell-by date tells the store how long to display a product; it is not a safety date.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Sell-by is for the store
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, ''not a purchase
+      or safety date''; Sell-By ''tells the store how long to display the product''; Use-By is the last date for
+      peak quality, ''not a safety date except for when used on infant formula''; Freeze-By ''not a purchase or
+      safety date''; ''Except for infant formula, product dating is not required by Federal regulations''; past
+      the date, food ''should still be safe and wholesome if handled properly until the time spoilage is evident''.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

@@ -1,0 +1,35 @@
+id: x32-chicken-legs-cheapest
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: The cheapest meat per pound in the US
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v29-countdown-cheapest-protein
+claim_ids:
+- chicken
+hook:
+  style: myth
+  screen: The cheapest meat per pound in the US
+beats:
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: 'Chicken legs, US average per lb:'
+  big: $1.70
+  after: Nov 2026, BLS.
+  source: BLS average prices
+  secs: 3.4
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: 'Boneless breast, same month:'
+  big: $4.02
+  after: More than double.
+  source: BLS average prices
+  secs: 3.4
+caption: 'BLS average prices, Nov 2026: chicken legs $1.70 a pound, boneless breast $4.02.'
+cta: Legs or breast at your house?
+avoid_near:
+- v29-countdown-cheapest-protein
+- f11-tiers-us-average-meat

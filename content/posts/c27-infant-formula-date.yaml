@@ -1,0 +1,62 @@
+id: c27-infant-formula-date
+day: 27
+slot: C
+format: reel
+series: smart_tip
+topic: The one food date that is about safety
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: Only one date on food is federally required.
+  screen: Only 1 date is required
+- style: question
+  say: Which date on food actually matters for safety?
+  screen: Which date matters?
+- style: warning
+  say: Never use infant formula past its use-by date.
+  screen: 'Formula past use-by: no'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: The one food date that is about safety
+- visual: fact
+  kicker: Federal rule
+  screen: Only infant formula
+  say: Federal rules only require dates on infant formula.
+- visual: fact
+  kicker: Use-by
+  screen: Don't buy or use it after
+  say: Don't buy or use formula after its use-by date.
+- visual: fact
+  kicker: Everything else
+  screen: Quality dates
+  say: On everything else, the dates are about quality.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: except for infant formula, product dating isn''t required by federal regulations; don''t buy
+  or use baby formula after its use-by date.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Infant formula use-by exception
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, ''not a purchase
+      or safety date''; Sell-By ''tells the store how long to display the product''; Use-By is the last date for
+      peak quality, ''not a safety date except for when used on infant formula''; Freeze-By ''not a purchase or
+      safety date''; ''Except for infant formula, product dating is not required by Federal regulations''; past
+      the date, food ''should still be safe and wholesome if handled properly until the time spoilage is evident''.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

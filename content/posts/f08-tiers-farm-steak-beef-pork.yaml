@@ -1,0 +1,140 @@
+id: f08-tiers-farm-steak-beef-pork
+day: 24
+slot: B
+format: carousel
+style: tiers
+series: farm_price
+series_label: AUSTIN FARM PRICES
+cta_keyword: MEAT
+topic: 'Budget, middle or splurge from Austin-area farms: steak, ground beef and ground pork per lb'
+hooks:
+- style: number
+  say: 'Farm steak: $15.50 or $49.50 a pound?'
+  screen: 'Farm steak: $15.50 or $49.50?'
+- style: question
+  say: 'New Year''s dinner: budget, middle or splurge?'
+  screen: Budget, middle or splurge?
+- style: local
+  say: Three farm prices for each, all near Austin.
+  screen: 3 farm prices near Austin
+chosen_hook: 0
+source: Each farm's own site, Dec 20, 2026
+slides:
+- type: gen_photo
+  photo: raw-ground-beef-bacon-chicken
+  sub: Budget, middle or splurge? Farm meat near Austin
+- type: tiers
+  title: Steak
+  photo_query: raw steak
+  columns:
+  - photo_query: raw skirt steak
+    price: $15.50
+    unit: per lb
+    name: Richardson Farms skirt steak
+  - photo_query: raw ribeye steak
+    price: $35.50
+    unit: per lb
+    name: Richardson Farms boneless ribeye
+  - photo_query: filet mignon raw
+    price: $49.50
+    unit: per lb
+    name: Richardson Farms filet mignon
+  takeaway: Same farm, over 3x per pound
+- type: tiers
+  title: Ground beef
+  photo_query: raw ground beef
+  columns:
+  - photo_query: raw ground beef
+    photo_id: 783564
+    price: $8.99
+    unit: per lb
+    name: Farmhouse Delivery, Dean & Peeler Angus, 1 lb
+  - photo_query: raw ground beef
+    photo_id: 6018373
+    price: $10.99
+    unit: per lb
+    name: Mother Acres grass-fed, 1 lb
+  - photo_query: raw minced beef
+    photo_id: 1747907
+    price: $15.50
+    unit: per lb
+    name: Richardson Farms grass-fed, 1 lb
+  takeaway: Grass-fed from $10.99 to $15.50
+- type: tiers
+  title: Ground pork
+  photo_query: raw ground pork
+  columns:
+  - photo_query: raw ground pork
+    price: $6.00
+    unit: per lb
+    name: Farmhouse Delivery heritage, 5 lb for $29.99
+  - photo_query: minced pork raw
+    price: $10.99
+    unit: per lb
+    name: Shirttail Creek Farm, 1 lb
+  - photo_query: ground pork bowl
+    price: $14.50
+    unit: per lb
+    name: Richardson Farms, 1 lb
+  takeaway: The 5 lb pack costs less than half per pound
+- type: cta
+  title: Want every farm price?
+  body: Comment MEAT and we'll send our free Austin meat guide.
+caption: 'Farm meat near Austin, three price tiers each, read on the farms'' own sites on Dec 20, 2026.
+
+
+  Steak (Richardson Farms): skirt $15.50/lb, boneless ribeye $35.50/lb, filet mignon $49.50/lb
+
+  Ground beef: Farmhouse Delivery Angus $8.99, Mother Acres grass-fed $10.99, Richardson grass-fed $15.50
+
+  Ground pork: Farmhouse Delivery heritage 5 lb $29.99 ($6.00/lb), Shirttail Creek $10.99, Richardson $14.50'
+cta: Which tier is going on your New Year's table?
+first_comment: 'Sources: richardsonfarms.com, farmhousedelivery.com, motheracres.com and shirttailcreekfarm.com,
+  read Dec 20, 2026.'
+claims:
+- id: steak
+  text: Richardson skirt $15.50, ribeye $35.50, filet $49.50 per lb
+  type: price
+  sources:
+  - &id001
+    url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Grass-fed Ground Beef $15.50 (1 lb); Skirt Steak $15.50/lb (1.5
+      lb); Boneless Ribeye Steak $35.50/lb (1.5 lb); Fillet Mignon $49.50/lb (0.5-1 lb), all in stock.'
+- id: beef
+  text: Ground beef $8.99 / $10.99 / $15.50 per lb
+  type: price
+  sources:
+  - &id002
+    url: https://farmhousedelivery.com/p/shop/addons/jumpto/ShopNav-beef-1
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Dean & Peeler Premium Ground Angus Beef, 1 lb, $8.99; Chisholm
+      Trail 100% Grass-Fed Ground Beef, 1 lb, $10.99; Heritage Ground Pork, 5 lb, $29.99.'
+  - url: https://motheracres.com/products/grass-fed-ground-beef
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Grass Fed Ground Beef, 1 pound, $10.99.'
+  - *id001
+- id: pork
+  text: Ground pork $6.00 / $10.99 / $14.50 per lb
+  type: price
+  sources:
+  - *id002
+  - url: https://shirttailcreekfarm.com/collections/ground-pork-new-menu/products/ground-pork
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Ground Pastured Pork, 1 LB Pack, $10.99, in stock.'
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1
+      lb); Ground Pork $14.50 (1 lb), in stock.'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

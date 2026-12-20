@@ -1,0 +1,34 @@
+id: x31-bacon-down-2026
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Bacon got cheaper in 2026
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v28-2026-in-groceries
+claim_ids:
+- bacon
+hook:
+  style: myth
+  screen: Bacon got cheaper in 2026
+beats:
+- photo_query: crispy bacon
+  photo_id: 4401891
+  small: 'Bacon per lb, US average, Dec 2025:'
+  big: $6.76
+  after: 'Nov 2026: $6.36.'
+  source: BLS average prices
+  secs: 3.6
+- photo_query: raw bacon slices
+  photo_id: 1110577
+  small: That's about
+  big: 6% LESS
+  after: Small, but it adds up.
+  source: BLS average prices
+  secs: 3.2
+caption: 'BLS average prices: sliced bacon went from $6.76 a pound (Dec 2025) to $6.36 (Nov 2026).'
+cta: Did you notice bacon got cheaper?
+avoid_near:
+- v28-2026-in-groceries

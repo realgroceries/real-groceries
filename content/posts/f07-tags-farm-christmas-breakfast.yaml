@@ -1,0 +1,82 @@
+id: f07-tags-farm-christmas-breakfast
+day: 20
+slot: A
+format: reel
+style: tags
+series: farm_price
+series_label: AUSTIN FARM PRICES
+cta_keyword: MEAT
+topic: 'Price-tag Reel: Christmas breakfast for four from Austin-area farms ($34.00, $8.50 a person)'
+hooks:
+- style: number
+  say: 'Christmas breakfast for four, straight from the farm: $34.'
+  screen: 'Farm Christmas breakfast: $34'
+- style: question
+  say: What does a farm Christmas breakfast cost?
+  screen: What does it cost from the farm?
+- style: local
+  say: I priced Christmas breakfast from two farms near Austin.
+  screen: Breakfast from 2 Austin farms
+chosen_hook: 0
+header: Christmas breakfast for 4
+subheader: Coyote Creek and Richardson Farms prices
+items:
+- short: 8 eggs
+  cost: $4.00
+  name: Coyote Creek Farm, 2.5 dozen large, $15.00
+  photo_query: eggs carton
+  photo_id: 379406
+  say: Eight farm eggs... four dollars.
+- short: 1 lb bacon
+  cost: $15.50
+  name: Richardson Farms smoked bacon, 1 lb
+  photo_query: cooked bacon strips
+  photo_id: 4401891
+  say: A pound of smoked bacon, fifteen fifty.
+- short: 1 lb sausage
+  cost: $14.50
+  name: Richardson Farms pan sausage, 1 lb
+  photo_query: breakfast sausage
+  photo_id: 8540697
+  say: And a pound of pan sausage... fourteen fifty.
+plate_query: eggs bacon sausage breakfast plate
+plate_line: Breakfast for four
+total: $34.00
+total_sub: $8.50 a person, at farm prices
+question: Would you splurge for Christmas?
+source: 'Prices: coyotecreekfarm.com and richardsonfarms.com, Dec 20, 2026. Eggs = $15 ÷ 30 × 8.'
+say_intro: Okay, Christmas breakfast for four... all from farms near Austin.
+say_plate: Thirty-four dollars. That's eight fifty a person. Would you splurge for Christmas?
+caption: '8 eggs $4.00 + 1 lb smoked bacon $15.50 + 1 lb pan sausage $14.50 = $34.00 for four, $8.50 a person.
+
+
+  Prices read Dec 20, 2026: Coyote Creek Farm 2.5 dozen eggs $15 (Friday pickup in Elgin), Richardson Farms bacon
+  $15.50/lb and pan sausage $14.50/lb (order by Friday noon, Saturday pickup at Barton Creek).'
+cta: Farm breakfast or store breakfast this Christmas?
+first_comment: 'Sources: coyotecreekfarm.com and richardsonfarms.com/order-form, read Dec 20, 2026.'
+claims:
+- id: eggs
+  text: Coyote Creek 2.5 dozen large eggs $15.00
+  type: price
+  sources:
+  - url: https://coyotecreekfarm.com/collections/all
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Eggs - 2.5 Dozen - Large $15.00, in stock; Eggs 1 Dozen - Large
+      $7.50. Online orders pick up Friday only.'
+- id: pork
+  text: Richardson bacon $15.50/lb, pan sausage $14.50/lb
+  type: price
+  sources:
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Seller''s own site, read 2026-12-20: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1
+      lb); Ground Pork $14.50 (1 lb), in stock.'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

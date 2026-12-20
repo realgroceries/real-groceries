@@ -1,0 +1,64 @@
+id: c30-ground-vs-steak
+day: 30
+slot: C
+format: reel
+series: smart_tip
+topic: 'Raw ground meat vs steak: how long in the fridge'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Ground beef: 1 to 2 days. Steak: 3 to 5.'
+  screen: 'Ground: 1-2 days. Steak: 3-5'
+- style: question
+  say: Why does ground beef go bad faster than steak?
+  screen: Ground beef goes first
+- style: warning
+  say: Not cooking it in 2 days? Freeze it.
+  screen: Freeze it by day 2
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Raw ground meat vs steak: how long in the fridge'
+- visual: fact
+  kicker: Ground meat
+  screen: 1 to 2 days
+  say: Raw ground meat keeps one to two days in the fridge.
+- visual: fact
+  kicker: Steaks, chops, roasts
+  screen: 3 to 5 days
+  say: Steaks, chops and roasts, three to five days.
+- visual: fact
+  kicker: Freezer
+  screen: 3 to 4 months vs 4 to 12
+  say: 'Frozen: ground meat three to four months, steaks up to a year.'
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: raw ground meats 1 to 2 days fridge, 3 to 4 months freezer; steaks, chops and roasts 3
+  to 5 days, 4 to 12 months.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Ground meat vs steak storage
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months,
+      unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks;
+      bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat
+      or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks,
+      chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months;
+      salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0°F can be kept
+      indefinitely.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

@@ -1,0 +1,36 @@
+id: x34-ground-beef-vs-bacon
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Ground beef now costs more than bacon
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v29-countdown-cheapest-protein
+claim_ids:
+- beef
+- bacon
+hook:
+  style: myth
+  screen: Ground beef now costs more than bacon
+beats:
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: 'Ground beef per lb, US average:'
+  big: $6.76
+  after: Nov 2026, BLS.
+  source: BLS average prices
+  secs: 3.4
+- photo_query: crispy bacon
+  photo_id: 4401891
+  small: 'Bacon per lb, same month:'
+  big: $6.36
+  after: Bacon is cheaper.
+  source: BLS average prices
+  secs: 3.4
+caption: 'BLS average prices, Nov 2026: ground beef $6.76 a pound, sliced bacon $6.36.'
+cta: Did you expect bacon to be the cheaper one?
+avoid_near:
+- v29-countdown-cheapest-protein
+- x28-bacon-ground-beef

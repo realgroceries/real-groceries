@@ -1,0 +1,35 @@
+id: x38-lunch-meat-five-days
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Opened lunch meat has 5 days, tops
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c28-opened-hot-dogs-deli
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Opened lunch meat has 5 days, tops
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Opened or deli-sliced lunch meat:'
+  big: 3-5 DAYS
+  after: In the fridge.
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Opened hot dogs:'
+  big: 1 WEEK
+  after: 'Unopened packs: 2 weeks.'
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+caption: 'FoodSafety.gov cold storage chart: opened or deli-sliced lunch meat keeps 3 to 5 days, opened hot dogs
+  1 week, unopened packs 2 weeks.'
+cta: How long has that lunch meat been open?
+avoid_near:
+- c28-opened-hot-dogs-deli

@@ -1,0 +1,84 @@
+id: v30-butter-cheaper-milk-up
+day: 32
+slot: A
+format: reel
+series: smart_tip
+series_label: 2026 PRICES
+topic: Butter fell 15% in 2026 while milk rose 3% (BLS averages)
+hooks:
+- style: myth
+  say: Butter got cheaper this year. Milk didn't.
+  screen: Butter got cheaper. Milk didn't.
+- style: number
+  say: 'Butter: 68 cents a pound cheaper than last December.'
+  screen: 'Butter: 68¢ cheaper'
+- style: question
+  say: Did you notice butter got cheaper?
+  screen: Butter got cheaper?
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: US average prices, Dec 2025 vs Nov 2026
+- visual: bars
+  screen: Butter, a pound
+  data:
+  - label: Dec 2025
+    value: 4.41
+  - label: Nov 2026
+    value: 3.73
+    hi: true
+  source: BLS average price, butter, stick, US city average (FRED)
+  say: So butter... actually got cheaper. Four forty-one a pound last December. Three seventy-three now.
+- visual: bars
+  screen: Whole milk, a gallon
+  data:
+  - label: Dec 2025
+    value: 4.05
+  - label: Nov 2026
+    value: 4.19
+    hi: true
+  source: BLS average price, whole milk, US city average (FRED)
+  say: Milk went the other way. Four oh five... to four nineteen.
+- visual: cta
+  screen: Stocking up on butter?
+  sub: Tell us what you paid
+  say: So... are you stocking up on butter?
+caption: 'US average prices from the Bureau of Labor Statistics:
+
+
+  Butter, stick: $4.41/lb (Dec 2025) to $3.73/lb (Nov 2026), down 15%
+
+  Whole milk: $4.05 to $4.19 a gallon, up 3%
+
+
+  National averages, not Austin shelf prices.'
+cta: What did you pay for butter this week, and where?
+first_comment: 'Source: BLS average price data via FRED (APU0000FS1101, APU0000709112), read Dec 20, 2026.'
+claims:
+- id: butter
+  text: Butter $4.408 to $3.727/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000FS1101.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, butter, stick, per lb, US city average (read 2026-12-20): Dec 2025 4.408;
+      Nov 2026 3.727'
+- id: milk
+  text: Milk $4.047 to $4.187/gal
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000709112.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20):
+      Dec 2025 4.047; Nov 2026 4.187'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

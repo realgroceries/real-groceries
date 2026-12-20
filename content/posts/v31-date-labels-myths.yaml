@@ -1,0 +1,83 @@
+id: v31-date-labels-myths
+day: 32
+slot: B
+format: carousel
+series: label_breakdown
+topic: 'Myth or fact: the dates on your food (USDA FSIS food product dating)'
+hooks:
+- style: myth
+  say: Past the date doesn't mean toss it.
+  screen: Past the date ≠ toss it
+- style: number
+  say: 4 dates on your food, 1 about safety.
+  screen: 4 dates, 1 about safety
+- style: question
+  say: Do you toss food on the date?
+  screen: Toss food on the date?
+chosen_hook: 0
+slideshow: false
+slides:
+- type: gen_photo
+  photo: eggs-bacon-grits-plate
+  sub: 'Myth or fact: the dates on your food'
+- type: myth_fact
+  myth: Past the sell-by date means toss it
+  fact: Sell-by tells the store how long to display it. It isn't a safety date.
+  myth_query: grocery store aisle
+  fact_query: refrigerator food
+  source: USDA FSIS, Food Product Dating
+- type: myth_fact
+  myth: Best if used by is a safety deadline
+  fact: It's about flavor or quality. Not a purchase or safety date.
+  myth_query: food label date
+  fact_query: kitchen pantry
+  source: USDA FSIS, Food Product Dating
+- type: myth_fact
+  myth: Federal law requires dates on food
+  fact: Only infant formula. Other product dating isn't federally required.
+  myth_query: grocery shopping
+  fact_query: baby bottle
+  source: USDA FSIS, Food Product Dating
+- type: text
+  title: Past the date?
+  body: 'FSIS: it should still be safe if handled properly until spoilage shows. Don''t use infant formula after
+    its use-by date.'
+  source: USDA FSIS, Food Product Dating
+- type: cta
+  title: Which one surprised you?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'USDA FSIS on the dates on your food:
+
+
+  Sell-by: for the store''s display, not a safety date.
+
+  Best if used by: flavor or quality, not a safety date.
+
+  Federal law requires dates only on infant formula.
+
+
+  Past the date, food should still be safe if handled properly until spoilage shows. Infant formula is the exception:
+  don''t use it after its use-by date.'
+cta: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+first_comment: 'Source: USDA FSIS, Food Product Dating, read Dec 20, 2026.'
+claims:
+- id: dating
+  text: Date label meanings and the infant formula exception
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, ''not a purchase
+      or safety date''; Sell-By ''tells the store how long to display the product''; Use-By is the last date for
+      peak quality, ''not a safety date except for when used on infant formula''; Freeze-By ''not a purchase or
+      safety date''; ''Except for infant formula, product dating is not required by Federal regulations''; past
+      the date, food ''should still be safe and wholesome if handled properly until the time spoilage is evident''.'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

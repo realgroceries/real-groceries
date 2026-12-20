@@ -1,0 +1,64 @@
+id: c29-soups-stews
+day: 29
+slot: C
+format: reel
+series: smart_tip
+topic: 'New Year''s soup and stew: fridge and freezer times'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Soup and stew: 3 to 4 days in the fridge.'
+  screen: 'Soup: 3-4 days'
+- style: question
+  say: Making a big pot of black-eyed peas?
+  screen: Big pot of peas?
+- style: local
+  say: Freeze the extra New Year's soup.
+  screen: Freeze the extra soup
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'New Year''s soup and stew: fridge and freezer times'
+- visual: fact
+  kicker: Fridge
+  screen: 3 to 4 days
+  say: Soups and stews keep three to four days in the fridge.
+- visual: fact
+  kicker: Freezer
+  screen: 2 to 3 months
+  say: Freeze them and they're best within two to three months.
+- visual: fact
+  kicker: Reheat
+  screen: Bring to a boil
+  say: Reheat soup to a rolling boil.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: soups and stews 3 to 4 days in the fridge, 2 to 3 months frozen. USDA FSIS: bring soups
+  to a rolling boil when reheating.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Soup and stew storage
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months,
+      unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks;
+      bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat
+      or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks,
+      chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months;
+      salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0°F can be kept
+      indefinitely.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

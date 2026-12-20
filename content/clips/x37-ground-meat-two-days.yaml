@@ -1,0 +1,35 @@
+id: x37-ground-meat-two-days
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Ground meat lasts 2 days, steak lasts 5
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c30-ground-vs-steak
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Ground meat lasts 2 days, steak lasts 5
+beats:
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: 'Raw ground meat in the fridge:'
+  big: 1-2 DAYS
+  after: Cook it or freeze it.
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: 'Steaks, chops and roasts:'
+  big: 3-5 DAYS
+  after: 'Frozen: up to a year.'
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+caption: 'FoodSafety.gov cold storage chart: raw ground meat keeps 1 to 2 days in the fridge, steaks, chops and
+  roasts 3 to 5 days (4 to 12 months frozen).'
+cta: Do you freeze ground beef the day you buy it?
+avoid_near:
+- c30-ground-vs-steak

@@ -1,0 +1,64 @@
+id: c32-salads-dont-freeze
+day: 32
+slot: C
+format: reel
+series: smart_tip
+topic: 'Egg, chicken and tuna salad: 3 to 4 days, don''t freeze'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Chicken salad: 3 to 4 days.'
+  screen: 'Chicken salad: 3-4 days'
+- style: warning
+  say: Don't freeze egg or tuna salad.
+  screen: Don't freeze tuna salad
+- style: question
+  say: How long does homemade chicken salad last?
+  screen: How long does it last?
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'Egg, chicken and tuna salad: 3 to 4 days, don''t freeze'
+- visual: fact
+  kicker: Fridge
+  screen: 3 to 4 days
+  say: Egg, chicken, tuna and macaroni salads keep three to four days.
+- visual: fact
+  kicker: Freezer
+  screen: Doesn't freeze well
+  say: And they don't freeze well.
+- visual: fact
+  kicker: Tip
+  screen: Make what you'll eat
+  say: So make what you'll eat in a few days.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: egg, chicken, ham, tuna and macaroni salads 3 to 4 days in the fridge; they don''t freeze
+  well.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Deli salads storage
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months,
+      unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks;
+      bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat
+      or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks,
+      chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months;
+      salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0°F can be kept
+      indefinitely.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

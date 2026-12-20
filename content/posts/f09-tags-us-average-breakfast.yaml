@@ -1,0 +1,106 @@
+id: f09-tags-us-average-breakfast
+day: 27
+slot: A
+format: reel
+style: tags
+series: smart_tip
+series_label: 2026 PRICES
+cta_keyword: GUIDE
+topic: 'Price-tag Reel: breakfast at US average prices, November 2026 ($1.66, BLS)'
+hooks:
+- style: number
+  say: 'Breakfast at America''s average prices: $1.66.'
+  screen: 'US average breakfast: $1.66'
+- style: question
+  say: What does breakfast cost at average US prices?
+  screen: What does breakfast cost?
+- style: myth
+  say: Bacon got cheaper this year. Here's the whole plate.
+  screen: Bacon got cheaper this year
+chosen_hook: 0
+header: Breakfast at US prices
+subheader: BLS averages, November 2026
+items:
+- short: 2 eggs
+  cost: $0.38
+  name: Eggs, grade A large, $2.30 a dozen
+  photo_query: eggs carton
+  photo_id: 379406
+  say: Two eggs... thirty-eight cents.
+- short: 2 oz bacon
+  cost: $0.79
+  name: Bacon, sliced, $6.36 a pound
+  photo_query: cooked bacon strips
+  photo_id: 4401891
+  say: Two ounces of bacon, seventy-nine cents.
+- short: 2 oz toast
+  cost: $0.23
+  name: White bread, $1.88 a pound
+  photo_query: toast bread
+  photo_id: 6774157
+  say: Two ounces of toast, twenty-three cents.
+- short: 1 cup milk
+  cost: $0.26
+  name: Whole milk, $4.19 a gallon
+  photo_query: glass of milk
+  say: And a glass of milk... twenty-six cents.
+plate_query: eggs bacon toast breakfast
+plate_line: The whole plate
+total: $1.66
+total_sub: at US average prices, Nov 2026
+question: What does yours cost?
+source: BLS average prices, US city average, Nov 2026 (FRED). National averages, not Austin shelf prices.
+say_intro: Here's breakfast at America's average grocery prices...
+say_plate: The whole plate? A dollar sixty-six. What does yours cost?
+caption: '2 eggs $0.38 + 2 oz bacon $0.79 + 2 oz white toast $0.23 + 1 cup whole milk $0.26 = $1.66.
+
+
+  BLS US city average prices for November 2026: eggs $2.30 a dozen, sliced bacon $6.36/lb, white bread $1.88/lb,
+  whole milk $4.19 a gallon. National averages, not Austin shelf prices.'
+cta: What does your usual breakfast cost?
+first_comment: 'Source: BLS average price data via FRED (APU0000708111, APU0000704111, APU0000702111, APU0000709112),
+  read Dec 20, 2026.'
+claims:
+- id: eggs
+  text: US average eggs $2.301 a dozen, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000708111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-20): Dec
+      2025 2.712; Nov 2026 2.301'
+- id: bacon
+  text: US average bacon $6.359/lb, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000704111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760;
+      Nov 2026 6.359'
+- id: bread
+  text: US average white bread $1.875/lb, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000702111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, bread, white, pan, per lb, US city average (read 2026-12-20): Dec 2025
+      1.833; Nov 2026 1.875'
+- id: milk
+  text: US average whole milk $4.187 a gallon, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000709112.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20):
+      Dec 2025 4.047; Nov 2026 4.187'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

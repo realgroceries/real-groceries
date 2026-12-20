@@ -1,0 +1,35 @@
+id: x44-black-eyed-peas
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Black-eyed pea sales jump 2,959% on Dec 31
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v27-black-eyed-peas-spike
+claim_ids:
+- instacart
+hook:
+  style: myth
+  screen: Black-eyed pea sales jump 2,959% on Dec 31
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Canned black-eyed peas on Instacart, Dec 31:'
+  big: +2,959%
+  after: Vs a normal day.
+  source: Instacart lucky foods data
+  secs: 3.6
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: Texas buys them above the national share by
+  big: +169%
+  after: 'Collards: +740% on Dec 31.'
+  source: Instacart lucky foods data
+  secs: 3.6
+caption: 'Instacart lucky foods data (Dec 2026, from orders at the end of 2025): canned black-eyed peas +2,959%
+  on Dec 31; Texas +169% above the national share; collards +740%.'
+cta: Black-eyed peas on New Year's at your house?
+avoid_near:
+- v27-black-eyed-peas-spike

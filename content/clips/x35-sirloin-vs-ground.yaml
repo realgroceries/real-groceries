@@ -1,0 +1,35 @@
+id: x35-sirloin-vs-ground
+format: reel
+style: just
+series: better_swaps
+series_label: BETTER SWAPS
+topic: Sirloin costs twice what ground beef does
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- f11-tiers-us-average-meat
+claim_ids:
+- beef
+hook:
+  style: myth
+  screen: Sirloin costs twice what ground beef does
+beats:
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: 'Sirloin steak, US average per lb:'
+  big: $13.85
+  after: Oct 2026, BLS.
+  source: BLS average prices
+  secs: 3.4
+- photo_query: raw ground beef
+  photo_id: 1747907
+  small: 'Ground beef per lb:'
+  big: $6.76
+  after: 'Chuck roast sits between: $9.08.'
+  source: BLS average prices
+  secs: 3.6
+caption: 'BLS average prices: sirloin steak $13.85 a pound and chuck roast $9.08 (Oct 2026); ground beef $6.76 (Nov
+  2026).'
+cta: Steak night or taco night?
+avoid_near:
+- f11-tiers-us-average-meat

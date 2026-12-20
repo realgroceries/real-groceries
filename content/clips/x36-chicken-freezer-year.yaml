@@ -1,0 +1,35 @@
+id: x36-chicken-freezer-year
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Whole chicken keeps a year in the freezer
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c31-chicken-freezer-year
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Whole chicken keeps a year in the freezer
+beats:
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: 'Whole raw chicken in the freezer:'
+  big: 1 YEAR
+  after: 'Pieces: 9 months.'
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+- photo_query: raw chicken
+  photo_id: 7168569
+  small: 'Raw chicken in the fridge:'
+  big: 1-2 DAYS
+  after: Freeze it if dinner plans change.
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+caption: 'FoodSafety.gov cold storage chart: whole raw chicken keeps 1 year frozen, pieces 9 months, and 1 to 2
+  days in the fridge.'
+cta: Freezer or fridge for your chicken?
+avoid_near:
+- c31-chicken-freezer-year

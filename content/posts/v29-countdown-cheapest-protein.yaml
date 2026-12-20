@@ -1,0 +1,110 @@
+id: v29-countdown-cheapest-protein
+day: 31
+slot: A
+format: reel
+series: smart_tip
+series_label: 2026 PRICES
+topic: 'Countdown: five proteins by US average price per pound, cheapest last (BLS)'
+hooks:
+- style: number
+  say: Five proteins by price per pound. Number one is $1.70.
+  screen: '#1 is $1.70 a pound'
+- style: question
+  say: What's the cheapest meat per pound in America?
+  screen: Cheapest meat per pound?
+- style: myth
+  say: Chicken breast isn't the cheapest chicken.
+  screen: Breast isn't the cheapest
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: US average price per pound, Nov 2026
+- visual: fact
+  kicker: '#5'
+  screen: Ground beef $6.76
+  say: Number five... ground beef, six seventy-six a pound.
+- visual: fact
+  kicker: '#4'
+  screen: Bacon $6.36
+  say: Four, bacon. Six thirty-six.
+- visual: fact
+  kicker: '#3'
+  screen: Chicken breast $4.02
+  say: Three, boneless chicken breast, four oh two.
+- visual: fact
+  kicker: '#2'
+  screen: Whole chicken $2.01
+  say: Two... a whole chicken. Two oh one.
+- visual: fact
+  kicker: '#1'
+  screen: Chicken legs $1.70
+  sub: Bone-in
+  say: And number one? Bone-in chicken legs. A dollar seventy.
+- visual: cta
+  screen: Which one do you buy most?
+  sub: National averages, BLS
+  say: So which one's in your cart most?
+caption: 'US average price per pound, November 2026 (BLS):
+
+
+  5. Ground beef $6.76
+
+  4. Sliced bacon $6.36
+
+  3. Boneless chicken breast $4.02
+
+  2. Whole chicken $2.01
+
+  1. Bone-in chicken legs $1.70
+
+
+  National averages, not Austin shelf prices.'
+cta: Which one do you buy most?
+first_comment: 'Source: BLS average price data via FRED, read Dec 20, 2026.'
+claims:
+- id: beef
+  text: Ground beef $6.761/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000703112.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec
+      2025 6.687; Nov 2026 6.761'
+- id: bacon
+  text: Bacon $6.359/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000704111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760;
+      Nov 2026 6.359'
+- id: chicken
+  text: Chicken breast $4.021, whole $2.014, legs $1.698 per lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000FF1101.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20):
+      Dec 2025 4.153; Nov 2026 4.021'
+  - url: https://fred.stlouisfed.org/data/APU0000706111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec
+      2025 2.020; Nov 2026 2.014'
+  - url: https://fred.stlouisfed.org/data/APU0000706212.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec
+      2025 1.725; Nov 2026 1.698'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

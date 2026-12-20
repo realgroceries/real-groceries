@@ -1,0 +1,121 @@
+id: f11-tiers-us-average-meat
+day: 31
+slot: B
+format: carousel
+style: tiers
+series: smart_tip
+series_label: 2026 PRICES
+cta_keyword: GUIDE
+topic: 'Budget, middle or splurge at US average prices: chicken and beef cuts per lb (BLS)'
+hooks:
+- style: number
+  say: 'Chicken: $1.70 or $4.02 a pound?'
+  screen: 'Chicken: $1.70 or $4.02?'
+- style: question
+  say: Which cut gives you the most for your money?
+  screen: Most for your money?
+- style: myth
+  say: Steak costs 2x ground beef. Here's the math.
+  screen: Steak costs 2x ground beef
+chosen_hook: 0
+source: BLS average prices via FRED, Dec 20, 2026
+slides:
+- type: gen_photo
+  photo: raw-ground-beef-bacon-chicken
+  sub: Budget, middle or splurge? US average prices per pound
+- type: tiers
+  title: Chicken
+  photo_query: raw chicken
+  columns:
+  - photo_query: raw chicken drumsticks
+    price: $1.70
+    unit: per lb
+    name: Chicken legs, bone-in
+  - photo_query: whole raw chicken
+    price: $2.01
+    unit: per lb
+    name: Whole chicken
+  - photo_query: raw chicken breast
+    photo_id: 7168569
+    price: $4.02
+    unit: per lb
+    name: Chicken breast, boneless
+  takeaway: Legs cost less than half of breast
+- type: tiers
+  title: Beef
+  photo_query: raw beef
+  columns:
+  - photo_query: raw ground beef
+    photo_id: 783564
+    price: $6.76
+    unit: per lb
+    name: Ground beef, 100% beef (Nov)
+  - photo_query: chuck roast raw
+    price: $9.08
+    unit: per lb
+    name: Chuck roast, Choice, boneless (Oct)
+  - photo_query: raw sirloin steak
+    price: $13.85
+    unit: per lb
+    name: Sirloin steak, Choice, boneless (Oct)
+  takeaway: Sirloin is 2x ground beef per pound
+- type: cta
+  title: Want Austin prices?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'Budget, middle or splurge, at US average prices from the Bureau of Labor Statistics.
+
+
+  Chicken (Nov 2026): bone-in legs $1.70/lb, whole $2.01/lb, boneless breast $4.02/lb
+
+  Beef: ground beef $6.76/lb (Nov), Choice boneless chuck roast $9.08/lb and sirloin steak $13.85/lb (Oct, latest)
+
+
+  National averages, not Austin shelf prices.'
+cta: Which tier do you usually buy?
+first_comment: 'Source: BLS average price data via FRED, read Dec 20, 2026.'
+claims:
+- id: chicken
+  text: Chicken legs $1.698, whole $2.014, breast $4.021 per lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000706212.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec
+      2025 1.725; Nov 2026 1.698'
+  - url: https://fred.stlouisfed.org/data/APU0000706111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec
+      2025 2.020; Nov 2026 2.014'
+  - url: https://fred.stlouisfed.org/data/APU0000FF1101.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20):
+      Dec 2025 4.153; Nov 2026 4.021'
+- id: beef
+  text: Ground beef $6.761 (Nov), chuck $9.083, sirloin $13.848 (Oct) per lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000703112.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec
+      2025 6.687; Nov 2026 6.761'
+  - url: https://fred.stlouisfed.org/data/APU0000703213.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, chuck roast, USDA Choice, boneless, per lb, US city average (read 2026-12-20):
+      Oct 2026 9.083 (latest)'
+  - url: https://fred.stlouisfed.org/data/APU0000703613.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, steak, sirloin, USDA Choice, boneless, per lb, US city average (read
+      2026-12-20): Oct 2026 13.848 (latest)'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

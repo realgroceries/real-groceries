@@ -1,0 +1,122 @@
+id: v28-2026-in-groceries
+day: 30
+slot: A
+format: reel
+series: smart_tip
+series_label: 2026 PRICES
+topic: '2026 in groceries: eggs and butter down 15%, coffee and milk up 3% (BLS averages)'
+hooks:
+- style: number
+  say: Eggs and butter both fell 15% this year.
+  screen: 'Eggs and butter: down 15%'
+- style: question
+  say: What got cheaper at the grocery store in 2026?
+  screen: What got cheaper in 2026?
+- style: myth
+  say: Not everything got pricier this year.
+  screen: Not everything went up
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: US average prices, Dec 2025 vs Nov 2026
+- visual: fact
+  kicker: Eggs
+  screen: Down 15%
+  sub: $2.71 to $2.30 a dozen
+  say: Eggs? Down fifteen percent this year.
+- visual: fact
+  kicker: Butter
+  screen: Down 15%
+  sub: $4.41 to $3.73 a pound
+  say: Butter... also down fifteen.
+- visual: fact
+  kicker: Bacon
+  screen: Down 6%
+  sub: $6.76 to $6.36 a pound
+  say: Bacon, down six.
+- visual: fact
+  kicker: Milk
+  screen: Up 3%
+  sub: $4.05 to $4.19 a gallon
+  say: Milk went up about three percent.
+- visual: fact
+  kicker: Coffee
+  screen: Up 3%
+  sub: $9.05 to $9.33 a pound
+  say: And coffee, up three.
+- visual: cta
+  screen: Which one did you notice?
+  sub: National averages, BLS
+  say: Which one did you actually notice?
+caption: 'US average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:
+
+
+  Eggs $2.71 to $2.30 a dozen (down 15%)
+
+  Butter $4.41 to $3.73 a pound (down 15%)
+
+  Bacon $6.76 to $6.36 a pound (down 6%)
+
+  Whole milk $4.05 to $4.19 a gallon (up 3%)
+
+  Coffee $9.05 to $9.33 a pound (up 3%)
+
+
+  National averages, not Austin shelf prices.'
+cta: What did you notice most at the store this year?
+first_comment: 'Source: BLS average price data via FRED, read Dec 20, 2026.'
+claims:
+- id: eggs
+  text: Eggs $2.712 to $2.301
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000708111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-20): Dec
+      2025 2.712; Nov 2026 2.301'
+- id: butter
+  text: Butter $4.408 to $3.727/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000FS1101.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, butter, stick, per lb, US city average (read 2026-12-20): Dec 2025 4.408;
+      Nov 2026 3.727'
+- id: bacon
+  text: Bacon $6.760 to $6.359/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000704111.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760;
+      Nov 2026 6.359'
+- id: milk
+  text: Milk $4.047 to $4.187/gal
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000709112.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20):
+      Dec 2025 4.047; Nov 2026 4.187'
+- id: coffee
+  text: Coffee $9.053 to $9.329/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000717311.txt
+    checked: '2026-12-20'
+    kind: government_data
+    evidence: 'BLS average price via FRED, coffee, 100%, ground roast, per lb, US city average (read 2026-12-20):
+      Dec 2025 9.053; Nov 2026 9.329'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

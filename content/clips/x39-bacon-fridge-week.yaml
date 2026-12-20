@@ -1,0 +1,35 @@
+id: x39-bacon-fridge-week
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Bacon keeps a week in the fridge
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c28-opened-hot-dogs-deli
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Bacon keeps a week in the fridge
+beats:
+- photo_query: raw bacon slices
+  photo_id: 1110577
+  small: 'Bacon in the fridge:'
+  big: 1 WEEK
+  after: 'Freezer: 1 month for best quality.'
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+- photo_query: breakfast sausage
+  photo_id: 8540697
+  small: 'Raw sausage in the fridge:'
+  big: 1-2 DAYS
+  after: 'Freezer: 1 to 2 months.'
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+caption: 'FoodSafety.gov cold storage chart: bacon keeps 1 week in the fridge and 1 month frozen; raw sausage 1
+  to 2 days and 1 to 2 months frozen.'
+cta: Bacon or sausage on Christmas morning?
+avoid_near:
+- c28-opened-hot-dogs-deli

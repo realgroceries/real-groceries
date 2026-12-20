@@ -3153,6 +3153,477 @@ for _p in POSTS:
         _p["day"] = _MOVES13[_p["id"]]
 
 
+# =========================================================== WEEKLY RUN DEC 20 (Sunday content run)
+# The device browser was offline again: no store-site prices. Tags/tiers use farm prices read today on each farm's
+# own site (valid through Dec 27) or BLS national averages via FRED (labelled as national, not Austin shelf prices).
+# Trend picks used: New Year's lucky foods (Instacart data), countdown best-for-last, 2026 recap one stat per beat.
+D20 = "2026-12-20"
+
+
+def farm20(url, evidence):
+    return src(url, "farm_documentation", "Seller's own site, read " + D20 + ": " + evidence, D20)
+
+
+F20 = {
+    "rich_eggs": farm20("https://www.richardsonfarms.com/order-form",
+                        "Free Range Chicken Eggs $8.00/dozen, in stock. Orders by 12 pm Friday for Saturday pickup."),
+    "rich_pork": farm20("https://www.richardsonfarms.com/order-form",
+                        "Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1 lb); Ground Pork $14.50 (1 lb), in stock."),
+    "rich_beef": farm20("https://www.richardsonfarms.com/order-form",
+                        "Grass-fed Ground Beef $15.50 (1 lb); Skirt Steak $15.50/lb (1.5 lb); Boneless Ribeye Steak "
+                        "$35.50/lb (1.5 lb); Fillet Mignon $49.50/lb (0.5-1 lb), all in stock."),
+    "coyote_eggs": farm20("https://coyotecreekfarm.com/collections/all",
+                          "Eggs - 2.5 Dozen - Large $15.00, in stock; Eggs 1 Dozen - Large $7.50. Online orders pick up "
+                          "Friday only."),
+    "fh_beef": farm20("https://farmhousedelivery.com/p/shop/addons/jumpto/ShopNav-beef-1",
+                      "Dean & Peeler Premium Ground Angus Beef, 1 lb, $8.99; Chisholm Trail 100% Grass-Fed Ground Beef, "
+                      "1 lb, $10.99; Heritage Ground Pork, 5 lb, $29.99."),
+    "mother": farm20("https://motheracres.com/products/grass-fed-ground-beef", "Grass Fed Ground Beef, 1 pound, $10.99."),
+    "shirttail_pork": farm20("https://shirttailcreekfarm.com/collections/ground-pork-new-menu/products/ground-pork",
+                             "Ground Pastured Pork, 1 LB Pack, $10.99, in stock."),
+}
+
+
+def fred(series, title, values):
+    return src("https://fred.stlouisfed.org/data/" + series + ".txt", "government_data",
+               "BLS average price via FRED, " + title + ", US city average (read " + D20 + "): " + values, D20)
+
+
+B20 = {
+    "eggs": fred("APU0000708111", "eggs, grade A large, per dozen", "Dec 2025 2.712; Nov 2026 2.301"),
+    "beef": fred("APU0000703112", "ground beef 100% beef, per lb", "Dec 2025 6.687; Nov 2026 6.761"),
+    "bacon": fred("APU0000704111", "bacon, sliced, per lb", "Dec 2025 6.760; Nov 2026 6.359"),
+    "chx_whole": fred("APU0000706111", "chicken, fresh, whole, per lb", "Dec 2025 2.020; Nov 2026 2.014"),
+    "chx_breast": fred("APU0000FF1101", "chicken breast, boneless, per lb", "Dec 2025 4.153; Nov 2026 4.021"),
+    "chx_legs": fred("APU0000706212", "chicken legs, bone-in, per lb", "Dec 2025 1.725; Nov 2026 1.698"),
+    "chuck": fred("APU0000703213", "chuck roast, USDA Choice, boneless, per lb", "Oct 2026 9.083 (latest)"),
+    "sirloin": fred("APU0000703613", "steak, sirloin, USDA Choice, boneless, per lb", "Oct 2026 13.848 (latest)"),
+    "bread": fred("APU0000702111", "bread, white, pan, per lb", "Dec 2025 1.833; Nov 2026 1.875"),
+    "milk": fred("APU0000709112", "milk, fresh, whole, fortified, per gallon", "Dec 2025 4.047; Nov 2026 4.187"),
+    "coffee": fred("APU0000717311", "coffee, 100%, ground roast, per lb", "Dec 2025 9.053; Nov 2026 9.329"),
+    "butter": fred("APU0000FS1101", "butter, stick, per lb", "Dec 2025 4.408; Nov 2026 3.727"),
+}
+FSD20 = {
+    "dating": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+                  "standard", "FSIS Food Product Dating (read " + D20 + "): Best if Used By is about flavor or quality, "
+                  "'not a purchase or safety date'; Sell-By 'tells the store how long to display the product'; Use-By is "
+                  "the last date for peak quality, 'not a safety date except for when used on infant formula'; Freeze-By "
+                  "'not a purchase or safety date'; 'Except for infant formula, product dating is not required by Federal "
+                  "regulations'; past the date, food 'should still be safe and wholesome if handled properly until the time "
+                  "spoilage is evident'.", D20),
+    "cold": src("https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts", "standard",
+                "Cold food storage chart (read " + D20 + "), fridge / freezer: hot dogs opened 1 week / 1-2 months, "
+                "unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 "
+                "weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; "
+                "cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / "
+                "3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, "
+                "pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; "
+                "frozen foods kept at 0°F can be kept indefinitely.", D20),
+    "instacart": src("https://company.instacart.com/data-trends/new-years-eve-lucky-foods", "survey",
+                     "Instacart lucky foods data, last updated Dec 15, 2026 (orders from the end of 2025), read " + D20 +
+                     ": canned black-eyed peas +2,959% on Dec 31, +279% Dec 26, +2,669% Jan 1; collards +740%; canned "
+                     "greens +842%; black-eyed peas by state vs national share: Texas +169%; 10 states, all in the South, "
+                     "at least double the national share.", D20),
+}
+SRC20 = "Sources: USDA FSIS and FoodSafety.gov, checked Dec 20, 2026."
+
+# ---- d11b: drop the retired How It Was Raised label (weekly review, Dec 20)
+for _p in POSTS:
+    if _p["id"] == "d11b-hens-four-questions":
+        _p["series"], _p["series_label"] = "label_breakdown", SERIES["label_breakdown"]
+
+# ---- Tuesday Dec 22 tags Reel: Christmas breakfast for four from the farm
+post(id="f07-tags-farm-christmas-breakfast", day=20, slot="A", format="reel", style="tags", series="farm_price",
+     series_label="AUSTIN FARM PRICES", cta_keyword="MEAT",
+     topic="Price-tag Reel: Christmas breakfast for four from Austin-area farms ($34.00, $8.50 a person)",
+     hooks=[H("number", "Christmas breakfast for four, straight from the farm: $34.", "Farm Christmas breakfast: $34"),
+            H("question", "What does a farm Christmas breakfast cost?", "What does it cost from the farm?"),
+            H("local", "I priced Christmas breakfast from two farms near Austin.", "Breakfast from 2 Austin farms")],
+     chosen_hook=0,
+     header="Christmas breakfast for 4", subheader="Coyote Creek and Richardson Farms prices",
+     items=[
+         {"short": "8 eggs", "cost": "$4.00", "name": "Coyote Creek Farm, 2.5 dozen large, $15.00",
+          "photo_query": "eggs carton", "photo_id": 379406, "say": "Eight farm eggs... four dollars."},
+         {"short": "1 lb bacon", "cost": "$15.50", "name": "Richardson Farms smoked bacon, 1 lb",
+          "photo_query": "cooked bacon strips", "photo_id": 4401891, "say": "A pound of smoked bacon, fifteen fifty."},
+         {"short": "1 lb sausage", "cost": "$14.50", "name": "Richardson Farms pan sausage, 1 lb",
+          "photo_query": "breakfast sausage", "photo_id": 8540697, "say": "And a pound of pan sausage... fourteen fifty."}],
+     plate_query="eggs bacon sausage breakfast plate", plate_line="Breakfast for four", total="$34.00",
+     total_sub="$8.50 a person, at farm prices", question="Would you splurge for Christmas?",
+     source="Prices: coyotecreekfarm.com and richardsonfarms.com, Dec 20, 2026. Eggs = $15 ÷ 30 × 8.",
+     say_intro="Okay, Christmas breakfast for four... all from farms near Austin.",
+     say_plate="Thirty-four dollars. That's eight fifty a person. Would you splurge for Christmas?",
+     caption="8 eggs $4.00 + 1 lb smoked bacon $15.50 + 1 lb pan sausage $14.50 = $34.00 for four, $8.50 a person."
+             "\n\nPrices read Dec 20, 2026: Coyote Creek Farm 2.5 dozen eggs $15 (Friday pickup in Elgin), Richardson "
+             "Farms bacon $15.50/lb and pan sausage $14.50/lb (order by Friday noon, Saturday pickup at Barton Creek).",
+     cta="Farm breakfast or store breakfast this Christmas?",
+     first_comment="Sources: coyotecreekfarm.com and richardsonfarms.com/order-form, read Dec 20, 2026.",
+     claims=[claim("eggs", "Coyote Creek 2.5 dozen large eggs $15.00", "price", F20["coyote_eggs"]),
+             claim("pork", "Richardson bacon $15.50/lb, pan sausage $14.50/lb", "price", F20["rich_pork"])])
+
+# ---- Saturday Dec 26 tiers: farm steak, ground beef, ground pork
+post(id="f08-tiers-farm-steak-beef-pork", day=24, slot="B", format="carousel", style="tiers", series="farm_price",
+     series_label="AUSTIN FARM PRICES", cta_keyword="MEAT",
+     topic="Budget, middle or splurge from Austin-area farms: steak, ground beef and ground pork per lb",
+     hooks=[H("number", "Farm steak: $15.50 or $49.50 a pound?", "Farm steak: $15.50 or $49.50?"),
+            H("question", "New Year's dinner: budget, middle or splurge?", "Budget, middle or splurge?"),
+            H("local", "Three farm prices for each, all near Austin.", "3 farm prices near Austin")], chosen_hook=0,
+     source="Each farm's own site, Dec 20, 2026",
+     slides=[
+         {"type": "gen_photo", "photo": "raw-ground-beef-bacon-chicken",
+          "sub": "Budget, middle or splurge? Farm meat near Austin"},
+         {"type": "tiers", "title": "Steak", "photo_query": "raw steak", "columns": [
+             {"photo_query": "raw skirt steak", "price": "$15.50", "unit": "per lb", "name": "Richardson Farms skirt steak"},
+             {"photo_query": "raw ribeye steak", "price": "$35.50", "unit": "per lb",
+              "name": "Richardson Farms boneless ribeye"},
+             {"photo_query": "filet mignon raw", "price": "$49.50", "unit": "per lb",
+              "name": "Richardson Farms filet mignon"}],
+          "takeaway": "Same farm, over 3x per pound"},
+         {"type": "tiers", "title": "Ground beef", "photo_query": "raw ground beef", "columns": [
+             {"photo_query": "raw ground beef", "photo_id": 783564, "price": "$8.99", "unit": "per lb",
+              "name": "Farmhouse Delivery, Dean & Peeler Angus, 1 lb"},
+             {"photo_query": "raw ground beef", "photo_id": 6018373, "price": "$10.99", "unit": "per lb",
+              "name": "Mother Acres grass-fed, 1 lb"},
+             {"photo_query": "raw minced beef", "photo_id": 1747907, "price": "$15.50", "unit": "per lb",
+              "name": "Richardson Farms grass-fed, 1 lb"}],
+          "takeaway": "Grass-fed from $10.99 to $15.50"},
+         {"type": "tiers", "title": "Ground pork", "photo_query": "raw ground pork", "columns": [
+             {"photo_query": "raw ground pork", "price": "$6.00", "unit": "per lb",
+              "name": "Farmhouse Delivery heritage, 5 lb for $29.99"},
+             {"photo_query": "minced pork raw", "price": "$10.99", "unit": "per lb",
+              "name": "Shirttail Creek Farm, 1 lb"},
+             {"photo_query": "ground pork bowl", "price": "$14.50", "unit": "per lb", "name": "Richardson Farms, 1 lb"}],
+          "takeaway": "The 5 lb pack costs less than half per pound"},
+         {"type": "cta", "title": "Want every farm price?", "body": "Comment MEAT and we'll send our free Austin meat guide."}],
+     caption="Farm meat near Austin, three price tiers each, read on the farms' own sites on Dec 20, 2026.\n\n"
+             "Steak (Richardson Farms): skirt $15.50/lb, boneless ribeye $35.50/lb, filet mignon $49.50/lb\n"
+             "Ground beef: Farmhouse Delivery Angus $8.99, Mother Acres grass-fed $10.99, Richardson grass-fed $15.50\n"
+             "Ground pork: Farmhouse Delivery heritage 5 lb $29.99 ($6.00/lb), Shirttail Creek $10.99, Richardson $14.50",
+     cta="Which tier is going on your New Year's table?",
+     first_comment="Sources: richardsonfarms.com, farmhousedelivery.com, motheracres.com and shirttailcreekfarm.com, "
+                   "read Dec 20, 2026.",
+     claims=[claim("steak", "Richardson skirt $15.50, ribeye $35.50, filet $49.50 per lb", "price", F20["rich_beef"]),
+             claim("beef", "Ground beef $8.99 / $10.99 / $15.50 per lb", "price", F20["fh_beef"], F20["mother"],
+                   F20["rich_beef"]),
+             claim("pork", "Ground pork $6.00 / $10.99 / $14.50 per lb", "price", F20["fh_beef"], F20["shirttail_pork"],
+                   F20["rich_pork"])])
+
+# ---- Dec 28 A: New Year's lucky foods (trend pick, Instacart data)
+post(id="v27-black-eyed-peas-spike", day=26, slot="A", format="reel", series="smart_tip", series_label="NEW YEAR'S",
+     topic="Black-eyed peas sales jump 2,959% on Dec 31, and Texas buys 169% above the national share (Instacart)",
+     hooks=[H("number", "Black-eyed peas: up 2,959% on New Year's Eve.", "Black-eyed peas: +2,959%"),
+            H("local", "Texas buys way more black-eyed peas than the rest of the country.", "Texas loves black-eyed peas"),
+            H("question", "Black-eyed peas on New Year's... is it a Texas thing?", "Is it a Texas thing?")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Instacart orders around New Year's"},
+         {"visual": "fact", "kicker": "Dec 31", "screen": "+2,959%", "sub": "Canned black-eyed peas vs a typical day",
+          "say": "So on New Year's Eve, canned black-eyed peas jump almost three thousand percent on Instacart."},
+         {"visual": "fact", "kicker": "Texas", "screen": "+169%", "sub": "Above the national share",
+          "say": "And Texas? We buy a hundred sixty-nine percent above the national share."},
+         {"visual": "fact", "kicker": "Also up", "screen": "Collards +740%", "sub": "Canned greens +842%",
+          "say": "Collards are up seven forty... canned greens eight forty-two."},
+         {"visual": "cta", "screen": "Peas and greens at your house?", "sub": "Tell us your New Year's plate",
+          "say": "So... black-eyed peas at your house this year?"}],
+     caption="Instacart's New Year's data (orders from the end of 2025): canned black-eyed peas were up 2,959% on "
+             "Dec 31 vs a typical day, collards +740%, canned greens +842%. Texas bought black-eyed peas at 169% above "
+             "the national share.",
+     cta="What's on your New Year's plate?",
+     first_comment="Source: Instacart, New Year's lucky foods data, updated Dec 15, 2026.",
+     claims=[claim("instacart", "Black-eyed peas +2,959% Dec 31; Texas +169% vs national share; collards +740%",
+                   "general", FSD20["instacart"])])
+
+# ---- Dec 29 A (Tuesday tags): breakfast at US average prices (BLS, durable)
+post(id="f09-tags-us-average-breakfast", day=27, slot="A", format="reel", style="tags", series="smart_tip",
+     series_label="2026 PRICES", cta_keyword="GUIDE",
+     topic="Price-tag Reel: breakfast at US average prices, November 2026 ($1.66, BLS)",
+     hooks=[H("number", "Breakfast at America's average prices: $1.66.", "US average breakfast: $1.66"),
+            H("question", "What does breakfast cost at average US prices?", "What does breakfast cost?"),
+            H("myth", "Bacon got cheaper this year. Here's the whole plate.", "Bacon got cheaper this year")],
+     chosen_hook=0,
+     header="Breakfast at US prices", subheader="BLS averages, November 2026",
+     items=[
+         {"short": "2 eggs", "cost": "$0.38", "name": "Eggs, grade A large, $2.30 a dozen", "photo_query": "eggs carton",
+          "photo_id": 379406, "say": "Two eggs... thirty-eight cents."},
+         {"short": "2 oz bacon", "cost": "$0.79", "name": "Bacon, sliced, $6.36 a pound",
+          "photo_query": "cooked bacon strips", "photo_id": 4401891, "say": "Two ounces of bacon, seventy-nine cents."},
+         {"short": "2 oz toast", "cost": "$0.23", "name": "White bread, $1.88 a pound", "photo_query": "toast bread",
+          "photo_id": 6774157, "say": "Two ounces of toast, twenty-three cents."},
+         {"short": "1 cup milk", "cost": "$0.26", "name": "Whole milk, $4.19 a gallon", "photo_query": "glass of milk",
+          "say": "And a glass of milk... twenty-six cents."}],
+     plate_query="eggs bacon toast breakfast", plate_line="The whole plate", total="$1.66",
+     total_sub="at US average prices, Nov 2026", question="What does yours cost?",
+     source="BLS average prices, US city average, Nov 2026 (FRED). National averages, not Austin shelf prices.",
+     say_intro="Here's breakfast at America's average grocery prices...",
+     say_plate="The whole plate? A dollar sixty-six. What does yours cost?",
+     caption="2 eggs $0.38 + 2 oz bacon $0.79 + 2 oz white toast $0.23 + 1 cup whole milk $0.26 = $1.66.\n\nBLS "
+             "US city average prices for November 2026: eggs $2.30 a dozen, sliced bacon $6.36/lb, white bread "
+             "$1.88/lb, whole milk $4.19 a gallon. National averages, not Austin shelf prices.",
+     cta="What does your usual breakfast cost?",
+     first_comment="Source: BLS average price data via FRED (APU0000708111, APU0000704111, APU0000702111, "
+                   "APU0000709112), read Dec 20, 2026.",
+     claims=[claim("eggs", "US average eggs $2.301 a dozen, Nov 2026", "general", B20["eggs"]),
+             claim("bacon", "US average bacon $6.359/lb, Nov 2026", "general", B20["bacon"]),
+             claim("bread", "US average white bread $1.875/lb, Nov 2026", "general", B20["bread"]),
+             claim("milk", "US average whole milk $4.187 a gallon, Nov 2026", "general", B20["milk"])])
+
+# ---- Dec 31 A (Thursday just): date labels
+post(id="f10-just-date-labels", day=29, slot="A", format="reel", style="just", series="label_breakdown",
+     cta_keyword="GUIDE",
+     topic='Label Reel: "sell by", "best if used by" and "freeze by" dates (USDA FSIS)',
+     hooks=[H("myth", '"Sell by" date? That\'s just for the store.', "That's just for the STORE"),
+            H("question", "Tossing food the day after the date?", "Tossing food on the date?"),
+            H("number", "Three dates on your food that aren't safety dates.", "3 dates that aren't about safety")],
+     chosen_hook=0,
+     beats=[
+         {"photo_query": "grocery shelves", "photo_id": 949913, "small": '"Sell by" date?', "big": "STORE",
+          "after": "It tells the store how long to display it.", "source": "USDA FSIS food product dating", "secs": 3.4,
+          "say": '"Sell by" date? That\'s just for the store. It says how long to keep it on the shelf.'},
+         {"photo_query": "eggs carton", "photo_id": 379406, "small": '"Best if used by"?', "big": "FLAVOR",
+          "after": "Not a purchase or safety date.", "source": "USDA FSIS food product dating", "secs": 3.0,
+          "say": '"Best if used by"? That\'s about flavor. Not safety.'},
+         {"photo_query": "raw ground beef", "photo_id": 783564, "small": '"Freeze by"?', "big": "QUALITY",
+          "after": "Freeze it by then for peak quality.", "source": "USDA FSIS food product dating", "secs": 3.0,
+          "say": '"Freeze by"? Same thing... it\'s about quality.'},
+         {"bg": "field", "small": "Only one date is about safety:", "big": "FORMULA",
+          "after": "Don't use infant formula after its use-by date.", "wordmark": True, "secs": 3.4,
+          "say": "The one real exception? Infant formula. Don't use it after the use-by date."}],
+     caption="USDA FSIS: a sell-by date tells the store how long to display a product. Best if used by is about "
+             "flavor or quality, and freeze by is about peak quality. None of them are safety dates. The exception: "
+             "infant formula, which you shouldn't buy or use after its use-by date.\n\nFood past its date should "
+             "still be safe if handled properly until spoilage shows.",
+     cta="Which date have you been tossing food over?",
+     first_comment="Source: USDA FSIS, Food Product Dating (fsis.usda.gov), read Dec 20, 2026.",
+     claims=[claim("dating", "Sell-by, best-if-used-by and freeze-by aren't safety dates; infant formula use-by is",
+                   "definition", FSD20["dating"])])
+
+# ---- Jan 1 A: 2026 in groceries, one stat per beat (trend pick 5)
+post(id="v28-2026-in-groceries", day=30, slot="A", format="reel", series="smart_tip", series_label="2026 PRICES",
+     topic="2026 in groceries: eggs and butter down 15%, coffee and milk up 3% (BLS averages)",
+     hooks=[H("number", "Eggs and butter both fell 15% this year.", "Eggs and butter: down 15%"),
+            H("question", "What got cheaper at the grocery store in 2026?", "What got cheaper in 2026?"),
+            H("myth", "Not everything got pricier this year.", "Not everything went up")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "US average prices, Dec 2025 vs Nov 2026"},
+         {"visual": "fact", "kicker": "Eggs", "screen": "Down 15%", "sub": "$2.71 to $2.30 a dozen",
+          "say": "Eggs? Down fifteen percent this year."},
+         {"visual": "fact", "kicker": "Butter", "screen": "Down 15%", "sub": "$4.41 to $3.73 a pound",
+          "say": "Butter... also down fifteen."},
+         {"visual": "fact", "kicker": "Bacon", "screen": "Down 6%", "sub": "$6.76 to $6.36 a pound",
+          "say": "Bacon, down six."},
+         {"visual": "fact", "kicker": "Milk", "screen": "Up 3%", "sub": "$4.05 to $4.19 a gallon",
+          "say": "Milk went up about three percent."},
+         {"visual": "fact", "kicker": "Coffee", "screen": "Up 3%", "sub": "$9.05 to $9.33 a pound",
+          "say": "And coffee, up three."},
+         {"visual": "cta", "screen": "Which one did you notice?", "sub": "National averages, BLS",
+          "say": "Which one did you actually notice?"}],
+     caption="US average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:\n\nEggs $2.71 to "
+             "$2.30 a dozen (down 15%)\nButter $4.41 to $3.73 a pound (down 15%)\nBacon $6.76 to $6.36 a pound (down "
+             "6%)\nWhole milk $4.05 to $4.19 a gallon (up 3%)\nCoffee $9.05 to $9.33 a pound (up 3%)\n\nNational "
+             "averages, not Austin shelf prices.",
+     cta="What did you notice most at the store this year?",
+     first_comment="Source: BLS average price data via FRED, read Dec 20, 2026.",
+     claims=[claim("eggs", "Eggs $2.712 to $2.301", "general", B20["eggs"]),
+             claim("butter", "Butter $4.408 to $3.727/lb", "general", B20["butter"]),
+             claim("bacon", "Bacon $6.760 to $6.359/lb", "general", B20["bacon"]),
+             claim("milk", "Milk $4.047 to $4.187/gal", "general", B20["milk"]),
+             claim("coffee", "Coffee $9.053 to $9.329/lb", "general", B20["coffee"])])
+
+# ---- Jan 2 A: countdown, cheapest protein saved for last (trend pick 2)
+post(id="v29-countdown-cheapest-protein", day=31, slot="A", format="reel", series="smart_tip",
+     series_label="2026 PRICES",
+     topic="Countdown: five proteins by US average price per pound, cheapest last (BLS)",
+     hooks=[H("number", "Five proteins by price per pound. Number one is $1.70.", "#1 is $1.70 a pound"),
+            H("question", "What's the cheapest meat per pound in America?", "Cheapest meat per pound?"),
+            H("myth", "Chicken breast isn't the cheapest chicken.", "Breast isn't the cheapest")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "US average price per pound, Nov 2026"},
+         {"visual": "fact", "kicker": "#5", "screen": "Ground beef $6.76",
+          "say": "Number five... ground beef, six seventy-six a pound."},
+         {"visual": "fact", "kicker": "#4", "screen": "Bacon $6.36", "say": "Four, bacon. Six thirty-six."},
+         {"visual": "fact", "kicker": "#3", "screen": "Chicken breast $4.02",
+          "say": "Three, boneless chicken breast, four oh two."},
+         {"visual": "fact", "kicker": "#2", "screen": "Whole chicken $2.01", "say": "Two... a whole chicken. Two oh one."},
+         {"visual": "fact", "kicker": "#1", "screen": "Chicken legs $1.70", "sub": "Bone-in",
+          "say": "And number one? Bone-in chicken legs. A dollar seventy."},
+         {"visual": "cta", "screen": "Which one do you buy most?", "sub": "National averages, BLS",
+          "say": "So which one's in your cart most?"}],
+     caption="US average price per pound, November 2026 (BLS):\n\n5. Ground beef $6.76\n4. Sliced bacon $6.36\n"
+             "3. Boneless chicken breast $4.02\n2. Whole chicken $2.01\n1. Bone-in chicken legs $1.70\n\nNational "
+             "averages, not Austin shelf prices.",
+     cta="Which one do you buy most?",
+     first_comment="Source: BLS average price data via FRED, read Dec 20, 2026.",
+     claims=[claim("beef", "Ground beef $6.761/lb", "general", B20["beef"]),
+             claim("bacon", "Bacon $6.359/lb", "general", B20["bacon"]),
+             claim("chicken", "Chicken breast $4.021, whole $2.014, legs $1.698 per lb", "general", B20["chx_breast"],
+                   B20["chx_whole"], B20["chx_legs"])])
+
+# ---- Jan 2 B (Saturday tiers): US average prices (BLS, durable)
+post(id="f11-tiers-us-average-meat", day=31, slot="B", format="carousel", style="tiers", series="smart_tip",
+     series_label="2026 PRICES", cta_keyword="GUIDE",
+     topic="Budget, middle or splurge at US average prices: chicken and beef cuts per lb (BLS)",
+     hooks=[H("number", "Chicken: $1.70 or $4.02 a pound?", "Chicken: $1.70 or $4.02?"),
+            H("question", "Which cut gives you the most for your money?", "Most for your money?"),
+            H("myth", "Steak costs 2x ground beef. Here's the math.", "Steak costs 2x ground beef")], chosen_hook=0,
+     source="BLS average prices via FRED, Dec 20, 2026",
+     slides=[
+         {"type": "gen_photo", "photo": "raw-ground-beef-bacon-chicken",
+          "sub": "Budget, middle or splurge? US average prices per pound"},
+         {"type": "tiers", "title": "Chicken", "photo_query": "raw chicken", "columns": [
+             {"photo_query": "raw chicken drumsticks", "price": "$1.70", "unit": "per lb", "name": "Chicken legs, bone-in"},
+             {"photo_query": "whole raw chicken", "price": "$2.01", "unit": "per lb", "name": "Whole chicken"},
+             {"photo_query": "raw chicken breast", "photo_id": 7168569, "price": "$4.02", "unit": "per lb",
+              "name": "Chicken breast, boneless"}],
+          "takeaway": "Legs cost less than half of breast"},
+         {"type": "tiers", "title": "Beef", "photo_query": "raw beef", "columns": [
+             {"photo_query": "raw ground beef", "photo_id": 783564, "price": "$6.76", "unit": "per lb",
+              "name": "Ground beef, 100% beef (Nov)"},
+             {"photo_query": "chuck roast raw", "price": "$9.08", "unit": "per lb",
+              "name": "Chuck roast, Choice, boneless (Oct)"},
+             {"photo_query": "raw sirloin steak", "price": "$13.85", "unit": "per lb",
+              "name": "Sirloin steak, Choice, boneless (Oct)"}],
+          "takeaway": "Sirloin is 2x ground beef per pound"},
+         {"type": "cta", "title": "Want Austin prices?", "body": KEYWORD_CTA}],
+     caption="Budget, middle or splurge, at US average prices from the Bureau of Labor Statistics.\n\nChicken "
+             "(Nov 2026): bone-in legs $1.70/lb, whole $2.01/lb, boneless breast $4.02/lb\nBeef: ground beef $6.76/lb "
+             "(Nov), Choice boneless chuck roast $9.08/lb and sirloin steak $13.85/lb (Oct, latest)\n\nNational "
+             "averages, not Austin shelf prices.",
+     cta="Which tier do you usually buy?",
+     first_comment="Source: BLS average price data via FRED, read Dec 20, 2026.",
+     claims=[claim("chicken", "Chicken legs $1.698, whole $2.014, breast $4.021 per lb", "general", B20["chx_legs"],
+                   B20["chx_whole"], B20["chx_breast"]),
+             claim("beef", "Ground beef $6.761 (Nov), chuck $9.083, sirloin $13.848 (Oct) per lb", "general",
+                   B20["beef"], B20["chuck"], B20["sirloin"])])
+
+# ---- Jan 3 A: butter got cheaper (one-item surprise)
+post(id="v30-butter-cheaper-milk-up", day=32, slot="A", format="reel", series="smart_tip", series_label="2026 PRICES",
+     topic="Butter fell 15% in 2026 while milk rose 3% (BLS averages)",
+     hooks=[H("myth", "Butter got cheaper this year. Milk didn't.", "Butter got cheaper. Milk didn't."),
+            H("number", "Butter: 68 cents a pound cheaper than last December.", "Butter: 68¢ cheaper"),
+            H("question", "Did you notice butter got cheaper?", "Butter got cheaper?")], chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "US average prices, Dec 2025 vs Nov 2026"},
+         {"visual": "bars", "screen": "Butter, a pound", "data": [
+             {"label": "Dec 2025", "value": 4.41}, {"label": "Nov 2026", "value": 3.73, "hi": True}],
+          "source": "BLS average price, butter, stick, US city average (FRED)",
+          "say": "So butter... actually got cheaper. Four forty-one a pound last December. Three seventy-three now."},
+         {"visual": "bars", "screen": "Whole milk, a gallon", "data": [
+             {"label": "Dec 2025", "value": 4.05}, {"label": "Nov 2026", "value": 4.19, "hi": True}],
+          "source": "BLS average price, whole milk, US city average (FRED)",
+          "say": "Milk went the other way. Four oh five... to four nineteen."},
+         {"visual": "cta", "screen": "Stocking up on butter?", "sub": "Tell us what you paid",
+          "say": "So... are you stocking up on butter?"}],
+     caption="US average prices from the Bureau of Labor Statistics:\n\nButter, stick: $4.41/lb (Dec 2025) to $3.73/lb "
+             "(Nov 2026), down 15%\nWhole milk: $4.05 to $4.19 a gallon, up 3%\n\nNational averages, not Austin shelf "
+             "prices.",
+     cta="What did you pay for butter this week, and where?",
+     first_comment="Source: BLS average price data via FRED (APU0000FS1101, APU0000709112), read Dec 20, 2026.",
+     claims=[claim("butter", "Butter $4.408 to $3.727/lb", "general", B20["butter"]),
+             claim("milk", "Milk $4.047 to $4.187/gal", "general", B20["milk"])])
+
+# ---- Jan 3 B: date labels myth/fact carousel (feeds the Stories quiz)
+post(id="v31-date-labels-myths", day=32, slot="B", format="carousel", series="label_breakdown",
+     topic="Myth or fact: the dates on your food (USDA FSIS food product dating)",
+     hooks=[H("myth", "Past the date doesn't mean toss it.", "Past the date ≠ toss it"),
+            H("number", "4 dates on your food, 1 about safety.", "4 dates, 1 about safety"),
+            H("question", "Do you toss food on the date?", "Toss food on the date?")], chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "gen_photo", "photo": "eggs-bacon-grits-plate", "sub": "Myth or fact: the dates on your food"},
+         {"type": "myth_fact", "myth": "Past the sell-by date means toss it",
+          "fact": "Sell-by tells the store how long to display it. It isn't a safety date.",
+          "myth_query": "grocery store aisle", "fact_query": "refrigerator food", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "myth_fact", "myth": "Best if used by is a safety deadline",
+          "fact": "It's about flavor or quality. Not a purchase or safety date.",
+          "myth_query": "food label date", "fact_query": "kitchen pantry", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "myth_fact", "myth": "Federal law requires dates on food",
+          "fact": "Only infant formula. Other product dating isn't federally required.",
+          "myth_query": "grocery shopping", "fact_query": "baby bottle", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "text", "title": "Past the date?",
+          "body": "FSIS: it should still be safe if handled properly until spoilage shows. Don't use infant formula "
+                  "after its use-by date.", "source": "USDA FSIS, Food Product Dating"},
+         {"type": "cta", "title": "Which one surprised you?", "body": KEYWORD_CTA}],
+     caption="USDA FSIS on the dates on your food:\n\nSell-by: for the store's display, not a safety date.\nBest if "
+             "used by: flavor or quality, not a safety date.\nFederal law requires dates only on infant formula.\n\n"
+             "Past the date, food should still be safe if handled properly until spoilage shows. Infant formula is "
+             "the exception: don't use it after its use-by date.",
+     cta=KEYWORD_CTA,
+     first_comment="Source: USDA FSIS, Food Product Dating, read Dec 20, 2026.",
+     claims=[claim("dating", "Date label meanings and the infant formula exception", "definition", FSD20["dating"])])
+
+# ---- TikTok slot C, Dec 28 - Jan 3 (photo carousels)
+safety_c13("c26-sell-by-store", 26, "What a sell-by date really means",
+           [("myth", "The sell-by date isn't for you.", "Sell-by isn't for you"),
+            ("question", "Tossing milk on the sell-by date?", "Tossing it on the sell-by date?"),
+            ("number", "Sell-by: one date, zero safety meaning.", "Sell-by isn't a safety date")],
+           [("Sell-by", "It's for the store", "Sell-by tells the store how long to display it."),
+            ("Safety?", "Not a safety date", "USDA says it isn't a safety date."),
+            ("At home", "Handled right, it's fine", "Handled properly, it's still safe until it actually spoils.")],
+           "USDA FSIS: a sell-by date tells the store how long to display a product; it is not a safety date.",
+           "Sell-by is for the store", FSD20["dating"])
+safety_c13("c27-infant-formula-date", 27, "The one food date that is about safety",
+           [("number", "Only one date on food is federally required.", "Only 1 date is required"),
+            ("question", "Which date on food actually matters for safety?", "Which date matters?"),
+            ("warning", "Never use infant formula past its use-by date.", "Formula past use-by: no")],
+           [("Federal rule", "Only infant formula", "Federal rules only require dates on infant formula."),
+            ("Use-by", "Don't buy or use it after", "Don't buy or use formula after its use-by date."),
+            ("Everything else", "Quality dates", "On everything else, the dates are about quality.")],
+           "USDA FSIS: except for infant formula, product dating isn't required by federal regulations; don't buy or "
+           "use baby formula after its use-by date.", "Infant formula use-by exception", FSD20["dating"])
+safety_c13("c28-opened-hot-dogs-deli", 28, "Opened hot dogs and deli meat: how long they last",
+           [("number", "Opened deli meat: 3 to 5 days.", "Opened deli meat: 3-5 days"),
+            ("question", "How long is opened lunch meat good?", "How long is opened lunch meat good?"),
+            ("warning", "Deli meat doesn't last as long as hot dogs.", "Deli meat goes first")],
+           [("Deli meat, opened", "3 to 5 days", "Opened or deli-sliced lunch meat keeps three to five days."),
+            ("Hot dogs, opened", "1 week", "Opened hot dogs, one week."),
+            ("Unopened", "2 weeks", "Unopened packs of either, two weeks.")],
+           "FoodSafety.gov: opened or deli-sliced luncheon meat 3 to 5 days, opened hot dogs 1 week, unopened 2 weeks.",
+           "Hot dog and lunch meat fridge times", FSD20["cold"])
+safety_c13("c29-soups-stews", 29, "New Year's soup and stew: fridge and freezer times",
+           [("number", "Soup and stew: 3 to 4 days in the fridge.", "Soup: 3-4 days"),
+            ("question", "Making a big pot of black-eyed peas?", "Big pot of peas?"),
+            ("local", "Freeze the extra New Year's soup.", "Freeze the extra soup")],
+           [("Fridge", "3 to 4 days", "Soups and stews keep three to four days in the fridge."),
+            ("Freezer", "2 to 3 months", "Freeze them and they're best within two to three months."),
+            ("Reheat", "Bring to a boil", "Reheat soup to a rolling boil.")],
+           "FoodSafety.gov: soups and stews 3 to 4 days in the fridge, 2 to 3 months frozen. USDA FSIS: bring soups "
+           "to a rolling boil when reheating.", "Soup and stew storage", FSD20["cold"])
+safety_c13("c30-ground-vs-steak", 30, "Raw ground meat vs steak: how long in the fridge",
+           [("number", "Ground beef: 1 to 2 days. Steak: 3 to 5.", "Ground: 1-2 days. Steak: 3-5"),
+            ("question", "Why does ground beef go bad faster than steak?", "Ground beef goes first"),
+            ("warning", "Not cooking it in 2 days? Freeze it.", "Freeze it by day 2")],
+           [("Ground meat", "1 to 2 days", "Raw ground meat keeps one to two days in the fridge."),
+            ("Steaks, chops, roasts", "3 to 5 days", "Steaks, chops and roasts, three to five days."),
+            ("Freezer", "3 to 4 months vs 4 to 12", "Frozen: ground meat three to four months, steaks up to a year.")],
+           "FoodSafety.gov: raw ground meats 1 to 2 days fridge, 3 to 4 months freezer; steaks, chops and roasts 3 to "
+           "5 days, 4 to 12 months.", "Ground meat vs steak storage", FSD20["cold"])
+safety_c13("c31-chicken-freezer-year", 31, "A whole raw chicken keeps a year in the freezer",
+           [("number", "A whole frozen chicken is good for a year.", "Frozen chicken: 1 year"),
+            ("question", "How long can chicken stay in the freezer?", "How long in the freezer?"),
+            ("myth", "Freezer chicken doesn't go bad at 0°F.", "0°F keeps it safe")],
+           [("Whole chicken", "1 year", "A whole raw chicken keeps a year in the freezer."),
+            ("Pieces", "9 months", "Pieces, nine months."),
+            ("Fridge", "1 to 2 days", "Raw chicken in the fridge? One to two days.")],
+           "FoodSafety.gov: raw whole chicken or turkey 1 to 2 days fridge, 1 year frozen; pieces 9 months. Food kept "
+           "at 0°F can be kept indefinitely; freezer times are for quality.", "Chicken storage times", FSD20["cold"])
+safety_c13("c32-salads-dont-freeze", 32, "Egg, chicken and tuna salad: 3 to 4 days, don't freeze",
+           [("number", "Chicken salad: 3 to 4 days.", "Chicken salad: 3-4 days"),
+            ("warning", "Don't freeze egg or tuna salad.", "Don't freeze tuna salad"),
+            ("question", "How long does homemade chicken salad last?", "How long does it last?")],
+           [("Fridge", "3 to 4 days", "Egg, chicken, tuna and macaroni salads keep three to four days."),
+            ("Freezer", "Doesn't freeze well", "And they don't freeze well."),
+            ("Tip", "Make what you'll eat", "So make what you'll eat in a few days.")],
+           "FoodSafety.gov: egg, chicken, ham, tuna and macaroni salads 3 to 4 days in the fridge; they don't freeze well.",
+           "Deli salads storage", FSD20["cold"])
+
+# ---- Moves (Dec 20)
+_MOVES20 = {"f01-tags-heb-breakfast": 38, "d10a-farm-veg-sweet-potato": 39, "v04-wtf-organic-eggs": 40,
+            "d11a-sale-tag": 41, "v15-swap-coffee-creamer": 42, "d19b-texas-warning-labels": 43, "f03-tiers-heb-breakfast": 44}
+for _p in POSTS:
+    if _p["id"] in _MOVES20:
+        _p["day"] = _MOVES20[_p["id"]]
+
+
 def write():
     (HERE / "retired").mkdir(exist_ok=True)
     for d in ("posts", "evergreen", "retired"):

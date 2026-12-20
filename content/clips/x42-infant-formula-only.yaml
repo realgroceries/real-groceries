@@ -1,0 +1,36 @@
+id: x42-infant-formula-only
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: The only date federal law requires
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c27-infant-formula-date
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: The only date federal law requires
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Federal rules require a date on just one food:'
+  big: INFANT FORMULA
+  after: Everything else is optional.
+  source: USDA FSIS food product dating
+  secs: 3.8
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Formula past its use-by date:'
+  big: DON'T USE IT
+  after: On other foods, dates mean quality.
+  source: USDA FSIS food product dating
+  secs: 3.6
+caption: 'USDA FSIS: except for infant formula, federal regulations don''t require product dating. Don''t buy or
+  use formula after its use-by date.'
+cta: Did you know the other dates are optional?
+avoid_near:
+- c27-infant-formula-date
+- f10-just-date-labels

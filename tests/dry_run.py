@@ -85,6 +85,7 @@ def main():
     cfg = config.load()
     cfg["buffer_tiktok_channel_id"] = None  # Instagram-only by default; test 20 covers TikTok
     cfg["clips"] = dict(cfg.get("clips") or {}, enabled=False)  # clip slots V1-V4 are covered by tests/test_clips.py
+    cfg["grids"] = dict(cfg.get("grids") or {}, enabled=False)  # grid slot G is covered by tests/test_grids.py
     cfg.update(live_mode=False, paused=False, start_date="2026-12-08")
     # Fixed noon/6 PM times and no Stories by default; test 22 covers weekday times and Stories.
     weekday_times, cfg["slots_by_weekday"], cfg["_tuned_times"] = cfg.get("slots_by_weekday"), {}, {}
@@ -387,7 +388,7 @@ def main():
     #     photo posts); captions keep 5 hashtags; the TikTok-only slot C never burns evergreen posts;
     #     cancelling removes both.
     from rg.publisher import tiktok_caption
-    fb3, d_tt = FakeBuffer(), dt.date(2027, 1, 2)  # a day with no written slot-C post
+    fb3, d_tt = FakeBuffer(), dt.date(2027, 1, 9)  # calendar day 33 (test start Dec 8): A and B, no written slot-C post
     cfg_tt = dict(cfg, buffer_tiktok_channel_id="tt-channel", tiktok_extra_slot=True)
     ever_before = len(ledger.Ledger(False).used_post_ids())
     pipeline.prepare(cfg_tt, d_tt, False, ENGINE, today=dt.date(2026, 12, 8))
@@ -398,11 +399,12 @@ def main():
     photo = [p for p in tt_posts if p["assets"] and "image" in p["assets"][0]]
     cap = tiktok_caption("Hi #a #b #c #d #e #f #g", True)
     no_c = f"{d_tt}:C" not in day and len(lg.used_post_ids()) - ever_before == len(day)
+    keys = sorted(day)
     pipeline.cancel(cfg_tt, False, fb3, str(d_tt))
     check("TikTok mirrors every post (carousels as photos), 5 hashtags max, slot C skips without a written post, cancel removes both",
           len(day) == 2 and len(tt_posts) == 2 and all(p["text"].count("#") <= 5 for p in tt_posts)
           and cap.count("#") == 5 and no_c and not fb3.queue,
-          f"{len(tt_posts)} mirrored, {len(photo)} as photos")
+          f"{len(tt_posts)} mirrored, {len(photo)} as photos, slots {keys}, no_c {no_c}, left {len(fb3.queue)}")
 
     # 21. A reshuffled calendar replaces a post already queued in Buffer, in the same slot.
     fb3, d_mv = FakeBuffer(), dt.date(2026, 12, 22)

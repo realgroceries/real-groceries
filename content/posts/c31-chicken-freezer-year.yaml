@@ -1,0 +1,64 @@
+id: c31-chicken-freezer-year
+day: 31
+slot: C
+format: reel
+series: smart_tip
+topic: A whole raw chicken keeps a year in the freezer
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: A whole frozen chicken is good for a year.
+  screen: 'Frozen chicken: 1 year'
+- style: question
+  say: How long can chicken stay in the freezer?
+  screen: How long in the freezer?
+- style: myth
+  say: Freezer chicken doesn't go bad at 0°F.
+  screen: 0°F keeps it safe
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: A whole raw chicken keeps a year in the freezer
+- visual: fact
+  kicker: Whole chicken
+  screen: 1 year
+  say: A whole raw chicken keeps a year in the freezer.
+- visual: fact
+  kicker: Pieces
+  screen: 9 months
+  say: Pieces, nine months.
+- visual: fact
+  kicker: Fridge
+  screen: 1 to 2 days
+  say: Raw chicken in the fridge? One to two days.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: raw whole chicken or turkey 1 to 2 days fridge, 1 year frozen; pieces 9 months. Food kept
+  at 0°F can be kept indefinitely; freezer times are for quality.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.'
+claims:
+- id: fs
+  text: Chicken storage times
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-20'
+    kind: standard
+    evidence: 'Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months,
+      unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks;
+      bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat
+      or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks,
+      chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months;
+      salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0°F can be kept
+      indefinitely.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

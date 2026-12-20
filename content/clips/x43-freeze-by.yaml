@@ -1,0 +1,35 @@
+id: x43-freeze-by
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: Freeze-by isn't a safety date
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- f10-just-date-labels
+claim_ids:
+- dating
+hook:
+  style: myth
+  screen: Freeze-by isn't a safety date
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"Freeze by" date?'
+  big: QUALITY
+  after: Freeze it by then for peak quality.
+  source: USDA FSIS food product dating
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: USDA calls it "not a purchase or
+  big: SAFETY DATE"
+  after: Same for best if used by.
+  source: USDA FSIS food product dating
+  secs: 3.4
+caption: 'USDA FSIS: a freeze-by date tells you when to freeze a product for peak quality. It''s not a purchase
+  or safety date.'
+cta: Do you check the freeze-by date?
+avoid_near:
+- f10-just-date-labels

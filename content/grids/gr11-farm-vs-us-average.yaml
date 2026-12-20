@@ -1,0 +1,101 @@
+# Daily grid post (slot G, rg/grids.py). Dec 20 2026.
+id: gr11-farm-vs-us-average
+topic: Farm prices near Austin vs the US average for eggs, bacon, ground beef and steak (farm sites, BLS)
+priority: 5
+post_from: '2026-12-20'
+post_until: '2026-12-27'
+format: carousel
+style: grid
+series: farm_price
+hooks:
+- style: number
+  say: 'Farm eggs: $8. US average: $2.30.'
+  screen: Farm Price Vs US Average
+- style: question
+  say: How much more do farm prices run?
+  screen: How Much More From The Farm?
+- style: local
+  say: Austin farm prices next to the national average
+  screen: Austin Farms Vs US Average
+chosen_hook: 0
+cta_keyword: MEAT
+slides:
+- type: food_grid
+  bg: sky
+  sub: Richardson Farms, Dec 20 vs BLS US average, Nov 2026
+  items:
+  - photo: eggs-carton
+    label: Eggs, a dozen
+    value: $8.00
+    note: US avg $2.30
+  - photo: raw-bacon
+    label: Bacon, per lb
+    value: $15.50
+    note: US avg $6.36
+  - photo: raw-ground-beef
+    label: Ground beef, per lb
+    value: $15.50
+    note: US avg $6.76
+  source: richardsonfarms.com (Dec 20, 2026); BLS average prices via FRED
+- type: food_grid
+  bg: lavender
+  title: Steak Per Pound
+  sub: Richardson Farms, Dec 20 vs BLS US average sirloin, Oct 2026
+  items:
+  - photo: raw-steak
+    label: Ribeye, farm
+    value: $35.50
+    note: per lb
+  - photo: raw-steak
+    label: Filet mignon, farm
+    value: $49.50
+    note: per lb
+  - photo: steak-cooked
+    label: Sirloin, US average
+    value: $13.85
+    note: per lb
+  source: richardsonfarms.com (Dec 20, 2026); BLS average prices via FRED
+caption: 'Richardson Farms (Dec 20, 2026) vs the BLS US average (Nov 2026): eggs $8.00 vs $2.30 a dozen, bacon $15.50
+  vs $6.36/lb, ground beef $15.50 vs $6.76/lb.
+
+
+  Steak at Richardson: skirt $15.50/lb, ribeye $35.50, filet mignon $49.50. US average Choice sirloin: $13.85/lb
+  (Oct).
+
+
+  Farm prices are grass-fed and pasture-raised; the US averages cover all kinds. Food photos are AI images.'
+claims:
+- id: farm
+  text: Richardson Farms eggs, bacon, ground beef, skirt, ribeye, filet prices Dec 20
+  type: price
+  sources:
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2026-12-20'
+    kind: farm_documentation
+    evidence: 'Order form read Dec 20, 2026: eggs $8.00/dozen; bacon $15.50/lb; ground beef $15.50/lb; skirt steak
+      $15.50/lb; boneless ribeye $35.50/lb; fillet mignon $49.50/lb; in stock.'
+- id: us
+  text: US average eggs, bacon, ground beef (Nov 2026), sirloin (Oct 2026)
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000708111.txt
+    checked: '2026-12-20'
+    kind: government
+    evidence: Eggs Nov 2026 2.301
+  - url: https://fred.stlouisfed.org/data/APU0000704111.txt
+    checked: '2026-12-20'
+    kind: government
+    evidence: Bacon Nov 2026 6.359
+  - url: https://fred.stlouisfed.org/data/APU0000703112.txt
+    checked: '2026-12-20'
+    kind: government
+    evidence: Ground beef Nov 2026 6.761
+  - url: https://fred.stlouisfed.org/data/APU0000703613.txt
+    checked: '2026-12-20'
+    kind: government
+    evidence: Steak sirloin Choice boneless Oct 2026 13.848
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

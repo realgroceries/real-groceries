@@ -54,7 +54,7 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 19,A,12:00,reel,farm_price,d08a-farm-eggs-cheaper,Pasture-raised eggs: grocery store vs market vendor vs farm direct,verification gap,"Re-check H-E-B, Shirttail Creek and Richardson egg prices within 7 days of posting | Confirm from each farm's own page how its hens are raised so the comparison is like for like"
 19,B,18:00,carousel,smart_tip,d06b-unit-tag-anatomy,How to read a shelf tag,sourced,
 19,C,20:30,reel,smart_tip,c19-reheat-ham,What temperature to reheat a cooked ham,sourced,
-20,A,12:00,reel,smart_tip,f01-tags-heb-breakfast,Price-tag Reel: a real-food breakfast priced item by item at H-E-B SoCo ($2.24),sourced,
+20,A,12:00,reel,farm_price,f07-tags-farm-christmas-breakfast,"Price-tag Reel: Christmas breakfast for four from Austin-area farms ($34.00, $8.50 a person)",sourced,
 20,B,18:00,carousel,label_breakdown,d18b-wtf-pasture-raised,What pasture-raised means on an egg carton,sourced,
 20,C,20:30,reel,smart_tip,c20-fresh-ham-roast,Fresh ham or a beef roast: the temperature and the rest,sourced,
 21,A,12:00,reel,farm_price,d13a-preorder-real-cost,Farm preorder: the real cost including minimums and fees,verification gap,"Collect dated minimums, fees and cutoffs from three farm storefronts"
@@ -67,25 +67,42 @@ day,slot,time_ct,format,series,post_id,topic,status,gaps
 23,B,18:00,carousel,smart_tip,v26-store-christmas-leftovers,"Store it right: ham, roast and eggnog leftovers (FoodSafety.gov, FSIS)",sourced,
 23,C,20:30,reel,smart_tip,c23-two-hours-shallow,Christmas dinner leftovers: the 2-hour rule and shallow containers,sourced,
 24,A,12:00,reel,label_breakdown,d12a-brown-vs-white,Brown vs white eggs,sourced,
-24,B,18:00,carousel,smart_tip,f03-tiers-heb-breakfast,"Budget, middle or splurge: eggs, avocados, bread and strawberries at H-E-B SoCo by unit price",sourced,
+24,B,18:00,carousel,farm_price,f08-tiers-farm-steak-beef-pork,"Budget, middle or splurge from Austin-area farms: steak, ground beef and ground pork per lb",sourced,
 24,C,20:30,reel,smart_tip,c24-reheat-165-gravy,"Reheating leftovers: 165°F, and gravy goes to a boil",sourced,
 25,A,12:00,reel,smart_tip,v25-egg-prices-every-month,"The price of a dozen eggs through 2026, every other month (BLS averages)",sourced,
-25,B,18:00,carousel,how_raised,d11b-hens-four-questions,Four questions behind any animal-care claim (no footage),sourced,
+25,B,18:00,carousel,label_breakdown,d11b-hens-four-questions,Four questions behind any animal-care claim (no footage),sourced,
 25,C,20:30,reel,smart_tip,c25-leftovers-freeze,"Leftovers: 3 to 4 days, or freeze them",sourced,
-26,A,12:00,reel,farm_price,d10a-farm-veg-sweet-potato,"Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",verification gap,"Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront | Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"
+26,A,12:00,reel,smart_tip,v27-black-eyed-peas-spike,"Black-eyed peas sales jump 2,959% on Dec 31, and Texas buys 169% above the national share (Instacart)",sourced,
 26,B,18:00,carousel,ask_austin,d04b-ask-buy-from-farm,What's the one grocery you'd buy directly from a farm?,sourced,
+26,C,20:30,reel,smart_tip,c26-sell-by-store,What a sell-by date really means,sourced,
+27,A,12:00,reel,smart_tip,f09-tags-us-average-breakfast,"Price-tag Reel: breakfast at US average prices, November 2026 ($1.66, BLS)",sourced,
 27,B,18:00,carousel,label_breakdown,d03b-egg-cheat-sheet,Egg label cheat sheet,sourced,
+27,C,20:30,reel,smart_tip,c27-infant-formula-date,The one food date that is about safety,sourced,
 28,A,12:00,reel,label_breakdown,v03-four-label-myths,"Four more grocery label myths, corrected with USDA sources",sourced,
 28,B,18:00,carousel,ask_austin,d07b-austin-markets,"Austin farmers markets this winter, and which one people use",sourced,
-29,A,12:00,reel,label_breakdown,v04-wtf-organic-eggs,wtf is USDA Organic on eggs,sourced,
+28,C,20:30,reel,smart_tip,c28-opened-hot-dogs-deli,Opened hot dogs and deli meat: how long they last,sourced,
+29,A,12:00,reel,label_breakdown,f10-just-date-labels,"Label Reel: ""sell by"", ""best if used by"" and ""freeze by"" dates (USDA FSIS)",sourced,
 29,B,18:00,carousel,label_breakdown,v12-bowls-roast-beef,"Packaged deli roast beef vs home-roasted, every ingredient in its own bowl",sourced,
+29,C,20:30,reel,smart_tip,c29-soups-stews,New Year's soup and stew: fridge and freezer times,sourced,
+30,A,12:00,reel,smart_tip,v28-2026-in-groceries,"2026 in groceries: eggs and butter down 15%, coffee and milk up 3% (BLS averages)",sourced,
 30,B,18:00,carousel,ask_austin,d10b-ask-find-locally,What do you want to find locally? (guide demand test),sourced,
-31,A,12:00,reel,smart_tip,d11a-sale-tag,Price cuts: compare against the regular price,verification gap,Re-check the H-E-B SoCo egg prices and price cut within 7 days of posting
-31,B,18:00,carousel,better_swaps,v15-swap-coffee-creamer,Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo,verification gap,Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)
-32,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026
+30,C,20:30,reel,smart_tip,c30-ground-vs-steak,Raw ground meat vs steak: how long in the fridge,sourced,
+31,A,12:00,reel,smart_tip,v29-countdown-cheapest-protein,"Countdown: five proteins by US average price per pound, cheapest last (BLS)",sourced,
+31,B,18:00,carousel,smart_tip,f11-tiers-us-average-meat,"Budget, middle or splurge at US average prices: chicken and beef cuts per lb (BLS)",sourced,
+31,C,20:30,reel,smart_tip,c31-chicken-freezer-year,A whole raw chicken keeps a year in the freezer,sourced,
+32,A,12:00,reel,smart_tip,v30-butter-cheaper-milk-up,Butter fell 15% in 2026 while milk rose 3% (BLS averages),sourced,
+32,B,18:00,carousel,label_breakdown,v31-date-labels-myths,Myth or fact: the dates on your food (USDA FSIS food product dating),sourced,
+32,C,20:30,reel,smart_tip,c32-salads-dont-freeze,"Egg, chicken and tuna salad: 3 to 4 days, don't freeze",sourced,
 33,A,12:00,reel,label_breakdown,d09a-grass-fed,Grass-fed beef label,verification gap,Confirm wording against FSIS's 2024 animal-raising claims guideline (only the 2019 version was read)
 33,B,18:00,carousel,ask_austin,d14b-free-guide,Free Austin local food guide (demand test: link taps and DMs),sourced,
 34,B,18:00,carousel,ask_austin,d13b-ask-sold-out,What sold out at your market? (availability-report test),sourced,
 35,B,18:00,carousel,label_breakdown,d15b-peanut-butter-labels,H-E-B Natural vs Jif creamy peanut butter: price and ingredients,sourced,
 36,A,12:00,reel,smart_tip,d14a-two-week-recap,Two weeks of Austin egg prices: what we learned,verification gap,Refresh all prices used in the recap within 7 days of posting
 37,B,18:00,carousel,better_swaps,v19-wtf-terms,"wtf is it: five confusing grocery label terms, one per slide, with the federal definition",sourced,
+38,A,12:00,reel,smart_tip,f01-tags-heb-breakfast,Price-tag Reel: a real-food breakfast priced item by item at H-E-B SoCo ($2.24),sourced,
+39,A,12:00,reel,farm_price,d10a-farm-veg-sweet-potato,"Seasonal vegetable: grocery vs market vs farm (sweet potatoes, per pound)",verification gap,"Get dated per-pound prices from H-E-B, one market vendor's posted price list, and one farm storefront | Confirm the vendor is selling sweet potatoes that market week (organizer or vendor post)"
+40,A,12:00,reel,label_breakdown,v04-wtf-organic-eggs,wtf is USDA Organic on eggs,sourced,
+41,A,12:00,reel,smart_tip,d11a-sale-tag,Price cuts: compare against the regular price,verification gap,Re-check the H-E-B SoCo egg prices and price cut within 7 days of posting
+42,B,18:00,carousel,better_swaps,v15-swap-coffee-creamer,Coffee-mate Original vs H-E-B half & half: ingredients and price at H-E-B SoCo,verification gap,Re-check prices on the store sites within 7 days of posting (last checked more than 7 days before this date)
+43,B,18:00,carousel,smart_tip,d19b-texas-warning-labels,Texas food warning labels (SB 25): where things stand,verification gap,Confirm the current status of the SB 25 case (Fifth Circuit appeal and any later ruling) within 3 days of posting; the newest source read is from March 2026
+44,B,18:00,carousel,smart_tip,f03-tiers-heb-breakfast,"Budget, middle or splurge: eggs, avocados, bread and strawberries at H-E-B SoCo by unit price",sourced,
