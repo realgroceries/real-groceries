@@ -47,6 +47,7 @@ clips:                  # extra short music-only clip Reels (rg/clips.py, conten
   enabled: true           # false = back to the old 2 IG / 3 TikTok posts a day
   instagram_slots: [V1, V2]   # these clip slots post to Instagram and mirror to TikTok at the same time; the rest are TikTok only
   repeat_after_days: 21   # a clip with no price claim can run again after this many days; price clips run once
+  repeat_floor_days: 5    # if no clip is free, a non-price clip last used this many days ago fills the slot (oldest first); null = leave the slot empty
   max_per_series_per_day: 2
   # Central time. Picked so every Instagram and TikTok post that day stays at least ~1.5 h from the next one
   # (A, B, C, K, W times above). Adding a slot here (V5, V6...) adds a clip a day; remove one to post less.
@@ -61,6 +62,7 @@ clips:                  # extra short music-only clip Reels (rg/clips.py, conten
 grids:                  # daily 3x3 food photo grid carousel, slot G (rg/grids.py, content/grids/; John Dec 14 2026: one a day)
   enabled: true           # false = no grid post
   repeat_after_days: 60   # a grid with no price claim can run again after this many days; price grids run once
+  repeat_floor_days: 7    # if no grid is free, a non-price grid last used this many days ago fills slot G (oldest first); null = leave it empty
   # Instagram time per weekday (Central), picked to sit 1+ h from the other Instagram posts that day; the TikTok
   # photo copy goes at tiktok_times_by_weekday. Remove a weekday to skip it.
   times_by_weekday: {mon: "15:00", tue: "13:00", wed: "10:00", thu: "11:00", fri: "18:30", sat: "17:00", sun: "17:30"}

@@ -57,6 +57,10 @@ jobs:
         run: |
           echo "dates: $RG_DATES"
           for d in $RG_DATES; do python -m rg prepare --date "$d"; done
+      - name: TikTok fallback videos (carousels as videos while TikTok refuses photo posts)
+        if: ${{ !inputs.pages_only }}
+        continue-on-error: true
+        run: python -m rg tiktok-videos
       - name: Publish signup page and media
         run: bash scripts/publish_pages.sh
       - uses: actions/upload-pages-artifact@v3

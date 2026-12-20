@@ -153,8 +153,20 @@ def _usage(ledger) -> tuple[dict[str, list[dt.date]], dict[str, list[dt.date]]]:
 
 
 def pick(cfg, ledger, date: dt.date, slot: str, used_today: set[str]) -> dict | None:
+    """The best free clip. When none is free under repeat_after_days, a non-price clip last used
+    repeat_floor_days or more ago fills the slot (least recently used first) so the slot never goes empty
+    while the weekly content run catches up (Dec 20 2026: slots went empty before the first refill)."""
     c = ccfg(cfg)
-    repeat = int(c.get("repeat_after_days", 21))
+    strict = _pick(cfg, ledger, date, slot, used_today, int(c.get("repeat_after_days", 21)))
+    floor = c.get("repeat_floor_days", 5)
+    if strict is not None or floor is None:
+        return strict
+    return _pick(cfg, ledger, date, slot, used_today, int(floor), oldest_first=True)
+
+
+def _pick(cfg, ledger, date: dt.date, slot: str, used_today: set[str], repeat: int,
+          oldest_first: bool = False) -> dict | None:
+    c = ccfg(cfg)
     per_series = int(c.get("max_per_series_per_day", 2))
     ig = on_instagram(cfg, slot)
     clip_days, post_days = _usage(ledger)
@@ -177,7 +189,8 @@ def pick(cfg, ledger, date: dt.date, slot: str, used_today: set[str]) -> dict | 
             continue
         if not verify.check(cl, cfg, date).ok:
             continue
-        ok.append((len(days), cl.get("priority", 5), cl))
+        last = max((d for d in days if d <= date), default=dt.date.min)
+        ok.append((last if oldest_first else len(days), cl.get("priority", 5), cl))
     if not ok:
         return None
     ok.sort(key=lambda t: (t[0], t[1]))
