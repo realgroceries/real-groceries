@@ -135,16 +135,19 @@ Don't create or change scheduled tasks.
 
 ## Format bank
 
-Ranked Dec 4, 2026, re-ranked Dec 13, 2026 by the trend scout (research doc https://claude.ai/artifact/Ay9inMZgQEyeDr12ceQHid). The trend scout re-ranks it.
+Ranked Dec 4, 2026, re-ranked Dec 13 and Dec 20, 2026 by the trend scout (research doc https://claude.ai/artifact/Ay9inMZgQEyeDr12ceQHid). The trend scout re-ranks it.
 
-1. Same cart at 3 Austin stores (receipt reveal; holiday dinner receipt variant)
+1. Same cart at 3 Austin stores (receipt reveal; holiday dinner and New Year's lucky plate variants)
 2. One-item price surprise (one product, 3 to 4 Austin stores; "paying full price" text variant; added Dec 13, 2026)
-3. Then vs now receipt (BLS average prices then vs our store check now; added Dec 13, 2026)
-4. Cost-per-serving tier list (protein)
-5. Label comparison carousel (store brand vs name brand: price, unit price, ingredients)
-6. Grocery Wrapped stat carousel or 12-month recap Reel (December only)
-7. Austin food gift list (December only; added Dec 13, 2026)
-8. Decode the code (milk plant code, USDA EST number, egg plant number)
-9. Myth vs fact carousel
-10. "wtf is ..." grocery-confusion explainer (lagging: short watch time)
-11. Guess the price (LOSING as of Dec 13, 2026: v05 and v20 both under 3 s watch; keep out of rotation)
+3. Countdown, best for last (5 items ranked ascending by price per lb or protein per $, #1 held to the end; added Dec 20, 2026)
+4. Plate first, then the tags (1 to 2 s plated dish with total, then each ingredient's price; added Dec 20, 2026)
+5. Cost-per-serving tier list (protein)
+6. Then vs now receipt (BLS average prices then vs our store check now; added Dec 13, 2026)
+7. Label comparison carousel (store brand vs name brand: price, unit price, ingredients)
+8. Grocery Wrapped stat carousel or 2026 recap Reel (through Jan 2 only)
+9. Named weekly series "Austin $10 dinner" (fixed title card, week number; added Dec 20, 2026)
+10. Decode the code (milk plant code, USDA EST number, egg plant number)
+11. Myth vs fact carousel (myth hooks 0.8x median IG reach as of Dec 20, 2026; label-myth clips weak on TikTok)
+12. "wtf is ..." grocery-confusion explainer (lagging: short watch time)
+13. Austin food gift list (December only; retire after Dec 24, 2026)
+14. Guess the price (LOSING as of Dec 13, 2026: v05 and v20 both under 3 s watch; keep out of rotation)
