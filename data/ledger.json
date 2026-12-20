@@ -1684,12 +1684,14 @@
   "content_hash": "7528a82f96e4f380",
   "due_at_utc": "2026-12-20T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-19-A.json",
+  "permalink": "https://www.instagram.com/reel/DhJyO2ctspA/",
   "post_id": "e06-organic-porch",
-  "state": "scheduled",
+  "sent_at": "2026-12-20T02:03:45.872Z",
+  "state": "published",
   "tiktok_due_utc": "2026-12-19T23:00:00.000Z",
   "tiktok_id": "6b1d2781e4127730e156a1d3",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7721154514589469965",
-  "updated_at_utc": "2026-12-19T23:58:41+00:00"
+  "updated_at_utc": "2026-12-20T02:13:16+00:00"
  },
  "2026-12-19:B": {
   "buffer_id": "6b227bc6bed70e7abdd43fe5",
@@ -1712,12 +1714,13 @@
   "channel": "tiktok",
   "content_hash": "d52c4b03bd65ee91",
   "due_at_utc": "2026-12-20T02:00:00.000Z",
+  "error": "TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue",
   "manifest": "data/manifests/2026-12-19-C.json",
   "post_id": "c17-egg-prices-2026",
   "replaces": null,
-  "state": "scheduled",
+  "state": "failed",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:19:58+00:00"
+  "updated_at_utc": "2026-12-20T02:13:16+00:00"
  },
  "2026-12-19:G": {
   "buffer_id": "6b227bc9bed70e7abdd43fe7",

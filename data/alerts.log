@@ -139,3 +139,4 @@
 {"at": "2026-12-19T10:19:19+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-26:V3. Add clips in content/clips/."}
 {"at": "2026-12-19T10:19:20+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-26:V4. Add clips in content/clips/."}
 {"at": "2026-12-19T22:03:11+00:00", "level": "warning", "title": "TikTok post failed", "body": "2026-12-19:G (gr05-counter-or-fridge) failed on TikTok: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"}
+{"at": "2026-12-20T02:13:16+00:00", "level": "error", "title": "Post failed", "body": "2026-12-19:C (c17-egg-prices-2026) failed in Buffer: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"}
