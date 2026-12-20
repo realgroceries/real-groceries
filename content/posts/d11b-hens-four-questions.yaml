@@ -2,7 +2,7 @@ id: d11b-hens-four-questions
 day: 25
 slot: B
 format: carousel
-series: how_raised
+series: label_breakdown
 topic: Four questions behind any animal-care claim (no footage)
 hooks:
 - style: number
@@ -17,7 +17,7 @@ hooks:
 slides:
 - type: cover
   title: ''
-  sub: Outdoor access, shelter, space, handling
+  sub: Outdoor access, space, shelter, who checks
 - type: text
   title: 1. Outdoor access
   body: How often, and for how long? USDA's free-range claim sets no minimum.
@@ -63,7 +63,7 @@ claims:
     checked: '2026-12-02'
     kind: standard
     evidence: 'Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)'
-series_label: HOW IT WAS RAISED
+series_label: LABEL BREAKDOWN
 requires_footage_approval: false
 verification_gaps: []
 hashtags:
