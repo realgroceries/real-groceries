@@ -2743,3 +2743,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-20T10:20:46+00:00,live,2026-12-27,B,d11b-hens-four-questions,,,tiktok_scheduled,6b27abfe544619e160fd07ba,2026-12-28T03:30:00.000Z,,,,
 2026-12-20T10:20:47+00:00,live,2026-12-27,C,c25-leftovers-freeze,carousel,smart_tip,scheduled,6b27abff8853afb10b23cf57,2026-12-28T02:00:00.000Z,,Leftovers: 3 to 4 days,589740aa3c86b965,
 2026-12-20T14:28:40+00:00,live,2026-12-20,S2,story-teaser:d05b-five-checks,,,published,6b1fd6ffa03b72131f77a30f,,https://www.instagram.com/stories/realgroceries/4056340922426125181,,,
+2026-12-20T15:17:27+00:00,live,2026-12-20,A,d03a-free-range,,,tiktok_published,6b1e7bb54e5641fbccb86f53,,https://tiktok.com/@realgroceries/video/7721402568445873438,,,
