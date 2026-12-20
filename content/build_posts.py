@@ -3247,7 +3247,7 @@ post(id="f07-tags-farm-christmas-breakfast", day=20, slot="A", format="reel", st
          {"short": "1 lb bacon", "cost": "$15.50", "name": "Richardson Farms smoked bacon, 1 lb",
           "photo_query": "cooked bacon strips", "photo_id": 4401891, "say": "A pound of smoked bacon, fifteen fifty."},
          {"short": "1 lb sausage", "cost": "$14.50", "name": "Richardson Farms pan sausage, 1 lb",
-          "photo_query": "breakfast sausage", "photo_id": 8540697, "say": "And a pound of pan sausage... fourteen fifty."}],
+          "gen": "pork-sausage-plate", "say": "And a pound of pan sausage... fourteen fifty."}],
      plate_query="eggs bacon sausage breakfast plate", plate_line="Breakfast for four", total="$34.00",
      total_sub="$8.50 a person, at farm prices", question="Would you splurge for Christmas?",
      source="Prices: coyotecreekfarm.com and richardsonfarms.com, Dec 20, 2026. Eggs = $15 ÷ 30 × 8.",

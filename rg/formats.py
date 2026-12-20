@@ -222,10 +222,15 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
     tile_w, tile_h, gap = 440, 520, 40
     x0 = (W - 2 * tile_w - gap) // 2
     y0 = 470
-    tiles, stock_used = [], False
+    tiles, stock_used, ai_used = [], False, False
     for i, it in enumerate(items[:4]):
-        ph = _photo(it.get("photo_query"), (tile_w, tile_h), f"{post['id']}-tile-{i}", it.get("photo_id"))
-        stock_used |= ph is not None
+        gp = gen_photo_path(post, it["gen"]) if it.get("gen") else None
+        if gp:  # an AI food photo from content/gen/library/<name>.jpg (labelled "AI image")
+            ph = render._cover(Image.open(gp).convert("RGB"), (tile_w, tile_h))
+            ai_used = True
+        else:
+            ph = _photo(it.get("photo_query"), (tile_w, tile_h), f"{post['id']}-tile-{i}", it.get("photo_id"))
+            stock_used |= ph is not None
         if ph is None:
             ph = new_canvas((tile_w, tile_h), "sage")
         tiles.append(_rounded(ph, 36))
@@ -240,8 +245,8 @@ def render_tags(post: dict, out_dir: Path, music: Path | None, music_db: float =
     if post.get("subheader"):
         bd.text((W / 2, 385), post["subheader"], font=font("semi", 36), fill=hexrgb(PALETTE["butter"]), anchor="mm")
     bd.text((W / 2, 1640), post["source"], font=font("medium", 26), fill=hexrgb(PALETTE["cream"]), anchor="mm")
-    if stock_used:
-        _stock(base)
+    if stock_used or ai_used:
+        _stock(base, "Stock + AI images" if stock_used and ai_used else ("AI image" if ai_used else "Stock photo"))
     plate = _photo(post.get("plate_query"), (round(W * 1.04), round(H * 1.04)), f"{post['id']}-plate")
     plate_stock = plate is not None
     plate = _dim(plate, 0.35) if plate is not None else new_canvas((round(W * 1.04), round(H * 1.04)), "field")

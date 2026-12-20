@@ -36,8 +36,7 @@ items:
 - short: 1 lb sausage
   cost: $14.50
   name: Richardson Farms pan sausage, 1 lb
-  photo_query: breakfast sausage
-  photo_id: 8540697
+  gen: pork-sausage-plate
   say: And a pound of pan sausage... fourteen fifty.
 plate_query: eggs bacon sausage breakfast plate
 plate_line: Breakfast for four
