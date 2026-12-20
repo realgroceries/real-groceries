@@ -1,0 +1,133 @@
+{
+ "key": "2026-12-27:A",
+ "date": "2026-12-27",
+ "slot": "A",
+ "post_id": "v25-egg-prices-every-month",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "The price of a dozen eggs through 2026, every other month (BLS averages)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Here's what eggs cost through 2026.",
+  "screen": "Eggs, all of 2026"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Here's what eggs cost through 2026.",
+   "screen": "Eggs, all of 2026"
+  },
+  {
+   "style": "myth",
+   "say": "Egg prices bottomed out in June. Then they climbed.",
+   "screen": "Eggs bottomed out in June"
+  },
+  {
+   "style": "question",
+   "say": "When were eggs cheapest this year?",
+   "screen": "When were eggs cheapest?"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nA dozen grade A large eggs, US average price from the Bureau of Labor Statistics:\n\nDec 2025 $2.71\nFeb 2026 $2.50\nApr 2026 $2.25\nJun 2026 $2.14 (low)\nAug 2026 $2.27\nNov 2026 $2.30\n\nNational averages, not Austin shelf prices.\n\nWhat did you pay for a dozen this week, and where?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: BLS average price data via FRED (series APU0000708111), updated Dec 10, 2026.",
+ "cta": "What did you pay for a dozen this week, and where?",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "US average, grade A large, per dozen"
+  },
+  {
+   "visual": "bars",
+   "screen": "A dozen eggs, 2026",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 2.71
+    },
+    {
+     "label": "Feb 2026",
+     "value": 2.5
+    },
+    {
+     "label": "Apr 2026",
+     "value": 2.25
+    },
+    {
+     "label": "Jun 2026",
+     "value": 2.14,
+     "hi": true
+    },
+    {
+     "label": "Aug 2026",
+     "value": 2.27
+    },
+    {
+     "label": "Nov 2026",
+     "value": 2.3
+    }
+   ],
+   "source": "BLS average price, grade A large eggs, US city average (FRED)",
+   "say": "Here's a dozen eggs through the year... two seventy-one last December, sliding every month... down to two fourteen in June. Then? Back up to two thirty."
+  },
+  {
+   "visual": "fact",
+   "screen": "Cheapest: June, $2.14",
+   "sub": "National average, not an Austin shelf price",
+   "say": "So June was the bottom. Two fourteen."
+  },
+  {
+   "visual": "cta",
+   "screen": "What did you pay this week?",
+   "sub": "Tell us your store",
+   "say": "What did you pay for eggs this week?"
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "eggs",
+   "text": "US average grade A large eggs by month, Dec 2025 to Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-13",
+     "kind": "government_data",
+     "evidence": "BLS average price, eggs, grade A large, per dozen, US city average (via FRED, updated 2026-12-10): Dec 2025 2.712, Feb 2026 2.500, Apr 2.250, Jun 2.141, Aug 2.272, Oct 2.320, Nov 2.301."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/A/v25-egg-prices-every-month-el1TpbWa-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-28T02:00:00.000Z",
+ "content_hash": "6d58eb425a4c0492",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/A/v25-egg-prices-every-month-el1TpbWa-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/A/cover.jpg",
+  "seconds": 22.2,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "1TpbWaJ30f9Hwyf07tsg",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:379406",
+   "2": "pixabay:7024550"
+  },
+  "photo_search": true,
+  "music": "bed-04.mp3",
+  "style": "m4"
+ }
+}

@@ -1866,7 +1866,7 @@
   "updated_at_utc": "2026-12-16T11:53:47+00:00"
  },
  "2026-12-20:C": {
-  "buffer_id": "6b265a4fd0c4ec9f2a5297d5",
+  "buffer_id": "6b27abf7cdca2b4c2a77ff71",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "9616e0a4c6a077d8",
@@ -1876,7 +1876,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:19:59+00:00"
+  "updated_at_utc": "2026-12-20T10:20:39+00:00"
  },
  "2026-12-20:G": {
   "buffer_id": "6b227bce49baafa0cb891856",
@@ -1993,7 +1993,7 @@
   "updated_at_utc": "2026-12-16T11:53:52+00:00"
  },
  "2026-12-21:C": {
-  "buffer_id": "6b265a5087352906be17988e",
+  "buffer_id": "6b27abf8544619e160fcfbeb",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1acb64c1987cc782",
@@ -2003,7 +2003,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:20:00+00:00"
+  "updated_at_utc": "2026-12-20T10:20:40+00:00"
  },
  "2026-12-21:G": {
   "buffer_id": "6b227bd2e04d59e611479c89",
@@ -2142,7 +2142,7 @@
   "updated_at_utc": "2026-12-16T11:53:57+00:00"
  },
  "2026-12-22:C": {
-  "buffer_id": "6b265a52a35e6e409db847a4",
+  "buffer_id": "6b27abf88853afb10b23cea4",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "0812d0dfdbac3e60",
@@ -2152,7 +2152,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:20:02+00:00"
+  "updated_at_utc": "2026-12-20T10:20:40+00:00"
  },
  "2026-12-22:S1": {
   "alt": "New Reel: 3 things organic eggs require",
@@ -2255,7 +2255,7 @@
   "updated_at_utc": "2026-12-16T11:54:06+00:00"
  },
  "2026-12-23:C": {
-  "buffer_id": "6b265a53d0c4ec9f2a529a58",
+  "buffer_id": "6b27abf98853afb10b23cea6",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "8e3fee38dc0876af",
@@ -2265,7 +2265,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:20:03+00:00"
+  "updated_at_utc": "2026-12-20T10:20:41+00:00"
  },
  "2026-12-23:S2": {
   "alt": "Tonight at 6 PM: Store it right, waste less",
@@ -2324,7 +2324,7 @@
   "updated_at_utc": "2026-12-17T10:32:09+00:00"
  },
  "2026-12-24:C": {
-  "buffer_id": "6b265a54a35e6e409db848f0",
+  "buffer_id": "6b27abfa425e7504c4990370",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1f7e25d29ff7142f",
@@ -2334,7 +2334,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:20:05+00:00"
+  "updated_at_utc": "2026-12-20T10:20:42+00:00"
  },
  "2026-12-24:S1": {
   "alt": "New Reel: That's just TURKEY",
@@ -2421,7 +2421,7 @@
   "updated_at_utc": "2026-12-18T10:31:14+00:00"
  },
  "2026-12-25:C": {
-  "buffer_id": "6b265a56d0c4ec9f2a52a09a",
+  "buffer_id": "6b27abfbcdca2b4c2a780057",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "e35ffdae50deadae",
@@ -2431,7 +2431,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-19T10:20:06+00:00"
+  "updated_at_utc": "2026-12-20T10:20:43+00:00"
  },
  "2026-12-25:S1": {
   "alt": "New Reel: Eggs got cheaper. Beef didn't.",
@@ -2518,54 +2518,59 @@
   "updated_at_utc": "2026-12-19T10:20:09+00:00"
  },
  "2026-12-26:C": {
-  "buffer_id": "6b265a5ab69b913abbbb4cf0",
+  "buffer_id": "6b27abfbcdca2b4c2a780058",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "e78b5c27bdc7938c",
   "due_at_utc": "2026-12-27T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-26-C.json",
   "post_id": "c24-reheat-165-gravy",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-19T10:20:10+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-20T10:20:43+00:00"
  },
  "2026-12-26:S1": {
   "alt": "New Reel: Brown isn't healthier",
-  "buffer_id": null,
+  "buffer_id": "6b27abfc8853afb10b23cea9",
   "due_at_utc": "2026-12-27T02:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:d12a-brown-vs-white",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S1/story-reel-d12a-brown-vs-white.jpg",
-  "updated_at_utc": "2026-12-19T10:19:21+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S1/story-reel-d12a-brown-vs-white.jpg",
+  "updated_at_utc": "2026-12-20T10:20:44+00:00"
  },
  "2026-12-26:S2": {
   "alt": "Tonight at 9:30 PM: 5 questions to ask an egg vendor",
-  "buffer_id": null,
+  "buffer_id": "6b27abfcba690c34a1393cd2",
   "due_at_utc": "2026-12-26T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:e04-vendor-questions",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S2/story-teaser-e04-vendor-questions.jpg",
-  "updated_at_utc": "2026-12-19T10:19:21+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S2/story-teaser-e04-vendor-questions.jpg",
+  "updated_at_utc": "2026-12-20T10:20:44+00:00"
  },
  "2026-12-26:S3": {
   "alt": "New post: 5 questions to ask an egg vendor",
-  "buffer_id": null,
+  "buffer_id": "6b27abfccdca2b4c2a78005a",
   "due_at_utc": "2026-12-27T03:40:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:e04-vendor-questions",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S3/story-new-e04-vendor-questions.jpg",
-  "updated_at_utc": "2026-12-19T10:19:21+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S3/story-new-e04-vendor-questions.jpg",
+  "updated_at_utc": "2026-12-20T10:20:44+00:00"
  },
  "2026-12-26:V1": {
   "buffer_id": "6b265a5ab69b913abbbb4d07",
@@ -2580,5 +2585,83 @@
   "tiktok_due_utc": "2026-12-26T16:00:00.000Z",
   "tiktok_id": "6b265a5bd0c4ec9f2a52ae92",
   "updated_at_utc": "2026-12-19T10:20:11+00:00"
+ },
+ "2026-12-27:A": {
+  "buffer_id": "6b27abfd425e7504c4990a2f",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "6d58eb425a4c0492",
+  "due_at_utc": "2026-12-28T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-27-A.json",
+  "post_id": "v25-egg-prices-every-month",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-27T15:00:00.000Z",
+  "tiktok_id": "6b27abfd544619e160fd07b9",
+  "updated_at_utc": "2026-12-20T10:20:45+00:00"
+ },
+ "2026-12-27:B": {
+  "buffer_id": "6b27abfecdca2b4c2a78005b",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "15d1ecf71f78459f",
+  "due_at_utc": "2026-12-28T03:30:00.000Z",
+  "manifest": "data/manifests/2026-12-27-B.json",
+  "post_id": "d11b-hens-four-questions",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-28T03:30:00.000Z",
+  "tiktok_id": "6b27abfe544619e160fd07ba",
+  "updated_at_utc": "2026-12-20T10:20:46+00:00"
+ },
+ "2026-12-27:C": {
+  "buffer_id": "6b27abff8853afb10b23cf57",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "589740aa3c86b965",
+  "due_at_utc": "2026-12-28T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-27-C.json",
+  "post_id": "c25-leftovers-freeze",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-20T10:20:47+00:00"
+ },
+ "2026-12-27:S1": {
+  "alt": "New Reel: Eggs, all of 2026",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-28T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:v25-egg-prices-every-month",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S1/story-reel-v25-egg-prices-every-month.jpg",
+  "updated_at_utc": "2026-12-20T10:20:13+00:00"
+ },
+ "2026-12-27:S2": {
+  "alt": "Tonight at 9:30 PM: 4 questions to ask about how hens were raised",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-27T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d11b-hens-four-questions",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S2/story-teaser-d11b-hens-four-questions.jpg",
+  "updated_at_utc": "2026-12-20T10:20:13+00:00"
+ },
+ "2026-12-27:S3": {
+  "alt": "New post: 4 questions to ask about how hens were raised",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-28T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d11b-hens-four-questions",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S3/story-new-d11b-hens-four-questions.jpg",
+  "updated_at_utc": "2026-12-20T10:20:13+00:00"
  }
 }
