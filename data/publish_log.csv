@@ -2615,3 +2615,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-20T02:13:16+00:00,live,2026-12-19,A,e06-organic-porch,,,published,6b1d2781eb81417f3702de3d,,https://www.instagram.com/reel/DhJyO2ctspA/,,,
 2026-12-20T02:13:17+00:00,live,2026-12-19,C,c17-egg-prices-2026,,,failed,6b265a4e87352906be1795c8,,,,,
 2026-12-20T03:14:18+00:00,live,2026-12-19,S1,story-reel:e06-organic-porch,,,published,6b1e7bb374fb13340948d2fb,,https://www.instagram.com/stories/realgroceries/4056002553393236943,,,
+2026-12-20T04:18:21+00:00,live,2026-12-19,B,f06-tiers-farm-meat,,,published,6b227bc6bed70e7abdd43fe5,,https://www.instagram.com/p/DhJ8YQ5jjgO/,,,
+2026-12-20T04:18:21+00:00,live,2026-12-19,S3,story-new:f06-tiers-farm-meat,,,published,6b1fd6fc64087945c0fcb392,,https://www.instagram.com/stories/realgroceries/4056042816765048582,,,
