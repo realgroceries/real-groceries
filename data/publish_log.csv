@@ -2746,3 +2746,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-20T15:17:27+00:00,live,2026-12-20,A,d03a-free-range,,,tiktok_published,6b1e7bb54e5641fbccb86f53,,https://tiktok.com/@realgroceries/video/7721402568445873438,,,
 2026-12-20T17:30:38+00:00,live,2026-12-20,V1,x25-eggs-down-2026,,,tiktok_published,6b2125adf7584df732e90a33,,https://tiktok.com/@realgroceries/video/7721433567183621389,,,
 2026-12-20T17:30:38+00:00,live,2026-12-20,V1,x25-eggs-down-2026,,,published,6b2125ad253ea766a86d3f86,,https://www.instagram.com/reel/DhLZ_7oPSmV/,,,
+2026-12-20T21:24:24+00:00,live,2026-12-20,V2,x26-freezer-quality,,,tiktok_published,6b2125aee5b7d3c7aa64f886,,https://tiktok.com/@realgroceries/video/7721494517345504543,,,
+2026-12-20T21:24:24+00:00,live,2026-12-20,V2,x26-freezer-quality,,,published,6b2125ae253ea766a86d3f90,,https://www.instagram.com/reel/DhL0-XZy_ub/,,,

@@ -1963,12 +1963,15 @@
   "content_hash": "2ab5c5ae6d4b671e",
   "due_at_utc": "2026-12-20T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-20-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhL0-XZy_ub/",
   "post_id": "x26-freezer-quality",
-  "state": "scheduled",
+  "sent_at": "2026-12-20T21:06:34.271Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-20T21:00:00.000Z",
   "tiktok_id": "6b2125aee5b7d3c7aa64f886",
-  "updated_at_utc": "2026-12-15T11:34:06+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7721494517345504543",
+  "updated_at_utc": "2026-12-20T21:24:24+00:00"
  },
  "2026-12-21:A": {
   "buffer_id": "6b1fd70091fa284d2f18faf4",
