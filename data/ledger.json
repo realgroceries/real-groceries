@@ -1745,14 +1745,16 @@
   "buffer_id": "6b1e7bb374fb13340948d2fb",
   "due_at_utc": "2026-12-20T02:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4056002553393236943",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:e06-organic-porch",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-20T02:20:11.740Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-19/S1/story-reel-e06-organic-porch.jpg",
-  "updated_at_utc": "2026-12-13T11:04:19+00:00"
+  "updated_at_utc": "2026-12-20T03:14:18+00:00"
  },
  "2026-12-19:S2": {
   "alt": "Tonight at 9:30 PM: Farm food: budget or splurge?",
