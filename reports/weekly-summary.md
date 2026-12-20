@@ -1,18 +1,18 @@
-# Real Groceries week of Dec 7, 2026
+# Real Groceries week of Dec 14, 2026
 
-Measured this week: 10 TikToks with 1,162 views, and 6 Instagram posts with 127 views and 94 reach. No follower counts yet.
+Dec 14 to 20: 13 Instagram posts with 284 views and 250 reach. 23 TikToks with 455 views, down from 2,468 last week, partly from the Dec 18 photo outage. No follower counts yet.
 
 Top posts:
-1. Same cart at 3 Austin stores, TikTok: 287 views and 2 comments, 2.5x the median. A real cart total invites comparing.
-2. Tortillas, H-E-B beats Walmart, Instagram Reel: 56 reach, almost 4x the Reel median. The surprise is the first line.
-3. Product of USA label myth, TikTok: 120 views, above the median.
+1. Thaw turkey math, Instagram Reel: 131 reach. Number hook, dated holiday question.
+2. Just labels, hormones and gluten, Instagram Reel: 89 reach. Surprise in the first line.
+3. Thermometer spots, TikTok carousel: 94 views.
 
-On Instagram, one-item Austin price Reels won (unit price tag and tortillas). On TikTok, two price Reels (chicken, tortillas) landed below the median, so the platforms disagree. Guess the price lost again and stays out.
+On TikTok, date and food-safety clips won (sell-by 75, use-by 57, two-hour rule 48, leftovers 44). Egg and meat label clips lost, 2 to 14 views across 5 posts.
 
-I moved no posts. Every queued price post from Dec 16 on has prices older than 7 days, so moving one earlier would only swap in an evergreen post. Posting times are unchanged; no hour has enough posts yet.
+I moved no posts. The last evergreen post went out today, so pushing back the weak label Reels on Dec 30 and 31 would leave empty slots. Price posts after Dec 27 need fresh store prices first. Content run: fill the open slots from Dec 28.
 
-Trends to try: the Christmas ham dinner for 4 receipt at three Austin stores, and a "paying full price" text Reel.
+Posting times stay the same. Trends to try: the New Year's lucky plate at 3 Austin stores, and a countdown that saves the best for last.
 
 Comments to answer: 0. Austin asks: 0.
 
-For you: nothing today. The content run needs fresh store prices for the Dec 16 taco math carousel.
+For you: the Dec 27 carousel still carries the How It Was Raised label. Say if it should come off.
