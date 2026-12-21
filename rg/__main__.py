@@ -5,6 +5,7 @@
   prepare --date YYYY-MM-DD      choose, verify, render that day's posts
   schedule --date YYYY-MM-DD     hand prepared posts to Buffer (live only when live_mode is on)
   run-day --date YYYY-MM-DD      prepare + schedule
+  tiktok-videos                  render the TikTok fallback video for carousels still due on TikTok
   confirm                        record permalinks / alert on failures after posting time
   metrics                        pull metrics snapshots
   review                         write reports/what-works.md
@@ -93,6 +94,9 @@ def main(argv=None):
     elif a.cmd == "run-day":
         pipeline.prepare(cfg, date, live, a.engine)
         pipeline.schedule(cfg, date, live, client_for(cfg), org)
+    elif a.cmd == "tiktok-videos":
+        from . import tiktok_fallback
+        print("tiktok videos:", tiktok_fallback.ensure_videos(cfg, live))
     elif a.cmd == "confirm":
         pipeline.confirm(cfg, live, client_for(cfg), org_id=org)
     elif a.cmd == "metrics":

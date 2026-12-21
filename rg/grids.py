@@ -109,7 +109,17 @@ def _free(post, date, used, repeat) -> bool:
 
 
 def pick(cfg, ledger, date: dt.date, exclude: set[str] = frozenset()) -> dict | None:
-    repeat = int(gcfg(cfg).get("repeat_after_days", 60))
+    """The best free grid post. When none is free under repeat_after_days, a non-price grid last used
+    repeat_floor_days or more ago fills the slot (least recently used first), so slot G doesn't go empty
+    while the weekly content run catches up (Dec 20 2026)."""
+    strict = _pick(cfg, ledger, date, exclude, int(gcfg(cfg).get("repeat_after_days", 60)))
+    floor = gcfg(cfg).get("repeat_floor_days", 7)
+    if strict is not None or floor is None:
+        return strict
+    return _pick(cfg, ledger, date, exclude, int(floor), oldest_first=True)
+
+
+def _pick(cfg, ledger, date: dt.date, exclude, repeat: int, oldest_first: bool = False) -> dict | None:
     usage = _usage(ledger)
     ok = []
     for p in load_all():
@@ -118,7 +128,8 @@ def pick(cfg, ledger, date: dt.date, exclude: set[str] = frozenset()) -> dict | 
             continue
         if not verify.check(p, cfg, date).ok:
             continue
-        ok.append((len(used), p.get("priority", 5), p))
+        last = max((d for d in used if d <= date), default=dt.date.min)
+        ok.append((last if oldest_first else len(used), p.get("priority", 5), p))
     if not ok:
         return None
     ok.sort(key=lambda t: (t[0], t[1]))

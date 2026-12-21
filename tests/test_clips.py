@@ -93,6 +93,7 @@ def test_pick_rotates_and_respects_repeat(tmp_path):
 
 def test_repeat_window(tmp_path):
     c = cfg()
+    c["clips"] = dict(c["clips"], repeat_floor_days=None)  # strict rule only
     rep = c["clips"]["repeat_after_days"]
     for back, expect in ((rep, True), (rep - 1, False)):
         led = Ledger(False, base=tmp_path / str(back))
@@ -100,6 +101,26 @@ def test_repeat_window(tmp_path):
         for i, x in enumerate(clips.load_all()):
             led.entries[f"{old}:V{i + 1}"] = {"state": "published", "post_id": x["id"]}
         assert (clips.pick(c, led, MON, "V1", set()) is not None) is expect, back
+
+
+def test_repeat_floor_fills_slot_oldest_first(tmp_path):
+    """Dec 20 2026: when no clip is free, a clip used repeat_floor_days+ ago fills the slot."""
+    c = cfg()
+    floor = c["clips"]["repeat_floor_days"]
+    pool = [x for x in clips.load_all() if not clips.has_price(x)]
+    led = Ledger(False, base=tmp_path)
+    for i, x in enumerate(clips.load_all()):
+        back = floor + (i % 3)  # every clip used inside the 21-day window
+        led.entries[f"{MON - dt.timedelta(days=back)}:V{i + 1}"] = {"state": "published", "post_id": x["id"]}
+    p = clips.pick(c, led, MON, "V1", set())
+    assert p is not None and not clips.has_price(p)
+    last = max(dt.date.fromisoformat(k[:10]) for k, e in led.entries.items() if e["post_id"] == p["id"])
+    assert (MON - last).days == floor + 2  # least recently used first
+    led2 = Ledger(False, base=tmp_path / "recent")
+    for i, x in enumerate(clips.load_all()):
+        led2.entries[f"{MON - dt.timedelta(days=floor - 1)}:V{i + 1}"] = {"state": "published", "post_id": x["id"]}
+    assert clips.pick(c, led2, MON, "V1", set()) is None
+    assert pool
 
 
 def test_source_post_nearby_blocks_clip(tmp_path):

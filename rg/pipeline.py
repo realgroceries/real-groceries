@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, basket, budget, clips, grids, hooks, posts, render, stories, tts, verify, weekend
+from . import alerts, basket, budget, clips, grids, hooks, posts, render, stories, tiktok_fallback, tts, verify, weekend
 from . import tags as autotag
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
@@ -32,6 +32,11 @@ def _rel(p: Path) -> str:
 def load_manifest(ref: str) -> dict:
     p = Path(ref)
     return json.loads((p if p.is_absolute() else ROOT / p).read_text())
+
+
+def save_manifest(ref: str, manifest: dict) -> None:
+    p = Path(ref)
+    (p if p.is_absolute() else ROOT / p).write_text(json.dumps(manifest, indent=1, default=str))
 
 
 def slots_for(cfg, date: dt.date | None = None) -> list[str]:
@@ -582,7 +587,7 @@ def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
         ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="deferred_queue_full",
                    detail="tiktok copy; next run adds it")
         return
-    text, assets, meta = _tiktok_payload(manifest, urls, cfg)
+    text, assets, meta, as_video = tiktok_fallback.tiktok_payload(cfg, ledger, manifest, urls, live)
     tt_due = tiktok_due_utc(cfg, dt.date.fromisoformat(date), slot)
     if tt_due <= dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%S.000Z"):
         tt_due = manifest["due_at_utc"]  # TikTok's hour already passed today: go out with Instagram
@@ -592,9 +597,10 @@ def _tiktok(cfg, ledger, client, key, e, manifest, urls, live) -> None:
         alerts.send("TikTok upload failed", f"{key} ({e.get('post_id')}): {err}. Instagram is unaffected.", live)
         ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_failed", detail=str(err))
         return
-    ledger.put(key, tiktok_id=res["id"], tiktok_due_utc=tt_due, tiktok_by_hand=sound_by_hand(cfg, "tiktok", manifest))
+    ledger.put(key, tiktok_id=res["id"], tiktok_due_utc=tt_due, tiktok_by_hand=sound_by_hand(cfg, "tiktok", manifest),
+               tiktok_as_video=as_video)
     ledger.log(date=date, slot=slot, post_id=e.get("post_id"), event="tiktok_scheduled", buffer_id=res["id"],
-               due_at_utc=tt_due)
+               due_at_utc=tt_due, detail="video (TikTok photo outage)" if as_video else "")
 
 
 def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, retries: int = 2) -> None:
@@ -652,7 +658,7 @@ def schedule(cfg, date: dt.date, live: bool, client, org_id: str | None = None, 
                         res = found
                         break
                 if tt_only:
-                    _, tt_assets, tt_meta = _tiktok_payload(manifest, urls, cfg)
+                    _, tt_assets, tt_meta, _ = tiktok_fallback.tiktok_payload(cfg, ledger, manifest, urls, live)
                     res = client.create(channel, text, manifest["due_at_utc"], tt_assets, tt_meta,
                                         _sched(cfg, "tiktok", manifest))
                 else:
@@ -721,6 +727,7 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
     from . import stories
     stories.poll_reminders(cfg, live, now)
     ledger = Ledger(live)
+    tiktok_fallback.retry_pending(cfg, ledger, client, live, now)
     for key, e in list(ledger.entries.items()):
         # A post marked failed in the last 3 days may still have gone live (see _live_copy).
         if e.get("state") == "failed" and e.get("due_at_utc") and e.get("buffer_id") and e.get("manifest"):
@@ -741,9 +748,9 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
                     ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="tiktok_published",
                                buffer_id=e["tiktok_id"], permalink=tp["externalLink"])
                 elif tp.get("status") == "error":
-                    ledger.put(key, tiktok_permalink="failed")
-                    alerts.send("TikTok post failed", f"{key} ({e.get('post_id')}) failed on TikTok: "
-                                f"{(tp.get('error') or {}).get('message')}", live)
+                    # re-sent as a video when TikTok refuses photo posts (tiktok_fallback); alerts if it can't be
+                    tiktok_fallback.handle_failure(cfg, ledger, client, key, e,
+                                                   (tp.get("error") or {}).get("message") or "", live, now)
         if e.get("state") != "scheduled":
             continue
         due = dt.datetime.fromisoformat(e["due_at_utc"].replace("Z", "+00:00"))
@@ -764,6 +771,10 @@ def confirm(cfg, live: bool, client, now: dt.datetime | None = None, grace_min: 
                        buffer_id=e["buffer_id"], permalink=p.get("externalLink"))
         elif p["status"] == "error" and (copy := _live_copy(cfg, client, org_id, e)):
             _mark_recovered(ledger, key, e, copy, (p.get("error") or {}).get("message"))
+        elif p["status"] == "error" and e.get("channel") == "tiktok":
+            ledger.log(date=key[:10], slot=key[11:], post_id=e["post_id"], event="failed", buffer_id=e["buffer_id"])
+            tiktok_fallback.handle_failure(cfg, ledger, client, key, e, (p.get("error") or {}).get("message") or "",
+                                           live, now)
         elif p["status"] == "error":
             ledger.put(key, state="failed", error=(p.get("error") or {}).get("message"))
             alerts.send("Post failed", f"{key} ({e['post_id']}) failed in Buffer: {(p.get('error') or {}).get('message')}",
