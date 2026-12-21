@@ -1886,14 +1886,16 @@
   "content_hash": "75b32aac49cebba3",
   "due_at_utc": "2026-12-20T23:30:00.000Z",
   "manifest": "data/manifests/2026-12-20-G.json",
+  "permalink": "https://www.instagram.com/p/DhMF0KnIx8F/",
   "post_id": "gr03-vitamin-c-iron",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-20T23:32:41.194Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-20T13:00:00.000Z",
   "tiktok_id": "6b227bceb0e87a7d3af7d4ee",
   "tiktok_permalink": "failed",
-  "updated_at_utc": "2026-12-20T13:26:24+00:00"
+  "updated_at_utc": "2026-12-21T00:15:12+00:00"
  },
  "2026-12-20:S1": {
   "alt": "New Reel: Free-range has no minimum time outside",
