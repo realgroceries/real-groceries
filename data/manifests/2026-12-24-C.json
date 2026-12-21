@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "Homemade eggnog: how long it lasts and the egg rule",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "Homemade eggnog lasts 2 to 4 days.",
-  "screen": "Homemade eggnog: 2-4 days"
+  "style": "question",
+  "say": "Making eggnog from scratch this year?",
+  "screen": "Making eggnog from scratch?"
  },
  "hook_options": [
   {
@@ -88,7 +88,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/C/c22-eggnog-05.jpg"
  ],
  "due_at_utc": "2026-12-24T15:00:00.000Z",
- "content_hash": "1f7e25d29ff7142f",
+ "content_hash": "21f678ffc6d892f2",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-24:V3",
+ "date": "2026-12-24",
+ "slot": "V3",
+ "post_id": "x38-lunch-meat-five-days",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Opened lunch meat has 5 days, tops",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Opened lunch meat has 5 days, tops",
+  "say": "Opened lunch meat has 5 days, tops"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Opened lunch meat has 5 days, tops",
+   "say": "Opened lunch meat has 5 days, tops"
+  },
+  {
+   "style": "myth",
+   "screen": "Opened lunch meat has 5 days, tops",
+   "say": "Opened lunch meat has 5 days, tops"
+  },
+  {
+   "style": "myth",
+   "screen": "Opened lunch meat has 5 days, tops",
+   "say": "Opened lunch meat has 5 days, tops"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov cold storage chart: opened or deli-sliced lunch meat keeps 3 to 5 days, opened hot dogs 1 week, unopened packs 2 weeks.\n\nHow long has that lunch meat been open?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "How long has that lunch meat been open?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Opened or deli-sliced lunch meat:",
+   "big": "3-5 DAYS",
+   "after": "In the fridge.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Opened hot dogs:",
+   "big": "1 WEEK",
+   "after": "Unopened packs: 2 weeks.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Hot dog and lunch meat fridge times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months, unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V3/x38-lunch-meat-five-days.mp4"
+ ],
+ "due_at_utc": "2026-12-24T17:00:00.000Z",
+ "content_hash": "ab8c30d11273a415",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V3/x38-lunch-meat-five-days.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V3/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

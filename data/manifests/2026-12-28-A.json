@@ -1,0 +1,117 @@
+{
+ "key": "2026-12-28:A",
+ "date": "2026-12-28",
+ "slot": "A",
+ "post_id": "v27-black-eyed-peas-spike",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Black-eyed peas sales jump 2,959% on Dec 31, and Texas buys 169% above the national share (Instacart)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Black-eyed peas: up 2,959% on New Year's Eve.",
+  "screen": "Black-eyed peas: +2,959%"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Black-eyed peas: up 2,959% on New Year's Eve.",
+   "screen": "Black-eyed peas: +2,959%"
+  },
+  {
+   "style": "local",
+   "say": "Texas buys way more black-eyed peas than the rest of the country.",
+   "screen": "Texas loves black-eyed peas"
+  },
+  {
+   "style": "question",
+   "say": "Black-eyed peas on New Year's... is it a Texas thing?",
+   "screen": "Is it a Texas thing?"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nInstacart's New Year's data (orders from the end of 2025): canned black-eyed peas were up 2,959% on Dec 31 vs a typical day, collards +740%, canned greens +842%. Texas bought black-eyed peas at 169% above the national share.\n\nWhat's on your New Year's plate?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: Instacart, New Year's lucky foods data, updated Dec 15, 2026.",
+ "cta": "What's on your New Year's plate?",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "Instacart orders around New Year's"
+  },
+  {
+   "visual": "fact",
+   "kicker": "Dec 31",
+   "screen": "+2,959%",
+   "sub": "Canned black-eyed peas vs a typical day",
+   "say": "So on New Year's Eve, canned black-eyed peas jump almost three thousand percent on Instacart."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Texas",
+   "screen": "+169%",
+   "sub": "Above the national share",
+   "say": "And Texas? We buy a hundred sixty-nine percent above the national share."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Also up",
+   "screen": "Collards +740%",
+   "sub": "Canned greens +842%",
+   "say": "Collards are up seven forty... canned greens eight forty-two."
+  },
+  {
+   "visual": "cta",
+   "screen": "Peas and greens at your house?",
+   "sub": "Tell us your New Year's plate",
+   "say": "So... black-eyed peas at your house this year?"
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "instacart",
+   "text": "Black-eyed peas +2,959% Dec 31; Texas +169% vs national share; collards +740%",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://company.instacart.com/data-trends/new-years-eve-lucky-foods",
+     "checked": "2026-12-20",
+     "kind": "survey",
+     "evidence": "Instacart lucky foods data, last updated Dec 15, 2026 (orders from the end of 2025), read 2026-12-20: canned black-eyed peas +2,959% on Dec 31, +279% Dec 26, +2,669% Jan 1; collards +740%; canned greens +842%; black-eyed peas by state vs national share: Texas +169%; 10 states, all in the South, at least double the national share."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/A/v27-black-eyed-peas-spike-elCJwaa6-m4.mp4"
+ ],
+ "due_at_utc": "2026-12-29T00:00:00.000Z",
+ "content_hash": "4aaab9baafa6ccc2",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/A/v27-black-eyed-peas-spike-elCJwaa6-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/A/cover.jpg",
+  "seconds": 26.5,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "CJwaa6QLx3f9LXu0uBeq",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:4728754",
+   "1": "pixabay:7761505",
+   "2": "pixabay:317497",
+   "3": "pixabay:1712360"
+  },
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m4"
+ }
+}

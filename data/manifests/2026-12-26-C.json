@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "Reheating leftovers: 165\u00b0F, and gravy goes to a boil",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "Leftovers: reheat to 165\u00b0F.",
-  "screen": "Reheat to 165\u00b0F"
+  "style": "question",
+  "say": "Warming up yesterday's gravy?",
+  "screen": "Warming up the gravy?"
  },
  "hook_options": [
   {
@@ -88,7 +88,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/C/c24-reheat-165-gravy-05.jpg"
  ],
  "due_at_utc": "2026-12-27T02:00:00.000Z",
- "content_hash": "e78b5c27bdc7938c",
+ "content_hash": "58a32ae6fb5e8fe7",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-25:V3",
+ "date": "2026-12-25",
+ "slot": "V3",
+ "post_id": "x43-freeze-by",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Freeze-by isn't a safety date",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Freeze-by isn't a safety date",
+  "say": "Freeze-by isn't a safety date"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Freeze-by isn't a safety date",
+   "say": "Freeze-by isn't a safety date"
+  },
+  {
+   "style": "myth",
+   "screen": "Freeze-by isn't a safety date",
+   "say": "Freeze-by isn't a safety date"
+  },
+  {
+   "style": "myth",
+   "screen": "Freeze-by isn't a safety date",
+   "say": "Freeze-by isn't a safety date"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA FSIS: a freeze-by date tells you when to freeze a product for peak quality. It's not a purchase or safety date.\n\nDo you check the freeze-by date?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA FSIS, Food Product Dating (fsis.usda.gov), read Dec 20, 2026.",
+ "cta": "Do you check the freeze-by date?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "\"Freeze by\" date?",
+   "big": "QUALITY",
+   "after": "Freeze it by then for peak quality.",
+   "source": "USDA FSIS food product dating",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "USDA calls it \"not a purchase or",
+   "big": "SAFETY DATE\"",
+   "after": "Same for best if used by.",
+   "source": "USDA FSIS food product dating",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "dating",
+   "text": "Sell-by, best-if-used-by and freeze-by aren't safety dates; infant formula use-by is",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, 'not a purchase or safety date'; Sell-By 'tells the store how long to display the product'; Use-By is the last date for peak quality, 'not a safety date except for when used on infant formula'; Freeze-By 'not a purchase or safety date'; 'Except for infant formula, product dating is not required by Federal regulations'; past the date, food 'should still be safe and wholesome if handled properly until the time spoilage is evident'."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/V3/x43-freeze-by.mp4"
+ ],
+ "due_at_utc": "2026-12-25T14:00:00.000Z",
+ "content_hash": "2c6b89020f559258",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/V3/x43-freeze-by.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/V3/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

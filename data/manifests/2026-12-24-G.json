@@ -1,0 +1,204 @@
+{
+ "key": "2026-12-24:G",
+ "date": "2026-12-24",
+ "slot": "G",
+ "post_id": "gr08-folate-vitamin-a",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Folate and vitamin A per serving, black-eyed peas included (NIH Office of Dietary Supplements)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Black-eyed peas: 105 mcg of folate",
+  "screen": "Folate In One Serving"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Black-eyed peas: 105 mcg of folate",
+   "screen": "Folate In One Serving"
+  },
+  {
+   "style": "question",
+   "say": "Which foods have the most folate?",
+   "screen": "Most Folate Per Serving?"
+  },
+  {
+   "style": "local",
+   "say": "New Year's black-eyed peas, by the numbers",
+   "screen": "Black-Eyed Peas, By The Numbers"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFolate per serving (NIH): boiled spinach 131 mcg per 1/2 cup, black-eyed peas 105 mcg, Brussels sprouts 78 mcg.\n\nVitamin A: a baked sweet potato has 1,403 mcg RAE, boiled spinach 573 mcg per 1/2 cup, raw carrots 459 mcg.\n\nNumbers from NIH Office of Dietary Supplements fact sheets. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "mint",
+   "sub": "Micrograms per serving, NIH table",
+   "items": [
+    {
+     "photo": "cooked-spinach",
+     "label": "Spinach, boiled",
+     "value": "131 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "black-eyed-peas",
+     "label": "Black-eyed peas",
+     "value": "105 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "brussels-sprouts",
+     "label": "Brussels sprouts",
+     "value": "78 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "avocado",
+     "label": "Avocado",
+     "value": "59 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "spinach-raw",
+     "label": "Spinach, raw",
+     "value": "58 mcg",
+     "note": "1 cup"
+    },
+    {
+     "photo": "broccoli-cooked",
+     "label": "Broccoli, cooked",
+     "value": "52 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "green-peas",
+     "label": "Green peas",
+     "value": "47 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "kidney-beans",
+     "label": "Kidney beans",
+     "value": "46 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "orange-juice",
+     "label": "Orange juice",
+     "value": "35 mcg",
+     "note": "3/4 cup"
+    }
+   ],
+   "source": "NIH Office of Dietary Supplements, Folate fact sheet, Table 2"
+  },
+  {
+   "type": "food_grid",
+   "bg": "peach",
+   "title": "Vitamin A In One Serving",
+   "sub": "Micrograms RAE per serving, NIH table",
+   "items": [
+    {
+     "photo": "sweet-potato-cooked",
+     "label": "Sweet potato, baked",
+     "value": "1,403 mcg",
+     "note": "1 whole"
+    },
+    {
+     "photo": "cooked-spinach",
+     "label": "Spinach, boiled",
+     "value": "573 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "carrots",
+     "label": "Carrots, raw",
+     "value": "459 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "cantaloupe",
+     "label": "Cantaloupe",
+     "value": "135 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "red-bell-pepper",
+     "label": "Red bell pepper",
+     "value": "117 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "black-eyed-peas",
+     "label": "Black-eyed peas",
+     "value": "66 mcg",
+     "note": "1 cup"
+    },
+    {
+     "photo": "broccoli-cooked",
+     "label": "Broccoli, boiled",
+     "value": "60 mcg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "salmon-cooked",
+     "label": "Salmon, cooked",
+     "value": "59 mcg",
+     "note": "3 oz"
+    }
+   ],
+   "source": "NIH Office of Dietary Supplements, Vitamin A fact sheet, Table 2"
+  }
+ ],
+ "sources": [
+  {
+   "id": "folate",
+   "text": "Folate mcg per serving, nine foods",
+   "type": "nutrient",
+   "sources": [
+    {
+     "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional/",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Table 2 Selected Food Sources of Folate and Folic Acid: spinach boiled 1/2 cup 131; black-eyed peas boiled 1/2 cup 105; Brussels sprouts frozen boiled 1/2 cup 78; avocado raw sliced 1/2 cup 59; spinach raw 1 cup 58; broccoli frozen cooked 1/2 cup 52; green peas frozen boiled 1/2 cup 47; kidney beans canned 1/2 cup 46; orange juice 3/4 cup 35"
+    }
+   ]
+  },
+  {
+   "id": "vita",
+   "text": "Vitamin A mcg RAE per serving, eight foods",
+   "type": "nutrient",
+   "sources": [
+    {
+     "url": "https://ods.od.nih.gov/factsheets/VitaminA-HealthProfessional/",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Table 2 Vitamin A Content of Selected Foods: sweet potato baked in skin 1 whole 1,403; spinach frozen boiled 1/2 cup 573; carrots raw 1/2 cup 459; cantaloupe raw 1/2 cup 135; peppers sweet red raw 1/2 cup 117; black-eyed peas boiled 1 cup 66; broccoli boiled 1/2 cup 60; salmon sockeye cooked 3 oz 59"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/G/gr08-folate-vitamin-a-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/G/gr08-folate-vitamin-a-02.jpg"
+ ],
+ "due_at_utc": "2026-12-24T17:00:00.000Z",
+ "content_hash": "bdc53aee07ac523a",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/G/gr08-folate-vitamin-a-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/G/gr08-folate-vitamin-a-02.jpg"
+  ]
+ }
+}

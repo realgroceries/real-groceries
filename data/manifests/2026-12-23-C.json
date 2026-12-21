@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "How long spiral ham lasts in the fridge",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "Spiral ham: 3 to 5 days in the fridge.",
-  "screen": "Spiral ham: 3 to 5 days"
+  "style": "question",
+  "say": "How long is the leftover ham good for?",
+  "screen": "How long is leftover ham good?"
  },
  "hook_options": [
   {
@@ -89,7 +89,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/C/c21-spiral-ham-days-05.jpg"
  ],
  "due_at_utc": "2026-12-23T18:00:00.000Z",
- "content_hash": "8e3fee38dc0876af",
+ "content_hash": "92c87c8e41c8634b",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

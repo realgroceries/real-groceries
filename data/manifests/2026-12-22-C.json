@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "Fresh ham or a beef roast: the temperature and the rest",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "145\u00b0F, then rest it 3 minutes.",
-  "screen": "145\u00b0F + 3 minute rest"
+  "style": "question",
+  "say": "Cooking a fresh ham or a roast this year?",
+  "screen": "Fresh ham or roast?"
  },
  "hook_options": [
   {
@@ -88,7 +88,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/C/c20-fresh-ham-roast-05.jpg"
  ],
  "due_at_utc": "2026-12-22T21:00:00.000Z",
- "content_hash": "0812d0dfdbac3e60",
+ "content_hash": "a91c065e61bc101e",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-23:V4",
+ "date": "2026-12-23",
+ "slot": "V4",
+ "post_id": "x36-chicken-freezer-year",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Whole chicken keeps a year in the freezer",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Whole chicken keeps a year in the freezer",
+  "say": "Whole chicken keeps a year in the freezer"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Whole chicken keeps a year in the freezer",
+   "say": "Whole chicken keeps a year in the freezer"
+  },
+  {
+   "style": "myth",
+   "screen": "Whole chicken keeps a year in the freezer",
+   "say": "Whole chicken keeps a year in the freezer"
+  },
+  {
+   "style": "myth",
+   "screen": "Whole chicken keeps a year in the freezer",
+   "say": "Whole chicken keeps a year in the freezer"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov cold storage chart: whole raw chicken keeps 1 year frozen, pieces 9 months, and 1 to 2 days in the fridge.\n\nFreezer or fridge for your chicken?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Freezer or fridge for your chicken?",
+ "beats": [
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "Whole raw chicken in the freezer:",
+   "big": "1 YEAR",
+   "after": "Pieces: 9 months.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "Raw chicken in the fridge:",
+   "big": "1-2 DAYS",
+   "after": "Freeze it if dinner plans change.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Chicken storage times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months, unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V4/x36-chicken-freezer-year.mp4"
+ ],
+ "due_at_utc": "2026-12-24T02:00:00.000Z",
+ "content_hash": "a1a1166dd467615f",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V4/x36-chicken-freezer-year.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V4/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-24:V2",
+ "date": "2026-12-24",
+ "slot": "V2",
+ "post_id": "x37-ground-meat-two-days",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Ground meat lasts 2 days, steak lasts 5",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Ground meat lasts 2 days, steak lasts 5",
+  "say": "Ground meat lasts 2 days, steak lasts 5"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Ground meat lasts 2 days, steak lasts 5",
+   "say": "Ground meat lasts 2 days, steak lasts 5"
+  },
+  {
+   "style": "myth",
+   "screen": "Ground meat lasts 2 days, steak lasts 5",
+   "say": "Ground meat lasts 2 days, steak lasts 5"
+  },
+  {
+   "style": "myth",
+   "screen": "Ground meat lasts 2 days, steak lasts 5",
+   "say": "Ground meat lasts 2 days, steak lasts 5"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov cold storage chart: raw ground meat keeps 1 to 2 days in the fridge, steaks, chops and roasts 3 to 5 days (4 to 12 months frozen).\n\nDo you freeze ground beef the day you buy it?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Do you freeze ground beef the day you buy it?",
+ "beats": [
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 6018373,
+   "small": "Raw ground meat in the fridge:",
+   "big": "1-2 DAYS",
+   "after": "Cook it or freeze it.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "Steaks, chops and roasts:",
+   "big": "3-5 DAYS",
+   "after": "Frozen: up to a year.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Ground meat vs steak storage",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months, unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V2/x37-ground-meat-two-days.mp4"
+ ],
+ "due_at_utc": "2026-12-25T02:00:00.000Z",
+ "content_hash": "8c2af69a12d2f71d",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V2/x37-ground-meat-two-days.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "key": "2026-12-22:V4",
+ "date": "2026-12-22",
+ "slot": "V4",
+ "post_id": "x32-chicken-legs-cheapest",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "The cheapest meat per pound in the US",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "The cheapest meat per pound in the US",
+  "say": "The cheapest meat per pound in the US"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "The cheapest meat per pound in the US",
+   "say": "The cheapest meat per pound in the US"
+  },
+  {
+   "style": "myth",
+   "screen": "The cheapest meat per pound in the US",
+   "say": "The cheapest meat per pound in the US"
+  },
+  {
+   "style": "myth",
+   "screen": "The cheapest meat per pound in the US",
+   "say": "The cheapest meat per pound in the US"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices, Nov 2026: chicken legs $1.70 a pound, boneless breast $4.02.\n\nLegs or breast at your house?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
+ "cta": "Legs or breast at your house?",
+ "beats": [
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "Chicken legs, US average per lb:",
+   "big": "$1.70",
+   "after": "Nov 2026, BLS.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "Boneless breast, same month:",
+   "big": "$4.02",
+   "after": "More than double.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "chicken",
+   "text": "Chicken breast $4.021, whole $2.014, legs $1.698 per lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000FF1101.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20): Dec 2025 4.153; Nov 2026 4.021"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000706111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec 2025 2.020; Nov 2026 2.014"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000706212.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec 2025 1.725; Nov 2026 1.698"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/V4/x32-chicken-legs-cheapest.mp4"
+ ],
+ "due_at_utc": "2026-12-22T23:00:00.000Z",
+ "content_hash": "59decca2a7ac280c",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/V4/x32-chicken-legs-cheapest.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/V4/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -2015,17 +2015,17 @@
   "updated_at_utc": "2026-12-16T11:53:52+00:00"
  },
  "2026-12-21:C": {
-  "buffer_id": "6b27abf8544619e160fcfbeb",
+  "buffer_id": "6b2903682d2c746c58d02d96",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "1acb64c1987cc782",
+  "content_hash": "d27fcf5a63137c7d",
   "due_at_utc": "2026-12-22T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-21-C.json",
   "post_id": "c19-reheat-ham",
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-20T10:20:40+00:00"
+  "updated_at_utc": "2026-12-21T10:46:00+00:00"
  },
  "2026-12-21:G": {
   "buffer_id": "6b227bd2e04d59e611479c89",
@@ -2135,18 +2135,19 @@
   "updated_at_utc": "2026-12-15T11:34:12+00:00"
  },
  "2026-12-22:A": {
-  "buffer_id": "6b2125b6bc6befd01e3680c9",
+  "buffer_id": "6b29036a68c446cb9ac8f951",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "63990e99a6b6ce9d",
+  "content_hash": "fe7bf356e0eb99fb",
   "due_at_utc": "2026-12-22T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-22-A.json",
-  "post_id": "d05a-organic-eggs",
+  "post_id": "f07-tags-farm-christmas-breakfast",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-22T12:00:00.000Z",
-  "tiktok_id": "6b2125b7e5b7d3c7aa64f8a6",
-  "updated_at_utc": "2026-12-15T11:34:15+00:00"
+  "tiktok_id": "6b29036b2d2c746c58d02d99",
+  "updated_at_utc": "2026-12-21T10:46:03+00:00"
  },
  "2026-12-22:B": {
   "buffer_id": "6b227bd4bed70e7abdd444d2",
@@ -2164,31 +2165,45 @@
   "updated_at_utc": "2026-12-16T11:53:57+00:00"
  },
  "2026-12-22:C": {
-  "buffer_id": "6b27abf88853afb10b23cea4",
+  "buffer_id": "6b29036c68c446cb9ac8fa78",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "0812d0dfdbac3e60",
+  "content_hash": "a91c065e61bc101e",
   "due_at_utc": "2026-12-22T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-22-C.json",
   "post_id": "c20-fresh-ham-roast",
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-20T10:20:40+00:00"
+  "updated_at_utc": "2026-12-21T10:46:04+00:00"
+ },
+ "2026-12-22:G": {
+  "buffer_id": "6b29036c2d2c746c58d02db9",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "defaee2593e09570",
+  "due_at_utc": "2026-12-22T19:00:00.000Z",
+  "manifest": "data/manifests/2026-12-22-G.json",
+  "post_id": "gr09-us-prices-2026",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-22T16:30:00.000Z",
+  "tiktok_id": "6b29036de7de651886babc70",
+  "updated_at_utc": "2026-12-21T10:46:05+00:00"
  },
  "2026-12-22:S1": {
-  "alt": "New Reel: 3 things organic eggs require",
-  "buffer_id": "6b226a15b300b6f9282b8edc",
+  "alt": "New Reel: Farm Christmas breakfast: $34",
+  "buffer_id": "6b29036f21e861b85b247c84",
   "due_at_utc": "2026-12-22T21:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
-  "post_id": "story-reel:d05a-organic-eggs",
+  "post_id": "story-reel:f07-tags-farm-christmas-breakfast",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/S1/story-reel-d05a-organic-eggs.jpg",
-  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-22/S1/story-reel-d05a-organic-eggs.jpg",
-  "updated_at_utc": "2026-12-16T10:38:13+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/S1/story-reel-f07-tags-farm-christmas-breakfast.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-22/S1/story-reel-f07-tags-farm-christmas-breakfast.jpg",
+  "updated_at_utc": "2026-12-21T10:46:07+00:00"
  },
  "2026-12-22:S2": {
   "alt": "Tonight at 7 PM: wtf is pasture-raised",
@@ -2246,6 +2261,28 @@
   "tiktok_id": "6b2125bb253ea766a86d4154",
   "updated_at_utc": "2026-12-15T11:34:19+00:00"
  },
+ "2026-12-22:V3": {
+  "buffer_id": "6b29036ee68c80fa912e871f",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "548e41a352db0acf",
+  "due_at_utc": "2026-12-22T19:30:00.000Z",
+  "manifest": "data/manifests/2026-12-22-V3.json",
+  "post_id": "x31-bacon-down-2026",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:06+00:00"
+ },
+ "2026-12-22:V4": {
+  "buffer_id": "6b29036e21e861b85b247c82",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "59decca2a7ac280c",
+  "due_at_utc": "2026-12-22T23:00:00.000Z",
+  "manifest": "data/manifests/2026-12-22-V4.json",
+  "post_id": "x32-chicken-legs-cheapest",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:06+00:00"
+ },
  "2026-12-23:A": {
   "buffer_id": "6b227bd8e04d59e61147a090",
   "by_hand": false,
@@ -2277,17 +2314,31 @@
   "updated_at_utc": "2026-12-16T11:54:06+00:00"
  },
  "2026-12-23:C": {
-  "buffer_id": "6b27abf98853afb10b23cea6",
+  "buffer_id": "6b2903702d2c746c58d02e76",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "8e3fee38dc0876af",
+  "content_hash": "92c87c8e41c8634b",
   "due_at_utc": "2026-12-23T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-C.json",
   "post_id": "c21-spiral-ham-days",
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-20T10:20:41+00:00"
+  "updated_at_utc": "2026-12-21T10:46:09+00:00"
+ },
+ "2026-12-23:G": {
+  "buffer_id": "6b29037168c446cb9ac8fa8b",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "20ecdfbd8b0f9bb2",
+  "due_at_utc": "2026-12-23T16:00:00.000Z",
+  "manifest": "data/manifests/2026-12-23-G.json",
+  "post_id": "gr07-magnesium-zinc",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-23T19:30:00.000Z",
+  "tiktok_id": "6b2903712d2c746c58d02e78",
+  "updated_at_utc": "2026-12-21T10:46:10+00:00"
  },
  "2026-12-23:S2": {
   "alt": "Tonight at 6 PM: Store it right, waste less",
@@ -2316,6 +2367,56 @@
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/S3/story-new-e07-store-it-right.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-23/S3/story-new-e07-store-it-right.jpg",
   "updated_at_utc": "2026-12-17T10:32:06+00:00"
+ },
+ "2026-12-23:V1": {
+  "buffer_id": "6b290372e7de651886babc81",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "ccda534b2b9f7b85",
+  "due_at_utc": "2026-12-23T14:00:00.000Z",
+  "manifest": "data/manifests/2026-12-23-V1.json",
+  "post_id": "x33-whole-chicken-vs-breast",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-23T14:00:00.000Z",
+  "tiktok_id": "6b29037221e861b85b247c89",
+  "updated_at_utc": "2026-12-21T10:46:11+00:00"
+ },
+ "2026-12-23:V2": {
+  "buffer_id": "6b2903732d2c746c58d02e7c",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "3add04ee35354f28",
+  "due_at_utc": "2026-12-23T21:00:00.000Z",
+  "manifest": "data/manifests/2026-12-23-V2.json",
+  "post_id": "x34-ground-beef-vs-bacon",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-23T21:00:00.000Z",
+  "tiktok_id": "6b290373e68c80fa912e88b0",
+  "updated_at_utc": "2026-12-21T10:46:12+00:00"
+ },
+ "2026-12-23:V3": {
+  "buffer_id": "6b290374e7de651886babc86",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "c697222ec33f38ac",
+  "due_at_utc": "2026-12-23T16:00:00.000Z",
+  "manifest": "data/manifests/2026-12-23-V3.json",
+  "post_id": "x35-sirloin-vs-ground",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:12+00:00"
+ },
+ "2026-12-23:V4": {
+  "buffer_id": "6b29037568c446cb9ac8fd29",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "a1a1166dd467615f",
+  "due_at_utc": "2026-12-24T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-23-V4.json",
+  "post_id": "x36-chicken-freezer-year",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:13+00:00"
  },
  "2026-12-24:A": {
   "buffer_id": "6b23ba278bfaf74cf5a8a8eb",
@@ -2346,17 +2447,31 @@
   "updated_at_utc": "2026-12-17T10:32:09+00:00"
  },
  "2026-12-24:C": {
-  "buffer_id": "6b27abfa425e7504c4990370",
+  "buffer_id": "6b29037618b726ae31c8dd24",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "1f7e25d29ff7142f",
+  "content_hash": "21f678ffc6d892f2",
   "due_at_utc": "2026-12-24T15:00:00.000Z",
   "manifest": "data/manifests/2026-12-24-C.json",
   "post_id": "c22-eggnog",
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-20T10:20:42+00:00"
+  "updated_at_utc": "2026-12-21T10:46:14+00:00"
+ },
+ "2026-12-24:G": {
+  "buffer_id": "6b29037621e861b85b247d16",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "bdc53aee07ac523a",
+  "due_at_utc": "2026-12-24T17:00:00.000Z",
+  "manifest": "data/manifests/2026-12-24-G.json",
+  "post_id": "gr08-folate-vitamin-a",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-25T00:30:00.000Z",
+  "tiktok_id": "6b290377e7de651886babd60",
+  "updated_at_utc": "2026-12-21T10:46:15+00:00"
  },
  "2026-12-24:S1": {
   "alt": "New Reel: That's just TURKEY",
@@ -2414,6 +2529,42 @@
   "tiktok_id": "6b23ba2be686150189d6b358",
   "updated_at_utc": "2026-12-17T10:32:11+00:00"
  },
+ "2026-12-24:V2": {
+  "buffer_id": "6b290377e68c80fa912e890c",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "8c2af69a12d2f71d",
+  "due_at_utc": "2026-12-25T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-24-V2.json",
+  "post_id": "x37-ground-meat-two-days",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-25T02:00:00.000Z",
+  "tiktok_id": "6b2903782d2c746c58d02edc",
+  "updated_at_utc": "2026-12-21T10:46:16+00:00"
+ },
+ "2026-12-24:V3": {
+  "buffer_id": "6b29037818b726ae31c8dd6b",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "ab8c30d11273a415",
+  "due_at_utc": "2026-12-24T17:00:00.000Z",
+  "manifest": "data/manifests/2026-12-24-V3.json",
+  "post_id": "x38-lunch-meat-five-days",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:17+00:00"
+ },
+ "2026-12-24:V4": {
+  "buffer_id": "6b29037921e861b85b247d6e",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "2b1768cc9a4002e1",
+  "due_at_utc": "2026-12-24T21:00:00.000Z",
+  "manifest": "data/manifests/2026-12-24-V4.json",
+  "post_id": "x42-infant-formula-only",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:17+00:00"
+ },
  "2026-12-25:A": {
   "buffer_id": "6b250b7047b7af4606795240",
   "by_hand": false,
@@ -2443,17 +2594,31 @@
   "updated_at_utc": "2026-12-18T10:31:14+00:00"
  },
  "2026-12-25:C": {
-  "buffer_id": "6b27abfbcdca2b4c2a780057",
+  "buffer_id": "6b29037a2d2c746c58d02ee1",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "e35ffdae50deadae",
+  "content_hash": "3e95d533e75b81c2",
   "due_at_utc": "2026-12-25T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-25-C.json",
   "post_id": "c23-two-hours-shallow",
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-20T10:20:43+00:00"
+  "updated_at_utc": "2026-12-21T10:46:18+00:00"
+ },
+ "2026-12-25:G": {
+  "buffer_id": "6b29037b21e861b85b247d73",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "9e54d23f848ba99b",
+  "due_at_utc": "2026-12-26T00:30:00.000Z",
+  "manifest": "data/manifests/2026-12-25-G.json",
+  "post_id": "gr10-richardson-farm-prices",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-26T01:30:00.000Z",
+  "tiktok_id": "6b29037c68c446cb9ac8ffa7",
+  "updated_at_utc": "2026-12-21T10:46:20+00:00"
  },
  "2026-12-25:S1": {
   "alt": "New Reel: Eggs got cheaper. Beef didn't.",
@@ -2511,6 +2676,42 @@
   "tiktok_id": "6b250b73d38ef6b53932eda0",
   "updated_at_utc": "2026-12-18T10:31:15+00:00"
  },
+ "2026-12-25:V2": {
+  "buffer_id": "6b29037c21e861b85b247e71",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "bb01d4989b6cf365",
+  "due_at_utc": "2026-12-25T22:00:00.000Z",
+  "manifest": "data/manifests/2026-12-25-V2.json",
+  "post_id": "x39-bacon-fridge-week",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-25T22:00:00.000Z",
+  "tiktok_id": "6b29037de68c80fa912e8a1c",
+  "updated_at_utc": "2026-12-21T10:46:21+00:00"
+ },
+ "2026-12-25:V3": {
+  "buffer_id": "6b29037e2d2c746c58d02eed",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "2c6b89020f559258",
+  "due_at_utc": "2026-12-25T14:00:00.000Z",
+  "manifest": "data/manifests/2026-12-25-V3.json",
+  "post_id": "x43-freeze-by",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:22+00:00"
+ },
+ "2026-12-25:V4": {
+  "buffer_id": "6b29037ee7de651886babdea",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "fa8794c479a255fd",
+  "due_at_utc": "2026-12-25T20:00:00.000Z",
+  "manifest": "data/manifests/2026-12-25-V4.json",
+  "post_id": "x44-black-eyed-peas",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:22+00:00"
+ },
  "2026-12-26:A": {
   "buffer_id": "6b265a5787352906be17a082",
   "by_hand": false,
@@ -2526,31 +2727,46 @@
   "updated_at_utc": "2026-12-19T10:20:08+00:00"
  },
  "2026-12-26:B": {
-  "buffer_id": "6b265a58b69b913abbbb4452",
+  "buffer_id": "6b2903802d2c746c58d030de",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "b4e90d7705f28abd",
+  "content_hash": "e4df6d7a29d4d38e",
   "due_at_utc": "2026-12-27T03:30:00.000Z",
   "manifest": "data/manifests/2026-12-26-B.json",
-  "post_id": "e04-vendor-questions",
+  "post_id": "f08-tiers-farm-steak-beef-pork",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-27T03:30:00.000Z",
-  "tiktok_id": "6b265a594d1fecd24aa1e59e",
-  "updated_at_utc": "2026-12-19T10:20:09+00:00"
+  "tiktok_id": "6b290381e68c80fa912e8e70",
+  "updated_at_utc": "2026-12-21T10:46:25+00:00"
  },
  "2026-12-26:C": {
-  "buffer_id": "6b27abfbcdca2b4c2a780058",
+  "buffer_id": "6b290382e7de651886babe04",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "e78b5c27bdc7938c",
+  "content_hash": "58a32ae6fb5e8fe7",
   "due_at_utc": "2026-12-27T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-26-C.json",
   "post_id": "c24-reheat-165-gravy",
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-20T10:20:43+00:00"
+  "updated_at_utc": "2026-12-21T10:46:26+00:00"
+ },
+ "2026-12-26:G": {
+  "buffer_id": "6b290382e7de651886babe05",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "14a7c1afeac9120e",
+  "due_at_utc": "2026-12-26T23:00:00.000Z",
+  "manifest": "data/manifests/2026-12-26-G.json",
+  "post_id": "gr11-farm-vs-us-average",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-26T21:30:00.000Z",
+  "tiktok_id": "6b29038368c446cb9ac8ffbe",
+  "updated_at_utc": "2026-12-21T10:46:27+00:00"
  },
  "2026-12-26:S1": {
   "alt": "New Reel: Brown isn't healthier",
@@ -2567,32 +2783,32 @@
   "updated_at_utc": "2026-12-20T10:20:44+00:00"
  },
  "2026-12-26:S2": {
-  "alt": "Tonight at 9:30 PM: 5 questions to ask an egg vendor",
-  "buffer_id": "6b27abfcba690c34a1393cd2",
+  "alt": "Tonight at 9:30 PM: Farm steak: $15.50 or $49.50?",
+  "buffer_id": "6b29038618b726ae31c8ddba",
   "due_at_utc": "2026-12-26T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
-  "post_id": "story-teaser:e04-vendor-questions",
+  "post_id": "story-teaser:f08-tiers-farm-steak-beef-pork",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S2/story-teaser-e04-vendor-questions.jpg",
-  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S2/story-teaser-e04-vendor-questions.jpg",
-  "updated_at_utc": "2026-12-20T10:20:44+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S2/story-teaser-f08-tiers-farm-steak-beef-pork.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S2/story-teaser-f08-tiers-farm-steak-beef-pork.jpg",
+  "updated_at_utc": "2026-12-21T10:46:30+00:00"
  },
  "2026-12-26:S3": {
-  "alt": "New post: 5 questions to ask an egg vendor",
-  "buffer_id": "6b27abfccdca2b4c2a78005a",
+  "alt": "New post: Farm steak: $15.50 or $49.50?",
+  "buffer_id": "6b29038768c446cb9ac8ffcb",
   "due_at_utc": "2026-12-27T03:40:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
-  "post_id": "story-new:e04-vendor-questions",
+  "post_id": "story-new:f08-tiers-farm-steak-beef-pork",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S3/story-new-e04-vendor-questions.jpg",
-  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S3/story-new-e04-vendor-questions.jpg",
-  "updated_at_utc": "2026-12-20T10:20:44+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/S3/story-new-f08-tiers-farm-steak-beef-pork.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-26/S3/story-new-f08-tiers-farm-steak-beef-pork.jpg",
+  "updated_at_utc": "2026-12-21T10:46:31+00:00"
  },
  "2026-12-26:V1": {
   "buffer_id": "6b265a5ab69b913abbbb4d07",
@@ -2607,6 +2823,20 @@
   "tiktok_due_utc": "2026-12-26T16:00:00.000Z",
   "tiktok_id": "6b265a5bd0c4ec9f2a52ae92",
   "updated_at_utc": "2026-12-19T10:20:11+00:00"
+ },
+ "2026-12-26:V2": {
+  "buffer_id": "6b2903832d2c746c58d030f0",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "3ba3116553dbe582",
+  "due_at_utc": "2026-12-26T20:00:00.000Z",
+  "manifest": "data/manifests/2026-12-26-V2.json",
+  "post_id": "x45-us-breakfast-166",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-26T20:00:00.000Z",
+  "tiktok_id": "6b29038418b726ae31c8ddac",
+  "updated_at_utc": "2026-12-21T10:46:28+00:00"
  },
  "2026-12-27:A": {
   "buffer_id": "6b27abfd425e7504c4990a2f",
@@ -2637,53 +2867,136 @@
   "updated_at_utc": "2026-12-20T10:20:46+00:00"
  },
  "2026-12-27:C": {
-  "buffer_id": "6b27abff8853afb10b23cf57",
+  "buffer_id": "6b29038818b726ae31c8ddbd",
   "by_hand": false,
   "channel": "tiktok",
-  "content_hash": "589740aa3c86b965",
+  "content_hash": "ea4e20f8876e78a0",
   "due_at_utc": "2026-12-28T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-27-C.json",
   "post_id": "c25-leftovers-freeze",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-20T10:20:47+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-21T10:46:32+00:00"
  },
  "2026-12-27:S1": {
   "alt": "New Reel: Eggs, all of 2026",
-  "buffer_id": null,
+  "buffer_id": "6b29038821e861b85b247ff0",
   "due_at_utc": "2026-12-28T02:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v25-egg-prices-every-month",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S1/story-reel-v25-egg-prices-every-month.jpg",
-  "updated_at_utc": "2026-12-20T10:20:13+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-27/S1/story-reel-v25-egg-prices-every-month.jpg",
+  "updated_at_utc": "2026-12-21T10:46:32+00:00"
  },
  "2026-12-27:S2": {
   "alt": "Tonight at 9:30 PM: 4 questions to ask about how hens were raised",
-  "buffer_id": null,
+  "buffer_id": "6b290389e68c80fa912e8f22",
   "due_at_utc": "2026-12-27T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:d11b-hens-four-questions",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S2/story-teaser-d11b-hens-four-questions.jpg",
-  "updated_at_utc": "2026-12-20T10:20:13+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-27/S2/story-teaser-d11b-hens-four-questions.jpg",
+  "updated_at_utc": "2026-12-21T10:46:33+00:00"
  },
  "2026-12-27:S3": {
   "alt": "New post: 4 questions to ask about how hens were raised",
-  "buffer_id": null,
+  "buffer_id": "6b29038918b726ae31c8ddc6",
   "due_at_utc": "2026-12-28T03:40:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d11b-hens-four-questions",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S3/story-new-d11b-hens-four-questions.jpg",
-  "updated_at_utc": "2026-12-20T10:20:13+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-27/S3/story-new-d11b-hens-four-questions.jpg",
+  "updated_at_utc": "2026-12-21T10:46:33+00:00"
+ },
+ "2026-12-28:A": {
+  "buffer_id": "6b29038ae68c80fa912e8f60",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "4aaab9baafa6ccc2",
+  "due_at_utc": "2026-12-29T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-28-A.json",
+  "post_id": "v27-black-eyed-peas-spike",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-28T19:00:00.000Z",
+  "tiktok_id": "6b29038be7de651886babe53",
+  "updated_at_utc": "2026-12-21T10:46:35+00:00"
+ },
+ "2026-12-28:B": {
+  "buffer_id": "6b29038b2d2c746c58d0327b",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "d70a63ac7e66cb25",
+  "due_at_utc": "2026-12-29T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-28-B.json",
+  "post_id": "d04b-ask-buy-from-farm",
+  "state": "scheduled",
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-29T02:00:00.000Z",
+  "tiktok_id": "6b29038c18b726ae31c8ddc7",
+  "updated_at_utc": "2026-12-21T10:46:36+00:00"
+ },
+ "2026-12-28:C": {
+  "buffer_id": "6b29038d68c446cb9ac9001c",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "00f5e780f53198d8",
+  "due_at_utc": "2026-12-29T00:00:00.000Z",
+  "manifest": "data/manifests/2026-12-28-C.json",
+  "post_id": "c26-sell-by-store",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-21T10:46:37+00:00"
+ },
+ "2026-12-28:S1": {
+  "alt": "New Reel: Black-eyed peas: +2,959%",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-29T00:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:v27-black-eyed-peas-spike",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/S1/story-reel-v27-black-eyed-peas-spike.jpg",
+  "updated_at_utc": "2026-12-21T10:45:15+00:00"
+ },
+ "2026-12-28:S2": {
+  "alt": "Tonight at 8 PM: What's one grocery you'd buy straight from a farm?",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-28T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d04b-ask-buy-from-farm",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/S2/story-teaser-d04b-ask-buy-from-farm.jpg",
+  "updated_at_utc": "2026-12-21T10:45:15+00:00"
+ },
+ "2026-12-28:S3": {
+  "alt": "New post: What's one grocery you'd buy straight from a farm?",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-29T02:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d04b-ask-buy-from-farm",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/S3/story-new-d04b-ask-buy-from-farm.jpg",
+  "updated_at_utc": "2026-12-21T10:45:15+00:00"
  }
 }

@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "Christmas dinner leftovers: the 2-hour rule and shallow containers",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "Two hours. Then the leftovers go in the fridge.",
-  "screen": "2 hours, then the fridge"
+  "style": "question",
+  "say": "Is the ham still sitting on the counter?",
+  "screen": "Ham still on the counter?"
  },
  "hook_options": [
   {
@@ -89,7 +89,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/C/c23-two-hours-shallow-05.jpg"
  ],
  "due_at_utc": "2026-12-25T12:00:00.000Z",
- "content_hash": "e35ffdae50deadae",
+ "content_hash": "3e95d533e75b81c2",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

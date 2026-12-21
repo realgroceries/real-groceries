@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "What temperature to reheat a cooked ham",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "A fully cooked ham only needs 140\u00b0F.",
-  "screen": "Cooked ham: 140\u00b0F"
+  "style": "question",
+  "say": "Reheating the Christmas ham? Here's the number.",
+  "screen": "Reheating the ham?"
  },
  "hook_options": [
   {
@@ -87,7 +87,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-21/C/c19-reheat-ham-05.jpg"
  ],
  "due_at_utc": "2026-12-22T00:00:00.000Z",
- "content_hash": "1acb64c1987cc782",
+ "content_hash": "d27fcf5a63137c7d",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

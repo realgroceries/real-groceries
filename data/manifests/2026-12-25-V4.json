@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-25:V4",
+ "date": "2026-12-25",
+ "slot": "V4",
+ "post_id": "x44-black-eyed-peas",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Black-eyed pea sales jump 2,959% on Dec 31",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Black-eyed pea sales jump 2,959% on Dec 31",
+  "say": "Black-eyed pea sales jump 2,959% on Dec 31"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Black-eyed pea sales jump 2,959% on Dec 31",
+   "say": "Black-eyed pea sales jump 2,959% on Dec 31"
+  },
+  {
+   "style": "myth",
+   "screen": "Black-eyed pea sales jump 2,959% on Dec 31",
+   "say": "Black-eyed pea sales jump 2,959% on Dec 31"
+  },
+  {
+   "style": "myth",
+   "screen": "Black-eyed pea sales jump 2,959% on Dec 31",
+   "say": "Black-eyed pea sales jump 2,959% on Dec 31"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nInstacart lucky foods data (Dec 2026, from orders at the end of 2025): canned black-eyed peas +2,959% on Dec 31; Texas +169% above the national share; collards +740%.\n\nBlack-eyed peas on New Year's at your house?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: Instacart, New Year's lucky foods data, updated Dec 15, 2026.",
+ "cta": "Black-eyed peas on New Year's at your house?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Canned black-eyed peas on Instacart, Dec 31:",
+   "big": "+2,959%",
+   "after": "Vs a normal day.",
+   "source": "Instacart lucky foods data",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Texas buys them above the national share by",
+   "big": "+169%",
+   "after": "Collards: +740% on Dec 31.",
+   "source": "Instacart lucky foods data",
+   "secs": 3.6
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "instacart",
+   "text": "Black-eyed peas +2,959% Dec 31; Texas +169% vs national share; collards +740%",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://company.instacart.com/data-trends/new-years-eve-lucky-foods",
+     "checked": "2026-12-20",
+     "kind": "survey",
+     "evidence": "Instacart lucky foods data, last updated Dec 15, 2026 (orders from the end of 2025), read 2026-12-20: canned black-eyed peas +2,959% on Dec 31, +279% Dec 26, +2,669% Jan 1; collards +740%; canned greens +842%; black-eyed peas by state vs national share: Texas +169%; 10 states, all in the South, at least double the national share."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/V4/x44-black-eyed-peas.mp4"
+ ],
+ "due_at_utc": "2026-12-25T20:00:00.000Z",
+ "content_hash": "fa8794c479a255fd",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/V4/x44-black-eyed-peas.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/V4/cover.jpg",
+  "seconds": 10.2,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

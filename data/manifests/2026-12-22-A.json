@@ -2,141 +2,92 @@
  "key": "2026-12-22:A",
  "date": "2026-12-22",
  "slot": "A",
- "post_id": "d05a-organic-eggs",
+ "post_id": "f07-tags-farm-christmas-breakfast",
  "format": "reel",
- "series": "label_breakdown",
- "topic": "What the USDA Organic seal requires for eggs",
+ "series": "farm_price",
+ "topic": "Price-tag Reel: Christmas breakfast for four from Austin-area farms ($34.00, $8.50 a person)",
  "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "Three things the organic seal requires for eggs.",
-  "screen": "3 things organic eggs require"
+  "say": "Christmas breakfast for four, straight from the farm: $34.",
+  "screen": "Farm Christmas breakfast: $34"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "Three things the organic seal requires for eggs.",
-   "screen": "3 things organic eggs require"
-  },
-  {
-   "style": "myth",
-   "say": "Organic eggs aren't just about the feed.",
-   "screen": "Organic isn't just the feed"
+   "say": "Christmas breakfast for four, straight from the farm: $34.",
+   "screen": "Farm Christmas breakfast: $34"
   },
   {
    "style": "question",
-   "say": "What are you paying for with organic eggs?",
-   "screen": "What does organic buy you?"
+   "say": "What does a farm Christmas breakfast cost?",
+   "screen": "What does it cost from the farm?"
+  },
+  {
+   "style": "local",
+   "say": "I priced Christmas breakfast from two farms near Austin.",
+   "screen": "Breakfast from 2 Austin farms"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA Organic eggs: organic feed, no antibiotics, year-round outdoor access. The Organic Livestock and Poultry Standards rule says porches don't count as outdoor space; layer farms certified before 2025 have until Jan 2, 2029 for the outdoor space requirements.\n\nFollow for the next label breakdown.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.\n\n8 eggs $4.00 + 1 lb smoked bacon $15.50 + 1 lb pan sausage $14.50 = $34.00 for four, $8.50 a person.\n\nPrices read Dec 20, 2026: Coyote Creek Farm 2.5 dozen eggs $15 (Friday pickup in Elgin), Richardson Farms bacon $15.50/lb and pan sausage $14.50/lb (order by Friday noon, Saturday pickup at Barton Creek).\n\nFeaturing @feedmillatcoyotecreek @richardson_farms\n\nFarm breakfast or store breakfast this Christmas?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": null,
- "cta": "Follow for the next label breakdown.",
- "beats": [
-  {
-   "visual": "title",
-   "say": "",
-   "screen": "",
-   "sub": "USDA Organic, for laying hens"
-  },
-  {
-   "visual": "list",
-   "screen": "The seal requires",
-   "items": [
-    {
-     "text": "100% organic feed"
-    },
-    {
-     "text": "No antibiotics"
-    },
-    {
-     "text": "Year-round outdoor access"
-    }
-   ],
-   "say": "The USDA organic seal on eggs means organic feed, no antibiotics, and outdoor access all year."
-  },
-  {
-   "visual": "fact",
-   "kicker": "New rule",
-   "screen": "Porches no longer count as outdoors",
-   "sub": "Farms certified before 2025 have until Jan 2029 for the space rules.",
-   "say": "Under USDA's newer rule, a covered porch no longer counts as outdoors. Older farms have until 2029 to meet the space rules."
-  },
-  {
-   "visual": "cta",
-   "screen": "Follow for the next label",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Follow for the next label breakdown."
-  }
- ],
+ "first_comment": "Sources: coyotecreekfarm.com and richardsonfarms.com/order-form, read Dec 20, 2026.",
+ "cta": "Farm breakfast or store breakfast this Christmas?",
+ "beats": null,
  "slides": null,
  "sources": [
   {
-   "id": "org",
-   "text": "organic layer requirements",
-   "type": "definition",
+   "id": "eggs",
+   "text": "Coyote Creek 2.5 dozen large eggs $15.00",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/Organic%20Livestock%20Requirements.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA organic livestock: 100% organic feed, no antibiotics, year-round outdoor access"
-    },
-    {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+     "url": "https://coyotecreekfarm.com/collections/all",
+     "checked": "2026-12-20",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-20: Eggs - 2.5 Dozen - Large $15.00, in stock; Eggs 1 Dozen - Large $7.50. Online orders pick up Friday only."
     }
    ]
   },
   {
-   "id": "olps",
-   "text": "OLPS: porches not outdoors; 2029 compliance for pre-2025 layer farms",
-   "type": "definition",
+   "id": "pork",
+   "text": "Richardson bacon $15.50/lb, pan sausage $14.50/lb",
+   "type": "price",
    "sources": [
     {
-     "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-02/html/2023-23726.htm",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS final rule published 2023-11-02, effective 2024-01-02; layer operations certified before 2025 have until 2029-01-02 for outdoor space rules"
-    },
-    {
-     "url": "https://www.ams.usda.gov/sites/default/files/media/OLPS_Fact_Sheet.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "OLPS fact sheet: poultry must have year-round outdoor access; porches don't count as outdoors"
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-20",
+     "kind": "farm_documentation",
+     "evidence": "Seller's own site, read 2026-12-20: Smoked and Cured Bacon $15.50 (1 lb); Pan Sausage $14.50 (1 lb); Ground Pork $14.50 (1 lb), in stock."
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MEAT to receive our free Austin local meat guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/A/d05a-organic-eggs-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/A/f07-tags-farm-christmas-breakfast.mp4"
  ],
  "due_at_utc": "2026-12-22T21:00:00.000Z",
- "content_hash": "63990e99a6b6ce9d",
- "swapped_from": "f01-tags-heb-breakfast",
- "swap_reason": "eggs: price evidence is 15 days old (max 7); bread: price evidence is 15 days old (max 7); avocado: price evidence is 15 days old (max 7); berries: price evidence is 15 days old (max 7)",
+ "content_hash": "fe7bf356e0eb99fb",
+ "swapped_from": null,
+ "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/A/d05a-organic-eggs-elkdnRe2-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/A/f07-tags-farm-christmas-breakfast.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/A/cover.jpg",
-  "seconds": 24.2,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
+  "seconds": 21.9,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
   "voice_engine": "elevenlabs",
   "voice_id": "kdnRe2koJdOK4Ovxn2DI",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:3070851",
-   "2": "pixabay:6059452"
-  },
-  "photo_search": true,
-  "music": "bed-04.mp3",
-  "style": "m4"
- }
+  "style": "m4",
+  "format_style": "tags",
+  "photo_search": true
+ },
+ "mentions": [
+  "feedmillatcoyotecreek",
+  "richardson_farms"
+ ]
 }

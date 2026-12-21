@@ -6,12 +6,12 @@
  "format": "carousel",
  "series": "smart_tip",
  "topic": "Leftovers: 3 to 4 days, or freeze them",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "Leftovers: 3 to 4 days in the fridge.",
-  "screen": "Leftovers: 3 to 4 days"
+  "style": "question",
+  "say": "Still eating Christmas leftovers?",
+  "screen": "Still eating leftovers?"
  },
  "hook_options": [
   {
@@ -89,7 +89,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/C/c25-leftovers-freeze-05.jpg"
  ],
  "due_at_utc": "2026-12-28T02:00:00.000Z",
- "content_hash": "589740aa3c86b965",
+ "content_hash": "ea4e20f8876e78a0",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

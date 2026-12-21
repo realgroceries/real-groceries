@@ -2754,3 +2754,165 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-21T03:27:05+00:00,live,2026-12-20,S1,story-reel:d03a-free-range,,,published,6b1fd6fe64087945c0fcb397,,https://www.instagram.com/stories/realgroceries/4056727343544655241,,,
 2026-12-21T04:37:55+00:00,live,2026-12-20,B,d05b-five-checks,,,published,6b227bcb5baeb8004f85c4b8,,https://www.instagram.com/p/DhMhLV4Dcof/,,,
 2026-12-21T04:37:55+00:00,live,2026-12-20,S3,story-new:d05b-five-checks,,,published,6b1fd6ff64087945c0fcb3d8,,https://www.instagram.com/stories/realgroceries/4056767599215736711,,,
+2026-12-21T10:39:53+00:00,live,2026-12-21,C,c19-reheat-ham,,,revoice_marked,6b27abf8544619e160fcfbeb,,,,,calendar now has c19-reheat-ham (slides changed)
+2026-12-21T10:39:54+00:00,live,2026-12-22,A,d05a-organic-eggs,,,revoice_marked,6b2125b6bc6befd01e3680c9,,,,,calendar now has f07-tags-farm-christmas-breakfast
+2026-12-21T10:39:55+00:00,live,2026-12-22,C,c20-fresh-ham-roast,,,revoice_marked,6b27abf88853afb10b23cea4,,,,,calendar now has c20-fresh-ham-roast (slides changed)
+2026-12-21T10:39:58+00:00,live,2026-12-23,C,c21-spiral-ham-days,,,revoice_marked,6b27abf98853afb10b23cea6,,,,,calendar now has c21-spiral-ham-days (slides changed)
+2026-12-21T10:40:00+00:00,live,2026-12-24,C,c22-eggnog,,,revoice_marked,6b27abfa425e7504c4990370,,,,,calendar now has c22-eggnog (slides changed)
+2026-12-21T10:40:03+00:00,live,2026-12-25,C,c23-two-hours-shallow,,,revoice_marked,6b27abfbcdca2b4c2a780057,,,,,calendar now has c23-two-hours-shallow (slides changed)
+2026-12-21T10:40:04+00:00,live,2026-12-26,B,e04-vendor-questions,,,revoice_marked,6b265a58b69b913abbbb4452,,,,,calendar now has f08-tiers-farm-steak-beef-pork
+2026-12-21T10:40:05+00:00,live,2026-12-26,C,c24-reheat-165-gravy,,,revoice_marked,6b27abfbcdca2b4c2a780058,,,,,calendar now has c24-reheat-165-gravy (slides changed)
+2026-12-21T10:40:07+00:00,live,2026-12-27,C,c25-leftovers-freeze,,,revoice_marked,6b27abff8853afb10b23cf57,,,,,calendar now has c25-leftovers-freeze (slides changed)
+2026-12-21T10:40:07+00:00,live,2026-12-21,A,e05-pack-date-reel,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:07+00:00,live,2026-12-21,B,e01-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:07+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,prepared,,2026-12-22T00:00:00.000Z,,Reheating the ham?,d27fcf5a63137c7d,
+2026-12-21T10:40:07+00:00,live,2026-12-21,G,gr06-texas-december,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:07+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:07+00:00,live,2026-12-21,V2,x24-gatorade-sugar,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:07+00:00,live,2026-12-21,V3,x27-eggs-weeks,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:07+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:33+00:00,live,2026-12-22,A,f07-tags-farm-christmas-breakfast,reel,farm_price,prepared,,2026-12-22T21:00:00.000Z,,Farm Christmas breakfast: $34,fe7bf356e0eb99fb,
+2026-12-21T10:40:33+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:34+00:00,live,2026-12-22,C,c20-fresh-ham-roast,carousel,smart_tip,prepared,,2026-12-22T21:00:00.000Z,,Fresh ham or roast?,a91c065e61bc101e,
+2026-12-21T10:40:35+00:00,live,2026-12-22,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-21T10:40:35+00:00,live,2026-12-22,G,gr09-us-prices-2026,carousel,smart_tip,prepared,,2026-12-22T19:00:00.000Z,,What Groceries Cost Now,defaee2593e09570,
+2026-12-21T10:40:35+00:00,live,2026-12-22,V1,x23-natural-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:35+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:40:52+00:00,live,2026-12-22,V3,x31-bacon-down-2026,reel,smart_tip,prepared,,2026-12-22T19:30:00.000Z,,Bacon got cheaper in 2026,548e41a352db0acf,
+2026-12-21T10:41:08+00:00,live,2026-12-22,V4,x32-chicken-legs-cheapest,reel,smart_tip,prepared,,2026-12-22T23:00:00.000Z,,The cheapest meat per pound in the US,59decca2a7ac280c,
+2026-12-21T10:41:08+00:00,live,2026-12-22,S1,story-reel:f07-tags-farm-christmas-breakfast,story,,prepared,,2026-12-22T21:20:00.000Z,,,,replaces=6b226a15b300b6f9282b8edc
+2026-12-21T10:41:08+00:00,live,2026-12-23,A,e02-shell-color,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:41:08+00:00,live,2026-12-23,B,e07-store-it-right,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:41:09+00:00,live,2026-12-23,C,c21-spiral-ham-days,carousel,smart_tip,prepared,,2026-12-23T18:00:00.000Z,,How long is leftover ham good?,92c87c8e41c8634b,
+2026-12-21T10:41:09+00:00,live,2026-12-23,G,gr07-magnesium-zinc,carousel,smart_tip,prepared,,2026-12-23T16:00:00.000Z,,Magnesium In One Serving,20ecdfbd8b0f9bb2,
+2026-12-21T10:41:26+00:00,live,2026-12-23,V1,x33-whole-chicken-vs-breast,reel,better_swaps,prepared,,2026-12-23T14:00:00.000Z,,Whole chicken costs half what breast does,ccda534b2b9f7b85,
+2026-12-21T10:41:42+00:00,live,2026-12-23,V2,x34-ground-beef-vs-bacon,reel,smart_tip,prepared,,2026-12-23T21:00:00.000Z,,Ground beef now costs more than bacon,3add04ee35354f28,
+2026-12-21T10:41:59+00:00,live,2026-12-23,V3,x35-sirloin-vs-ground,reel,better_swaps,prepared,,2026-12-23T16:00:00.000Z,,Sirloin costs twice what ground beef does,c697222ec33f38ac,
+2026-12-21T10:42:16+00:00,live,2026-12-23,V4,x36-chicken-freezer-year,reel,smart_tip,prepared,,2026-12-24T02:00:00.000Z,,Whole chicken keeps a year in the freezer,a1a1166dd467615f,
+2026-12-21T10:42:17+00:00,live,2026-12-24,A,f04-just-labels-turkey-apples-salmon,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:42:17+00:00,live,2026-12-24,B,e03-natural-carousel,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:42:17+00:00,live,2026-12-24,C,c22-eggnog,carousel,smart_tip,prepared,,2026-12-24T15:00:00.000Z,,Making eggnog from scratch?,21f678ffc6d892f2,
+2026-12-21T10:42:17+00:00,live,2026-12-24,G,gr08-folate-vitamin-a,carousel,smart_tip,prepared,,2026-12-24T17:00:00.000Z,,Folate In One Serving,bdc53aee07ac523a,
+2026-12-21T10:42:17+00:00,live,2026-12-24,V1,x18-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:42:34+00:00,live,2026-12-24,V2,x37-ground-meat-two-days,reel,smart_tip,prepared,,2026-12-25T02:00:00.000Z,,"Ground meat lasts 2 days, steak lasts 5",8c2af69a12d2f71d,
+2026-12-21T10:42:52+00:00,live,2026-12-24,V3,x38-lunch-meat-five-days,reel,smart_tip,prepared,,2026-12-24T17:00:00.000Z,,"Opened lunch meat has 5 days, tops",ab8c30d11273a415,
+2026-12-21T10:43:11+00:00,live,2026-12-24,V4,x42-infant-formula-only,reel,label_breakdown,prepared,,2026-12-24T21:00:00.000Z,,The only date federal law requires,2b1768cc9a4002e1,
+2026-12-21T10:43:11+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:43:11+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:43:12+00:00,live,2026-12-25,C,c23-two-hours-shallow,carousel,smart_tip,prepared,,2026-12-25T12:00:00.000Z,,Ham still on the counter?,3e95d533e75b81c2,
+2026-12-21T10:43:12+00:00,live,2026-12-25,W,,,,no_post,,,,,,not enough fresh market-map spots
+2026-12-21T10:43:12+00:00,live,2026-12-25,G,gr10-richardson-farm-prices,carousel,farm_price,prepared,,2026-12-26T00:30:00.000Z,,Farm Prices Near Austin,9e54d23f848ba99b,
+2026-12-21T10:43:12+00:00,live,2026-12-25,V1,x22-pack-date,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:43:29+00:00,live,2026-12-25,V2,x39-bacon-fridge-week,reel,smart_tip,prepared,,2026-12-25T22:00:00.000Z,,Bacon keeps a week in the fridge,bb01d4989b6cf365,
+2026-12-21T10:43:46+00:00,live,2026-12-25,V3,x43-freeze-by,reel,label_breakdown,prepared,,2026-12-25T14:00:00.000Z,,Freeze-by isn't a safety date,2c6b89020f559258,
+2026-12-21T10:44:05+00:00,live,2026-12-25,V4,x44-black-eyed-peas,reel,smart_tip,prepared,,2026-12-25T20:00:00.000Z,,"Black-eyed pea sales jump 2,959% on Dec 31",fa8794c479a255fd,
+2026-12-21T10:44:05+00:00,live,2026-12-26,A,d12a-brown-vs-white,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:44:05+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,carousel,farm_price,prepared,,2026-12-27T03:30:00.000Z,,Farm steak: $15.50 or $49.50?,e4df6d7a29d4d38e,
+2026-12-21T10:44:06+00:00,live,2026-12-26,C,c24-reheat-165-gravy,carousel,smart_tip,prepared,,2026-12-27T02:00:00.000Z,,Warming up the gravy?,58a32ae6fb5e8fe7,
+2026-12-21T10:44:06+00:00,live,2026-12-26,G,gr11-farm-vs-us-average,carousel,farm_price,prepared,,2026-12-26T23:00:00.000Z,,Farm Price Vs US Average,14a7c1afeac9120e,
+2026-12-21T10:44:06+00:00,live,2026-12-26,V1,x20-organic-porch,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:44:24+00:00,live,2026-12-26,V2,x45-us-breakfast-166,reel,smart_tip,prepared,,2026-12-26T20:00:00.000Z,,A US-average breakfast costs $1.66,3ba3116553dbe582,
+2026-12-21T10:44:25+00:00,live,2026-12-26,V3,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:44:26+00:00,live,2026-12-26,V4,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:44:27+00:00,live,2026-12-26,S2,story-teaser:f08-tiers-farm-steak-beef-pork,story,,prepared,,2026-12-26T13:30:00.000Z,,,,replaces=6b27abfcba690c34a1393cd2
+2026-12-21T10:44:27+00:00,live,2026-12-26,S3,story-new:f08-tiers-farm-steak-beef-pork,story,,prepared,,2026-12-27T03:40:00.000Z,,,,replaces=6b27abfccdca2b4c2a78005a
+2026-12-21T10:44:27+00:00,live,2026-12-27,A,v25-egg-prices-every-month,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:44:27+00:00,live,2026-12-27,B,d11b-hens-four-questions,,,skip_already_handled,,,,,,scheduled
+2026-12-21T10:44:27+00:00,live,2026-12-27,C,c25-leftovers-freeze,carousel,smart_tip,prepared,,2026-12-28T02:00:00.000Z,,Still eating leftovers?,ea4e20f8876e78a0,
+2026-12-21T10:44:28+00:00,live,2026-12-27,G,,,,no_post,,,,,,no verified grid post free
+2026-12-21T10:44:29+00:00,live,2026-12-27,V1,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:44:30+00:00,live,2026-12-27,V2,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:44:32+00:00,live,2026-12-27,V3,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:44:33+00:00,live,2026-12-27,V4,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:45:08+00:00,live,2026-12-28,A,v27-black-eyed-peas-spike,reel,smart_tip,prepared,,2026-12-29T00:00:00.000Z,,"Black-eyed peas: +2,959%",4aaab9baafa6ccc2,
+2026-12-21T10:45:09+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,carousel,ask_austin,prepared,,2026-12-29T02:00:00.000Z,,What's one grocery you'd buy straight from a farm?,d70a63ac7e66cb25,
+2026-12-21T10:45:09+00:00,live,2026-12-28,C,c26-sell-by-store,carousel,smart_tip,prepared,,2026-12-29T00:00:00.000Z,,Tossing it on the sell-by date?,00f5e780f53198d8,
+2026-12-21T10:45:09+00:00,live,2026-12-28,G,,,,no_post,,,,,,no verified grid post free
+2026-12-21T10:45:10+00:00,live,2026-12-28,V1,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:45:12+00:00,live,2026-12-28,V2,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:45:13+00:00,live,2026-12-28,V3,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:45:14+00:00,live,2026-12-28,V4,,,,no_post,,,,,,no verified clip free
+2026-12-21T10:45:15+00:00,live,2026-12-28,S1,story-reel:v27-black-eyed-peas-spike,story,,prepared,,2026-12-29T00:20:00.000Z,,,,
+2026-12-21T10:45:15+00:00,live,2026-12-28,S2,story-teaser:d04b-ask-buy-from-farm,story,,prepared,,2026-12-28T13:30:00.000Z,,,,
+2026-12-21T10:45:15+00:00,live,2026-12-28,S3,story-new:d04b-ask-buy-from-farm,story,,prepared,,2026-12-29T02:10:00.000Z,,,,
+2026-12-21T10:45:58+00:00,live,2026-12-21,A,e05-pack-date-reel,,,skip_duplicate,6b1fd70091fa284d2f18faf4,,,,,already in Buffer
+2026-12-21T10:45:58+00:00,live,2026-12-21,B,e01-pack-date,,,skip_duplicate,6b227bcfe04d59e611479c85,,,,,already in Buffer
+2026-12-21T10:45:59+00:00,live,2026-12-21,C,c19-reheat-ham,,,revoice_replaced,6b27abf8544619e160fcfbeb,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:00+00:00,live,2026-12-21,C,c19-reheat-ham,carousel,smart_tip,scheduled,6b2903682d2c746c58d02d96,2026-12-22T00:00:00.000Z,,Reheating the ham?,d27fcf5a63137c7d,
+2026-12-21T10:46:00+00:00,live,2026-12-21,G,gr06-texas-december,,,skip_duplicate,6b227bd2e04d59e611479c89,,,,,already in Buffer
+2026-12-21T10:46:00+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,skip_duplicate,6b2125b0bc6befd01e367fd1,,,,,already in Buffer
+2026-12-21T10:46:00+00:00,live,2026-12-21,V2,x24-gatorade-sugar,,,skip_duplicate,6b2125b2e5b7d3c7aa64f88e,,,,,already in Buffer
+2026-12-21T10:46:00+00:00,live,2026-12-21,V3,x27-eggs-weeks,,,skip_duplicate,6b2125b36e47835656ceb59b,,,,,already in Buffer
+2026-12-21T10:46:00+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,,,skip_duplicate,6b2125b3bc6befd01e367fd6,,,,,already in Buffer
+2026-12-21T10:46:02+00:00,live,2026-12-22,A,f07-tags-farm-christmas-breakfast,,,revoice_replaced,6b2125b6bc6befd01e3680c9,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:02+00:00,live,2026-12-22,A,f07-tags-farm-christmas-breakfast,reel,farm_price,scheduled,6b29036a68c446cb9ac8f951,2026-12-22T21:00:00.000Z,,Farm Christmas breakfast: $34,fe7bf356e0eb99fb,
+2026-12-21T10:46:03+00:00,live,2026-12-22,A,f07-tags-farm-christmas-breakfast,,,tiktok_scheduled,6b29036b2d2c746c58d02d99,2026-12-22T12:00:00.000Z,,,,
+2026-12-21T10:46:03+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,skip_duplicate,6b227bd4bed70e7abdd444d2,,,,,already in Buffer
+2026-12-21T10:46:03+00:00,live,2026-12-22,C,c20-fresh-ham-roast,,,revoice_replaced,6b27abf88853afb10b23cea4,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:04+00:00,live,2026-12-22,C,c20-fresh-ham-roast,carousel,smart_tip,scheduled,6b29036c68c446cb9ac8fa78,2026-12-22T21:00:00.000Z,,Fresh ham or roast?,a91c065e61bc101e,
+2026-12-21T10:46:04+00:00,live,2026-12-22,G,gr09-us-prices-2026,carousel,smart_tip,scheduled,6b29036c2d2c746c58d02db9,2026-12-22T19:00:00.000Z,,What Groceries Cost Now,defaee2593e09570,
+2026-12-21T10:46:05+00:00,live,2026-12-22,G,gr09-us-prices-2026,,,tiktok_scheduled,6b29036de7de651886babc70,2026-12-22T16:30:00.000Z,,,,
+2026-12-21T10:46:05+00:00,live,2026-12-22,V1,x23-natural-meat,,,skip_duplicate,6b2125b9253ea766a86d414e,,,,,already in Buffer
+2026-12-21T10:46:05+00:00,live,2026-12-22,V2,x29-turkey-thaw-math,,,skip_duplicate,6b2125bae5b7d3c7aa64f90a,,,,,already in Buffer
+2026-12-21T10:46:06+00:00,live,2026-12-22,V3,x31-bacon-down-2026,reel,smart_tip,scheduled,6b29036ee68c80fa912e871f,2026-12-22T19:30:00.000Z,,Bacon got cheaper in 2026,548e41a352db0acf,
+2026-12-21T10:46:06+00:00,live,2026-12-22,V4,x32-chicken-legs-cheapest,reel,smart_tip,scheduled,6b29036e21e861b85b247c82,2026-12-22T23:00:00.000Z,,The cheapest meat per pound in the US,59decca2a7ac280c,
+2026-12-21T10:46:07+00:00,live,2026-12-22,S1,story-reel:f07-tags-farm-christmas-breakfast,story,,scheduled,6b29036f21e861b85b247c84,,,,,
+2026-12-21T10:46:08+00:00,live,2026-12-23,A,e02-shell-color,,,skip_duplicate,6b227bd8e04d59e61147a090,,,,,already in Buffer
+2026-12-21T10:46:08+00:00,live,2026-12-23,B,e07-store-it-right,,,skip_duplicate,6b227bdd49baafa0cb8918cd,,,,,already in Buffer
+2026-12-21T10:46:08+00:00,live,2026-12-23,C,c21-spiral-ham-days,,,revoice_replaced,6b27abf98853afb10b23cea6,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:09+00:00,live,2026-12-23,C,c21-spiral-ham-days,carousel,smart_tip,scheduled,6b2903702d2c746c58d02e76,2026-12-23T18:00:00.000Z,,How long is leftover ham good?,92c87c8e41c8634b,
+2026-12-21T10:46:09+00:00,live,2026-12-23,G,gr07-magnesium-zinc,carousel,smart_tip,scheduled,6b29037168c446cb9ac8fa8b,2026-12-23T16:00:00.000Z,,Magnesium In One Serving,20ecdfbd8b0f9bb2,
+2026-12-21T10:46:10+00:00,live,2026-12-23,G,gr07-magnesium-zinc,,,tiktok_scheduled,6b2903712d2c746c58d02e78,2026-12-23T19:30:00.000Z,,,,
+2026-12-21T10:46:10+00:00,live,2026-12-23,V1,x33-whole-chicken-vs-breast,reel,better_swaps,scheduled,6b290372e7de651886babc81,2026-12-23T14:00:00.000Z,,Whole chicken costs half what breast does,ccda534b2b9f7b85,
+2026-12-21T10:46:11+00:00,live,2026-12-23,V1,x33-whole-chicken-vs-breast,,,tiktok_scheduled,6b29037221e861b85b247c89,2026-12-23T14:00:00.000Z,,,,
+2026-12-21T10:46:11+00:00,live,2026-12-23,V2,x34-ground-beef-vs-bacon,reel,smart_tip,scheduled,6b2903732d2c746c58d02e7c,2026-12-23T21:00:00.000Z,,Ground beef now costs more than bacon,3add04ee35354f28,
+2026-12-21T10:46:12+00:00,live,2026-12-23,V2,x34-ground-beef-vs-bacon,,,tiktok_scheduled,6b290373e68c80fa912e88b0,2026-12-23T21:00:00.000Z,,,,
+2026-12-21T10:46:12+00:00,live,2026-12-23,V3,x35-sirloin-vs-ground,reel,better_swaps,scheduled,6b290374e7de651886babc86,2026-12-23T16:00:00.000Z,,Sirloin costs twice what ground beef does,c697222ec33f38ac,
+2026-12-21T10:46:13+00:00,live,2026-12-23,V4,x36-chicken-freezer-year,reel,smart_tip,scheduled,6b29037568c446cb9ac8fd29,2026-12-24T02:00:00.000Z,,Whole chicken keeps a year in the freezer,a1a1166dd467615f,
+2026-12-21T10:46:13+00:00,live,2026-12-24,A,f04-just-labels-turkey-apples-salmon,,,skip_duplicate,6b23ba278bfaf74cf5a8a8eb,,,,,already in Buffer
+2026-12-21T10:46:13+00:00,live,2026-12-24,B,e03-natural-carousel,,,skip_duplicate,6b23ba2885b585f30fe89890,,,,,already in Buffer
+2026-12-21T10:46:14+00:00,live,2026-12-24,C,c22-eggnog,,,revoice_replaced,6b27abfa425e7504c4990370,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:14+00:00,live,2026-12-24,C,c22-eggnog,carousel,smart_tip,scheduled,6b29037618b726ae31c8dd24,2026-12-24T15:00:00.000Z,,Making eggnog from scratch?,21f678ffc6d892f2,
+2026-12-21T10:46:14+00:00,live,2026-12-24,G,gr08-folate-vitamin-a,carousel,smart_tip,scheduled,6b29037621e861b85b247d16,2026-12-24T17:00:00.000Z,,Folate In One Serving,bdc53aee07ac523a,
+2026-12-21T10:46:15+00:00,live,2026-12-24,G,gr08-folate-vitamin-a,,,tiktok_scheduled,6b290377e7de651886babd60,2026-12-25T00:30:00.000Z,,,,
+2026-12-21T10:46:15+00:00,live,2026-12-24,V1,x18-free-range,,,skip_duplicate,6b23ba2ae686150189d6b318,,,,,already in Buffer
+2026-12-21T10:46:16+00:00,live,2026-12-24,V2,x37-ground-meat-two-days,reel,smart_tip,scheduled,6b290377e68c80fa912e890c,2026-12-25T02:00:00.000Z,,"Ground meat lasts 2 days, steak lasts 5",8c2af69a12d2f71d,
+2026-12-21T10:46:16+00:00,live,2026-12-24,V2,x37-ground-meat-two-days,,,tiktok_scheduled,6b2903782d2c746c58d02edc,2026-12-25T02:00:00.000Z,,,,
+2026-12-21T10:46:17+00:00,live,2026-12-24,V3,x38-lunch-meat-five-days,reel,smart_tip,scheduled,6b29037818b726ae31c8dd6b,2026-12-24T17:00:00.000Z,,"Opened lunch meat has 5 days, tops",ab8c30d11273a415,
+2026-12-21T10:46:17+00:00,live,2026-12-24,V4,x42-infant-formula-only,reel,label_breakdown,scheduled,6b29037921e861b85b247d6e,2026-12-24T21:00:00.000Z,,The only date federal law requires,2b1768cc9a4002e1,
+2026-12-21T10:46:17+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,,,skip_duplicate,6b250b7047b7af4606795240,,,,,already in Buffer
+2026-12-21T10:46:17+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,,,skip_duplicate,6b250b7147b7af4606795256,,,,,already in Buffer
+2026-12-21T10:46:18+00:00,live,2026-12-25,C,c23-two-hours-shallow,,,revoice_replaced,6b27abfbcdca2b4c2a780057,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:18+00:00,live,2026-12-25,C,c23-two-hours-shallow,carousel,smart_tip,scheduled,6b29037a2d2c746c58d02ee1,2026-12-25T12:00:00.000Z,,Ham still on the counter?,3e95d533e75b81c2,
+2026-12-21T10:46:19+00:00,live,2026-12-25,G,gr10-richardson-farm-prices,carousel,farm_price,scheduled,6b29037b21e861b85b247d73,2026-12-26T00:30:00.000Z,,Farm Prices Near Austin,9e54d23f848ba99b,
+2026-12-21T10:46:20+00:00,live,2026-12-25,G,gr10-richardson-farm-prices,,,tiktok_scheduled,6b29037c68c446cb9ac8ffa7,2026-12-26T01:30:00.000Z,,,,
+2026-12-21T10:46:20+00:00,live,2026-12-25,V1,x22-pack-date,,,skip_duplicate,6b250b73ca3630c14d77f86b,,,,,already in Buffer
+2026-12-21T10:46:21+00:00,live,2026-12-25,V2,x39-bacon-fridge-week,reel,smart_tip,scheduled,6b29037c21e861b85b247e71,2026-12-25T22:00:00.000Z,,Bacon keeps a week in the fridge,bb01d4989b6cf365,
+2026-12-21T10:46:21+00:00,live,2026-12-25,V2,x39-bacon-fridge-week,,,tiktok_scheduled,6b29037de68c80fa912e8a1c,2026-12-25T22:00:00.000Z,,,,
+2026-12-21T10:46:22+00:00,live,2026-12-25,V3,x43-freeze-by,reel,label_breakdown,scheduled,6b29037e2d2c746c58d02eed,2026-12-25T14:00:00.000Z,,Freeze-by isn't a safety date,2c6b89020f559258,
+2026-12-21T10:46:22+00:00,live,2026-12-25,V4,x44-black-eyed-peas,reel,smart_tip,scheduled,6b29037ee7de651886babdea,2026-12-25T20:00:00.000Z,,"Black-eyed pea sales jump 2,959% on Dec 31",fa8794c479a255fd,
+2026-12-21T10:46:23+00:00,live,2026-12-26,A,d12a-brown-vs-white,,,skip_duplicate,6b265a5787352906be17a082,,,,,already in Buffer
+2026-12-21T10:46:24+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,,,revoice_replaced,6b265a58b69b913abbbb4452,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:24+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,carousel,farm_price,scheduled,6b2903802d2c746c58d030de,2026-12-27T03:30:00.000Z,,Farm steak: $15.50 or $49.50?,e4df6d7a29d4d38e,
+2026-12-21T10:46:25+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,,,tiktok_scheduled,6b290381e68c80fa912e8e70,2026-12-27T03:30:00.000Z,,,,
+2026-12-21T10:46:25+00:00,live,2026-12-26,C,c24-reheat-165-gravy,,,revoice_replaced,6b27abfbcdca2b4c2a780058,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:26+00:00,live,2026-12-26,C,c24-reheat-165-gravy,carousel,smart_tip,scheduled,6b290382e7de651886babe04,2026-12-27T02:00:00.000Z,,Warming up the gravy?,58a32ae6fb5e8fe7,
+2026-12-21T10:46:26+00:00,live,2026-12-26,G,gr11-farm-vs-us-average,carousel,farm_price,scheduled,6b290382e7de651886babe05,2026-12-26T23:00:00.000Z,,Farm Price Vs US Average,14a7c1afeac9120e,
+2026-12-21T10:46:27+00:00,live,2026-12-26,G,gr11-farm-vs-us-average,,,tiktok_scheduled,6b29038368c446cb9ac8ffbe,2026-12-26T21:30:00.000Z,,,,
+2026-12-21T10:46:27+00:00,live,2026-12-26,V1,x20-organic-porch,,,skip_duplicate,6b265a5ab69b913abbbb4d07,,,,,already in Buffer
+2026-12-21T10:46:27+00:00,live,2026-12-26,V2,x45-us-breakfast-166,reel,smart_tip,scheduled,6b2903832d2c746c58d030f0,2026-12-26T20:00:00.000Z,,A US-average breakfast costs $1.66,3ba3116553dbe582,
+2026-12-21T10:46:28+00:00,live,2026-12-26,V2,x45-us-breakfast-166,,,tiktok_scheduled,6b29038418b726ae31c8ddac,2026-12-26T20:00:00.000Z,,,,
+2026-12-21T10:46:30+00:00,live,2026-12-26,S2,story-teaser:f08-tiers-farm-steak-beef-pork,story,,scheduled,6b29038618b726ae31c8ddba,,,,,
+2026-12-21T10:46:31+00:00,live,2026-12-26,S3,story-new:f08-tiers-farm-steak-beef-pork,story,,scheduled,6b29038768c446cb9ac8ffcb,,,,,
+2026-12-21T10:46:31+00:00,live,2026-12-27,A,v25-egg-prices-every-month,,,skip_duplicate,6b27abfd425e7504c4990a2f,,,,,already in Buffer
+2026-12-21T10:46:31+00:00,live,2026-12-27,B,d11b-hens-four-questions,,,skip_duplicate,6b27abfecdca2b4c2a78005b,,,,,already in Buffer
+2026-12-21T10:46:32+00:00,live,2026-12-27,C,c25-leftovers-freeze,,,revoice_replaced,6b27abff8853afb10b23cf57,,,,,old-voice post removed; new render queued next
+2026-12-21T10:46:32+00:00,live,2026-12-27,C,c25-leftovers-freeze,carousel,smart_tip,scheduled,6b29038818b726ae31c8ddbd,2026-12-28T02:00:00.000Z,,Still eating leftovers?,ea4e20f8876e78a0,
+2026-12-21T10:46:32+00:00,live,2026-12-27,S1,story-reel:v25-egg-prices-every-month,story,,scheduled,6b29038821e861b85b247ff0,,,,,
+2026-12-21T10:46:33+00:00,live,2026-12-27,S2,story-teaser:d11b-hens-four-questions,story,,scheduled,6b290389e68c80fa912e8f22,,,,,
+2026-12-21T10:46:33+00:00,live,2026-12-27,S3,story-new:d11b-hens-four-questions,story,,scheduled,6b29038918b726ae31c8ddc6,,,,,
+2026-12-21T10:46:34+00:00,live,2026-12-28,A,v27-black-eyed-peas-spike,reel,smart_tip,scheduled,6b29038ae68c80fa912e8f60,2026-12-29T00:00:00.000Z,,"Black-eyed peas: +2,959%",4aaab9baafa6ccc2,
+2026-12-21T10:46:35+00:00,live,2026-12-28,A,v27-black-eyed-peas-spike,,,tiktok_scheduled,6b29038be7de651886babe53,2026-12-28T19:00:00.000Z,,,,
+2026-12-21T10:46:35+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,carousel,ask_austin,scheduled,6b29038b2d2c746c58d0327b,2026-12-29T02:00:00.000Z,,What's one grocery you'd buy straight from a farm?,d70a63ac7e66cb25,
+2026-12-21T10:46:36+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,,,tiktok_scheduled,6b29038c18b726ae31c8ddc7,2026-12-29T02:00:00.000Z,,,,
+2026-12-21T10:46:37+00:00,live,2026-12-28,C,c26-sell-by-store,carousel,smart_tip,scheduled,6b29038d68c446cb9ac9001c,2026-12-29T00:00:00.000Z,,Tossing it on the sell-by date?,00f5e780f53198d8,

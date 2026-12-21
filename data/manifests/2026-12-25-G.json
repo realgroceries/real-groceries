@@ -1,0 +1,200 @@
+{
+ "key": "2026-12-25:G",
+ "date": "2026-12-25",
+ "slot": "G",
+ "post_id": "gr10-richardson-farm-prices",
+ "format": "carousel",
+ "series": "farm_price",
+ "topic": "Richardson Farms prices per pound, Barton Creek pickup (farm order form, Dec 20 2026)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "local",
+  "say": "What a farm order costs near Austin",
+  "screen": "Farm Prices Near Austin"
+ },
+ "hook_options": [
+  {
+   "style": "local",
+   "say": "What a farm order costs near Austin",
+   "screen": "Farm Prices Near Austin"
+  },
+  {
+   "style": "number",
+   "say": "Farm bacon: $15.50 a pound",
+   "screen": "Farm Bacon: $15.50/lb"
+  },
+  {
+   "style": "question",
+   "say": "What does farm meat cost per pound?",
+   "screen": "Farm Meat, Per Pound"
+  }
+ ],
+ "caption": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.\n\nRichardson Farms order form, Dec 20, 2026: eggs $8.00 a dozen, smoked bacon $15.50/lb, pork sausage $14.50/lb, pork chops $14.50/lb, grass-fed ground beef $15.50/lb, boneless ribeye $35.50/lb. Order by Friday noon, pick up Saturday at Barton Creek Farmers Market.\n\nGround beef at 3 farms: Farmhouse Delivery Angus $8.99, Mother Acres grass-fed $10.99, Richardson $15.50.\n\nFood photos are AI images.\n\nFeaturing @richardson_farms @farmhousedelivery @motheracres @bartoncreekfarmersmarket\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "mint",
+   "sub": "Richardson Farms order form, Dec 20",
+   "items": [
+    {
+     "photo": "eggs-carton",
+     "label": "Eggs",
+     "value": "$8.00",
+     "note": "a dozen"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Smoked bacon",
+     "value": "$15.50",
+     "note": "per lb"
+    },
+    {
+     "photo": "sausage-links",
+     "label": "Pork sausage",
+     "value": "$14.50",
+     "note": "per lb"
+    },
+    {
+     "photo": "pork-chop",
+     "label": "Pork chops",
+     "value": "$14.50",
+     "note": "per lb"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Ground beef",
+     "value": "$15.50",
+     "note": "per lb"
+    },
+    {
+     "photo": "raw-steak",
+     "label": "Ribeye",
+     "value": "$35.50",
+     "note": "per lb"
+    }
+   ],
+   "source": "richardsonfarms.com order form, Dec 20, 2026"
+  },
+  {
+   "type": "food_grid",
+   "bg": "peach",
+   "title": "Ground Beef, 3 Farms",
+   "sub": "Per pound, each farm's own site, Dec 20",
+   "items": [
+    {
+     "photo": "raw-ground-beef",
+     "label": "Farmhouse Delivery Angus",
+     "value": "$8.99",
+     "note": "1 lb"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Mother Acres grass-fed",
+     "value": "$10.99",
+     "note": "1 lb"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Richardson Farms grass-fed",
+     "value": "$15.50",
+     "note": "1 lb"
+    }
+   ],
+   "source": "farmhousedelivery.com, motheracres.com, richardsonfarms.com, Dec 20, 2026"
+  }
+ ],
+ "sources": [
+  {
+   "id": "rich",
+   "text": "Richardson Farms prices Dec 20",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-20",
+     "kind": "farm_documentation",
+     "evidence": "Order form read Dec 20, 2026: Free Range Chicken Eggs $8.00/dozen; Smoked and Cured Bacon $15.50 1 lb; pork sausages $14.50/lb 1 lb (Pan, Italian links); Pork Chops $14.50/lb; Ground Beef $15.50 1 lb; Boneless Ribeye Steak $35.50/lb; all in stock. Orders by noon Friday for Saturday pickup."
+    }
+   ]
+  },
+  {
+   "id": "beef",
+   "text": "Ground beef 1 lb at three farms",
+   "type": "price",
+   "sources": [
+    {
+     "url": "https://farmhousedelivery.com/p/shop/addons/jumpto/ShopNav-beef-1",
+     "checked": "2026-12-20",
+     "kind": "farm_documentation",
+     "evidence": "Dean & Peeler Premium Ground Angus Beef, 1 lb, $8.99 (read Dec 20, 2026)"
+    },
+    {
+     "url": "https://motheracres.com/products/grass-fed-ground-beef",
+     "checked": "2026-12-20",
+     "kind": "farm_documentation",
+     "evidence": "Grass Fed Ground Beef, 1 pound, $10.99 (read Dec 20, 2026)"
+    },
+    {
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2026-12-20",
+     "kind": "farm_documentation",
+     "evidence": "Ground Beef $15.50, 1 lb (read Dec 20, 2026)"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MEAT to receive our free Austin local meat guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/G/gr10-richardson-farm-prices-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/G/gr10-richardson-farm-prices-02.jpg"
+ ],
+ "due_at_utc": "2026-12-26T00:30:00.000Z",
+ "content_hash": "9e54d23f848ba99b",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/G/gr10-richardson-farm-prices-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-25/G/gr10-richardson-farm-prices-02.jpg"
+  ]
+ },
+ "mentions": [
+  "richardson_farms",
+  "farmhousedelivery",
+  "motheracres",
+  "bartoncreekfarmersmarket"
+ ],
+ "user_tags": [
+  [
+   {
+    "handle": "richardson_farms",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "farmhousedelivery",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "motheracres",
+    "x": 0.4,
+    "y": 0.88
+   },
+   {
+    "handle": "richardson_farms",
+    "x": 0.6,
+    "y": 0.88
+   }
+  ]
+ ]
+}

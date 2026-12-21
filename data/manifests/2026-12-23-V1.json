@@ -1,0 +1,105 @@
+{
+ "key": "2026-12-23:V1",
+ "date": "2026-12-23",
+ "slot": "V1",
+ "post_id": "x33-whole-chicken-vs-breast",
+ "format": "reel",
+ "series": "better_swaps",
+ "topic": "Whole chicken costs half what breast does",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Whole chicken costs half what breast does",
+  "say": "Whole chicken costs half what breast does"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Whole chicken costs half what breast does",
+   "say": "Whole chicken costs half what breast does"
+  },
+  {
+   "style": "myth",
+   "screen": "Whole chicken costs half what breast does",
+   "say": "Whole chicken costs half what breast does"
+  },
+  {
+   "style": "myth",
+   "screen": "Whole chicken costs half what breast does",
+   "say": "Whole chicken costs half what breast does"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices, Nov 2026: whole chicken $2.01 a pound, boneless breast $4.02.\n\nWould you cut up a whole bird to save half?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
+ "cta": "Would you cut up a whole bird to save half?",
+ "beats": [
+  {
+   "gen": "raw-chicken-cuts",
+   "small": "Whole chicken, US average per lb:",
+   "big": "$2.01",
+   "after": "Nov 2026, BLS.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  },
+  {
+   "gen": "raw-chicken-cuts",
+   "small": "Boneless breast per lb:",
+   "big": "$4.02",
+   "after": "Twice the price.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "chicken",
+   "text": "Chicken breast $4.021, whole $2.014, legs $1.698 per lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000FF1101.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20): Dec 2025 4.153; Nov 2026 4.021"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000706111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec 2025 2.020; Nov 2026 2.014"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000706212.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec 2025 1.725; Nov 2026 1.698"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V1/x33-whole-chicken-vs-breast.mp4"
+ ],
+ "due_at_utc": "2026-12-23T14:00:00.000Z",
+ "content_hash": "ccda534b2b9f7b85",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V1/x33-whole-chicken-vs-breast.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V1/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

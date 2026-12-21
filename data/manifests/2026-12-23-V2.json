@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-23:V2",
+ "date": "2026-12-23",
+ "slot": "V2",
+ "post_id": "x34-ground-beef-vs-bacon",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Ground beef now costs more than bacon",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Ground beef now costs more than bacon",
+  "say": "Ground beef now costs more than bacon"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Ground beef now costs more than bacon",
+   "say": "Ground beef now costs more than bacon"
+  },
+  {
+   "style": "myth",
+   "screen": "Ground beef now costs more than bacon",
+   "say": "Ground beef now costs more than bacon"
+  },
+  {
+   "style": "myth",
+   "screen": "Ground beef now costs more than bacon",
+   "say": "Ground beef now costs more than bacon"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices, Nov 2026: ground beef $6.76 a pound, sliced bacon $6.36.\n\nDid you expect bacon to be the cheaper one?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
+ "cta": "Did you expect bacon to be the cheaper one?",
+ "beats": [
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "Ground beef per lb, US average:",
+   "big": "$6.76",
+   "after": "Nov 2026, BLS.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "crispy bacon",
+   "photo_id": 4401891,
+   "small": "Bacon per lb, same month:",
+   "big": "$6.36",
+   "after": "Bacon is cheaper.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "beef",
+   "text": "Ground beef $6.761/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec 2025 6.687; Nov 2026 6.761"
+    }
+   ]
+  },
+  {
+   "id": "bacon",
+   "text": "Bacon $6.359/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760; Nov 2026 6.359"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V2/x34-ground-beef-vs-bacon.mp4"
+ ],
+ "due_at_utc": "2026-12-23T21:00:00.000Z",
+ "content_hash": "3add04ee35354f28",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V2/x34-ground-beef-vs-bacon.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

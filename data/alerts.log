@@ -171,3 +171,16 @@
 {"at": "2026-12-20T13:26:24+00:00", "level": "warning", "title": "TikTok post failed", "body": "2026-12-20:G (gr03-vitamin-c-iron) failed on TikTok: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"}
 {"at": "2026-12-21T03:27:04+00:00", "level": "error", "title": "Post failed", "body": "2026-12-20:C (c18-no-counter-thaw) failed in Buffer: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"}
 {"at": "2026-12-21T04:37:54+00:00", "level": "warning", "title": "TikTok post failed", "body": "2026-12-20:B (d05b-five-checks) failed on TikTok: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"}
+{"at": "2026-12-21T10:40:34+00:00", "level": "warning", "title": "No basket post this week", "body": "2026-12-22:K: no basket prices checked within 4 days at 3+ stores. Run the weekly price check (docs/basket.md)."}
+{"at": "2026-12-21T10:44:25+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-26:V3. Add clips in content/clips/."}
+{"at": "2026-12-21T10:44:26+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-26:V4. Add clips in content/clips/."}
+{"at": "2026-12-21T10:44:28+00:00", "level": "info", "title": "Grid slot empty", "body": "No verified grid post left for 2026-12-27:G. Add posts in content/grids/."}
+{"at": "2026-12-21T10:44:29+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-27:V1. Add clips in content/clips/."}
+{"at": "2026-12-21T10:44:30+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-27:V2. Add clips in content/clips/."}
+{"at": "2026-12-21T10:44:32+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-27:V3. Add clips in content/clips/."}
+{"at": "2026-12-21T10:44:33+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-27:V4. Add clips in content/clips/."}
+{"at": "2026-12-21T10:45:09+00:00", "level": "info", "title": "Grid slot empty", "body": "No verified grid post left for 2026-12-28:G. Add posts in content/grids/."}
+{"at": "2026-12-21T10:45:10+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-28:V1. Add clips in content/clips/."}
+{"at": "2026-12-21T10:45:12+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-28:V2. Add clips in content/clips/."}
+{"at": "2026-12-21T10:45:13+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-28:V3. Add clips in content/clips/."}
+{"at": "2026-12-21T10:45:14+00:00", "level": "info", "title": "Clip slot empty", "body": "No verified clip left for 2026-12-28:V4. Add clips in content/clips/."}

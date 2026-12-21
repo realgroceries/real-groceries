@@ -1,0 +1,133 @@
+{
+ "key": "2026-12-26:V2",
+ "date": "2026-12-26",
+ "slot": "V2",
+ "post_id": "x45-us-breakfast-166",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "A US-average breakfast costs $1.66",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "A US-average breakfast costs $1.66",
+  "say": "A US-average breakfast costs $1.66"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "A US-average breakfast costs $1.66",
+   "say": "A US-average breakfast costs $1.66"
+  },
+  {
+   "style": "myth",
+   "screen": "A US-average breakfast costs $1.66",
+   "say": "A US-average breakfast costs $1.66"
+  },
+  {
+   "style": "myth",
+   "screen": "A US-average breakfast costs $1.66",
+   "say": "A US-average breakfast costs $1.66"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices, Nov 2026: eggs $2.30 a dozen, bacon $6.36 a lb, white bread $1.88 a lb, whole milk $4.19 a gallon. Two eggs, two slices of bacon, a slice of toast and a cup of milk come to about $1.66.\n\nWhat does your breakfast cost?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED (APU0000708111, APU0000704111, APU0000702111, APU0000709112), read Dec 20, 2026.",
+ "cta": "What does your breakfast cost?",
+ "beats": [
+  {
+   "gen": "eggs-bacon-grits-plate",
+   "small": "2 eggs, 2 slices bacon, toast and milk at US average prices:",
+   "big": "$1.66",
+   "after": "Nov 2026, BLS.",
+   "source": "BLS average prices",
+   "secs": 3.8
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "A dozen eggs, US average:",
+   "big": "$2.30",
+   "after": "Bacon: $6.36 a pound.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "eggs",
+   "text": "US average eggs $2.301 a dozen, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-20): Dec 2025 2.712; Nov 2026 2.301"
+    }
+   ]
+  },
+  {
+   "id": "bacon",
+   "text": "US average bacon $6.359/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760; Nov 2026 6.359"
+    }
+   ]
+  },
+  {
+   "id": "bread",
+   "text": "US average white bread $1.875/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000702111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, bread, white, pan, per lb, US city average (read 2026-12-20): Dec 2025 1.833; Nov 2026 1.875"
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "text": "US average whole milk $4.187 a gallon, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000709112.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20): Dec 2025 4.047; Nov 2026 4.187"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V2/x45-us-breakfast-166.mp4"
+ ],
+ "due_at_utc": "2026-12-26T20:00:00.000Z",
+ "content_hash": "3ba3116553dbe582",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V2/x45-us-breakfast-166.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V2/cover.jpg",
+  "seconds": 10.2,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

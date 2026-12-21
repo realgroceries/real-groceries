@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-22:V3",
+ "date": "2026-12-22",
+ "slot": "V3",
+ "post_id": "x31-bacon-down-2026",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Bacon got cheaper in 2026",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Bacon got cheaper in 2026",
+  "say": "Bacon got cheaper in 2026"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Bacon got cheaper in 2026",
+   "say": "Bacon got cheaper in 2026"
+  },
+  {
+   "style": "myth",
+   "screen": "Bacon got cheaper in 2026",
+   "say": "Bacon got cheaper in 2026"
+  },
+  {
+   "style": "myth",
+   "screen": "Bacon got cheaper in 2026",
+   "say": "Bacon got cheaper in 2026"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: sliced bacon went from $6.76 a pound (Dec 2025) to $6.36 (Nov 2026).\n\nDid you notice bacon got cheaper?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
+ "cta": "Did you notice bacon got cheaper?",
+ "beats": [
+  {
+   "photo_query": "crispy bacon",
+   "photo_id": 4401891,
+   "small": "Bacon per lb, US average, Dec 2025:",
+   "big": "$6.76",
+   "after": "Nov 2026: $6.36.",
+   "source": "BLS average prices",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "raw bacon slices",
+   "photo_id": 1110577,
+   "small": "That's about",
+   "big": "6% LESS",
+   "after": "Small, but it adds up.",
+   "source": "BLS average prices",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "bacon",
+   "text": "Bacon $6.760 to $6.359/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760; Nov 2026 6.359"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/V3/x31-bacon-down-2026.mp4"
+ ],
+ "due_at_utc": "2026-12-22T19:30:00.000Z",
+ "content_hash": "548e41a352db0acf",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/V3/x31-bacon-down-2026.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/V3/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

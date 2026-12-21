@@ -1,0 +1,95 @@
+{
+ "key": "2026-12-24:V4",
+ "date": "2026-12-24",
+ "slot": "V4",
+ "post_id": "x42-infant-formula-only",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "The only date federal law requires",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "The only date federal law requires",
+  "say": "The only date federal law requires"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "The only date federal law requires",
+   "say": "The only date federal law requires"
+  },
+  {
+   "style": "myth",
+   "screen": "The only date federal law requires",
+   "say": "The only date federal law requires"
+  },
+  {
+   "style": "myth",
+   "screen": "The only date federal law requires",
+   "say": "The only date federal law requires"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA FSIS: except for infant formula, federal regulations don't require product dating. Don't buy or use formula after its use-by date.\n\nDid you know the other dates are optional?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Did you know the other dates are optional?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Federal rules require a date on just one food:",
+   "big": "INFANT FORMULA",
+   "after": "Everything else is optional.",
+   "source": "USDA FSIS food product dating",
+   "secs": 3.8
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Formula past its use-by date:",
+   "big": "DON'T USE IT",
+   "after": "On other foods, dates mean quality.",
+   "source": "USDA FSIS food product dating",
+   "secs": 3.6
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Infant formula use-by exception",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, 'not a purchase or safety date'; Sell-By 'tells the store how long to display the product'; Use-By is the last date for peak quality, 'not a safety date except for when used on infant formula'; Freeze-By 'not a purchase or safety date'; 'Except for infant formula, product dating is not required by Federal regulations'; past the date, food 'should still be safe and wholesome if handled properly until the time spoilage is evident'."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V4/x42-infant-formula-only.mp4"
+ ],
+ "due_at_utc": "2026-12-24T21:00:00.000Z",
+ "content_hash": "2b1768cc9a4002e1",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V4/x42-infant-formula-only.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-24/V4/cover.jpg",
+  "seconds": 10.4,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "key": "2026-12-23:V3",
+ "date": "2026-12-23",
+ "slot": "V3",
+ "post_id": "x35-sirloin-vs-ground",
+ "format": "reel",
+ "series": "better_swaps",
+ "topic": "Sirloin costs twice what ground beef does",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Sirloin costs twice what ground beef does",
+  "say": "Sirloin costs twice what ground beef does"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Sirloin costs twice what ground beef does",
+   "say": "Sirloin costs twice what ground beef does"
+  },
+  {
+   "style": "myth",
+   "screen": "Sirloin costs twice what ground beef does",
+   "say": "Sirloin costs twice what ground beef does"
+  },
+  {
+   "style": "myth",
+   "screen": "Sirloin costs twice what ground beef does",
+   "say": "Sirloin costs twice what ground beef does"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: sirloin steak $13.85 a pound and chuck roast $9.08 (Oct 2026); ground beef $6.76 (Nov 2026).\n\nSteak night or taco night?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
+ "cta": "Steak night or taco night?",
+ "beats": [
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 6018373,
+   "small": "Sirloin steak, US average per lb:",
+   "big": "$13.85",
+   "after": "Oct 2026, BLS.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 1747907,
+   "small": "Ground beef per lb:",
+   "big": "$6.76",
+   "after": "Chuck roast sits between: $9.08.",
+   "source": "BLS average prices",
+   "secs": 3.6
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "beef",
+   "text": "Ground beef $6.761 (Nov), chuck $9.083, sirloin $13.848 (Oct) per lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec 2025 6.687; Nov 2026 6.761"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703213.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chuck roast, USDA Choice, boneless, per lb, US city average (read 2026-12-20): Oct 2026 9.083 (latest)"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703613.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, steak, sirloin, USDA Choice, boneless, per lb, US city average (read 2026-12-20): Oct 2026 13.848 (latest)"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V3/x35-sirloin-vs-ground.mp4"
+ ],
+ "due_at_utc": "2026-12-23T16:00:00.000Z",
+ "content_hash": "c697222ec33f38ac",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V3/x35-sirloin-vs-ground.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-23/V3/cover.jpg",
+  "seconds": 10.0,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
