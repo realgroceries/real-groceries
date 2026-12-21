@@ -2749,3 +2749,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-20T21:24:24+00:00,live,2026-12-20,V2,x26-freezer-quality,,,tiktok_published,6b2125aee5b7d3c7aa64f886,,https://tiktok.com/@realgroceries/video/7721494517345504543,,,
 2026-12-20T21:24:24+00:00,live,2026-12-20,V2,x26-freezer-quality,,,published,6b2125ae253ea766a86d3f90,,https://www.instagram.com/reel/DhL0-XZy_ub/,,,
 2026-12-21T00:15:12+00:00,live,2026-12-20,G,gr03-vitamin-c-iron,,,published,6b227bce49baafa0cb891856,,https://www.instagram.com/p/DhMF0KnIx8F/,,,
+2026-12-21T03:27:03+00:00,live,2026-12-20,A,d03a-free-range,,,published,6b1e7bb44e5641fbccb86f4b,,https://www.instagram.com/reel/DhMXNlHQ3Mf/,,,
+2026-12-21T03:27:04+00:00,live,2026-12-20,C,c18-no-counter-thaw,,,failed,6b27abf7cdca2b4c2a77ff71,,,,,
+2026-12-21T03:27:05+00:00,live,2026-12-20,S1,story-reel:d03a-free-range,,,published,6b1fd6fe64087945c0fcb397,,https://www.instagram.com/stories/realgroceries/4056727343544655241,,,
