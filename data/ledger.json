@@ -2092,12 +2092,15 @@
   "content_hash": "7d9d9d06f1fb770b",
   "due_at_utc": "2026-12-21T14:00:00.000Z",
   "manifest": "data/manifests/2026-12-21-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhNqKgGxfq2/",
   "post_id": "x05-no-hormones-every-hog",
-  "state": "scheduled",
+  "sent_at": "2026-12-21T14:12:29.099Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-21T14:00:00.000Z",
   "tiktok_id": "6b2125b16e47835656ceb520",
-  "updated_at_utc": "2026-12-15T11:34:09+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7721758403953036558",
+  "updated_at_utc": "2026-12-21T15:25:08+00:00"
  },
  "2026-12-21:V2": {
   "buffer_id": "6b2125b2e5b7d3c7aa64f88e",

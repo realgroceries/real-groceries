@@ -2917,3 +2917,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-21T10:46:36+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,,,tiktok_scheduled,6b29038c18b726ae31c8ddc7,2026-12-29T02:00:00.000Z,,,,
 2026-12-21T10:46:37+00:00,live,2026-12-28,C,c26-sell-by-store,carousel,smart_tip,scheduled,6b29038d68c446cb9ac9001c,2026-12-29T00:00:00.000Z,,Tossing it on the sell-by date?,00f5e780f53198d8,
 2026-12-21T13:41:23+00:00,live,2026-12-21,S2,story-teaser:e01-pack-date,,,failed,6b2125b4bc6befd01e3680c6,,,,,
+2026-12-21T15:25:08+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,tiktok_published,6b2125b16e47835656ceb520,,https://tiktok.com/@realgroceries/video/7721758403953036558,,,
+2026-12-21T15:25:08+00:00,live,2026-12-21,V1,x05-no-hormones-every-hog,,,published,6b2125b0bc6befd01e367fd1,,https://www.instagram.com/reel/DhNqKgGxfq2/,,,
