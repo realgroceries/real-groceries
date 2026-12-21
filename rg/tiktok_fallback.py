@@ -228,13 +228,23 @@ def retry(cfg, ledger, client, key: str, e: dict, msg: str, live: bool,
     return "resent"
 
 
+def _safe_retry(cfg, ledger, client, key, e, msg, live, now) -> str:
+    """retry() that never stops confirm: an unexpected error (bad config, network) counts as 'waiting'."""
+    try:
+        return retry(cfg, ledger, client, key, e, msg, live, now)
+    except Exception as err:  # noqa: BLE001 - confirm must keep recording the other posts
+        ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="tiktok_retry_error",
+                   detail=str(err)[:300])
+        return "waiting"
+
+
 def handle_failure(cfg, ledger, client, key: str, e: dict, msg: str, live: bool,
                    now: dt.datetime | None = None) -> None:
     """Called by confirm when a TikTok post (copy or TikTok-only slot) shows Buffer status error."""
     now = now or dt.datetime.now(dt.timezone.utc)
     ledger.put(key, tiktok_error=msg, tiktok_error_at=_fmt(now))
     e = ledger.get(key)
-    outcome = retry(cfg, ledger, client, key, e, msg, live, now)
+    outcome = _safe_retry(cfg, ledger, client, key, e, msg, live, now)
     if outcome == "resent":
         return
     if e.get("channel") == "tiktok":
@@ -267,5 +277,5 @@ def retry_pending(cfg, ledger, client, live: bool, now: dt.datetime | None = Non
     for key, e in list(ledger.entries.items()):
         if not isinstance(e, dict) or not _failed_before(e):
             continue
-        outcome = retry(cfg, ledger, client, key, e, e.get("tiktok_error") or e.get("error") or "", live, now)
+        outcome = _safe_retry(cfg, ledger, client, key, e, e.get("tiktok_error") or e.get("error") or "", live, now)
         ledger.put(key, tiktok_retry_pending=outcome == "waiting")
