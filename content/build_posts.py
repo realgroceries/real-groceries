@@ -619,13 +619,13 @@ post(id="d11a-sale-tag", day=31, slot="A",
      cta="Follow for more Austin price checks.",
      claims=[claim("prices", "Vital sale $6.57 vs CM $5.98", "price", HEB_PASTURE)])
 
-post(id="d11b-hens-four-questions", day=25, slot="B", format="carousel", series="how_raised",
+post(id="d11b-hens-four-questions", day=25, slot="B", format="carousel", series="label_breakdown",  # was how_raised, retired Dec 6
      topic="Four questions behind any animal-care claim (no footage)",
      hooks=[H("number", "4 questions to ask about how hens were raised"),
             H("question", "What does 'humanely raised' actually require?"),
             H("local", "Ask these at your Austin farmers market")],
      slides=[
-         {"type": "cover", "title": "", "sub": "Outdoor access, shelter, space, handling"},
+         {"type": "cover", "title": "", "sub": "Outdoor access, space, shelter, who checks"},
          {"type": "text", "title": "1. Outdoor access",
           "body": "How often, and for how long? USDA's free-range claim sets no minimum.", "source": "USDA AMS; FSIS 2024 notice"},
          {"type": "text", "title": "2. Space",
