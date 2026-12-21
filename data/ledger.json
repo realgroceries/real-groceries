@@ -2110,12 +2110,15 @@
   "content_hash": "c19d1d3b2cd20a2e",
   "due_at_utc": "2026-12-21T17:30:00.000Z",
   "manifest": "data/manifests/2026-12-21-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhOBwQPuikU/",
   "post_id": "x24-gatorade-sugar",
-  "state": "scheduled",
+  "sent_at": "2026-12-21T17:37:11.988Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-21T17:30:00.000Z",
   "tiktok_id": "6b2125b2bc6befd01e367fd3",
-  "updated_at_utc": "2026-12-15T11:34:10+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7721811795106729229",
+  "updated_at_utc": "2026-12-21T18:13:40+00:00"
  },
  "2026-12-21:V3": {
   "buffer_id": "6b2125b36e47835656ceb59b",
