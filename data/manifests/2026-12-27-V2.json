@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-27:V2",
+ "date": "2026-12-27",
+ "slot": "V2",
+ "post_id": "x04-eggs-fridge-door",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Eggs don't belong in the fridge door",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Eggs don't belong in the fridge door",
+  "say": "Eggs don't belong in the fridge door"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Eggs don't belong in the fridge door",
+   "say": "Eggs don't belong in the fridge door"
+  },
+  {
+   "style": "myth",
+   "screen": "Eggs don't belong in the fridge door",
+   "say": "Eggs don't belong in the fridge door"
+  },
+  {
+   "style": "myth",
+   "screen": "Eggs don't belong in the fridge door",
+   "say": "Eggs don't belong in the fridge door"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nStore eggs in the coldest part of the fridge, not the door, in their original carton at 40\u00b0F or below. FDA says use them within 3 weeks for best quality.\n\nWhere do your eggs live right now?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: USDA FSIS, Food Product Dating; FDA, Egg Safety: What You Need to Know. Checked Dec 3, 2026.",
+ "cta": "Where do your eggs live right now?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Eggs in the fridge door?",
+   "big": "MOVE THEM",
+   "after": "Keep them in the coldest part.",
+   "source": "USDA FSIS, FDA",
+   "secs": 3.2
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Leave them in the",
+   "big": "CARTON",
+   "after": "40\u00b0F or below. Best within 3 weeks.",
+   "source": "FDA egg safety",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "door",
+   "text": "Coldest part of fridge, not the door",
+   "type": "health",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
+  },
+  {
+   "id": "carton",
+   "text": "Original carton, 40F or below, within 3 weeks for best quality",
+   "type": "health",
+   "sources": [
+    {
+     "url": "https://www.fda.gov/food/buy-store-serve-safe-food/egg-safety-what-you-need-know",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FDA Egg Safety: store eggs in their original carton and use within 3 weeks for best quality; refrigerate at 40 F or below"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/V2/x04-eggs-fridge-door.mp4"
+ ],
+ "due_at_utc": "2026-12-27T21:00:00.000Z",
+ "content_hash": "b98f5c01c6e9be1f",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/V2/x04-eggs-fridge-door.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/V2/cover.jpg",
+  "seconds": 9.4,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

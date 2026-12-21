@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-26:V4",
+ "date": "2026-12-26",
+ "slot": "V4",
+ "post_id": "x02-best-if-used-by",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Best if Used By is about quality, not safety",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Best if Used By is about quality, not safety",
+  "say": "Best if Used By is about quality, not safety"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Best if Used By is about quality, not safety",
+   "say": "Best if Used By is about quality, not safety"
+  },
+  {
+   "style": "myth",
+   "screen": "Best if Used By is about quality, not safety",
+   "say": "Best if Used By is about quality, not safety"
+  },
+  {
+   "style": "myth",
+   "screen": "Best if Used By is about quality, not safety",
+   "say": "Best if Used By is about quality, not safety"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBest if Used By is about flavor and quality, not safety. Outside of infant formula, federal rules don't even require a date on food.\n\nDid you know the date was optional?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA FSIS, Food Product Dating. Checked Dec 3, 2026.",
+ "cta": "Did you know the date was optional?",
+ "beats": [
+  {
+   "photo_query": "toast bread",
+   "photo_id": 6774157,
+   "small": "\"Best if used by\"?",
+   "big": "QUALITY",
+   "after": "Not a safety date.",
+   "source": "USDA FSIS food product dating",
+   "secs": 3.2
+  },
+  {
+   "photo_query": "toast bread",
+   "photo_id": 6774157,
+   "small": "The one food that needs a date by federal rules:",
+   "big": "INFANT FORMULA",
+   "after": "Every other date is optional.",
+   "source": "USDA FSIS food product dating",
+   "secs": 3.6
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "bbd",
+   "text": "Best if Used By is about quality, not safety",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
+  },
+  {
+   "id": "req",
+   "text": "Dating not required except infant formula",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V4/x02-best-if-used-by.mp4"
+ ],
+ "due_at_utc": "2026-12-26T14:30:00.000Z",
+ "content_hash": "45ddaec1306282a1",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V4/x02-best-if-used-by.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-26/V4/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

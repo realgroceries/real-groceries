@@ -1,0 +1,94 @@
+{
+ "key": "2026-12-28:V3",
+ "date": "2026-12-28",
+ "slot": "V3",
+ "post_id": "x08-no-antibiotics",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "What backs up 'no antibiotics added'",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "What backs up 'no antibiotics added'",
+  "say": "What backs up 'no antibiotics added'"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "What backs up 'no antibiotics added'",
+   "say": "What backs up 'no antibiotics added'"
+  },
+  {
+   "style": "myth",
+   "screen": "What backs up 'no antibiotics added'",
+   "say": "What backs up 'no antibiotics added'"
+  },
+  {
+   "style": "myth",
+   "screen": "What backs up 'no antibiotics added'",
+   "say": "What backs up 'no antibiotics added'"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA allows 'no antibiotics added' on meat and poultry when the producer sends documentation showing the animals were raised without them.\n\nDoes this label change what you buy?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA FSIS, Meat and Poultry Labeling Terms. Checked Dec 3, 2026.",
+ "cta": "Does this label change what you buy?",
+ "beats": [
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "\"No antibiotics added\" chicken?",
+   "big": "PAPERWORK",
+   "after": "The farm has to document it for USDA.",
+   "source": "USDA FSIS",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "No documents, no",
+   "big": "LABEL",
+   "after": "That's how this one works.",
+   "secs": 2.8
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "abx",
+   "text": "'No antibiotics added' allowed with producer documentation",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-03",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/V3/x08-no-antibiotics.mp4"
+ ],
+ "due_at_utc": "2026-12-28T21:30:00.000Z",
+ "content_hash": "7be47fcb2dfad882",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/V3/x08-no-antibiotics.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/V3/cover.jpg",
+  "seconds": 9.4,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
