@@ -1,0 +1,114 @@
+{
+ "key": "2026-12-29:V3",
+ "date": "2026-12-29",
+ "slot": "V3",
+ "post_id": "x19-pasture-raised",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Pasture-raised has no USDA definition",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Pasture-raised has no USDA definition",
+  "say": "Pasture-raised has no USDA definition"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Pasture-raised has no USDA definition",
+   "say": "Pasture-raised has no USDA definition"
+  },
+  {
+   "style": "myth",
+   "screen": "Pasture-raised has no USDA definition",
+   "say": "Pasture-raised has no USDA definition"
+  },
+  {
+   "style": "myth",
+   "screen": "Pasture-raised has no USDA definition",
+   "say": "Pasture-raised has no USDA definition"
+  }
+ ],
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nUSDA has no definition for pasture-raised. Certified Humane's pasture-raised standard requires 108 square feet per bird, rotated.\n\nWhich carton do you grab?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FSIS notice, Federal Register Sept 10, 2024 (govinfo.gov); Certified Humane pasture-raised standard (certifiedhumane.org); USDA AMS shell egg Q&A. Checked Dec 2, 2026.",
+ "cta": "Which carton do you grab?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "\"Pasture-raised\" eggs?",
+   "big": "NO USDA RULE",
+   "after": "Look for a certifier on the carton.",
+   "source": "USDA FSIS",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Certified Humane pasture-raised:",
+   "big": "108 SQ FT",
+   "after": "per hen, on rotated pasture.",
+   "source": "Certified Humane",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "nodef",
+   "text": "No USDA definition for pasture-raised",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    }
+   ]
+  },
+  {
+   "id": "ch",
+   "text": "Certified Humane 2.5 acres per 1,000 birds, 108 sq ft, rotated",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://certifiedhumane.org/?p=151",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane pasture raised: 2.5 acres per 1,000 birds, rotated"
+    },
+    {
+     "url": "https://certifiedhumane.org/truth-in-labeling/",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "Certified Humane: 108 sq ft per bird requirement for pasture raised (legacy page, modified 2025-09-30)"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/V3/x19-pasture-raised.mp4"
+ ],
+ "due_at_utc": "2026-12-29T19:30:00.000Z",
+ "content_hash": "ee719e41edea5a80",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/V3/x19-pasture-raised.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/V3/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

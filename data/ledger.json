@@ -2185,7 +2185,7 @@
   "updated_at_utc": "2026-12-16T11:53:57+00:00"
  },
  "2026-12-22:C": {
-  "buffer_id": "6b2988ea9fbd59a090a19a18",
+  "buffer_id": "6b2a531e4922e6db937d8178",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "a91c065e61bc101e",
@@ -2195,7 +2195,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:38+00:00"
+  "updated_at_utc": "2026-12-22T10:38:22+00:00"
  },
  "2026-12-22:G": {
   "buffer_id": "6b29036c2d2c746c58d02db9",
@@ -2334,7 +2334,7 @@
   "updated_at_utc": "2026-12-16T11:54:06+00:00"
  },
  "2026-12-23:C": {
-  "buffer_id": "6b2988ec863ca9cf1dde5eea",
+  "buffer_id": "6b2a531fc25139f5a6e76fae",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "92c87c8e41c8634b",
@@ -2344,7 +2344,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:40+00:00"
+  "updated_at_utc": "2026-12-22T10:38:23+00:00"
  },
  "2026-12-23:G": {
   "buffer_id": "6b29037168c446cb9ac8fa8b",
@@ -2467,7 +2467,7 @@
   "updated_at_utc": "2026-12-17T10:32:09+00:00"
  },
  "2026-12-24:C": {
-  "buffer_id": "6b2988edc68fac9a27b64773",
+  "buffer_id": "6b2a5321706b0a7980843936",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "21f678ffc6d892f2",
@@ -2477,7 +2477,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:42+00:00"
+  "updated_at_utc": "2026-12-22T10:38:25+00:00"
  },
  "2026-12-24:G": {
   "buffer_id": "6b29037621e861b85b247d16",
@@ -2614,7 +2614,7 @@
   "updated_at_utc": "2026-12-18T10:31:14+00:00"
  },
  "2026-12-25:C": {
-  "buffer_id": "6b2988ef9fbd59a090a19e84",
+  "buffer_id": "6b2a53230a319e7d2287481f",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "3e95d533e75b81c2",
@@ -2624,7 +2624,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:43+00:00"
+  "updated_at_utc": "2026-12-22T10:38:27+00:00"
  },
  "2026-12-25:G": {
   "buffer_id": "6b29037b21e861b85b247d73",
@@ -2762,7 +2762,7 @@
   "updated_at_utc": "2026-12-21T10:46:25+00:00"
  },
  "2026-12-26:C": {
-  "buffer_id": "6b2988f1801eb03ba4916603",
+  "buffer_id": "6b2a5324706b0a7980843949",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "58a32ae6fb5e8fe7",
@@ -2772,7 +2772,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:45+00:00"
+  "updated_at_utc": "2026-12-22T10:38:29+00:00"
  },
  "2026-12-26:G": {
   "buffer_id": "6b290382e7de651886babe05",
@@ -2895,21 +2895,23 @@
   "updated_at_utc": "2026-12-20T10:20:45+00:00"
  },
  "2026-12-27:B": {
-  "buffer_id": "6b27abfecdca2b4c2a78005b",
+  "buffer_id": "6b2a53264922e6db937d8207",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "15d1ecf71f78459f",
+  "content_hash": "86d2db99416d54f6",
   "due_at_utc": "2026-12-28T03:30:00.000Z",
   "manifest": "data/manifests/2026-12-27-B.json",
   "post_id": "d11b-hens-four-questions",
+  "replaces": null,
   "state": "scheduled",
+  "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-28T03:30:00.000Z",
-  "tiktok_id": "6b27abfe544619e160fd07ba",
-  "updated_at_utc": "2026-12-20T10:20:46+00:00"
+  "tiktok_id": "6b2a53274922e6db937d8295",
+  "updated_at_utc": "2026-12-22T10:38:31+00:00"
  },
  "2026-12-27:C": {
-  "buffer_id": "6b2988f4c68fac9a27b64be9",
+  "buffer_id": "6b2a5328450091ed15fe35b4",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "ea4e20f8876e78a0",
@@ -2919,7 +2921,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:48+00:00"
+  "updated_at_utc": "2026-12-22T10:38:32+00:00"
  },
  "2026-12-27:G": {
   "buffer_id": "6b2988f555f9eed0a5c75c7d",
@@ -3059,7 +3061,7 @@
   "updated_at_utc": "2026-12-21T10:46:36+00:00"
  },
  "2026-12-28:C": {
-  "buffer_id": "6b2988fb9fbd59a090a1a2d8",
+  "buffer_id": "6b2a532ac25139f5a6e7730c",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "00f5e780f53198d8",
@@ -3069,7 +3071,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-21T20:15:55+00:00"
+  "updated_at_utc": "2026-12-22T10:38:34+00:00"
  },
  "2026-12-28:G": {
   "buffer_id": "6b2988fb863ca9cf1dde6776",
@@ -3088,16 +3090,17 @@
  },
  "2026-12-28:S1": {
   "alt": "New Reel: Black-eyed peas: +2,959%",
-  "buffer_id": null,
+  "buffer_id": "6b2a532ac25139f5a6e7731c",
   "due_at_utc": "2026-12-29T00:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v27-black-eyed-peas-spike",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/S1/story-reel-v27-black-eyed-peas-spike.jpg",
-  "updated_at_utc": "2026-12-21T10:45:15+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-28/S1/story-reel-v27-black-eyed-peas-spike.jpg",
+  "updated_at_utc": "2026-12-22T10:38:35+00:00"
  },
  "2026-12-28:S2": {
   "alt": "Tonight at 8 PM: What's one grocery you'd buy straight from a farm?",
@@ -3115,16 +3118,17 @@
  },
  "2026-12-28:S3": {
   "alt": "New post: What's one grocery you'd buy straight from a farm?",
-  "buffer_id": null,
+  "buffer_id": "6b2a532b706b0a7980843b8a",
   "due_at_utc": "2026-12-29T02:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d04b-ask-buy-from-farm",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/S3/story-new-d04b-ask-buy-from-farm.jpg",
-  "updated_at_utc": "2026-12-21T10:45:15+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-28/S3/story-new-d04b-ask-buy-from-farm.jpg",
+  "updated_at_utc": "2026-12-22T10:38:35+00:00"
  },
  "2026-12-28:V1": {
   "buffer_id": "6b2988fd863ca9cf1dde677b",
@@ -3177,5 +3181,152 @@
   "post_id": "x17-cage-free",
   "state": "scheduled",
   "updated_at_utc": "2026-12-21T20:15:59+00:00"
+ },
+ "2026-12-29:A": {
+  "buffer_id": "6b2a532cc25139f5a6e7748d",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "43c7c937b7c310ab",
+  "due_at_utc": "2026-12-29T21:00:00.000Z",
+  "manifest": "data/manifests/2026-12-29-A.json",
+  "post_id": "f09-tags-us-average-breakfast",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-29T12:00:00.000Z",
+  "tiktok_id": "6b2a532d450091ed15fe3634",
+  "updated_at_utc": "2026-12-22T10:38:37+00:00"
+ },
+ "2026-12-29:B": {
+  "buffer_id": "6b2a532ec25139f5a6e77496",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "7a865a6d62879ea1",
+  "due_at_utc": "2026-12-30T01:00:00.000Z",
+  "manifest": "data/manifests/2026-12-29-B.json",
+  "post_id": "d03b-egg-cheat-sheet",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-30T01:00:00.000Z",
+  "tiktok_id": "6b2a532ec25139f5a6e77497",
+  "updated_at_utc": "2026-12-22T10:38:38+00:00"
+ },
+ "2026-12-29:C": {
+  "buffer_id": "6b2a532f0a319e7d22874b6d",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "33ba4a771a25a436",
+  "due_at_utc": "2026-12-29T21:00:00.000Z",
+  "manifest": "data/manifests/2026-12-29-C.json",
+  "post_id": "c27-infant-formula-date",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-22T10:38:39+00:00"
+ },
+ "2026-12-29:G": {
+  "buffer_id": "6b2a5330450091ed15fe36ed",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "07b2daabed00efbd",
+  "due_at_utc": "2026-12-29T19:00:00.000Z",
+  "manifest": "data/manifests/2026-12-29-G.json",
+  "post_id": "gr02-fridge-freezer",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-29T16:30:00.000Z",
+  "tiktok_id": "6b2a53304922e6db937d8445",
+  "updated_at_utc": "2026-12-22T10:38:40+00:00"
+ },
+ "2026-12-29:S1": {
+  "alt": "New Reel: US average breakfast: $1.66",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-29T21:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:f09-tags-us-average-breakfast",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/S1/story-reel-f09-tags-us-average-breakfast.jpg",
+  "updated_at_utc": "2026-12-22T10:36:16+00:00"
+ },
+ "2026-12-29:S2": {
+  "alt": "Tonight at 7 PM: Which egg label means what?",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-29T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d03b-egg-cheat-sheet",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/S2/story-teaser-d03b-egg-cheat-sheet.jpg",
+  "updated_at_utc": "2026-12-22T10:36:16+00:00"
+ },
+ "2026-12-29:S3": {
+  "alt": "New post: Which egg label means what?",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-30T01:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d03b-egg-cheat-sheet",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/S3/story-new-d03b-egg-cheat-sheet.jpg",
+  "updated_at_utc": "2026-12-22T10:36:16+00:00"
+ },
+ "2026-12-29:V1": {
+  "buffer_id": "6b2a53314922e6db937d8446",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "0a3267c2f478eb1e",
+  "due_at_utc": "2026-12-29T14:30:00.000Z",
+  "manifest": "data/manifests/2026-12-29-V1.json",
+  "post_id": "x40-ham-leftovers",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-29T14:30:00.000Z",
+  "tiktok_id": "6b2a5331c25139f5a6e7759b",
+  "updated_at_utc": "2026-12-22T10:38:41+00:00"
+ },
+ "2026-12-29:V2": {
+  "buffer_id": "6b2a53324922e6db937d8455",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "6e8b796d449169c4",
+  "due_at_utc": "2026-12-30T03:00:00.000Z",
+  "manifest": "data/manifests/2026-12-29-V2.json",
+  "post_id": "x12-reheat-store-ham",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-30T03:00:00.000Z",
+  "tiktok_id": "6b2a53320a319e7d22874c22",
+  "updated_at_utc": "2026-12-22T10:38:43+00:00"
+ },
+ "2026-12-29:V3": {
+  "buffer_id": "6b2a5333450091ed15fe3751",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "ee719e41edea5a80",
+  "due_at_utc": "2026-12-29T19:30:00.000Z",
+  "manifest": "data/manifests/2026-12-29-V3.json",
+  "post_id": "x19-pasture-raised",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-22T10:38:43+00:00"
+ },
+ "2026-12-29:V4": {
+  "buffer_id": "6b2a53340a319e7d22874c49",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "6151145c3308d17d",
+  "due_at_utc": "2026-12-29T23:00:00.000Z",
+  "manifest": "data/manifests/2026-12-29-V4.json",
+  "post_id": "x30-use-by",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-22T10:38:44+00:00"
  }
 }

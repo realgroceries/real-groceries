@@ -4,14 +4,14 @@
  "slot": "B",
  "post_id": "d11b-hens-four-questions",
  "format": "carousel",
- "series": "how_raised",
+ "series": "label_breakdown",
  "topic": "Four questions behind any animal-care claim (no footage)",
- "hook_index": 0,
- "hook_reason": "rotating styles until there is enough data",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
  "hook": {
-  "style": "number",
-  "say": "4 questions to ask about how hens were raised",
-  "screen": "4 questions to ask about how hens were raised"
+  "style": "question",
+  "say": "What does 'humanely raised' actually require?",
+  "screen": "What does 'humanely raised' actually require?"
  },
  "hook_options": [
   {
@@ -40,7 +40,7 @@
   {
    "type": "cover",
    "title": "",
-   "sub": "Outdoor access, shelter, space, handling"
+   "sub": "Outdoor access, space, shelter, who checks"
   },
   {
    "type": "text",
@@ -121,7 +121,7 @@
   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/B/d11b-hens-four-questions-06.jpg"
  ],
  "due_at_utc": "2026-12-28T03:30:00.000Z",
- "content_hash": "15d1ecf71f78459f",
+ "content_hash": "86d2db99416d54f6",
  "swapped_from": null,
  "swap_reason": null,
  "media": {

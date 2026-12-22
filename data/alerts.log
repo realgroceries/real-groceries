@@ -187,3 +187,4 @@
 {"at": "2026-12-21T13:41:22+00:00", "level": "error", "title": "Post failed", "body": "2026-12-21:S2 (story-teaser:e01-pack-date) failed in Buffer: An unknown error has occurred. Please retry the post again, and get in touch if this persists."}
 {"at": "2026-12-21T16:24:43+00:00", "level": "warning", "title": "TikTok post failed", "body": "2026-12-21:G (gr06-texas-december) failed on TikTok: TikTok is currently experiencing issues with publishing photo posts, please see status.buffer.com for updates as we observe this issue"}
 {"at": "2026-12-21T20:09:06+00:00", "level": "warning", "title": "No basket post this week", "body": "2026-12-22:K: no basket prices checked within 4 days at 3+ stores. Run the weekly price check (docs/basket.md)."}
+{"at": "2026-12-22T10:34:04+00:00", "level": "warning", "title": "No basket post this week", "body": "2026-12-22:K: no basket prices checked within 4 days at 3+ stores. Run the weekly price check (docs/basket.md)."}

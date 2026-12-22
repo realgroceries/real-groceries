@@ -1,0 +1,115 @@
+{
+ "key": "2026-12-29:A",
+ "date": "2026-12-29",
+ "slot": "A",
+ "post_id": "f09-tags-us-average-breakfast",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Price-tag Reel: breakfast at US average prices, November 2026 ($1.66, BLS)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Breakfast at America's average prices: $1.66.",
+  "screen": "US average breakfast: $1.66"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Breakfast at America's average prices: $1.66.",
+   "screen": "US average breakfast: $1.66"
+  },
+  {
+   "style": "question",
+   "say": "What does breakfast cost at average US prices?",
+   "screen": "What does breakfast cost?"
+  },
+  {
+   "style": "myth",
+   "say": "Bacon got cheaper this year. Here's the whole plate.",
+   "screen": "Bacon got cheaper this year"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\n2 eggs $0.38 + 2 oz bacon $0.79 + 2 oz white toast $0.23 + 1 cup whole milk $0.26 = $1.66.\n\nBLS US city average prices for November 2026: eggs $2.30 a dozen, sliced bacon $6.36/lb, white bread $1.88/lb, whole milk $4.19 a gallon. National averages, not Austin shelf prices.\n\nWhat does your usual breakfast cost?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: BLS average price data via FRED (APU0000708111, APU0000704111, APU0000702111, APU0000709112), read Dec 20, 2026.",
+ "cta": "What does your usual breakfast cost?",
+ "beats": null,
+ "slides": null,
+ "sources": [
+  {
+   "id": "eggs",
+   "text": "US average eggs $2.301 a dozen, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-20): Dec 2025 2.712; Nov 2026 2.301"
+    }
+   ]
+  },
+  {
+   "id": "bacon",
+   "text": "US average bacon $6.359/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760; Nov 2026 6.359"
+    }
+   ]
+  },
+  {
+   "id": "bread",
+   "text": "US average white bread $1.875/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000702111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, bread, white, pan, per lb, US city average (read 2026-12-20): Dec 2025 1.833; Nov 2026 1.875"
+    }
+   ]
+  },
+  {
+   "id": "milk",
+   "text": "US average whole milk $4.187 a gallon, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000709112.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20): Dec 2025 4.047; Nov 2026 4.187"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/A/f09-tags-us-average-breakfast.mp4"
+ ],
+ "due_at_utc": "2026-12-29T21:00:00.000Z",
+ "content_hash": "43c7c937b7c310ab",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/A/f09-tags-us-average-breakfast.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/A/cover.jpg",
+  "seconds": 21.0,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "OF8aycveTXJGiYWzf5IN",
+  "style": "m4",
+  "format_style": "tags",
+  "photo_search": true
+ }
+}

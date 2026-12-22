@@ -1,0 +1,105 @@
+{
+ "key": "2026-12-29:C",
+ "date": "2026-12-29",
+ "slot": "C",
+ "post_id": "c27-infant-formula-date",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "The one food date that is about safety",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
+ "hook": {
+  "style": "question",
+  "say": "Which date on food actually matters for safety?",
+  "screen": "Which date matters?"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Only one date on food is federally required.",
+   "screen": "Only 1 date is required"
+  },
+  {
+   "style": "question",
+   "say": "Which date on food actually matters for safety?",
+   "screen": "Which date matters?"
+  },
+  {
+   "style": "warning",
+   "say": "Never use infant formula past its use-by date.",
+   "screen": "Formula past use-by: no"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nUSDA FSIS: except for infant formula, product dating isn't required by federal regulations; don't buy or use baby formula after its use-by date.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "The one food date that is about safety"
+  },
+  {
+   "type": "text",
+   "title": "Federal rule: Only infant formula",
+   "body": "Federal rules only require dates on infant formula."
+  },
+  {
+   "type": "text",
+   "title": "Use-by: Don't buy or use it after",
+   "body": "Don't buy or use formula after its use-by date."
+  },
+  {
+   "type": "text",
+   "title": "Everything else: Quality dates",
+   "body": "On everything else, the dates are about quality.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Infant formula use-by exception",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, 'not a purchase or safety date'; Sell-By 'tells the store how long to display the product'; Use-By is the last date for peak quality, 'not a safety date except for when used on infant formula'; Freeze-By 'not a purchase or safety date'; 'Except for infant formula, product dating is not required by Federal regulations'; past the date, food 'should still be safe and wholesome if handled properly until the time spoilage is evident'."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-05.jpg"
+ ],
+ "due_at_utc": "2026-12-29T21:00:00.000Z",
+ "content_hash": "33ba4a771a25a436",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/C/c27-infant-formula-date-05.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}
