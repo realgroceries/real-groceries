@@ -2256,14 +2256,16 @@
   "buffer_id": "6b29036f21e861b85b247c84",
   "due_at_utc": "2026-12-22T21:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4058025905616072106",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:f07-tags-farm-christmas-breakfast",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-22T21:20:13.825Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-22/S1/story-reel-f07-tags-farm-christmas-breakfast.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-22/S1/story-reel-f07-tags-farm-christmas-breakfast.jpg",
-  "updated_at_utc": "2026-12-21T10:46:07+00:00"
+  "updated_at_utc": "2026-12-22T22:16:45+00:00"
  },
  "2026-12-22:S2": {
   "alt": "Tonight at 7 PM: wtf is pasture-raised",
