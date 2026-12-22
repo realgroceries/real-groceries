@@ -3275,3 +3275,20 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-22T10:38:43+00:00,live,2026-12-29,V2,x12-reheat-store-ham,,,tiktok_scheduled,6b2a53320a319e7d22874c22,2026-12-30T03:00:00.000Z,,,,
 2026-12-22T10:38:43+00:00,live,2026-12-29,V3,x19-pasture-raised,reel,label_breakdown,scheduled,6b2a5333450091ed15fe3751,2026-12-29T19:30:00.000Z,,Pasture-raised has no USDA definition,ee719e41edea5a80,
 2026-12-22T10:38:44+00:00,live,2026-12-29,V4,x30-use-by,reel,label_breakdown,scheduled,6b2a53340a319e7d22874c49,2026-12-29T23:00:00.000Z,,Use-by is a quality date,6151145c3308d17d,
+2026-12-22T18:28:30+00:00,live,2026-12-20,B,d05b-five-checks,,,tiktok_resent,6b2ac14e203a5e2566724eb7,2026-12-22T18:38:30.000Z,,,,video
+2026-12-22T18:28:32+00:00,live,2026-12-20,C,c18-no-counter-thaw,,,tiktok_resent,6b2ac15061d6addee3c96063,2026-12-22T18:38:30.000Z,,,,video
+2026-12-22T18:28:33+00:00,live,2026-12-21,G,gr06-texas-december,,,tiktok_resent,6b2ac15124912a5a0931a963,2026-12-22T18:38:30.000Z,,,,video
+2026-12-22T18:28:34+00:00,live,2026-12-21,A,e05-pack-date-reel,,,published,6b1fd70091fa284d2f18faf4,,https://www.instagram.com/reel/DhOuka8pCRV/,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,B,e01-pack-date,,,tiktok_published,6b227bd0bed70e7abdd43ff4,,https://tiktok.com/@realgroceries/video/7721942989118950686,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,B,e01-pack-date,,,published,6b227bcfe04d59e611479c85,,https://www.instagram.com/p/DhO8EqTEUWi/,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,C,c19-reheat-ham,,,published,6b2988e8801eb03ba49164a2,,https://tiktok.com/@realgroceries/video/7721911490676362509,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,G,gr06-texas-december,,,published,6b227bd2e04d59e611479c89,,https://www.instagram.com/p/DhOZ9M9iaOz/,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,S1,story-reel:e05-pack-date-reel,,,published,6b2125b4e5b7d3c7aa64f894,,https://www.instagram.com/stories/realgroceries/4057391732538761083,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,S3,story-new:e01-pack-date,,,published,6b2125b56e47835656ceb59f,,https://www.instagram.com/stories/realgroceries/4057447108081379179,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,V3,x27-eggs-weeks,,,published,6b2125b36e47835656ceb59b,,https://tiktok.com/@realgroceries/video/7721873145451302157,,,
+2026-12-22T18:28:34+00:00,live,2026-12-21,V4,x28-bacon-ground-beef,,,published,6b2125b3bc6befd01e367fd6,,https://tiktok.com/@realgroceries/video/7721973487081917710,,,
+2026-12-22T18:28:35+00:00,live,2026-12-22,A,f07-tags-farm-christmas-breakfast,,,tiktok_published,6b29036b2d2c746c58d02d99,,https://tiktok.com/@realgroceries/video/7722097376747588878,,,
+2026-12-22T18:28:35+00:00,live,2026-12-22,G,gr09-us-prices-2026,,,tiktok_published,6b29036de7de651886babc70,,https://tiktok.com/@realgroceries/video/7722166737809984782,,,
+2026-12-22T18:28:35+00:00,live,2026-12-22,S2,story-teaser:d18b-wtf-pasture-raised,,,published,6b226a150a8d40d498d0a845,,https://www.instagram.com/stories/realgroceries/4057790537516408369,,,
+2026-12-22T18:28:35+00:00,live,2026-12-22,V1,x23-natural-meat,,,tiktok_published,6b2125ba253ea766a86d4150,,https://tiktok.com/@realgroceries/video/7722136072217578765,,,
+2026-12-22T18:28:35+00:00,live,2026-12-22,V1,x23-natural-meat,,,published,6b2125b9253ea766a86d414e,,https://www.instagram.com/reel/DhQRoHoukCV/,,,
