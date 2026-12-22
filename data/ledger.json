@@ -2329,9 +2329,11 @@
   "content_hash": "548e41a352db0acf",
   "due_at_utc": "2026-12-22T19:30:00.000Z",
   "manifest": "data/manifests/2026-12-22-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7722213205719747854",
   "post_id": "x31-bacon-down-2026",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T10:46:06+00:00"
+  "sent_at": "2026-12-22T19:32:20.712Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-22T20:20:49+00:00"
  },
  "2026-12-22:V4": {
   "buffer_id": "6b29036e21e861b85b247c82",
