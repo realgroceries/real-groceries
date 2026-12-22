@@ -2348,9 +2348,11 @@
   "content_hash": "59decca2a7ac280c",
   "due_at_utc": "2026-12-22T23:00:00.000Z",
   "manifest": "data/manifests/2026-12-22-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7722267570425924877",
   "post_id": "x32-chicken-legs-cheapest",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T10:46:06+00:00"
+  "sent_at": "2026-12-22T23:03:12.363Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-22T23:10:50+00:00"
  },
  "2026-12-23:A": {
   "buffer_id": "6b227bd8e04d59e61147a090",
