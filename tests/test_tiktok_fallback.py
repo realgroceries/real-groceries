@@ -105,3 +105,16 @@ def test_old_failures_picked_up_and_outage_mode(tmp_path, monkeypatch):
     m = pipeline.load_manifest(e["manifest"])
     _, assets, _, as_video = tiktok_fallback.tiktok_payload(cfg, led, m, pipeline.media_urls(cfg, m, False), False)
     assert as_video and "video" in assets[0]
+
+
+def test_retry_error_never_stops_confirm(tmp_path, monkeypatch):
+    """Dec 21 2026: confirm crashed when media_base_url was missing in the confirm workflow."""
+    cfg, fb, key, sent = _queued(tmp_path, monkeypatch)
+    e = ledger.Ledger(False).get(key)
+
+    def boom(*a, **k):
+        raise pipeline.PublishError("media_base_url is not set")
+    monkeypatch.setattr(pipeline, "media_urls", boom)
+    monkeypatch.setattr(tiktok_fallback, "video_payload", lambda *a, **k: None)
+    pipeline.confirm(cfg, False, fb, now=_now(e))  # must not raise
+    assert ledger.Ledger(False).get(key)["tiktok_retry_pending"]
