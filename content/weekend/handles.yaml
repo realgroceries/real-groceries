@@ -1,33 +1,37 @@
 # Instagram handles for spots on the market-day map (ids match site/map/spots.js).
 # Only handles linked from the market's or farm's own website count. Re-check when the map is re-swept.
 # Used for @mentions and user tags on the Friday "Open this weekend" post (rg/weekend.py).
-# Re-checked Dec 16, 2026 (WebFetch on each source page). First checked Dec 7, 2026 in a browser; no handle found on the own site for: wolf, dripping (city account only),
+# Re-checked Dec 23, 2026 (WebFetch on each source page; the SFC link did not show in the copy we got, so it keeps its Dec 16 date). First checked Dec 7, 2026 in a browser; no handle found on the own site for: wolf, dripping (city account only),
 # arboretum, beecave, triangle (Penny V Productions site has none), sanmarcos (tourism account only),
 # suncity, elgin, zilker (site links vendors, not the market), lakeway, wildfire.
 sfc:        {ig: sfcfarmersmarket,              source: https://sustainablefoodcenter.org/farmers-market, checked: 2026-12-16}
-barton:     {ig: bartoncreekfarmersmarket,      source: https://bartoncreekfarmersmarket.org, checked: 2026-12-16}
-bell:       {ig: texasfarmersmarket,            source: https://texasfarmersmarket.org/bell/, checked: 2026-12-16}
-mueller:    {ig: texasfarmersmarket,            source: https://texasfarmersmarket.org/mueller, checked: 2026-12-16}
-springdale: {ig: lonestarfarmersmarket,         source: https://lonestarfarmersmarket.com, checked: 2026-12-16}
-steiner:    {ig: lonestarfarmersmarket,         source: https://lonestarfarmersmarket.com, checked: 2026-12-16}
-lakeline:   {ig: lakelinefarmersmarket,         source: https://lakelinefarmersmarket.com, checked: 2026-12-16}
-domain:     {ig: domainfarmersmarket,           source: https://lakelinefarmersmarket.com, checked: 2026-12-16, note: "linked as a sister market from the Lakeline site; domainfarmersmarket.com has no social links"}
-roundrock:  {ig: farmergeorge.market,           source: https://farmergeorge.market, checked: 2026-12-16}
-bastrop:    {ig: bastropfarmersmarket,          source: https://bastrop1832farmersmarket.com, checked: 2026-12-16}
-greengate:  {ig: greengatefarms,                source: https://greengatefarms.net, checked: 2026-12-16}
-buda:       {ig: budaful_farmers_market,        source: https://budafulfarmersmarket.com, checked: 2026-12-16}
-pedernales: {ig: pedernalesfarmersmarket,       source: https://pedernalesfarmersmarket.com, checked: 2026-12-16}
-taylor:     {ig: taylor_heritage_square_market, source: https://hsfm-market.duckdns.org/, checked: 2026-12-16}
-boggy:      {ig: boggycreekfarm_atx,            source: https://www.boggycreekfarm.com, checked: 2026-12-16}
-leona:      {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-16}
-goodnight:  {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-16}
-richardson: {ig: richardson_farms,              source: https://www.richardsonfarms.com/, checked: 2026-12-16}
+barton:     {ig: bartoncreekfarmersmarket,      source: https://bartoncreekfarmersmarket.org, checked: 2026-12-23}
+bell:       {ig: texasfarmersmarket,            source: https://texasfarmersmarket.org/bell/, checked: 2026-12-23}
+mueller:    {ig: texasfarmersmarket,            source: https://texasfarmersmarket.org/mueller, checked: 2026-12-23}
+springdale: {ig: lonestarfarmersmarket,         source: https://lonestarfarmersmarket.com, checked: 2026-12-23}
+steiner:    {ig: lonestarfarmersmarket,         source: https://lonestarfarmersmarket.com, checked: 2026-12-23}
+lakeline:   {ig: lakelinefarmersmarket,         source: https://lakelinefarmersmarket.com, checked: 2026-12-23}
+domain:     {ig: domainfarmersmarket,           source: https://lakelinefarmersmarket.com, checked: 2026-12-23, note: "linked as a sister market from the Lakeline site; domainfarmersmarket.com has no social links"}
+roundrock:  {ig: farmergeorge.market,           source: https://farmergeorge.market, checked: 2026-12-23}
+bastrop:    {ig: bastropfarmersmarket,          source: https://bastrop1832farmersmarket.com, checked: 2026-12-23}
+greengate:  {ig: greengatefarms,                source: https://greengatefarms.net, checked: 2026-12-23}
+buda:       {ig: budaful_farmers_market,        source: https://budafulfarmersmarket.com, checked: 2026-12-23}
+pedernales: {ig: pedernalesfarmersmarket,       source: https://pedernalesfarmersmarket.com, checked: 2026-12-23}
+taylor:     {ig: taylor_heritage_square_market, source: https://hsfm-market.duckdns.org/, checked: 2026-12-23}
+boggy:      {ig: boggycreekfarm_atx,            source: https://www.boggycreekfarm.com, checked: 2026-12-23}
+leona:      {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-23}
+goodnight:  {ig: theaustinfarmersmarket,        source: https://www.austinfarmersmarket.com/, checked: 2026-12-23}
+richardson: {ig: richardson_farms,              source: https://www.richardsonfarms.com/, checked: 2026-12-23}
 # Added Dec 9, 2026 from content/tags/handles.yaml (each read off the farm's or shop's own site Dec 8).
-lp-oltorf:    {ig: localpastures,                 source: https://localpastures.farm, checked: 2026-12-16}
-lp-lamar:     {ig: localpastures,                 source: https://localpastures.farm, checked: 2026-12-16}
-coyote:       {ig: feedmillatcoyotecreek,         source: https://coyotecreekfarm.com, checked: 2026-12-16, note: "the only Instagram link on the farm's site"}
-radius:       {ig: eatradius,                     source: https://www.eatradius.com, checked: 2026-12-16}
-guerrilla:    {ig: guerrillagrocers,              source: https://store.guerrillagrocers.com, checked: 2026-12-16}
-amber-domain: {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-16}
-amber-pf:     {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-16}
-wildfire:     {ig: wildfire_park,                 source: https://www.wildfirepark.org/farmers-market.html, checked: 2026-12-16, note: "the park's account; the market page links it"}
+lp-oltorf:    {ig: localpastures,                 source: https://localpastures.farm, checked: 2026-12-23}
+lp-lamar:     {ig: localpastures,                 source: https://localpastures.farm, checked: 2026-12-23}
+coyote:       {ig: feedmillatcoyotecreek,         source: https://coyotecreekfarm.com, checked: 2026-12-23, note: "the only Instagram link on the farm's site"}
+radius:       {ig: eatradius,                     source: https://www.eatradius.com, checked: 2026-12-23}
+guerrilla:    {ig: guerrillagrocers,              source: https://store.guerrillagrocers.com, checked: 2026-12-23}
+amber-domain: {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-23}
+amber-pf:     {ig: amber_oaks_ranch,              source: https://www.amberoaksranch.com, checked: 2026-12-23}
+wildfire:     {ig: wildfire_park,                 source: https://www.wildfirepark.org/farmers-market.html, checked: 2026-12-23, note: "the park's account; the market page links it"}
+# Found Dec 23, 2026 on the spots' own sites, not active: a weekend post may tag at most 20 accounts
+# (tests/test_weekend.py) and these two would make 22. Uncomment if other handles drop out.
+# smithville:   {ig: smithvillemarket, source: https://smithvillemarket.com, checked: 2026-12-23}
+# headlong:     {ig: headlongfarm,     source: https://headlongfarm.myshopify.com/pages/farm-store, checked: 2026-12-23}
