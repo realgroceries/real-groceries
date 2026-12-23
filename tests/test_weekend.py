@@ -30,7 +30,7 @@ def test_day_rules():
     assert weekend.open_on(spot("s", days=[6]), dt.date(2026, 12, 12))
     assert not weekend.open_on(spot("s", days=[6]), dt.date(2026, 12, 13))
     assert weekend.holiday_weekend(dt.date(2026, 12, 26)) and not weekend.holiday_weekend(dt.date(2026, 12, 12))
-    assert weekend.hours({"open": "08:30", "close": "13:00"}) == "8:30am-1pm"
+    assert weekend.hours({"open": "08:30", "close": "13:00"}, FRI) == "8:30am-1pm"
 
 
 def test_real_map_parses():
@@ -63,6 +63,17 @@ def test_holiday_needs_fresher_data():
     spots = [spot(i, [6], checked="2026-12-22") for i in "abcd"]
     p = weekend.build({"weekend": {}}, xmas_fri, spots, {})
     assert p and "Holiday weekend" in p["caption"]
+
+
+def test_weekend_hours_override_weekday_hours():
+    """A store with shorter weekend hours (hrs in spots.js) must not be listed with its weekday hours."""
+    spots = [spot(i, [6]) for i in "abc"]
+    spots.append(spot("shop", list(range(7)), open="06:00", close="20:00", hrs={"0": ["09:00", "14:00"], "6": ["10:00", "16:00"]}))
+    p = weekend.build({"weekend": {}}, FRI, spots, {})
+    got = [(s["day"], r["hours"]) for s in p["slides"] if s["type"] == "spots" for r in s["rows"] if r["id"] == "shop"]
+    assert got == [("SATURDAY", "10am-4pm"), ("SUNDAY", "9am-2pm")]
+    assert "6am" not in p["caption"]
+    assert [c["text"] for c in p["claims"] if c["id"] == "hours-shop"] == ["Shop Market open Sat 10am-4pm, Sun 9am-2pm"]
 
 
 def test_real_first_post_fits():

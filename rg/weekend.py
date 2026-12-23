@@ -129,8 +129,15 @@ def hhmm(t: str) -> str:
     return f"{h}{ap}" if m == 0 else f"{h}:{m:02d}{ap}"
 
 
-def hours(spot: dict) -> str:
-    return f"{hhmm(spot['open'])}-{hhmm(spot['close'])}"
+def open_close(spot: dict, d: dt.date) -> tuple[str, str]:
+    """Hours on that day: the per-day override in hrs (0=Sun) when there is one, as on the map page."""
+    o, c = (spot.get("hrs") or {}).get(str(_js_weekday(d))) or (spot["open"], spot["close"])
+    return o, c
+
+
+def hours(spot: dict, d: dt.date) -> str:
+    o, c = open_close(spot, d)
+    return f"{hhmm(o)}-{hhmm(c)}"
 
 
 def short_date(d: dt.date) -> str:
@@ -169,19 +176,19 @@ def pick(cfg: dict, friday: dt.date, spots: list[dict] | None = None) -> dict:
             continue
         for k in days:
             out[k].append(s)
-    for k in ("sat", "sun"):
-        out[k].sort(key=lambda s: (miles(s) > NEAR_MILES, s["open"], miles(s)))
+    for k, d in (("sat", sat), ("sun", sun)):
+        out[k].sort(key=lambda s: (miles(s) > NEAR_MILES, open_close(s, d)[0], miles(s)))
     return out
 
 
 MAX_CAPTION_MENTIONS = 20  # Instagram's hard limit; weekend.caption_mentions picks how many we use (default 0)
 
 
-def _rows(group: list[dict], handles: dict) -> list[dict]:
+def _rows(group: list[dict], handles: dict, d: dt.date) -> list[dict]:
     rows = []
     for s in group:
         h = handles.get(s["id"], {}).get("ig")
-        rows.append({"id": s["id"], "name": s["name"], "where": s["where"], "hours": hours(s),
+        rows.append({"id": s["id"], "name": s["name"], "where": s["where"], "hours": hours(s, d),
                      "tag": kind_label(s), "ig": h, "far": miles(s) > NEAR_MILES})
     return rows
 
@@ -210,7 +217,7 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
     span = f"Sat {short_date(sat)} + Sun {short_date(sun)}"
     slides = [{"type": "cover", "title": "", "sub": f"{span}. Hours checked with each market"}]
     for day, label in (("sat", "SATURDAY"), ("sun", "SUNDAY")):
-        rows = _rows(got[day], handles)
+        rows = _rows(got[day], handles, sat if day == "sat" else sun)
         near = [r for r in rows if not r["far"]]
         far = [r for r in rows if r["far"]]
         for part, sub in ((near, "In Austin"), (far, "Worth the drive")):
@@ -258,7 +265,7 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
     def body(where):
         ig, tt, seen = [], [], set()
         for day, label in (("sat", "SATURDAY"), ("sun", "SUNDAY")):
-            rows = [r for r in _rows(got[day], handles) if r["id"] in shown_ids]
+            rows = [r for r in _rows(got[day], handles, sat if day == "sat" else sun) if r["id"] in shown_ids]
             if rows:
                 ig += ["", label] + [line(r, where, seen) for r in rows]
                 tt += ["", label] + [tline(r) for r in rows]
@@ -284,10 +291,15 @@ def build(cfg: dict, friday: dt.date, spots: list[dict] | None = None, handles: 
             dropped += 1
         caption = "\n".join([f"Open this weekend around Austin, {span}."] + lines
                              + ["", f"Plus {dropped} more on the slides and our free map.", warn])
-    claims = [{"id": f"hours-{s['id']}", "text": f"{s['name']} open {hours(s)}", "type": "general",
+    when = {}  # id -> (spot, "Sat 10am-4pm, Sun 10am-4pm")
+    for day, d in (("sat", sat), ("sun", sun)):
+        for s in got[day]:
+            if s["id"] in shown_ids:
+                when.setdefault(s["id"], (s, []))[1].append(f"{d:%a} {hours(s, d)}")
+    claims = [{"id": f"hours-{i}", "text": f"{s['name']} open {', '.join(hh)}", "type": "general",
                "sources": [{"url": s["src"], "checked": s["checked"], "kind": "market_organizer",
-                            "evidence": f"{s['name']}: {hours(s)} per its own page"}]}
-              for s in {x["id"]: x for x in got["sat"] + got["sun"]}.values() if s["id"] in shown_ids]
+                            "evidence": f"{s['name']}: {', '.join(hh)} per its own page"}]}
+              for i, (s, hh) in when.items()]
     tags_used = sorted({r["ig"] for r in shown if r.get("ig")})
     return {
         "id": f"wknd-{sat.isoformat()}",
