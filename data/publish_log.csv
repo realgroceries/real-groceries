@@ -3301,3 +3301,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-22T21:15:03+00:00,live,2026-12-22,C,c20-fresh-ham-roast,,,published,6b2a531e4922e6db937d8178,,https://tiktok.com/@realgroceries/video/7722236474661342478,,,
 2026-12-22T22:16:45+00:00,live,2026-12-22,S1,story-reel:f07-tags-farm-christmas-breakfast,,,published,6b29036f21e861b85b247c84,,https://www.instagram.com/stories/realgroceries/4058025905616072106,,,
 2026-12-22T23:10:50+00:00,live,2026-12-22,V4,x32-chicken-legs-cheapest,,,published,6b29036e21e861b85b247c82,,https://tiktok.com/@realgroceries/video/7722267570425924877,,,
+2026-12-23T01:44:12+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,tiktok_published,6b227bd541a6a8b0dcfe9ff9,,https://www.tiktok.com/@realgroceries/video/7722298871463939342?utm_campaign=tt4d_open_api&utm_source=7103819247981182978,,,
+2026-12-23T01:44:12+00:00,live,2026-12-22,B,d18b-wtf-pasture-raised,,,published,6b227bd4bed70e7abdd444d2,,https://www.instagram.com/p/DhRaSXVlFUF/,,,
+2026-12-23T01:44:12+00:00,live,2026-12-22,S3,story-new:d18b-wtf-pasture-raised,,,published,6b226a1549a8613af832df0d,,https://www.instagram.com/stories/realgroceries/4058141679899032311,,,
