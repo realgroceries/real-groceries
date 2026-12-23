@@ -2456,12 +2456,15 @@
   "content_hash": "ccda534b2b9f7b85",
   "due_at_utc": "2026-12-23T14:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhSzYpGBx56/",
   "post_id": "x33-whole-chicken-vs-breast",
-  "state": "scheduled",
+  "sent_at": "2026-12-23T14:09:13.388Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-23T14:00:00.000Z",
   "tiktok_id": "6b29037221e861b85b247c89",
-  "updated_at_utc": "2026-12-21T10:46:11+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7722499996825734413",
+  "updated_at_utc": "2026-12-23T14:30:31+00:00"
  },
  "2026-12-23:V2": {
   "buffer_id": "6b2903732d2c746c58d02e7c",
