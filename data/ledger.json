@@ -2412,12 +2412,14 @@
   "content_hash": "20ecdfbd8b0f9bb2",
   "due_at_utc": "2026-12-23T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-G.json",
+  "permalink": "https://www.instagram.com/p/DhTBZXHG2zL/",
   "post_id": "gr07-magnesium-zinc",
-  "state": "scheduled",
+  "sent_at": "2026-12-23T16:12:57.436Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-23T19:30:00.000Z",
   "tiktok_id": "6b2903712d2c746c58d02e78",
-  "updated_at_utc": "2026-12-21T10:46:10+00:00"
+  "updated_at_utc": "2026-12-23T16:26:37+00:00"
  },
  "2026-12-23:S2": {
   "alt": "Tonight at 6 PM: Store it right, waste less",
@@ -2487,9 +2489,11 @@
   "content_hash": "c697222ec33f38ac",
   "due_at_utc": "2026-12-23T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7722531197024275726",
   "post_id": "x35-sirloin-vs-ground",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T10:46:12+00:00"
+  "sent_at": "2026-12-23T16:06:28.468Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-23T16:26:37+00:00"
  },
  "2026-12-23:V4": {
   "buffer_id": "6b29037568c446cb9ac8fd29",
