@@ -1,0 +1,94 @@
+{
+ "key": "2026-12-30:V3",
+ "date": "2026-12-30",
+ "slot": "V3",
+ "post_id": "x21-brown-vs-white",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Brown and white eggs are the same inside",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Brown and white eggs are the same inside",
+  "say": "Brown and white eggs are the same inside"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Brown and white eggs are the same inside",
+   "say": "Brown and white eggs are the same inside"
+  },
+  {
+   "style": "myth",
+   "screen": "Brown and white eggs are the same inside",
+   "say": "Brown and white eggs are the same inside"
+  },
+  {
+   "style": "myth",
+   "screen": "Brown and white eggs are the same inside",
+   "say": "Brown and white eggs are the same inside"
+  }
+ ],
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nShell color comes from the breed of hen. USDA says nutrients aren't significantly different between brown and white eggs.\n\nTeam brown or team white?\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "",
+ "cta": "Team brown or team white?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Brown eggs healthier?",
+   "big": "SAME",
+   "after": "Shell color comes from the hen's breed.",
+   "source": "USDA FSIS",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "So buy the",
+   "big": "CHEAPER ONE",
+   "after": "Nutrients aren't significantly different.",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "color",
+   "text": "color from breed, nutrients same",
+   "type": "health",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS: breed of hen determines shell color; nutrient levels not significantly different in white and brown eggs; if dated, sell-by/exp max 30 days after pack date"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/V3/x21-brown-vs-white.mp4"
+ ],
+ "due_at_utc": "2026-12-30T16:00:00.000Z",
+ "content_hash": "ca00224249e45f41",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/V3/x21-brown-vs-white.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/V3/cover.jpg",
+  "seconds": 9.4,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

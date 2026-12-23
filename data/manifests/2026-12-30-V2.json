@@ -1,0 +1,93 @@
+{
+ "key": "2026-12-30:V2",
+ "date": "2026-12-30",
+ "slot": "V2",
+ "post_id": "x14-spiral-ham-days",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "How long spiral ham lasts",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "How long spiral ham lasts",
+  "say": "How long spiral ham lasts"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "How long spiral ham lasts",
+   "say": "How long spiral ham lasts"
+  },
+  {
+   "style": "myth",
+   "screen": "How long spiral ham lasts",
+   "say": "How long spiral ham lasts"
+  },
+  {
+   "style": "myth",
+   "screen": "How long spiral ham lasts",
+   "say": "How long spiral ham lasts"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nStore-wrapped spiral-cut ham keeps 3 to 5 days in the fridge, or 1 to 2 months in the freezer for best quality.\n\nHam sandwiches until New Year's?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Ham sandwiches until New Year's?",
+ "beats": [
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Spiral ham leftovers?",
+   "big": "3-5 DAYS",
+   "after": "In the fridge.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.0
+  },
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "In the freezer?",
+   "big": "1-2 MONTHS",
+   "after": "For best quality.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Ham fridge and freezer times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (fridge / freezer): ham, cooked, store-wrapped, slices, half or spiral cut 3 to 5 days / 1 to 2 months; cooked store-wrapped whole 1 week / 1 to 2 months; fully cooked, vacuum sealed at plant, unopened 2 weeks or use-by / 1 to 2 months; fresh uncured uncooked 3 to 5 days / 6 months; cooked meat or poultry 3 to 4 days / 2 to 6 months; eggnog homemade 2 to 4 days / do not freeze; eggnog commercial 3 to 5 days / 6 months. Freezer times are for quality. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/V2/x14-spiral-ham-days.mp4"
+ ],
+ "due_at_utc": "2026-12-30T21:00:00.000Z",
+ "content_hash": "14d24e83f6d38cf9",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/V2/x14-spiral-ham-days.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/V2/cover.jpg",
+  "seconds": 9.0,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
