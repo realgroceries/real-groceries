@@ -2574,12 +2574,14 @@
   "content_hash": "bdc53aee07ac523a",
   "due_at_utc": "2026-12-24T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-24-G.json",
+  "permalink": "https://www.instagram.com/p/DhVuF5QEZu9/",
   "post_id": "gr08-folate-vitamin-a",
-  "state": "scheduled",
+  "sent_at": "2026-12-24T17:21:43.587Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-25T00:30:00.000Z",
   "tiktok_id": "6b290377e7de651886babd60",
-  "updated_at_utc": "2026-12-21T10:46:15+00:00"
+  "updated_at_utc": "2026-12-24T18:13:58+00:00"
  },
  "2026-12-24:S1": {
   "alt": "New Reel: That's just TURKEY",
