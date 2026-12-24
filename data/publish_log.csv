@@ -3655,3 +3655,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-24T10:43:55+00:00,live,2026-12-31,V3,x24-gatorade-sugar,reel,better_swaps,scheduled,6b2cf76bf3f624c49fd607f8,2026-12-31T17:00:00.000Z,,Added sugar in one bottle of Gatorade,c19d1d3b2cd20a2e,
 2026-12-24T10:43:56+00:00,live,2026-12-31,V4,x23-natural-meat,reel,label_breakdown,scheduled,6b2cf76cb187c1e57cb59a73,2026-12-31T21:00:00.000Z,,What 'natural' means on meat,e596034ca11f5806,
 2026-12-24T13:39:31+00:00,live,2026-12-24,S2,story-teaser:e03-natural-carousel,,,published,6b250b6f528dc8e7684707a1,,https://www.instagram.com/stories/realgroceries/4059240709652256629,,,
+2026-12-24T15:26:17+00:00,live,2026-12-24,A,f04-just-labels-turkey-apples-salmon,,,published,6b23ba278bfaf74cf5a8a8eb,,https://www.instagram.com/reel/DhVfmueI520/,,,
+2026-12-24T15:26:17+00:00,live,2026-12-24,C,c22-eggnog,,,published,6b2cf7512880381f194e6a14,,https://tiktok.com/@realgroceries/video/7722885775406255374,,,
+2026-12-24T15:26:17+00:00,live,2026-12-24,S1,story-reel:f04-just-labels-turkey-apples-salmon,,,published,6b250b6ed38ef6b53932ed53,,https://www.instagram.com/stories/realgroceries/4059294235295332915,,,
