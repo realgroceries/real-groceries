@@ -2682,9 +2682,11 @@
   "content_hash": "2b1768cc9a4002e1",
   "due_at_utc": "2026-12-24T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-24-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7722979119264337165",
   "post_id": "x42-infant-formula-only",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T10:46:17+00:00"
+  "sent_at": "2026-12-24T21:04:26.208Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-24T21:14:40+00:00"
  },
  "2026-12-25:A": {
   "buffer_id": "6b250b7047b7af4606795240",
