@@ -3482,3 +3482,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-23T21:15:16+00:00,live,2026-12-23,V2,x34-ground-beef-vs-bacon,,,tiktok_published,6b290373e68c80fa912e88b0,,https://tiktok.com/@realgroceries/video/7722607926875098381,,,
 2026-12-23T21:15:16+00:00,live,2026-12-23,V2,x34-ground-beef-vs-bacon,,,published,6b2903732d2c746c58d02e7c,,https://www.instagram.com/reel/DhTjRElI6nJ/,,,
 2026-12-24T00:10:02+00:00,live,2026-12-23,B,e07-store-it-right,,,tiktok_published,6b227bde41a6a8b0dcfea13b,,https://tiktok.com/@realgroceries/video/7722654513462627614,,,
+2026-12-24T01:44:46+00:00,live,2026-12-23,B,e07-store-it-right,,,published,6b227bdd49baafa0cb8918cd,,https://www.instagram.com/p/DhT4WyEkWtC/,,,
+2026-12-24T01:44:46+00:00,live,2026-12-23,S3,story-new:e07-store-it-right,,,published,6b23ba26045197249059e542,,https://www.instagram.com/stories/realgroceries/4058836442172221170,,,
