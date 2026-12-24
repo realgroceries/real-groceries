@@ -2662,9 +2662,11 @@
   "content_hash": "ab8c30d11273a415",
   "due_at_utc": "2026-12-24T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-24-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7722918275268529421",
   "post_id": "x38-lunch-meat-five-days",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T10:46:17+00:00"
+  "sent_at": "2026-12-24T17:08:08.618Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-24T17:20:38+00:00"
  },
  "2026-12-24:V4": {
   "buffer_id": "6b29037921e861b85b247d6e",
