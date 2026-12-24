@@ -2515,9 +2515,11 @@
   "content_hash": "a1a1166dd467615f",
   "due_at_utc": "2026-12-24T02:00:00.000Z",
   "manifest": "data/manifests/2026-12-23-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7722684965674126605",
   "post_id": "x36-chicken-freezer-year",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T10:46:13+00:00"
+  "sent_at": "2026-12-24T02:02:44.456Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-24T03:26:52+00:00"
  },
  "2026-12-24:A": {
   "buffer_id": "6b23ba278bfaf74cf5a8a8eb",
