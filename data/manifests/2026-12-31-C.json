@@ -1,0 +1,105 @@
+{
+ "key": "2026-12-31:C",
+ "date": "2026-12-31",
+ "slot": "C",
+ "post_id": "c29-soups-stews",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "New Year's soup and stew: fridge and freezer times",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
+ "hook": {
+  "style": "question",
+  "say": "Making a big pot of black-eyed peas?",
+  "screen": "Big pot of peas?"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Soup and stew: 3 to 4 days in the fridge.",
+   "screen": "Soup: 3-4 days"
+  },
+  {
+   "style": "question",
+   "say": "Making a big pot of black-eyed peas?",
+   "screen": "Big pot of peas?"
+  },
+  {
+   "style": "local",
+   "say": "Freeze the extra New Year's soup.",
+   "screen": "Freeze the extra soup"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFoodSafety.gov: soups and stews 3 to 4 days in the fridge, 2 to 3 months frozen. USDA FSIS: bring soups to a rolling boil when reheating.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "New Year's soup and stew: fridge and freezer times"
+  },
+  {
+   "type": "text",
+   "title": "Fridge: 3 to 4 days",
+   "body": "Soups and stews keep three to four days in the fridge."
+  },
+  {
+   "type": "text",
+   "title": "Freezer: 2 to 3 months",
+   "body": "Freeze them and they're best within two to three months."
+  },
+  {
+   "type": "text",
+   "title": "Reheat: Bring to a boil",
+   "body": "Reheat soup to a rolling boil.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Soup and stew storage",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months, unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-05.jpg"
+ ],
+ "due_at_utc": "2026-12-31T15:00:00.000Z",
+ "content_hash": "b9e556ab55e9566d",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/C/c29-soups-stews-05.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

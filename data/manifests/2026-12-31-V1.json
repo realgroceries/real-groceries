@@ -1,0 +1,108 @@
+{
+ "key": "2026-12-31:V1",
+ "date": "2026-12-31",
+ "slot": "V1",
+ "post_id": "x15-eggnog",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Homemade eggnog: pasteurized eggs and 2-4 days",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Homemade eggnog: pasteurized eggs and 2-4 days",
+  "say": "Homemade eggnog: pasteurized eggs and 2-4 days"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Homemade eggnog: pasteurized eggs and 2-4 days",
+   "say": "Homemade eggnog: pasteurized eggs and 2-4 days"
+  },
+  {
+   "style": "myth",
+   "screen": "Homemade eggnog: pasteurized eggs and 2-4 days",
+   "say": "Homemade eggnog: pasteurized eggs and 2-4 days"
+  },
+  {
+   "style": "myth",
+   "screen": "Homemade eggnog: pasteurized eggs and 2-4 days",
+   "say": "Homemade eggnog: pasteurized eggs and 2-4 days"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA: use pasteurized eggs in recipes with raw eggs, or heat the egg mixture to 160\u00b0F. Homemade eggnog keeps 2 to 4 days in the fridge.\n\nStore-bought or homemade eggnog?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Store-bought or homemade eggnog?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Homemade eggnog with raw eggs?",
+   "big": "PASTEURIZED",
+   "after": "Use those, or cook the mix to 160\u00b0F.",
+   "source": "USDA FSIS",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Homemade eggnog keeps",
+   "big": "2-4 DAYS",
+   "after": "And don't freeze it.",
+   "source": "FoodSafety.gov storage chart",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Pasteurized eggs or 160F; homemade eggnog 2-4 days",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/eggs/shell-eggs-farm-table",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "FSIS shell eggs: use pasteurized eggs or egg products for recipes that call for raw or undercooked eggs; egg mixtures are safe at 160\u00b0F. Read 2026-12-13"
+    }
+   ]
+  },
+  {
+   "id": "fs",
+   "text": "Ham fridge and freezer times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (fridge / freezer): ham, cooked, store-wrapped, slices, half or spiral cut 3 to 5 days / 1 to 2 months; cooked store-wrapped whole 1 week / 1 to 2 months; fully cooked, vacuum sealed at plant, unopened 2 weeks or use-by / 1 to 2 months; fresh uncured uncooked 3 to 5 days / 6 months; cooked meat or poultry 3 to 4 days / 2 to 6 months; eggnog homemade 2 to 4 days / do not freeze; eggnog commercial 3 to 5 days / 6 months. Freezer times are for quality. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V1/x15-eggnog.mp4"
+ ],
+ "due_at_utc": "2026-12-31T23:00:00.000Z",
+ "content_hash": "d17cfc7ba4c6950b",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V1/x15-eggnog.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V1/cover.jpg",
+  "seconds": 9.6,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

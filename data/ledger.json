@@ -2551,7 +2551,7 @@
   "updated_at_utc": "2026-12-17T10:32:09+00:00"
  },
  "2026-12-24:C": {
-  "buffer_id": "6b2ba4c8bb9e79a598e8c359",
+  "buffer_id": "6b2cf7512880381f194e6a14",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "21f678ffc6d892f2",
@@ -2561,7 +2561,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-23T10:39:04+00:00"
+  "updated_at_utc": "2026-12-24T10:43:29+00:00"
  },
  "2026-12-24:G": {
   "buffer_id": "6b29037621e861b85b247d16",
@@ -2698,7 +2698,7 @@
   "updated_at_utc": "2026-12-18T10:31:14+00:00"
  },
  "2026-12-25:C": {
-  "buffer_id": "6b2ba4caf246ed45ed117b04",
+  "buffer_id": "6b2cf753b187c1e57cb595bf",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "3e95d533e75b81c2",
@@ -2708,7 +2708,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-23T10:39:06+00:00"
+  "updated_at_utc": "2026-12-24T10:43:31+00:00"
  },
  "2026-12-25:G": {
   "buffer_id": "6b29037b21e861b85b247d73",
@@ -2816,6 +2816,21 @@
   "state": "scheduled",
   "updated_at_utc": "2026-12-21T10:46:22+00:00"
  },
+ "2026-12-25:W": {
+  "buffer_id": "6b2cf753f3f624c49fd5ffdf",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "6a237ad87ade3156",
+  "due_at_utc": "2026-12-25T15:00:00.000Z",
+  "manifest": "data/manifests/2026-12-25-W.json",
+  "post_id": "wknd-2026-12-26",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-25T16:00:00.000Z",
+  "tiktok_id": "6b2cf754b187c1e57cb595c1",
+  "updated_at_utc": "2026-12-24T10:43:32+00:00"
+ },
  "2026-12-26:A": {
   "buffer_id": "6b265a5787352906be17a082",
   "by_hand": false,
@@ -2846,7 +2861,7 @@
   "updated_at_utc": "2026-12-21T10:46:25+00:00"
  },
  "2026-12-26:C": {
-  "buffer_id": "6b2ba4ccd2c51bc3825b4fc7",
+  "buffer_id": "6b2cf756a67e7d5caa87ec40",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "58a32ae6fb5e8fe7",
@@ -2856,7 +2871,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-23T10:39:08+00:00"
+  "updated_at_utc": "2026-12-24T10:43:34+00:00"
  },
  "2026-12-26:G": {
   "buffer_id": "6b290382e7de651886babe05",
@@ -2995,7 +3010,7 @@
   "updated_at_utc": "2026-12-22T10:38:31+00:00"
  },
  "2026-12-27:C": {
-  "buffer_id": "6b2ba4ce97ccd0c07eebac62",
+  "buffer_id": "6b2cf758fbf01ead73087ef5",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "ea4e20f8876e78a0",
@@ -3005,7 +3020,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-23T10:39:10+00:00"
+  "updated_at_utc": "2026-12-24T10:43:36+00:00"
  },
  "2026-12-27:G": {
   "buffer_id": "6b2988f555f9eed0a5c75c7d",
@@ -3145,7 +3160,7 @@
   "updated_at_utc": "2026-12-21T10:46:36+00:00"
  },
  "2026-12-28:C": {
-  "buffer_id": "6b2ba4d017fd51e0afd19557",
+  "buffer_id": "6b2cf75af4651c6202efe9b6",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "00f5e780f53198d8",
@@ -3155,7 +3170,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-23T10:39:12+00:00"
+  "updated_at_utc": "2026-12-24T10:43:38+00:00"
  },
  "2026-12-28:G": {
   "buffer_id": "6b2988fb863ca9cf1dde6776",
@@ -3297,7 +3312,7 @@
   "updated_at_utc": "2026-12-22T10:38:38+00:00"
  },
  "2026-12-29:C": {
-  "buffer_id": "6b2ba4d1b205fc5c2e38d67a",
+  "buffer_id": "6b2cf75bf4651c6202efe9b9",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "33ba4a771a25a436",
@@ -3307,7 +3322,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-23T10:39:13+00:00"
+  "updated_at_utc": "2026-12-24T10:43:39+00:00"
  },
  "2026-12-29:G": {
   "buffer_id": "6b2a5330450091ed15fe36ed",
@@ -3449,15 +3464,17 @@
   "updated_at_utc": "2026-12-23T10:39:19+00:00"
  },
  "2026-12-30:C": {
-  "buffer_id": "6b2ba4d7f246ed45ed117bc0",
+  "buffer_id": "6b2cf75d19ced2050aabd815",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b59136789d68bf1a",
   "due_at_utc": "2026-12-30T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-30-C.json",
   "post_id": "c28-opened-hot-dogs-deli",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-23T10:39:20+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-24T10:43:41+00:00"
  },
  "2026-12-30:G": {
   "buffer_id": "6b2ba4d897ccd0c07eebb595",
@@ -3476,42 +3493,45 @@
  },
  "2026-12-30:S1": {
   "alt": "New Reel: 4 label myths in 30 seconds",
-  "buffer_id": null,
+  "buffer_id": "6b2cf75ef4651c6202efea8e",
   "due_at_utc": "2026-12-30T18:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v03-four-label-myths",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/S1/story-reel-v03-four-label-myths.jpg",
-  "updated_at_utc": "2026-12-23T10:37:00+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-30/S1/story-reel-v03-four-label-myths.jpg",
+  "updated_at_utc": "2026-12-24T10:43:42+00:00"
  },
  "2026-12-30:S2": {
   "alt": "True or false: Cage-free hens go outside",
-  "buffer_id": null,
+  "buffer_id": "6b2cf75eb187c1e57cb59759",
   "due_at_utc": "2026-12-30T15:00:00.000Z",
   "kind": "story",
   "poll": true,
   "poll_pinged": false,
   "post_id": "story-myth:v03-four-label-myths",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/S2/story-myth-v03-four-label-myths.jpg",
-  "updated_at_utc": "2026-12-23T10:37:00+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-30/S2/story-myth-v03-four-label-myths.jpg",
+  "updated_at_utc": "2026-12-24T10:43:43+00:00"
  },
  "2026-12-30:S3": {
   "alt": "New post: Austin's farmers markets changed this month",
-  "buffer_id": null,
+  "buffer_id": "6b2cf75fb187c1e57cb5975a",
   "due_at_utc": "2026-12-31T00:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d07b-austin-markets",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/S3/story-new-d07b-austin-markets.jpg",
-  "updated_at_utc": "2026-12-23T10:37:00+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-30/S3/story-new-d07b-austin-markets.jpg",
+  "updated_at_utc": "2026-12-24T10:43:43+00:00"
  },
  "2026-12-30:V1": {
   "buffer_id": "6b2ba4da17fd51e0afd196a5",
@@ -3564,5 +3584,152 @@
   "post_id": "x05-no-hormones-every-hog",
   "state": "scheduled",
   "updated_at_utc": "2026-12-23T10:39:26+00:00"
+ },
+ "2026-12-31:A": {
+  "buffer_id": "6b2cf760cf4001168b6f4bec",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "3dc64c7b694a0121",
+  "due_at_utc": "2026-12-31T15:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-A.json",
+  "post_id": "f10-just-date-labels",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-31T19:00:00.000Z",
+  "tiktok_id": "6b2cf760b187c1e57cb5975d",
+  "updated_at_utc": "2026-12-24T10:43:45+00:00"
+ },
+ "2026-12-31:B": {
+  "buffer_id": "6b2cf7612880381f194e6b40",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "90369adf1a8198a7",
+  "due_at_utc": "2026-12-31T19:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-B.json",
+  "post_id": "v12-bowls-roast-beef",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-01T04:00:00.000Z",
+  "tiktok_id": "6b2cf762f3f624c49fd605e3",
+  "updated_at_utc": "2026-12-24T10:43:46+00:00"
+ },
+ "2026-12-31:C": {
+  "buffer_id": "6b2cf766f4651c6202efea97",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "b9e556ab55e9566d",
+  "due_at_utc": "2026-12-31T15:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-C.json",
+  "post_id": "c29-soups-stews",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-24T10:43:50+00:00"
+ },
+ "2026-12-31:G": {
+  "buffer_id": "6b2cf76719ced2050aabd820",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "75b32aac49cebba3",
+  "due_at_utc": "2026-12-31T17:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-G.json",
+  "post_id": "gr03-vitamin-c-iron",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-01T00:30:00.000Z",
+  "tiktok_id": "6b2cf767a67e7d5caa87ec73",
+  "updated_at_utc": "2026-12-24T10:43:51+00:00"
+ },
+ "2026-12-31:S1": {
+  "alt": "New Reel: That's just for the STORE",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-31T15:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:f10-just-date-labels",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/S1/story-reel-f10-just-date-labels.jpg",
+  "updated_at_utc": "2026-12-24T10:41:38+00:00"
+ },
+ "2026-12-31:S2": {
+  "alt": "Tonight at 1 PM: Roast beef: 11 ingredients vs 3",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-31T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:v12-bowls-roast-beef",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/S2/story-teaser-v12-bowls-roast-beef.jpg",
+  "updated_at_utc": "2026-12-24T10:41:38+00:00"
+ },
+ "2026-12-31:S3": {
+  "alt": "New post: Roast beef: 11 ingredients vs 3",
+  "buffer_id": null,
+  "due_at_utc": "2026-12-31T19:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:v12-bowls-roast-beef",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/S3/story-new-v12-bowls-roast-beef.jpg",
+  "updated_at_utc": "2026-12-24T10:41:38+00:00"
+ },
+ "2026-12-31:V1": {
+  "buffer_id": "6b2cf768f3f624c49fd607b6",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "d17cfc7ba4c6950b",
+  "due_at_utc": "2026-12-31T23:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-V1.json",
+  "post_id": "x15-eggnog",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2026-12-31T23:00:00.000Z",
+  "tiktok_id": "6b2cf769cf4001168b6f4d58",
+  "updated_at_utc": "2026-12-24T10:43:53+00:00"
+ },
+ "2026-12-31:V2": {
+  "buffer_id": "6b2cf76acf4001168b6f4d5a",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "521147de131d5c0f",
+  "due_at_utc": "2027-01-01T02:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-V2.json",
+  "post_id": "x11-leftovers-four-days",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-01T02:00:00.000Z",
+  "tiktok_id": "6b2cf76acf4001168b6f4d5c",
+  "updated_at_utc": "2026-12-24T10:43:54+00:00"
+ },
+ "2026-12-31:V3": {
+  "buffer_id": "6b2cf76bf3f624c49fd607f8",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "c19d1d3b2cd20a2e",
+  "due_at_utc": "2026-12-31T17:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-V3.json",
+  "post_id": "x24-gatorade-sugar",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-24T10:43:55+00:00"
+ },
+ "2026-12-31:V4": {
+  "buffer_id": "6b2cf76cb187c1e57cb59a73",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "e596034ca11f5806",
+  "due_at_utc": "2026-12-31T21:00:00.000Z",
+  "manifest": "data/manifests/2026-12-31-V4.json",
+  "post_id": "x23-natural-meat",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-24T10:43:56+00:00"
  }
 }

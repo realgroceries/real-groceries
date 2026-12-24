@@ -1,0 +1,211 @@
+{
+ "key": "2026-12-31:G",
+ "date": "2026-12-31",
+ "slot": "G",
+ "post_id": "gr03-vitamin-c-iron",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Top vitamin C and iron foods per serving (NIH Office of Dietary Supplements)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "The orange isn't number one for vitamin C",
+  "screen": "Top Vitamin C Foods Per Serving"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "The orange isn't number one for vitamin C",
+   "screen": "Top Vitamin C Foods Per Serving"
+  },
+  {
+   "style": "number",
+   "say": "The orange isn't number one for vitamin C",
+   "screen": "Top Vitamin C Foods Per Serving"
+  },
+  {
+   "style": "number",
+   "say": "The orange isn't number one for vitamin C",
+   "screen": "Top Vitamin C Foods Per Serving"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nHalf a cup of raw red bell pepper has 95 mg of vitamin C. A medium orange has 70.\nA cup of canned white beans has 8 mg of iron.\nPer-serving numbers from the NIH Office of Dietary Supplements fact sheets. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "butter",
+   "sub": "An orange has 70 mg. Red pepper beats it.",
+   "items": [
+    {
+     "photo": "red-bell-pepper",
+     "label": "Red bell pepper",
+     "value": "95 mg",
+     "note": "1/2 cup raw"
+    },
+    {
+     "photo": "orange-juice",
+     "label": "Orange juice",
+     "value": "93 mg",
+     "note": "3/4 cup"
+    },
+    {
+     "photo": "orange",
+     "label": "Orange",
+     "value": "70 mg",
+     "note": "1 medium"
+    },
+    {
+     "photo": "kiwi",
+     "label": "Kiwi",
+     "value": "64 mg",
+     "note": "1 medium"
+    },
+    {
+     "photo": "green-bell-pepper",
+     "label": "Green bell pepper",
+     "value": "60 mg",
+     "note": "1/2 cup raw"
+    },
+    {
+     "photo": "broccoli-cooked",
+     "label": "Broccoli",
+     "value": "51 mg",
+     "note": "1/2 cup cooked"
+    },
+    {
+     "photo": "strawberries",
+     "label": "Strawberries",
+     "value": "49 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "brussels-sprouts",
+     "label": "Brussels sprouts",
+     "value": "48 mg",
+     "note": "1/2 cup cooked"
+    },
+    {
+     "photo": "grapefruit",
+     "label": "Grapefruit",
+     "value": "39 mg",
+     "note": "1/2 medium"
+    }
+   ],
+   "source": "NIH Office of Dietary Supplements, Vitamin C fact sheet, Table 2 (USDA FoodData Central)"
+  },
+  {
+   "type": "food_grid",
+   "bg": "blush",
+   "title": "Top Iron Foods Per Serving",
+   "sub": "Canned white beans top the list (after fortified cereal).",
+   "items": [
+    {
+     "photo": "white-beans",
+     "label": "White beans",
+     "value": "8 mg",
+     "note": "1 cup canned"
+    },
+    {
+     "photo": "dark-chocolate",
+     "label": "Dark chocolate",
+     "value": "7 mg",
+     "note": "3 oz"
+    },
+    {
+     "photo": "lentils",
+     "label": "Lentils",
+     "value": "3 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "cooked-spinach",
+     "label": "Spinach",
+     "value": "3 mg",
+     "note": "1/2 cup cooked"
+    },
+    {
+     "photo": "tofu",
+     "label": "Firm tofu",
+     "value": "3 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "kidney-beans",
+     "label": "Kidney beans",
+     "value": "2 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "chickpeas",
+     "label": "Chickpeas",
+     "value": "2 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "stewed-tomatoes",
+     "label": "Stewed tomatoes",
+     "value": "2 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "baked-potato",
+     "label": "Baked potato",
+     "value": "2 mg",
+     "note": "1 medium"
+    }
+   ],
+   "source": "NIH Office of Dietary Supplements, Iron fact sheet, Table 2 (USDA SR26). Dark chocolate = 45-69% cacao."
+  }
+ ],
+ "sources": [
+  {
+   "id": "vitc",
+   "text": "Vitamin C per serving, top foods (NIH ODS Table 2)",
+   "type": "nutrient",
+   "sources": [
+    {
+     "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional/",
+     "checked": "2026-12-14",
+     "kind": "government",
+     "evidence": "Table 2 Vitamin C Content of Selected Foods (USDA FoodData Central 2019): Red pepper, sweet, raw, 1/2 cup 95 mg; Orange juice, 3/4 cup 93; Orange, 1 medium 70; Kiwifruit, 1 medium 64; Green pepper, sweet, raw, 1/2 cup 60; Broccoli, cooked, 1/2 cup 51; Strawberries, fresh, sliced, 1/2 cup 49; Brussels sprouts, cooked, 1/2 cup 48; Grapefruit, 1/2 medium 39"
+    }
+   ]
+  },
+  {
+   "id": "iron",
+   "text": "Iron per serving, top foods (NIH ODS Table 2)",
+   "type": "nutrient",
+   "sources": [
+    {
+     "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional/",
+     "checked": "2026-12-14",
+     "kind": "government",
+     "evidence": "Table 2 Selected Food Sources of Iron (USDA SR26): fortified breakfast cereal 18 mg (first row); White beans, canned, 1 cup 8; Chocolate, dark, 45%-69% cacao, 3 ounces 7; Lentils, boiled, 1/2 cup 3; Spinach, boiled, 1/2 cup 3; Tofu, firm, 1/2 cup 3; Kidney beans, canned, 1/2 cup 2; Chickpeas, boiled, 1/2 cup 2; Tomatoes, canned, stewed, 1/2 cup 2; Potato, baked, flesh and skin, 1 medium 2"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/G/gr03-vitamin-c-iron-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/G/gr03-vitamin-c-iron-02.jpg"
+ ],
+ "due_at_utc": "2026-12-31T17:00:00.000Z",
+ "content_hash": "75b32aac49cebba3",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/G/gr03-vitamin-c-iron-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/G/gr03-vitamin-c-iron-02.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

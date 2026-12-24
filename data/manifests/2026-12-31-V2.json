@@ -1,0 +1,93 @@
+{
+ "key": "2026-12-31:V2",
+ "date": "2026-12-31",
+ "slot": "V2",
+ "post_id": "x11-leftovers-four-days",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Leftovers last 4 days in the fridge",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Leftovers last 4 days in the fridge",
+  "say": "Leftovers last 4 days in the fridge"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Leftovers last 4 days in the fridge",
+   "say": "Leftovers last 4 days in the fridge"
+  },
+  {
+   "style": "myth",
+   "screen": "Leftovers last 4 days in the fridge",
+   "say": "Leftovers last 4 days in the fridge"
+  },
+  {
+   "style": "myth",
+   "screen": "Leftovers last 4 days in the fridge",
+   "say": "Leftovers last 4 days in the fridge"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA: leftovers keep up to 4 days in the fridge. Freeze them for 2 to 6 months of best quality, and reheat to 165\u00b0F.\n\nWhat's the longest a leftover has lasted in your fridge?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA FSIS holiday turkey food safety page, checked Dec 6, 2026.",
+ "cta": "What's the longest a leftover has lasted in your fridge?",
+ "beats": [
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Holiday leftovers in the fridge?",
+   "big": "4 DAYS",
+   "after": "Freeze what you won't eat by then.",
+   "source": "USDA FSIS",
+   "secs": 3.4
+  },
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Reheat them to",
+   "big": "165\u00b0F",
+   "after": "Every time.",
+   "source": "USDA FSIS",
+   "secs": 2.8
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fsis",
+   "text": "Leftovers 4 days fridge, 2-6 months freezer quality, reheat 165F",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/poultry/happy-thanksgiving",
+     "checked": "2026-12-06",
+     "kind": "standard",
+     "evidence": "USDA FSIS: thaw in the fridge about 24 hours per 4 to 5 lb; after thawing safe in the fridge 1 to 2 days. Cold water: 30 minutes per pound, in original wrapping, change water every 30 minutes, cook immediately. Counter or hot-water thawing is not safe. Cook to 165\u00b0F; check thickest part of the breast, innermost wing and innermost thigh, not touching bone. Leftovers up to four days in the fridge, freezer 2 to 6 months for best quality; reheat to 165\u00b0F. Don't leave perishables out more than two hours (one hour above 90\u00b0F). USDA does not recommend stuffing a whole turkey; stuffing center must reach 165\u00b0F; don't stuff the night before. Safest not to wash raw turkey; bacteria can spread around the kitchen. Fresh turkeys should not be purchased until one or two days before the holiday unless the tag gives a date. Microwave thawing is OK if cooked immediately."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V2/x11-leftovers-four-days.mp4"
+ ],
+ "due_at_utc": "2027-01-01T02:00:00.000Z",
+ "content_hash": "521147de131d5c0f",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V2/x11-leftovers-four-days.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V2/cover.jpg",
+  "seconds": 9.2,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

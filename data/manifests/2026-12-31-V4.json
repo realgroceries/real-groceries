@@ -1,0 +1,94 @@
+{
+ "key": "2026-12-31:V4",
+ "date": "2026-12-31",
+ "slot": "V4",
+ "post_id": "x23-natural-meat",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "What 'natural' means on meat",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "What 'natural' means on meat",
+  "say": "What 'natural' means on meat"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "What 'natural' means on meat",
+   "say": "What 'natural' means on meat"
+  },
+  {
+   "style": "myth",
+   "screen": "What 'natural' means on meat",
+   "say": "What 'natural' means on meat"
+  },
+  {
+   "style": "myth",
+   "screen": "What 'natural' means on meat",
+   "say": "What 'natural' means on meat"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nOn meat and poultry, 'natural' means no artificial ingredients or added color, and minimally processed. That's the USDA definition.\n\nDoes 'natural' sway you at the store?\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "",
+ "cta": "Does 'natural' sway you at the store?",
+ "beats": [
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "\"Natural\" chicken?",
+   "big": "NO ADDED COLOR",
+   "after": "No artificial ingredients. Minimally processed.",
+   "source": "USDA FSIS",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "raw chicken",
+   "photo_id": 7168569,
+   "small": "That's the whole",
+   "big": "DEFINITION",
+   "after": "That's all the label promises.",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "nat",
+   "text": "FSIS definition of natural",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/es/node/3311",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V4/x23-natural-meat.mp4"
+ ],
+ "due_at_utc": "2026-12-31T21:00:00.000Z",
+ "content_hash": "e596034ca11f5806",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V4/x23-natural-meat.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-31/V4/cover.jpg",
+  "seconds": 9.6,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
