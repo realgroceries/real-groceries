@@ -2703,12 +2703,14 @@
   "content_hash": "bde555d332ab2d5c",
   "due_at_utc": "2026-12-25T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-25-A.json",
+  "permalink": "https://www.instagram.com/reel/DhXvcvbKi3e/",
   "post_id": "v24-eggs-down-beef-flat",
-  "state": "scheduled",
+  "sent_at": "2026-12-25T12:11:00.786Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-26T00:00:00.000Z",
   "tiktok_id": "6b250b7056e670e556cdc107",
-  "updated_at_utc": "2026-12-18T10:31:12+00:00"
+  "updated_at_utc": "2026-12-25T12:14:50+00:00"
  },
  "2026-12-25:B": {
   "buffer_id": "6b250b7147b7af4606795256",
@@ -2731,11 +2733,13 @@
   "content_hash": "3e95d533e75b81c2",
   "due_at_utc": "2026-12-25T12:00:00.000Z",
   "manifest": "data/manifests/2026-12-25-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7723210760666631437",
   "post_id": "c23-two-hours-shallow",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-25T12:05:08.550Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-24T10:43:31+00:00"
+  "updated_at_utc": "2026-12-25T12:14:50+00:00"
  },
  "2026-12-25:G": {
   "buffer_id": "6b29037b21e861b85b247d73",

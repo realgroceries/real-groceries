@@ -3819,3 +3819,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-25T10:35:45+00:00,live,2027-01-01,V2,x25-eggs-down-2026,,,tiktok_scheduled,6b2e470120526577bb4c61eb,2027-01-01T22:00:00.000Z,,,,
 2026-12-25T10:35:46+00:00,live,2027-01-01,V3,x33-whole-chicken-vs-breast,reel,better_swaps,scheduled,6b2e47023b7750b7ea8265d1,2027-01-01T14:00:00.000Z,,Whole chicken costs half what breast does,ccda534b2b9f7b85,
 2026-12-25T10:35:47+00:00,live,2027-01-01,V4,x35-sirloin-vs-ground,reel,better_swaps,scheduled,6b2e47031190b2fe848b8674,2027-01-01T20:00:00.000Z,,Sirloin costs twice what ground beef does,c697222ec33f38ac,
+2026-12-25T12:14:50+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,,,published,6b250b7047b7af4606795240,,https://www.instagram.com/reel/DhXvcvbKi3e/,,,
+2026-12-25T12:14:50+00:00,live,2026-12-25,C,c23-two-hours-shallow,,,published,6b2cf753b187c1e57cb595bf,,https://tiktok.com/@realgroceries/video/7723210760666631437,,,
