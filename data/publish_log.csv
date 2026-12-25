@@ -3826,3 +3826,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-25T14:25:01+00:00,live,2026-12-25,V3,x43-freeze-by,,,published,6b29037e2d2c746c58d02eed,,https://tiktok.com/@realgroceries/video/7723242406581177614,,,
 2026-12-25T15:22:43+00:00,live,2026-12-25,W,wknd-2026-12-26,,,published,6b2cf753f3f624c49fd5ffdf,,https://www.instagram.com/p/DhYD4jilIvF/,,,
 2026-12-25T16:19:21+00:00,live,2026-12-25,W,wknd-2026-12-26,,,tiktok_published,6b2cf754b187c1e57cb595c1,,https://tiktok.com/@realgroceries/video/7723272620552113422,,,
+2026-12-25T18:12:08+00:00,live,2026-12-25,V1,x22-pack-date,,,tiktok_published,6b250b73d38ef6b53932eda0,,https://tiktok.com/@realgroceries/video/7723304483991588109,,,
+2026-12-25T18:12:08+00:00,live,2026-12-25,V1,x22-pack-date,,,published,6b250b73ca3630c14d77f86b,,https://www.instagram.com/reel/DhYYqGqh44X/,,,

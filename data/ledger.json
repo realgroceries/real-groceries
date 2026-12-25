@@ -2808,12 +2808,15 @@
   "content_hash": "cc76a44cb4cf1723",
   "due_at_utc": "2026-12-25T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-25-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhYYqGqh44X/",
   "post_id": "x22-pack-date",
-  "state": "scheduled",
+  "sent_at": "2026-12-25T18:10:28.764Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-25T18:00:00.000Z",
   "tiktok_id": "6b250b73d38ef6b53932eda0",
-  "updated_at_utc": "2026-12-18T10:31:15+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7723304483991588109",
+  "updated_at_utc": "2026-12-25T18:12:08+00:00"
  },
  "2026-12-25:V2": {
   "buffer_id": "6b29037c21e861b85b247e71",
