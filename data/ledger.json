@@ -2825,12 +2825,15 @@
   "content_hash": "bb01d4989b6cf365",
   "due_at_utc": "2026-12-25T22:00:00.000Z",
   "manifest": "data/manifests/2026-12-25-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhYzqIThsPz/",
   "post_id": "x39-bacon-fridge-week",
-  "state": "scheduled",
+  "sent_at": "2026-12-25T22:05:23.415Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-25T22:00:00.000Z",
   "tiktok_id": "6b29037de68c80fa912e8a1c",
-  "updated_at_utc": "2026-12-21T10:46:21+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7723365318051106061",
+  "updated_at_utc": "2026-12-25T22:14:57+00:00"
  },
  "2026-12-25:V3": {
   "buffer_id": "6b29037e2d2c746c58d02eed",
