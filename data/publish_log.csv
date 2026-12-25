@@ -3670,3 +3670,152 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-25T03:26:30+00:00,live,2026-12-24,V2,x37-ground-meat-two-days,,,tiktok_published,6b2903782d2c746c58d02edc,,https://tiktok.com/@realgroceries/video/7723056016681667853,,,
 2026-12-25T03:26:30+00:00,live,2026-12-24,V2,x37-ground-meat-two-days,,,published,6b290377e68c80fa912e890c,,https://www.instagram.com/reel/DhWqSt0Cv2k/,,,
 2026-12-25T04:31:36+00:00,live,2026-12-24,B,e03-natural-carousel,,,tiktok_published,6b23ba29045197249059e6f5,,https://tiktok.com/@realgroceries/video/7723087026383375629,,,
+2026-12-25T10:31:00+00:00,live,2026-12-26,C,c24-reheat-165-gravy,,,revoice_marked,6b2cf756a67e7d5caa87ec40,,,,,calendar now has c24-reheat-165-gravy (slides changed)
+2026-12-25T10:31:05+00:00,live,2026-12-27,C,c25-leftovers-freeze,,,revoice_marked,6b2cf758fbf01ead73087ef5,,,,,calendar now has c25-leftovers-freeze (slides changed)
+2026-12-25T10:31:09+00:00,live,2026-12-28,C,c26-sell-by-store,,,revoice_marked,6b2cf75af4651c6202efe9b6,,,,,calendar now has c26-sell-by-store (slides changed)
+2026-12-25T10:31:13+00:00,live,2026-12-29,C,c27-infant-formula-date,,,revoice_marked,6b2cf75bf4651c6202efe9b9,,,,,calendar now has c27-infant-formula-date (slides changed)
+2026-12-25T10:31:17+00:00,live,2026-12-30,C,c28-opened-hot-dogs-deli,,,revoice_marked,6b2cf75d19ced2050aabd815,,,,,calendar now has c28-opened-hot-dogs-deli (slides changed)
+2026-12-25T10:31:21+00:00,live,2026-12-31,C,c29-soups-stews,,,revoice_marked,6b2cf766f4651c6202efea97,,,,,calendar now has c29-soups-stews (slides changed)
+2026-12-25T10:31:22+00:00,live,2026-12-26,A,d12a-brown-vs-white,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:22+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-26,C,c24-reheat-165-gravy,carousel,smart_tip,prepared,,2026-12-27T02:00:00.000Z,,Warming up the gravy?,58a32ae6fb5e8fe7,
+2026-12-25T10:31:23+00:00,live,2026-12-26,G,gr11-farm-vs-us-average,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-26,V1,x20-organic-porch,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-26,V2,x45-us-breakfast-166,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-26,V3,x01-sell-by-store,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-26,V4,x02-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-27,A,v25-egg-prices-every-month,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:23+00:00,live,2026-12-27,B,d11b-hens-four-questions,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-27,C,c25-leftovers-freeze,carousel,smart_tip,prepared,,2026-12-28T02:00:00.000Z,,Still eating leftovers?,ea4e20f8876e78a0,
+2026-12-25T10:31:24+00:00,live,2026-12-27,G,gr04-safe-temps,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-27,V1,x03-two-hour-rule,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-27,V2,x04-eggs-fridge-door,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-27,V3,x06-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-27,V4,x07-product-of-usa,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-28,A,v27-black-eyed-peas-spike,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:24+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-28,C,c26-sell-by-store,carousel,smart_tip,prepared,,2026-12-29T00:00:00.000Z,,Tossing it on the sell-by date?,00f5e780f53198d8,
+2026-12-25T10:31:25+00:00,live,2026-12-28,G,gr01-more-than-banana,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-28,V1,x09-dont-wash-turkey,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-28,V2,x10-counter-thaw,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-28,V3,x08-no-antibiotics,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-28,V4,x17-cage-free,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-29,A,f09-tags-us-average-breakfast,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:25+00:00,live,2026-12-29,B,d03b-egg-cheat-sheet,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-29,C,c27-infant-formula-date,carousel,smart_tip,prepared,,2026-12-29T21:00:00.000Z,,Which date matters?,33ba4a771a25a436,
+2026-12-25T10:31:26+00:00,live,2026-12-29,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-25T10:31:26+00:00,live,2026-12-29,G,gr02-fridge-freezer,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-29,V1,x40-ham-leftovers,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-29,V2,x12-reheat-store-ham,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-29,V3,x19-pasture-raised,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-29,V4,x30-use-by,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-30,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:26+00:00,live,2026-12-30,B,d07b-austin-markets,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-30,C,c28-opened-hot-dogs-deli,carousel,smart_tip,prepared,,2026-12-30T18:00:00.000Z,,How long is opened lunch meat good?,b59136789d68bf1a,
+2026-12-25T10:31:27+00:00,live,2026-12-30,G,gr05-counter-or-fridge,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-30,V1,x13-pork-roast-rest,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-30,V2,x14-spiral-ham-days,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-30,V3,x21-brown-vs-white,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-30,V4,x05-no-hormones-every-hog,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-31,A,f10-just-date-labels,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:27+00:00,live,2026-12-31,B,v12-bowls-roast-beef,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:28+00:00,live,2026-12-31,C,c29-soups-stews,carousel,smart_tip,prepared,,2026-12-31T15:00:00.000Z,,Big pot of peas?,b9e556ab55e9566d,
+2026-12-25T10:31:28+00:00,live,2026-12-31,G,gr03-vitamin-c-iron,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:28+00:00,live,2026-12-31,V1,x15-eggnog,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:28+00:00,live,2026-12-31,V2,x11-leftovers-four-days,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:28+00:00,live,2026-12-31,V3,x24-gatorade-sugar,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:31:28+00:00,live,2026-12-31,V4,x23-natural-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-25T10:32:02+00:00,live,2027-01-01,A,v28-2026-in-groceries,reel,smart_tip,prepared,,2027-01-01T12:00:00.000Z,,Eggs and butter: down 15%,a81303bd9d2565bc,
+2026-12-25T10:32:02+00:00,live,2027-01-01,B,d10b-ask-find-locally,carousel,ask_austin,prepared,,2027-01-02T03:00:00.000Z,,What do you wish you could find locally in Austin?,bb0d0a4629350420,
+2026-12-25T10:32:03+00:00,live,2027-01-01,C,c30-ground-vs-steak,carousel,smart_tip,prepared,,2027-01-01T12:00:00.000Z,,Ground beef goes first,1e974eff8825e20d,
+2026-12-25T10:32:03+00:00,live,2027-01-01,W,wknd-2027-01-02,carousel,weekend,prepared,,2027-01-01T15:00:00.000Z,,Where to buy local food in Austin this weekend,fa6f4166470c4783,
+2026-12-25T10:32:04+00:00,live,2027-01-01,G,gr09-us-prices-2026,carousel,smart_tip,prepared,,2027-01-02T00:30:00.000Z,,What Groceries Cost Now,defaee2593e09570,
+2026-12-25T10:32:24+00:00,live,2027-01-01,V1,x16-gravy-boil,reel,smart_tip,prepared,,2027-01-01T18:00:00.000Z,,Reheating leftovers: gravy goes to a boil,366ba1480d877b34,
+2026-12-25T10:32:48+00:00,live,2027-01-01,V2,x25-eggs-down-2026,reel,smart_tip,prepared,,2027-01-01T22:00:00.000Z,,Eggs fell 15% in 2026; ground beef barely moved,fd169377956ac03e,
+2026-12-25T10:33:11+00:00,live,2027-01-01,V3,x33-whole-chicken-vs-breast,reel,better_swaps,prepared,,2027-01-01T14:00:00.000Z,,Whole chicken costs half what breast does,ccda534b2b9f7b85,
+2026-12-25T10:33:34+00:00,live,2027-01-01,V4,x35-sirloin-vs-ground,reel,better_swaps,prepared,,2027-01-01T20:00:00.000Z,,Sirloin costs twice what ground beef does,c697222ec33f38ac,
+2026-12-25T10:33:34+00:00,live,2027-01-01,S1,story-reel:v28-2026-in-groceries,story,,prepared,,2027-01-01T12:20:00.000Z,,,,
+2026-12-25T10:33:34+00:00,live,2027-01-01,S2,story-teaser:d10b-ask-find-locally,story,,prepared,,2027-01-01T13:30:00.000Z,,,,
+2026-12-25T10:33:34+00:00,live,2027-01-01,S3,story-new:d10b-ask-find-locally,story,,prepared,,2027-01-02T03:10:00.000Z,,,,
+2026-12-25T10:33:41+00:00,live,2026-12-26,C,c24-reheat-165-gravy,,,tiktok_video_ready,,,,,,
+2026-12-25T10:33:48+00:00,live,2026-12-27,C,c25-leftovers-freeze,,,tiktok_video_ready,,,,,,
+2026-12-25T10:33:54+00:00,live,2026-12-28,C,c26-sell-by-store,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:00+00:00,live,2026-12-29,C,c27-infant-formula-date,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:07+00:00,live,2026-12-30,C,c28-opened-hot-dogs-deli,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:13+00:00,live,2026-12-31,C,c29-soups-stews,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:17+00:00,live,2027-01-01,B,d10b-ask-find-locally,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:23+00:00,live,2027-01-01,C,c30-ground-vs-steak,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:27+00:00,live,2027-01-01,G,gr09-us-prices-2026,,,tiktok_video_ready,,,,,,
+2026-12-25T10:34:37+00:00,live,2027-01-01,W,wknd-2027-01-02,,,tiktok_video_ready,,,,,,
+2026-12-25T10:35:30+00:00,live,2026-12-26,A,d12a-brown-vs-white,,,skip_duplicate,6b265a5787352906be17a082,,,,,already in Buffer
+2026-12-25T10:35:30+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,,,skip_duplicate,6b2903802d2c746c58d030de,,,,,already in Buffer
+2026-12-25T10:35:31+00:00,live,2026-12-26,C,c24-reheat-165-gravy,,,revoice_replaced,6b2cf756a67e7d5caa87ec40,,,,,old-voice post removed; new render queued next
+2026-12-25T10:35:31+00:00,live,2026-12-26,C,c24-reheat-165-gravy,carousel,smart_tip,scheduled,6b2e46f39150bd720a33b5e5,2026-12-27T02:00:00.000Z,,Warming up the gravy?,58a32ae6fb5e8fe7,
+2026-12-25T10:35:31+00:00,live,2026-12-26,G,gr11-farm-vs-us-average,,,skip_duplicate,6b290382e7de651886babe05,,,,,already in Buffer
+2026-12-25T10:35:31+00:00,live,2026-12-26,V1,x20-organic-porch,,,skip_duplicate,6b265a5ab69b913abbbb4d07,,,,,already in Buffer
+2026-12-25T10:35:31+00:00,live,2026-12-26,V2,x45-us-breakfast-166,,,skip_duplicate,6b2903832d2c746c58d030f0,,,,,already in Buffer
+2026-12-25T10:35:31+00:00,live,2026-12-26,V3,x01-sell-by-store,,,skip_duplicate,6b2988f23b65396bbb8a71d2,,,,,already in Buffer
+2026-12-25T10:35:31+00:00,live,2026-12-26,V4,x02-best-if-used-by,,,skip_duplicate,6b2988f39fbd59a090a1a18a,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,A,v25-egg-prices-every-month,,,skip_duplicate,6b27abfd425e7504c4990a2f,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,B,d11b-hens-four-questions,,,skip_duplicate,6b2a53264922e6db937d8207,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,C,c25-leftovers-freeze,,,revoice_replaced,6b2cf758fbf01ead73087ef5,,,,,old-voice post removed; new render queued next
+2026-12-25T10:35:32+00:00,live,2026-12-27,C,c25-leftovers-freeze,carousel,smart_tip,scheduled,6b2e46f4b153ef714d1ebbf0,2026-12-28T02:00:00.000Z,,Still eating leftovers?,ea4e20f8876e78a0,
+2026-12-25T10:35:32+00:00,live,2026-12-27,G,gr04-safe-temps,,,skip_duplicate,6b2988f555f9eed0a5c75c7d,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,V1,x03-two-hour-rule,,,skip_duplicate,6b2988f6863ca9cf1dde62db,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,V2,x04-eggs-fridge-door,,,skip_duplicate,6b2988f755f9eed0a5c75d01,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,V3,x06-fresh-chicken,,,skip_duplicate,6b2988f93b65396bbb8a7744,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-27,V4,x07-product-of-usa,,,skip_duplicate,6b2988fa863ca9cf1dde631f,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-28,A,v27-black-eyed-peas-spike,,,skip_duplicate,6b29038ae68c80fa912e8f60,,,,,already in Buffer
+2026-12-25T10:35:32+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,,,skip_duplicate,6b29038b2d2c746c58d0327b,,,,,already in Buffer
+2026-12-25T10:35:33+00:00,live,2026-12-28,C,c26-sell-by-store,,,revoice_replaced,6b2cf75af4651c6202efe9b6,,,,,old-voice post removed; new render queued next
+2026-12-25T10:35:33+00:00,live,2026-12-28,C,c26-sell-by-store,carousel,smart_tip,scheduled,6b2e46f5b153ef714d1ebbf8,2026-12-29T00:00:00.000Z,,Tossing it on the sell-by date?,00f5e780f53198d8,
+2026-12-25T10:35:33+00:00,live,2026-12-28,G,gr01-more-than-banana,,,skip_duplicate,6b2988fb863ca9cf1dde6776,,,,,already in Buffer
+2026-12-25T10:35:33+00:00,live,2026-12-28,V1,x09-dont-wash-turkey,,,skip_duplicate,6b2988fd863ca9cf1dde677b,,,,,already in Buffer
+2026-12-25T10:35:33+00:00,live,2026-12-28,V2,x10-counter-thaw,,,skip_duplicate,6b2988fec68fac9a27b64e7c,,,,,already in Buffer
+2026-12-25T10:35:33+00:00,live,2026-12-28,V3,x08-no-antibiotics,,,skip_duplicate,6b2988ff9fbd59a090a1a973,,,,,already in Buffer
+2026-12-25T10:35:33+00:00,live,2026-12-28,V4,x17-cage-free,,,skip_duplicate,6b2988ff55f9eed0a5c760e7,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,A,f09-tags-us-average-breakfast,,,skip_duplicate,6b2a532cc25139f5a6e7748d,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,B,d03b-egg-cheat-sheet,,,skip_duplicate,6b2a532ec25139f5a6e77496,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,C,c27-infant-formula-date,,,revoice_replaced,6b2cf75bf4651c6202efe9b9,,,,,old-voice post removed; new render queued next
+2026-12-25T10:35:34+00:00,live,2026-12-29,C,c27-infant-formula-date,carousel,smart_tip,scheduled,6b2e46f62b0a871074c51f17,2026-12-29T21:00:00.000Z,,Which date matters?,33ba4a771a25a436,
+2026-12-25T10:35:34+00:00,live,2026-12-29,G,gr02-fridge-freezer,,,skip_duplicate,6b2a5330450091ed15fe36ed,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,V1,x40-ham-leftovers,,,skip_duplicate,6b2a53314922e6db937d8446,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,V2,x12-reheat-store-ham,,,skip_duplicate,6b2a53324922e6db937d8455,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,V3,x19-pasture-raised,,,skip_duplicate,6b2a5333450091ed15fe3751,,,,,already in Buffer
+2026-12-25T10:35:34+00:00,live,2026-12-29,V4,x30-use-by,,,skip_duplicate,6b2a53340a319e7d22874c49,,,,,already in Buffer
+2026-12-25T10:35:35+00:00,live,2026-12-30,A,v03-four-label-myths,,,skip_duplicate,6b2ba4d5bb9e79a598e8c44d,,,,,already in Buffer
+2026-12-25T10:35:35+00:00,live,2026-12-30,B,d07b-austin-markets,,,skip_duplicate,6b2ba4d6b205fc5c2e38d83f,,,,,already in Buffer
+2026-12-25T10:35:35+00:00,live,2026-12-30,C,c28-opened-hot-dogs-deli,,,revoice_replaced,6b2cf75d19ced2050aabd815,,,,,old-voice post removed; new render queued next
+2026-12-25T10:35:36+00:00,live,2026-12-30,C,c28-opened-hot-dogs-deli,carousel,smart_tip,scheduled,6b2e46f76a8dfd2bf7bb0143,2026-12-30T18:00:00.000Z,,How long is opened lunch meat good?,b59136789d68bf1a,
+2026-12-25T10:35:36+00:00,live,2026-12-30,G,gr05-counter-or-fridge,,,skip_duplicate,6b2ba4d897ccd0c07eebb595,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-30,V1,x13-pork-roast-rest,,,skip_duplicate,6b2ba4da17fd51e0afd196a5,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-30,V2,x14-spiral-ham-days,,,skip_duplicate,6b2ba4dbf246ed45ed117bd1,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-30,V3,x21-brown-vs-white,,,skip_duplicate,6b2ba4ddbb9e79a598e8c5e1,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-30,V4,x05-no-hormones-every-hog,,,skip_duplicate,6b2ba4def246ed45ed117bd7,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-31,A,f10-just-date-labels,,,skip_duplicate,6b2cf760cf4001168b6f4bec,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-31,B,v12-bowls-roast-beef,,,skip_duplicate,6b2cf7612880381f194e6b40,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-31,C,c29-soups-stews,,,revoice_replaced,6b2cf766f4651c6202efea97,,,,,old-voice post removed; new render queued next
+2026-12-25T10:35:36+00:00,live,2026-12-31,C,c29-soups-stews,carousel,smart_tip,scheduled,6b2e46f8b153ef714d1ebc04,2026-12-31T15:00:00.000Z,,Big pot of peas?,b9e556ab55e9566d,
+2026-12-25T10:35:36+00:00,live,2026-12-31,G,gr03-vitamin-c-iron,,,skip_duplicate,6b2cf76719ced2050aabd820,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-31,V1,x15-eggnog,,,skip_duplicate,6b2cf768f3f624c49fd607b6,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-31,V2,x11-leftovers-four-days,,,skip_duplicate,6b2cf76acf4001168b6f4d5a,,,,,already in Buffer
+2026-12-25T10:35:36+00:00,live,2026-12-31,V3,x24-gatorade-sugar,,,skip_duplicate,6b2cf76bf3f624c49fd607f8,,,,,already in Buffer
+2026-12-25T10:35:37+00:00,live,2026-12-31,V4,x23-natural-meat,,,skip_duplicate,6b2cf76cb187c1e57cb59a73,,,,,already in Buffer
+2026-12-25T10:35:37+00:00,live,2026-12-31,S1,story-reel:f10-just-date-labels,story,,scheduled,6b2e46f93b7750b7ea826110,,,,,
+2026-12-25T10:35:38+00:00,live,2026-12-31,S2,story-teaser:v12-bowls-roast-beef,story,,scheduled,6b2e46fa6a8dfd2bf7bb0229,,,,,
+2026-12-25T10:35:38+00:00,live,2026-12-31,S3,story-new:v12-bowls-roast-beef,story,,scheduled,6b2e46fa6a8dfd2bf7bb022a,,,,,
+2026-12-25T10:35:39+00:00,live,2027-01-01,A,v28-2026-in-groceries,reel,smart_tip,scheduled,6b2e46fbb153ef714d1ebcf3,2027-01-01T12:00:00.000Z,,Eggs and butter: down 15%,a81303bd9d2565bc,
+2026-12-25T10:35:39+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,tiktok_scheduled,6b2e46fb2b0a871074c52003,2027-01-02T00:00:00.000Z,,,,
+2026-12-25T10:35:40+00:00,live,2027-01-01,B,d10b-ask-find-locally,carousel,ask_austin,scheduled,6b2e46fc2b0a871074c52005,2027-01-02T03:00:00.000Z,,What do you wish you could find locally in Austin?,bb0d0a4629350420,
+2026-12-25T10:35:40+00:00,live,2027-01-01,B,d10b-ask-find-locally,,,tiktok_scheduled,6b2e46fcb153ef714d1ebcf5,2027-01-02T03:00:00.000Z,,,,
+2026-12-25T10:35:41+00:00,live,2027-01-01,C,c30-ground-vs-steak,carousel,smart_tip,scheduled,6b2e46fd1190b2fe848b8615,2027-01-01T12:00:00.000Z,,Ground beef goes first,1e974eff8825e20d,
+2026-12-25T10:35:42+00:00,live,2027-01-01,W,wknd-2027-01-02,carousel,weekend,scheduled,6b2e46fe1444d0e1aa3f97ce,2027-01-01T15:00:00.000Z,,Where to buy local food in Austin this weekend,fa6f4166470c4783,
+2026-12-25T10:35:42+00:00,live,2027-01-01,W,wknd-2027-01-02,,,tiktok_scheduled,6b2e46fe2b0a871074c52008,2027-01-01T16:00:00.000Z,,,,
+2026-12-25T10:35:43+00:00,live,2027-01-01,G,gr09-us-prices-2026,carousel,smart_tip,scheduled,6b2e46ff2b0a871074c5200a,2027-01-02T00:30:00.000Z,,What Groceries Cost Now,defaee2593e09570,
+2026-12-25T10:35:43+00:00,live,2027-01-01,G,gr09-us-prices-2026,,,tiktok_scheduled,6b2e46ffb153ef714d1ebcf7,2027-01-02T01:30:00.000Z,,,,
+2026-12-25T10:35:44+00:00,live,2027-01-01,V1,x16-gravy-boil,reel,smart_tip,scheduled,6b2e47003b7750b7ea826133,2027-01-01T18:00:00.000Z,,Reheating leftovers: gravy goes to a boil,366ba1480d877b34,
+2026-12-25T10:35:44+00:00,live,2027-01-01,V1,x16-gravy-boil,,,tiktok_scheduled,6b2e4700b153ef714d1ebcf9,2027-01-01T18:00:00.000Z,,,,
+2026-12-25T10:35:45+00:00,live,2027-01-01,V2,x25-eggs-down-2026,reel,smart_tip,scheduled,6b2e47016a8dfd2bf7bb02cf,2027-01-01T22:00:00.000Z,,Eggs fell 15% in 2026; ground beef barely moved,fd169377956ac03e,
+2026-12-25T10:35:45+00:00,live,2027-01-01,V2,x25-eggs-down-2026,,,tiktok_scheduled,6b2e470120526577bb4c61eb,2027-01-01T22:00:00.000Z,,,,
+2026-12-25T10:35:46+00:00,live,2027-01-01,V3,x33-whole-chicken-vs-breast,reel,better_swaps,scheduled,6b2e47023b7750b7ea8265d1,2027-01-01T14:00:00.000Z,,Whole chicken costs half what breast does,ccda534b2b9f7b85,
+2026-12-25T10:35:47+00:00,live,2027-01-01,V4,x35-sirloin-vs-ground,reel,better_swaps,scheduled,6b2e47031190b2fe848b8674,2027-01-01T20:00:00.000Z,,Sirloin costs twice what ground beef does,c697222ec33f38ac,

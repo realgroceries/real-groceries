@@ -1,0 +1,220 @@
+{
+ "key": "2027-01-01:G",
+ "date": "2027-01-01",
+ "slot": "G",
+ "post_id": "gr09-us-prices-2026",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "What 8 groceries cost on average in November 2026, and how much they moved since December 2025 (BLS)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Eggs and butter both fell 15% this year",
+  "screen": "What Groceries Cost Now"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Eggs and butter both fell 15% this year",
+   "screen": "What Groceries Cost Now"
+  },
+  {
+   "style": "question",
+   "say": "What got cheaper at the store this year?",
+   "screen": "What Got Cheaper In 2026?"
+  },
+  {
+   "style": "myth",
+   "say": "Not everything went up in 2026",
+   "screen": "Not Everything Went Up"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices, November 2026 (BLS): eggs $2.30 a dozen, whole milk $4.19 a gallon, butter $3.73/lb, white bread $1.88/lb, coffee $9.33/lb, bacon $6.36/lb, ground beef $6.76/lb, bananas $0.65/lb.\n\nSince December 2025: eggs and butter down 15%, bacon down 6%, milk and coffee up 3%.\n\nNational averages, not Austin shelf prices. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "butter",
+   "sub": "US average price, November 2026",
+   "items": [
+    {
+     "photo": "eggs-carton",
+     "label": "Eggs",
+     "value": "$2.30",
+     "note": "a dozen"
+    },
+    {
+     "photo": "glass-of-milk",
+     "label": "Whole milk",
+     "value": "$4.19",
+     "note": "a gallon"
+    },
+    {
+     "photo": "butter-sticks",
+     "label": "Butter",
+     "value": "$3.73",
+     "note": "per lb"
+    },
+    {
+     "photo": "white-bread",
+     "label": "White bread",
+     "value": "$1.88",
+     "note": "per lb"
+    },
+    {
+     "photo": "ground-coffee",
+     "label": "Ground coffee",
+     "value": "$9.33",
+     "note": "per lb"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Bacon",
+     "value": "$6.36",
+     "note": "per lb"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Ground beef",
+     "value": "$6.76",
+     "note": "per lb"
+    },
+    {
+     "photo": "bananas",
+     "label": "Bananas",
+     "value": "$0.65",
+     "note": "per lb"
+    }
+   ],
+   "source": "BLS average prices, US city average (FRED). Not Austin shelf prices."
+  },
+  {
+   "type": "food_grid",
+   "bg": "blush",
+   "title": "Up Or Down Since Last December",
+   "sub": "Dec 2025 to Nov 2026, US average",
+   "items": [
+    {
+     "photo": "eggs-carton",
+     "label": "Eggs",
+     "value": "-15%"
+    },
+    {
+     "photo": "butter-sticks",
+     "label": "Butter",
+     "value": "-15%"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Bacon",
+     "value": "-6%"
+    },
+    {
+     "photo": "bananas",
+     "label": "Bananas",
+     "value": "-2%"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Ground beef",
+     "value": "+1%"
+    },
+    {
+     "photo": "white-bread",
+     "label": "White bread",
+     "value": "+2%"
+    },
+    {
+     "photo": "glass-of-milk",
+     "label": "Whole milk",
+     "value": "+3%"
+    },
+    {
+     "photo": "ground-coffee",
+     "label": "Ground coffee",
+     "value": "+3%"
+    }
+   ],
+   "source": "BLS average prices, US city average (FRED)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "bls",
+   "text": "US average prices Nov 2026 and change from Dec 2025, eight items",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Eggs grade A large per dozen: Dec 2025 2.712, Nov 2026 2.301"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000709112.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Milk whole per gallon: Dec 2025 4.047, Nov 2026 4.187"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000FS1101.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Butter stick per lb: Dec 2025 4.408, Nov 2026 3.727"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000702111.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Bread white pan per lb: Dec 2025 1.833, Nov 2026 1.875"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000717311.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Coffee 100% ground roast per lb: Dec 2025 9.053, Nov 2026 9.329"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Bacon sliced per lb: Dec 2025 6.760, Nov 2026 6.359"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Ground beef 100% per lb: Dec 2025 6.687, Nov 2026 6.761"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000711211.txt",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Bananas per lb: Dec 2025 0.656, Nov 2026 0.645"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/G/gr09-us-prices-2026-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/G/gr09-us-prices-2026-02.jpg"
+ ],
+ "due_at_utc": "2027-01-02T00:30:00.000Z",
+ "content_hash": "defaee2593e09570",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/G/gr09-us-prices-2026-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/G/gr09-us-prices-2026-02.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

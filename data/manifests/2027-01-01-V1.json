@@ -1,0 +1,93 @@
+{
+ "key": "2027-01-01:V1",
+ "date": "2027-01-01",
+ "slot": "V1",
+ "post_id": "x16-gravy-boil",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Reheating leftovers: gravy goes to a boil",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Reheating leftovers: gravy goes to a boil",
+  "say": "Reheating leftovers: gravy goes to a boil"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Reheating leftovers: gravy goes to a boil",
+   "say": "Reheating leftovers: gravy goes to a boil"
+  },
+  {
+   "style": "myth",
+   "screen": "Reheating leftovers: gravy goes to a boil",
+   "say": "Reheating leftovers: gravy goes to a boil"
+  },
+  {
+   "style": "myth",
+   "screen": "Reheating leftovers: gravy goes to a boil",
+   "say": "Reheating leftovers: gravy goes to a boil"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nReheat leftovers to 165\u00b0F, and bring sauces, soups and gravy to a rolling boil.\n\nGravy on everything or gravy on nothing?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Gravy on everything or gravy on nothing?",
+ "beats": [
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Reheating gravy?",
+   "big": "ROLLING BOIL",
+   "after": "Warm isn't enough.",
+   "source": "USDA FSIS",
+   "secs": 3.2
+  },
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Every other leftover:",
+   "big": "165\u00b0F",
+   "after": "Soups and sauces boil too.",
+   "source": "USDA FSIS",
+   "secs": 3.0
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Reheat to 165F; gravy to a rolling boil",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+     "checked": "2026-12-13",
+     "kind": "standard",
+     "evidence": "FSIS leftovers: refrigerate within 2 hours; divide large amounts into shallow containers; 'For whole roasts or hams, slice or cut them into smaller parts'; keep 3 to 4 days in the fridge or freeze 3 to 4 months; reheat to 165\u00b0F; bring sauces, soups and gravies to a rolling boil. Read 2026-12-13"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/V1/x16-gravy-boil.mp4"
+ ],
+ "due_at_utc": "2027-01-01T18:00:00.000Z",
+ "content_hash": "366ba1480d877b34",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/V1/x16-gravy-boil.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/V1/cover.jpg",
+  "seconds": 9.2,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "key": "2027-01-01:C",
+ "date": "2027-01-01",
+ "slot": "C",
+ "post_id": "c30-ground-vs-steak",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Raw ground meat vs steak: how long in the fridge",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
+ "hook": {
+  "style": "question",
+  "say": "Why does ground beef go bad faster than steak?",
+  "screen": "Ground beef goes first"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Ground beef: 1 to 2 days. Steak: 3 to 5.",
+   "screen": "Ground: 1-2 days. Steak: 3-5"
+  },
+  {
+   "style": "question",
+   "say": "Why does ground beef go bad faster than steak?",
+   "screen": "Ground beef goes first"
+  },
+  {
+   "style": "warning",
+   "say": "Not cooking it in 2 days? Freeze it.",
+   "screen": "Freeze it by day 2"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFoodSafety.gov: raw ground meats 1 to 2 days fridge, 3 to 4 months freezer; steaks, chops and roasts 3 to 5 days, 4 to 12 months.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "Raw ground meat vs steak: how long in the fridge"
+  },
+  {
+   "type": "text",
+   "title": "Ground meat: 1 to 2 days",
+   "body": "Raw ground meat keeps one to two days in the fridge."
+  },
+  {
+   "type": "text",
+   "title": "Steaks, chops, roasts: 3 to 5 days",
+   "body": "Steaks, chops and roasts, three to five days."
+  },
+  {
+   "type": "text",
+   "title": "Freezer: 3 to 4 months vs 4 to 12",
+   "body": "Frozen: ground meat three to four months, steaks up to a year.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Ground meat vs steak storage",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months, unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-05.jpg"
+ ],
+ "due_at_utc": "2027-01-01T12:00:00.000Z",
+ "content_hash": "1e974eff8825e20d",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/C/c30-ground-vs-steak-05.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

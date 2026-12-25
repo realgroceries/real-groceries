@@ -1,0 +1,118 @@
+{
+ "key": "2027-01-01:B",
+ "date": "2027-01-01",
+ "slot": "B",
+ "post_id": "d10b-ask-find-locally",
+ "format": "carousel",
+ "series": "ask_austin",
+ "topic": "What do you want to find locally? (guide demand test)",
+ "hook_index": 0,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
+ "hook": {
+  "style": "question",
+  "say": "What do you wish you could find locally in Austin?",
+  "screen": "What do you wish you could find locally in Austin?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "What do you wish you could find locally in Austin?",
+   "screen": "What do you wish you could find locally in Austin?"
+  },
+  {
+   "style": "local",
+   "say": "Help us build a free Austin local food guide",
+   "screen": "Help us build a free Austin local food guide"
+  },
+  {
+   "style": "number",
+   "say": "One question. Free Austin guide.",
+   "screen": "One question. Free Austin guide."
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nWe're building a free Austin local food guide, free on the link in bio with no signup. Comment or DM us what you want to find locally and we'll add it.\n\nFeaturing @sfcfarmersmarket @texasfarmersmarket\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "Get the free guide from the link in bio.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "We're building a free guide to farms, stands and markets"
+  },
+  {
+   "type": "list",
+   "title": "Tell us what you'd use",
+   "items": [
+    {
+     "text": "Which markets are open this weekend"
+    },
+    {
+     "text": "Who sells eggs, meat or produce direct"
+    },
+    {
+     "text": "Preorder cutoffs and pickup spots"
+    },
+    {
+     "text": "What sold out early"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Get the free guide: link in bio",
+   "body": "No signup. Then DM us what you want to find locally."
+  }
+ ],
+ "sources": [
+  {
+   "id": "markets",
+   "text": "markets exist and have published schedules",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://sustainablefoodcenter.org/farmers-market",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
+    },
+    {
+     "url": "https://texasfarmersmarket.org/mueller",
+     "checked": "2026-12-02",
+     "kind": "market_organizer",
+     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/B/d10b-ask-find-locally-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/B/d10b-ask-find-locally-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/B/d10b-ask-find-locally-03.jpg"
+ ],
+ "due_at_utc": "2027-01-02T03:00:00.000Z",
+ "content_hash": "bb0d0a4629350420",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/B/d10b-ask-find-locally-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/B/d10b-ask-find-locally-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/B/d10b-ask-find-locally-03.jpg"
+  ]
+ },
+ "mentions": [
+  "sfcfarmersmarket",
+  "texasfarmersmarket"
+ ],
+ "user_tags": [
+  [],
+  [],
+  []
+ ],
+ "tiktok_video": "tiktok-video.mp4"
+}
