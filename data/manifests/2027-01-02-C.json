@@ -1,0 +1,105 @@
+{
+ "key": "2027-01-02:C",
+ "date": "2027-01-02",
+ "slot": "C",
+ "post_id": "c31-chicken-freezer-year",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "A whole raw chicken keeps a year in the freezer",
+ "hook_index": 1,
+ "hook_reason": "style 'question' beat the carousel median 2 times",
+ "hook": {
+  "style": "question",
+  "say": "How long can chicken stay in the freezer?",
+  "screen": "How long in the freezer?"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "A whole frozen chicken is good for a year.",
+   "screen": "Frozen chicken: 1 year"
+  },
+  {
+   "style": "question",
+   "say": "How long can chicken stay in the freezer?",
+   "screen": "How long in the freezer?"
+  },
+  {
+   "style": "myth",
+   "say": "Freezer chicken doesn't go bad at 0\u00b0F.",
+   "screen": "0\u00b0F keeps it safe"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFoodSafety.gov: raw whole chicken or turkey 1 to 2 days fridge, 1 year frozen; pieces 9 months. Food kept at 0\u00b0F can be kept indefinitely; freezer times are for quality.\n\nFollow for more grocery tips.\n\nSources in the first comment.\n\n#groceryshopping #foodlabels #austin #grocerytips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026.",
+ "cta": "Follow for more grocery tips.",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "",
+   "sub": "A whole raw chicken keeps a year in the freezer"
+  },
+  {
+   "type": "text",
+   "title": "Whole chicken: 1 year",
+   "body": "A whole raw chicken keeps a year in the freezer."
+  },
+  {
+   "type": "text",
+   "title": "Pieces: 9 months",
+   "body": "Pieces, nine months."
+  },
+  {
+   "type": "text",
+   "title": "Fridge: 1 to 2 days",
+   "body": "Raw chicken in the fridge? One to two days.",
+   "source": "Sources: FoodSafety.gov charts and USDA FSIS, checked Dec 13, 2026."
+  },
+  {
+   "type": "cta",
+   "title": "Send this to whoever's cooking",
+   "body": "Follow @realgroceries for Austin grocery prices."
+  }
+ ],
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Chicken storage times",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-20",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-20), fridge / freezer: hot dogs opened 1 week / 1-2 months, unopened 2 weeks / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months, unopened 2 weeks; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; soups and stews 3-4 days / 2-3 months; cooked meat or poultry 3-4 days / 2-6 months; pizza 3-4 days / 1-2 months; raw ground meats 1-2 days / 3-4 months; steaks, chops, roasts 3-5 days / 4-12 months; raw whole chicken or turkey 1-2 days / 1 year, pieces 1-2 days / 9 months; salads (egg, chicken, tuna, macaroni) 3-4 days / does not freeze well; frozen foods kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-05.jpg"
+ ],
+ "due_at_utc": "2027-01-03T02:00:00.000Z",
+ "content_hash": "66a6f1dea8a6814e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/C/c31-chicken-freezer-year-05.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

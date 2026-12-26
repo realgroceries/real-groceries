@@ -1,0 +1,211 @@
+{
+ "key": "2027-01-02:G",
+ "date": "2027-01-02",
+ "slot": "G",
+ "post_id": "gr07-magnesium-zinc",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Magnesium and zinc per serving in everyday foods (NIH Office of Dietary Supplements)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Pumpkin seeds: 156 mg of magnesium",
+  "screen": "Magnesium In One Serving"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Pumpkin seeds: 156 mg of magnesium",
+   "screen": "Magnesium In One Serving"
+  },
+  {
+   "style": "question",
+   "say": "Which foods have the most magnesium?",
+   "screen": "Most Magnesium Per Serving?"
+  },
+  {
+   "style": "local",
+   "say": "Grocery staples ranked by magnesium",
+   "screen": "Staples Ranked By Magnesium"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nMagnesium per serving (NIH): pumpkin seeds 156 mg per ounce, almonds 80 mg, boiled spinach 78 mg per 1/2 cup.\n\nZinc per serving: roasted beef sirloin 3.8 mg per 3 oz, cooked oats 2.3 mg per cup, pumpkin seeds 2.2 mg.\n\nNumbers from NIH Office of Dietary Supplements fact sheets. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "lavender",
+   "sub": "Milligrams per serving, NIH table",
+   "items": [
+    {
+     "photo": "pumpkin-seeds",
+     "label": "Pumpkin seeds",
+     "value": "156 mg",
+     "note": "1 oz"
+    },
+    {
+     "photo": "almonds",
+     "label": "Almonds",
+     "value": "80 mg",
+     "note": "1 oz"
+    },
+    {
+     "photo": "cooked-spinach",
+     "label": "Spinach, boiled",
+     "value": "78 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "cashews",
+     "label": "Cashews",
+     "value": "74 mg",
+     "note": "1 oz"
+    },
+    {
+     "photo": "black-beans",
+     "label": "Black beans",
+     "value": "60 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "peanut-butter",
+     "label": "Peanut butter",
+     "value": "49 mg",
+     "note": "2 Tbsp"
+    },
+    {
+     "photo": "baked-potato",
+     "label": "Baked potato",
+     "value": "43 mg",
+     "note": "3.5 oz"
+    },
+    {
+     "photo": "brown-rice",
+     "label": "Brown rice",
+     "value": "42 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "plain-yogurt",
+     "label": "Plain low-fat yogurt",
+     "value": "42 mg",
+     "note": "8 oz"
+    }
+   ],
+   "source": "NIH Office of Dietary Supplements, Magnesium fact sheet, Table 2"
+  },
+  {
+   "type": "food_grid",
+   "bg": "sky",
+   "title": "Zinc In One Serving",
+   "sub": "Milligrams per serving, NIH table",
+   "items": [
+    {
+     "photo": "steak-cooked",
+     "label": "Beef sirloin, roasted",
+     "value": "3.8 mg",
+     "note": "3 oz"
+    },
+    {
+     "photo": "oatmeal",
+     "label": "Oats, cooked",
+     "value": "2.3 mg",
+     "note": "1 cup"
+    },
+    {
+     "photo": "pumpkin-seeds",
+     "label": "Pumpkin seeds",
+     "value": "2.2 mg",
+     "note": "1 oz"
+    },
+    {
+     "photo": "pork-chop",
+     "label": "Pork chop, broiled",
+     "value": "1.9 mg",
+     "note": "3 oz"
+    },
+    {
+     "photo": "shrimp-cooked",
+     "label": "Shrimp, cooked",
+     "value": "1.4 mg",
+     "note": "3 oz"
+    },
+    {
+     "photo": "lentils",
+     "label": "Lentils",
+     "value": "1.3 mg",
+     "note": "1/2 cup"
+    },
+    {
+     "photo": "sardines",
+     "label": "Sardines, canned",
+     "value": "1.1 mg",
+     "note": "3 oz"
+    },
+    {
+     "photo": "plain-yogurt",
+     "label": "Greek yogurt",
+     "value": "1.0 mg",
+     "note": "6 oz"
+    },
+    {
+     "photo": "glass-of-milk",
+     "label": "Milk, 1%",
+     "value": "1.0 mg",
+     "note": "1 cup"
+    }
+   ],
+   "source": "NIH Office of Dietary Supplements, Zinc fact sheet, Table 2"
+  }
+ ],
+ "sources": [
+  {
+   "id": "mg",
+   "text": "Magnesium mg per serving, nine foods",
+   "type": "nutrient",
+   "sources": [
+    {
+     "url": "https://ods.od.nih.gov/factsheets/Magnesium-HealthProfessional/",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Table 2 Magnesium Content of Selected Foods: pumpkin seeds roasted 1 oz 156; almonds dry roasted 1 oz 80; spinach boiled 1/2 cup 78; cashews dry roasted 1 oz 74; black beans cooked 1/2 cup 60; peanut butter smooth 2 Tbsp 49; potato baked with skin 3.5 oz 43; rice brown cooked 1/2 cup 42; yogurt plain low fat 8 oz 42"
+    }
+   ]
+  },
+  {
+   "id": "zn",
+   "text": "Zinc mg per serving, nine foods",
+   "type": "nutrient",
+   "sources": [
+    {
+     "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional/",
+     "checked": "2026-12-20",
+     "kind": "government",
+     "evidence": "Table 2 Zinc Content of Selected Foods: beef bottom sirloin roasted 3 oz 3.8; oats cooked with water 1 cup 2.3; pumpkin seeds roasted 1 oz 2.2; pork center loin chops broiled 3 oz 1.9; shrimp cooked 3 oz 1.4; lentils boiled 1/2 cup 1.3; sardines canned in oil 3 oz 1.1; Greek yogurt plain 6 oz 1.0; milk 1% 1 cup 1.0"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/G/gr07-magnesium-zinc-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/G/gr07-magnesium-zinc-02.jpg"
+ ],
+ "due_at_utc": "2027-01-02T23:00:00.000Z",
+ "content_hash": "20ecdfbd8b0f9bb2",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/G/gr07-magnesium-zinc-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/G/gr07-magnesium-zinc-02.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

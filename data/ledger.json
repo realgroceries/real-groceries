@@ -2918,7 +2918,7 @@
   "updated_at_utc": "2026-12-21T10:46:25+00:00"
  },
  "2026-12-26:C": {
-  "buffer_id": "6b2e46f39150bd720a33b5e5",
+  "buffer_id": "6b2f9630b240e18b87e3e3df",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "58a32ae6fb5e8fe7",
@@ -2928,7 +2928,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-25T10:35:31+00:00"
+  "updated_at_utc": "2026-12-26T10:25:52+00:00"
  },
  "2026-12-26:G": {
   "buffer_id": "6b290382e7de651886babe05",
@@ -3067,7 +3067,7 @@
   "updated_at_utc": "2026-12-22T10:38:31+00:00"
  },
  "2026-12-27:C": {
-  "buffer_id": "6b2e46f4b153ef714d1ebbf0",
+  "buffer_id": "6b2f96326a8dfd2bf72b1a75",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "ea4e20f8876e78a0",
@@ -3077,7 +3077,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-25T10:35:32+00:00"
+  "updated_at_utc": "2026-12-26T10:25:54+00:00"
  },
  "2026-12-27:G": {
   "buffer_id": "6b2988f555f9eed0a5c75c7d",
@@ -3217,7 +3217,7 @@
   "updated_at_utc": "2026-12-21T10:46:36+00:00"
  },
  "2026-12-28:C": {
-  "buffer_id": "6b2e46f5b153ef714d1ebbf8",
+  "buffer_id": "6b2f96339150bd720aa29d57",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "00f5e780f53198d8",
@@ -3227,7 +3227,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-25T10:35:33+00:00"
+  "updated_at_utc": "2026-12-26T10:25:55+00:00"
  },
  "2026-12-28:G": {
   "buffer_id": "6b2988fb863ca9cf1dde6776",
@@ -3369,7 +3369,7 @@
   "updated_at_utc": "2026-12-22T10:38:38+00:00"
  },
  "2026-12-29:C": {
-  "buffer_id": "6b2e46f62b0a871074c51f17",
+  "buffer_id": "6b2f96352b0a871074357e11",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "33ba4a771a25a436",
@@ -3379,7 +3379,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-25T10:35:34+00:00"
+  "updated_at_utc": "2026-12-26T10:25:57+00:00"
  },
  "2026-12-29:G": {
   "buffer_id": "6b2a5330450091ed15fe36ed",
@@ -3521,7 +3521,7 @@
   "updated_at_utc": "2026-12-23T10:39:19+00:00"
  },
  "2026-12-30:C": {
-  "buffer_id": "6b2e46f76a8dfd2bf7bb0143",
+  "buffer_id": "6b2f96363b7750b7eaf12bfc",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b59136789d68bf1a",
@@ -3531,7 +3531,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-25T10:35:36+00:00"
+  "updated_at_utc": "2026-12-26T10:25:58+00:00"
  },
  "2026-12-30:G": {
   "buffer_id": "6b2ba4d897ccd0c07eebb595",
@@ -3673,7 +3673,7 @@
   "updated_at_utc": "2026-12-24T10:43:46+00:00"
  },
  "2026-12-31:C": {
-  "buffer_id": "6b2e46f8b153ef714d1ebc04",
+  "buffer_id": "6b2f9637b240e18b87e3e609",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b9e556ab55e9566d",
@@ -3683,7 +3683,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-25T10:35:36+00:00"
+  "updated_at_utc": "2026-12-26T10:25:59+00:00"
  },
  "2026-12-31:G": {
   "buffer_id": "6b2cf76719ced2050aabd820",
@@ -3825,15 +3825,17 @@
   "updated_at_utc": "2026-12-25T10:35:40+00:00"
  },
  "2027-01-01:C": {
-  "buffer_id": "6b2e46fd1190b2fe848b8615",
+  "buffer_id": "6b2f963820526577bbbc9ccb",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1e974eff8825e20d",
   "due_at_utc": "2027-01-01T12:00:00.000Z",
   "manifest": "data/manifests/2027-01-01-C.json",
   "post_id": "c30-ground-vs-steak",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-25T10:35:41+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-26T10:26:00+00:00"
  },
  "2027-01-01:G": {
   "buffer_id": "6b2e46ff2b0a871074c5200a",
@@ -3852,42 +3854,45 @@
  },
  "2027-01-01:S1": {
   "alt": "New Reel: Eggs and butter: down 15%",
-  "buffer_id": null,
+  "buffer_id": "6b2f96392b0a871074358080",
   "due_at_utc": "2027-01-01T12:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v28-2026-in-groceries",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/S1/story-reel-v28-2026-in-groceries.jpg",
-  "updated_at_utc": "2026-12-25T10:33:34+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-01/S1/story-reel-v28-2026-in-groceries.jpg",
+  "updated_at_utc": "2026-12-26T10:26:01+00:00"
  },
  "2027-01-01:S2": {
   "alt": "Tonight at 9 PM: What do you wish you could find locally in Austin?",
-  "buffer_id": null,
+  "buffer_id": "6b2f963a9150bd720aa29d7f",
   "due_at_utc": "2027-01-01T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:d10b-ask-find-locally",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/S2/story-teaser-d10b-ask-find-locally.jpg",
-  "updated_at_utc": "2026-12-25T10:33:34+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-01/S2/story-teaser-d10b-ask-find-locally.jpg",
+  "updated_at_utc": "2026-12-26T10:26:02+00:00"
  },
  "2027-01-01:S3": {
   "alt": "New post: What do you wish you could find locally in Austin?",
-  "buffer_id": null,
+  "buffer_id": "6b2f963a3b7750b7eaf12edf",
   "due_at_utc": "2027-01-02T03:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d10b-ask-find-locally",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/S3/story-new-d10b-ask-find-locally.jpg",
-  "updated_at_utc": "2026-12-25T10:33:34+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-01/S3/story-new-d10b-ask-find-locally.jpg",
+  "updated_at_utc": "2026-12-26T10:26:02+00:00"
  },
  "2027-01-01:V1": {
   "buffer_id": "6b2e47003b7750b7ea826133",
@@ -3955,5 +3960,152 @@
   "tiktok_due_utc": "2027-01-01T16:00:00.000Z",
   "tiktok_id": "6b2e46fe2b0a871074c52008",
   "updated_at_utc": "2026-12-25T10:35:42+00:00"
+ },
+ "2027-01-02:A": {
+  "buffer_id": "6b2f963b2b0a8710743580cb",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "86fa9b7e1d29759a",
+  "due_at_utc": "2027-01-03T02:00:00.000Z",
+  "manifest": "data/manifests/2027-01-02-A.json",
+  "post_id": "v29-countdown-cheapest-protein",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-02T23:00:00.000Z",
+  "tiktok_id": "6b2f963c1190b2fe84fbab0c",
+  "updated_at_utc": "2026-12-26T10:26:04+00:00"
+ },
+ "2027-01-02:B": {
+  "buffer_id": "6b2f963db240e18b87e3e8a0",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "81c8c28b41bc1c1d",
+  "due_at_utc": "2027-01-03T03:30:00.000Z",
+  "manifest": "data/manifests/2027-01-02-B.json",
+  "post_id": "f11-tiers-us-average-meat",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-03T03:30:00.000Z",
+  "tiktok_id": "6b2f963d73b72b98a4106ec6",
+  "updated_at_utc": "2026-12-26T10:26:05+00:00"
+ },
+ "2027-01-02:C": {
+  "buffer_id": "6b2f963e1190b2fe84fbad36",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "66a6f1dea8a6814e",
+  "due_at_utc": "2027-01-03T02:00:00.000Z",
+  "manifest": "data/manifests/2027-01-02-C.json",
+  "post_id": "c31-chicken-freezer-year",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-26T10:26:06+00:00"
+ },
+ "2027-01-02:G": {
+  "buffer_id": "6b2f963f2b0a8710743582fa",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "20ecdfbd8b0f9bb2",
+  "due_at_utc": "2027-01-02T23:00:00.000Z",
+  "manifest": "data/manifests/2027-01-02-G.json",
+  "post_id": "gr07-magnesium-zinc",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-02T21:30:00.000Z",
+  "tiktok_id": "6b2f963f6a8dfd2bf72b20a6",
+  "updated_at_utc": "2026-12-26T10:26:07+00:00"
+ },
+ "2027-01-02:S1": {
+  "alt": "New Reel: #1 is $1.70 a pound",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-03T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:v29-countdown-cheapest-protein",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/S1/story-reel-v29-countdown-cheapest-protein.jpg",
+  "updated_at_utc": "2026-12-26T10:23:52+00:00"
+ },
+ "2027-01-02:S2": {
+  "alt": "Tonight at 9:30 PM: Chicken: $1.70 or $4.02?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-02T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:f11-tiers-us-average-meat",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/S2/story-teaser-f11-tiers-us-average-meat.jpg",
+  "updated_at_utc": "2026-12-26T10:23:52+00:00"
+ },
+ "2027-01-02:S3": {
+  "alt": "New post: Chicken: $1.70 or $4.02?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-03T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:f11-tiers-us-average-meat",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/S3/story-new-f11-tiers-us-average-meat.jpg",
+  "updated_at_utc": "2026-12-26T10:23:52+00:00"
+ },
+ "2027-01-02:V1": {
+  "buffer_id": "6b2f96406a8dfd2bf72b2140",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "2ab5c5ae6d4b671e",
+  "due_at_utc": "2027-01-02T16:00:00.000Z",
+  "manifest": "data/manifests/2027-01-02-V1.json",
+  "post_id": "x26-freezer-quality",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-02T16:00:00.000Z",
+  "tiktok_id": "6b2f96402b0a871074358539",
+  "updated_at_utc": "2026-12-26T10:26:08+00:00"
+ },
+ "2027-01-02:V2": {
+  "buffer_id": "6b2f96429150bd720aa2a18a",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "ba02a7bafdb7e299",
+  "due_at_utc": "2027-01-02T20:00:00.000Z",
+  "manifest": "data/manifests/2027-01-02-V2.json",
+  "post_id": "x27-eggs-weeks",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-02T20:00:00.000Z",
+  "tiktok_id": "6b2f96429150bd720aa2a1c0",
+  "updated_at_utc": "2026-12-26T10:26:10+00:00"
+ },
+ "2027-01-02:V3": {
+  "buffer_id": "6b2f96436a8dfd2bf72b2164",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "5463dd1438643254",
+  "due_at_utc": "2027-01-02T18:00:00.000Z",
+  "manifest": "data/manifests/2027-01-02-V3.json",
+  "post_id": "x18-free-range",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-26T10:26:11+00:00"
+ },
+ "2027-01-02:V4": {
+  "buffer_id": "6b2f96443b7750b7eaf1340c",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "834a8d62b47ddc13",
+  "due_at_utc": "2027-01-02T14:30:00.000Z",
+  "manifest": "data/manifests/2027-01-02-V4.json",
+  "post_id": "x01-sell-by-store",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-26T10:26:12+00:00"
  }
 }

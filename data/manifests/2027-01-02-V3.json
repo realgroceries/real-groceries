@@ -1,0 +1,106 @@
+{
+ "key": "2027-01-02:V3",
+ "date": "2027-01-02",
+ "slot": "V3",
+ "post_id": "x18-free-range",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Free-range has no outdoor minimum",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Free-range has no outdoor minimum",
+  "say": "Free-range has no outdoor minimum"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Free-range has no outdoor minimum",
+   "say": "Free-range has no outdoor minimum"
+  },
+  {
+   "style": "myth",
+   "screen": "Free-range has no outdoor minimum",
+   "say": "Free-range has no outdoor minimum"
+  },
+  {
+   "style": "myth",
+   "screen": "Free-range has no outdoor minimum",
+   "say": "Free-range has no outdoor minimum"
+  }
+ ],
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nFree-range means outdoor access, but USDA sets no minimum for how much time or space.\n\nDid you think free-range meant a pasture?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: USDA AMS shell egg Q&A (ams.usda.gov/publications/qa-shell-eggs), USDA blog on cage-free and free-range, Certified Humane pasture-raised standard (certifiedhumane.org), USDA organic livestock requirements (ams.usda.gov). Checked Dec 2, 2026.",
+ "cta": "Did you think free-range meant a pasture?",
+ "beats": [
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "\"Free-range\" eggs?",
+   "big": "NO MINIMUM",
+   "after": "USDA sets no minimum time or space outside.",
+   "source": "USDA AMS, FSIS",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Want to know how much time outside? Ask the",
+   "big": "FARM",
+   "after": "The carton won't tell you.",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "freerange",
+   "text": "Free-range adds outdoor access; USDA sets no minimum",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+    },
+    {
+     "url": "https://www.usda.gov/media/blog/2016/09/13/usda-graded-cage-free-eggs-all-theyre-cracked-be",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "USDA blog: free-range hens have continuous access to the outdoors during the laying cycle"
+    },
+    {
+     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
+     "checked": "2026-12-02",
+     "kind": "standard",
+     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V3/x18-free-range.mp4"
+ ],
+ "due_at_utc": "2027-01-02T18:00:00.000Z",
+ "content_hash": "5463dd1438643254",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V3/x18-free-range.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V3/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
