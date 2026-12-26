@@ -4005,3 +4005,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-26T10:26:12+00:00,live,2027-01-02,V4,x01-sell-by-store,reel,label_breakdown,scheduled,6b2f96443b7750b7eaf1340c,2027-01-02T14:30:00.000Z,,"Sell-by dates are for the store, not your kitchen",834a8d62b47ddc13,
 2026-12-26T14:12:20+00:00,live,2026-12-26,S2,story-teaser:f08-tiers-farm-steak-beef-pork,,,published,6b29038618b726ae31c8ddba,,https://www.instagram.com/stories/realgroceries/4060689510752859307,,,
 2026-12-26T15:09:04+00:00,live,2026-12-26,V4,x02-best-if-used-by,,,published,6b2988f39fbd59a090a1a18a,,https://tiktok.com/@realgroceries/video/7723620167460113678,,,
+2026-12-26T16:09:17+00:00,live,2026-12-26,V1,x20-organic-porch,,,tiktok_published,6b265a5bd0c4ec9f2a52ae92,,https://tiktok.com/@realgroceries/video/7723644649390312718,,,
