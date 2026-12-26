@@ -3012,13 +3012,15 @@
   "content_hash": "3ba3116553dbe582",
   "due_at_utc": "2026-12-26T20:00:00.000Z",
   "manifest": "data/manifests/2026-12-26-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhbKz10vGsA/",
   "post_id": "x45-us-breakfast-166",
-  "state": "scheduled",
+  "sent_at": "2026-12-26T20:07:13.245Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-26T20:00:00.000Z",
   "tiktok_id": "6b29038418b726ae31c8ddac",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7723705910513732894",
-  "updated_at_utc": "2026-12-26T20:05:57+00:00"
+  "updated_at_utc": "2026-12-26T21:08:50+00:00"
  },
  "2026-12-26:V3": {
   "buffer_id": "6b2988f23b65396bbb8a71d2",
