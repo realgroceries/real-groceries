@@ -3834,3 +3834,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-26T00:07:19+00:00,live,2026-12-25,A,v24-eggs-down-beef-flat,,,tiktok_published,6b250b7056e670e556cdc107,,https://tiktok.com/@realgroceries/video/7723396599627484429,,,
 2026-12-26T01:39:30+00:00,live,2026-12-25,G,gr10-richardson-farm-prices,,,tiktok_published,6b29037c68c446cb9ac8ffa7,,https://tiktok.com/@realgroceries/video/7723419133479554318,,,
 2026-12-26T01:39:30+00:00,live,2026-12-25,G,gr10-richardson-farm-prices,,,published,6b29037b21e861b85b247d73,,https://www.instagram.com/p/DhZEno8kSpZ/,,,
+2026-12-26T03:19:52+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,,,tiktok_published,6b250b72528dc8e7684707ca,,https://tiktok.com/@realgroceries/video/7723442678804925727,,,
+2026-12-26T03:19:53+00:00,live,2026-12-25,B,v26-store-christmas-leftovers,,,published,6b250b7147b7af4606795256,,https://www.instagram.com/p/DhZWA32kb8G/,,,
+2026-12-26T03:19:53+00:00,live,2026-12-25,S3,story-new:v26-store-christmas-leftovers,,,published,6b265a57d0c4ec9f2a52a712,,https://www.instagram.com/stories/realgroceries/4060376364628744385,,,
