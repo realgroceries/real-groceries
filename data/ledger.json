@@ -3026,9 +3026,11 @@
   "content_hash": "834a8d62b47ddc13",
   "due_at_utc": "2026-12-26T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-26-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7723675641836506382",
   "post_id": "x01-sell-by-store",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T20:15:46+00:00"
+  "sent_at": "2026-12-26T18:07:06.866Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-26T19:17:21+00:00"
  },
  "2026-12-26:V4": {
   "buffer_id": "6b2988f39fbd59a090a1a18a",
