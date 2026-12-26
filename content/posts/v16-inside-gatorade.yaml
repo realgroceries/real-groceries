@@ -25,6 +25,7 @@ slides:
     size: 20 fl oz
     liquid: '#D8232A'
     cap: '#F47920'
+    photo: sports-drink-red
   items:
   - Water
   - Sugar
@@ -38,7 +39,7 @@ slides:
   - Glycerol ester of rosin
   - Red 40
   - Caramel color
-  source: Drawn bottle; ingredient photos are AI images. Layers follow label order (most first by weight) and are
+  source: Bottles and ingredient photos are AI images. Layers follow label order (most first by weight) and are
     equal size; the label gives no amounts.
 - type: text
   title: Water first, then two sugars
