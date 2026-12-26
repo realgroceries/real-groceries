@@ -4003,3 +4003,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-26T10:26:10+00:00,live,2027-01-02,V2,x27-eggs-weeks,,,tiktok_scheduled,6b2f96429150bd720aa2a1c0,2027-01-02T20:00:00.000Z,,,,
 2026-12-26T10:26:11+00:00,live,2027-01-02,V3,x18-free-range,reel,label_breakdown,scheduled,6b2f96436a8dfd2bf72b2164,2027-01-02T18:00:00.000Z,,Free-range has no outdoor minimum,5463dd1438643254,
 2026-12-26T10:26:12+00:00,live,2027-01-02,V4,x01-sell-by-store,reel,label_breakdown,scheduled,6b2f96443b7750b7eaf1340c,2027-01-02T14:30:00.000Z,,"Sell-by dates are for the store, not your kitchen",834a8d62b47ddc13,
+2026-12-26T14:12:20+00:00,live,2026-12-26,S2,story-teaser:f08-tiers-farm-steak-beef-pork,,,published,6b29038618b726ae31c8ddba,,https://www.instagram.com/stories/realgroceries/4060689510752859307,,,
