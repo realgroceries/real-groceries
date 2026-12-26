@@ -2995,13 +2995,15 @@
   "content_hash": "f4aa561a3f3d9600",
   "due_at_utc": "2026-12-26T16:00:00.000Z",
   "manifest": "data/manifests/2026-12-26-V1.json",
+  "permalink": "https://www.instagram.com/reel/Dhavshzy42d/",
   "post_id": "x20-organic-porch",
-  "state": "scheduled",
+  "sent_at": "2026-12-26T16:10:14.906Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-26T16:00:00.000Z",
   "tiktok_id": "6b265a5bd0c4ec9f2a52ae92",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7723644649390312718",
-  "updated_at_utc": "2026-12-26T16:09:17+00:00"
+  "updated_at_utc": "2026-12-26T17:10:14+00:00"
  },
  "2026-12-26:V2": {
   "buffer_id": "6b2903832d2c746c58d030f0",
