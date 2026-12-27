@@ -2938,13 +2938,15 @@
   "content_hash": "14a7c1afeac9120e",
   "due_at_utc": "2026-12-26T23:00:00.000Z",
   "manifest": "data/manifests/2026-12-26-G.json",
+  "permalink": "https://www.instagram.com/p/DhbfwV7FIT8/",
   "post_id": "gr11-farm-vs-us-average",
-  "state": "scheduled",
+  "sent_at": "2026-12-26T23:08:15.501Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-26T21:30:00.000Z",
   "tiktok_id": "6b29038368c446cb9ac8ffbe",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7723728248982572301",
-  "updated_at_utc": "2026-12-26T22:08:50+00:00"
+  "updated_at_utc": "2026-12-27T00:03:33+00:00"
  },
  "2026-12-26:S1": {
   "alt": "New Reel: Brown isn't healthier",
