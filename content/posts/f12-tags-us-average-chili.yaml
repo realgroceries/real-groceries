@@ -30,7 +30,7 @@ items:
 - short: 1 lb dried beans
   cost: $1.62
   name: Dried beans, $1.62 a pound
-  photo_query: dried pinto beans
+  gen: dried-pinto-beans
   say: A pound of dried beans, a dollar sixty-two.
 - short: 1 lb tomatoes
   cost: $2.53
@@ -40,7 +40,7 @@ items:
 - short: 4 oz cheddar
   cost: $1.45
   name: Cheddar, $5.78 a pound
-  photo_query: cheddar cheese block
+  gen: cheddar-block
   say: And four ounces of cheddar... a dollar forty-five.
 plate_query: bowl of chili
 plate_line: Chili for four

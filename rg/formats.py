@@ -371,11 +371,17 @@ def slide_tiers(spec, idx, n, post) -> Image.Image:
     col_w, gap = 312, 22
     x0 = (SW - 3 * col_w - 2 * gap) // 2
     heads = spec.get("heads", ["BUDGET", "MIDDLE", "SPLURGE"])
+    ai_cols = 0
     for i, col in enumerate(spec["columns"][:3]):
         x = x0 + i * (col_w + gap)
         d.text((x + col_w / 2, 205), heads[i], font=font("black", 50), fill=tomato if i == 0 else ink, anchor="mm")
-        ph = _photo(col.get("photo_query") or spec.get("photo_query"), (col_w, 520), f"{post['id']}-{idx}-{i}",
-                    col.get("photo_id"))
+        gp = gen_photo_path(post, col["gen"]) if col.get("gen") else None
+        if gp:  # an AI food photo from content/gen/library/<name>.jpg; the slide is then labelled "AI images"
+            ph = render._cover(Image.open(gp).convert("RGB"), (col_w, 520))
+            ai_cols += 1
+        else:
+            ph = _photo(col.get("photo_query") or spec.get("photo_query"), (col_w, 520), f"{post['id']}-{idx}-{i}",
+                        col.get("photo_id"))
         tile = _rounded(ph if ph is not None else new_canvas((col_w, 520), "sage"), 28)
         img.paste(tile, (x, 250), tile)
         d = ImageDraw.Draw(img)
@@ -396,6 +402,8 @@ def slide_tiers(spec, idx, n, post) -> Image.Image:
         d.text((SW / 2, 1229), spec["takeaway"], font=font("bold", 34), fill=hexrgb(PALETTE["cream"]), anchor="mm")
     d.text((60, 1300), post.get("source", ""), font=font("medium", 24), fill=ink)
     pg = f"{idx} / {n}"
+    if ai_cols:  # label AI photos next to the page number, clear of the headings
+        pg = ("AI images" if ai_cols == len(spec["columns"][:3]) else "Stock + AI images") + "   " + pg
     d.text((SW - 60 - d.textlength(pg, font=font("semi", 26)), 1298), pg, font=font("semi", 26), fill=ink)
     return img
 

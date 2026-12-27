@@ -27,11 +27,11 @@ slides:
   title: Produce
   photo_query: fresh produce
   columns:
-  - photo_query: bananas bunch
+  - gen: bananas-bunch
     price: $0.65
     unit: per lb
     name: Bananas (Nov)
-  - photo_query: navel oranges
+  - gen: navel-oranges
     price: $1.72
     unit: per lb
     name: Navel oranges (Sep, latest)
@@ -44,11 +44,11 @@ slides:
   title: Protein
   photo_query: protein foods
   columns:
-  - photo_query: dried pinto beans
+  - gen: dried-pinto-beans
     price: $1.62
     unit: per lb
     name: Dried beans (Nov)
-  - photo_query: cheddar cheese block
+  - gen: cheddar-block
     price: $5.78
     unit: per lb
     name: Cheddar cheese (Nov)
