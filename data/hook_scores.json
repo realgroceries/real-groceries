@@ -1,36 +1,41 @@
 {
  "reel": {
   "number": {
-   "posts": 4,
+   "posts": 5,
    "wins": 3,
-   "median_ratio": 9.3
+   "median_ratio": 2.0
   },
   "question": {
    "posts": 2,
    "wins": 1,
-   "median_ratio": 1.2000000000000002
+   "median_ratio": 0.8
   },
   "myth": {
-   "posts": 7,
-   "wins": 2,
-   "median_ratio": 0.8
+   "posts": 19,
+   "wins": 9,
+   "median_ratio": 0.9333333333333333
   }
  },
  "carousel": {
   "question": {
-   "posts": 3,
+   "posts": 4,
    "wins": 2,
-   "median_ratio": 1.5
+   "median_ratio": 2.0
   },
   "number": {
-   "posts": 3,
-   "wins": 1,
-   "median_ratio": 0.75
+   "posts": 7,
+   "wins": 3,
+   "median_ratio": 1.0
   },
   "local": {
+   "posts": 2,
+   "wins": 1,
+   "median_ratio": 1.5
+  },
+  "myth": {
    "posts": 1,
    "wins": 0,
-   "median_ratio": 1.0
+   "median_ratio": 0.5
   }
  }
 }
