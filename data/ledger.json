@@ -3207,9 +3207,11 @@
   "content_hash": "0a27b703e321f93e",
   "due_at_utc": "2026-12-27T19:00:00.000Z",
   "manifest": "data/manifests/2026-12-27-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7724061955022966030",
   "post_id": "x06-fresh-chicken",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T20:15:53+00:00"
+  "sent_at": "2026-12-27T19:06:33.452Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-27T19:17:17+00:00"
  },
  "2026-12-27:V4": {
   "buffer_id": "6b2988fa863ca9cf1dde631f",
