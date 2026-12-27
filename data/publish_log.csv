@@ -4016,3 +4016,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-27T02:24:02+00:00,live,2026-12-26,A,d12a-brown-vs-white,,,published,6b265a5787352906be17a082,,https://www.instagram.com/reel/Dhbz4fnBvka/,,,
 2026-12-27T02:24:02+00:00,live,2026-12-26,C,c24-reheat-165-gravy,,,published,6b2f9630b240e18b87e3e3df,,https://tiktok.com/@realgroceries/video/7723797903315111181,,,
 2026-12-27T02:24:02+00:00,live,2026-12-26,S1,story-reel:d12a-brown-vs-white,,,published,6b27abfc8853afb10b23cea9,,https://www.instagram.com/stories/realgroceries/4061075974745346367,,,
+2026-12-27T04:28:59+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,,,tiktok_published,6b290381e68c80fa912e8e70,,https://tiktok.com/@realgroceries/video/7723821123095334158,,,
+2026-12-27T04:28:59+00:00,live,2026-12-26,B,f08-tiers-farm-steak-beef-pork,,,published,6b2903802d2c746c58d030de,,https://www.instagram.com/p/Dhb-AC-kRih/,,,
+2026-12-27T04:28:59+00:00,live,2026-12-26,S3,story-new:f08-tiers-farm-steak-beef-pork,,,published,6b29038768c446cb9ac8ffcb,,https://www.instagram.com/stories/realgroceries/4061116271655233589,,,
