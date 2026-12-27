@@ -135,19 +135,23 @@ Don't create or change scheduled tasks.
 
 ## Format bank
 
-Ranked Dec 4, 2026, re-ranked Dec 13 and Dec 20, 2026 by the trend scout (research doc https://claude.ai/artifact/Ay9inMZgQEyeDr12ceQHid). The trend scout re-ranks it.
+Ranked Dec 4, 2026, re-ranked Dec 13, Dec 20 and Dec 27, 2026 by the trend scout (research doc https://claude.ai/artifact/Ay9inMZgQEyeDr12ceQHid). The trend scout re-ranks it.
 
-1. Same cart at 3 Austin stores (receipt reveal; holiday dinner and New Year's lucky plate variants)
-2. One-item price surprise (one product, 3 to 4 Austin stores; "paying full price" text variant; added Dec 13, 2026)
-3. Countdown, best for last (5 items ranked ascending by price per lb or protein per $, #1 held to the end; added Dec 20, 2026)
-4. Plate first, then the tags (1 to 2 s plated dish with total, then each ingredient's price; added Dec 20, 2026)
-5. Cost-per-serving tier list (protein)
-6. Then vs now receipt (BLS average prices then vs our store check now; added Dec 13, 2026)
-7. Label comparison carousel (store brand vs name brand: price, unit price, ingredients)
-8. Grocery Wrapped stat carousel or 2026 recap Reel (through Jan 2 only)
-9. Named weekly series "Austin $10 dinner" (fixed title card, week number; added Dec 20, 2026)
-10. Decode the code (milk plant code, USDA EST number, egg plant number)
-11. Myth vs fact carousel (myth hooks 0.8x median IG reach as of Dec 20, 2026; label-myth clips weak on TikTok)
-12. "wtf is ..." grocery-confusion explainer (lagging: short watch time)
-13. Austin food gift list (December only; retire after Dec 24, 2026)
-14. Guess the price (LOSING as of Dec 13, 2026: v05 and v20 both under 3 s watch; keep out of rotation)
+1. Same cart at 3 Austin stores (receipt reveal; needs store prices checked within 7 days)
+2. Price mover, one number (BLS average then vs now, one or two items; was "Then vs now receipt"; eggs versions lead both apps as of Dec 27, 2026)
+3. One-item price surprise (one product, 3 to 4 Austin stores; "paying full price" text variant; added Dec 13, 2026)
+4. Grocery spend ladder, "which one are you?" (USDA food plan costs by household; added Dec 27, 2026)
+5. Countdown, best for last (5 items ranked by price per lb, serving or protein per $; never name #1 in the hook; added Dec 20, 2026)
+6. Cost-per-serving tier list (protein)
+7. "Skip this, buy that" list (4 to 5 swaps with unit prices at one store; added Dec 27, 2026)
+8. Label comparison carousel (store brand vs name brand: price, unit price, ingredients)
+9. Plate first, then the tags (added Dec 20, 2026; mixed: f05 held 8.7 s on IG, f07 held 1.5 s)
+10. Five-second fridge chart (one dense chart, looped; added Dec 27, 2026)
+11. Named weekly series "Austin $10 dinner" (fixed title card, week number; added Dec 20, 2026; untested, needs store prices)
+12. Grocery Wrapped stat carousel or 2026 recap Reel (through Jan 2 only)
+13. Decode the code (milk plant code, USDA EST number, egg plant number)
+14. Myth vs fact carousel (myth hooks 0.93x median IG reach as of Dec 27, 2026; label-myth clips weak on TikTok)
+15. "wtf is ..." grocery-confusion explainer (lagging: short watch time)
+16. Guess the price (LOSING as of Dec 13, 2026: v05 and v20 both under 3 s watch; keep out of rotation)
+
+Retired: Austin food gift list (December only; bring back next December).
