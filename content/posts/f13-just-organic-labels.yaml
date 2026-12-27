@@ -1,0 +1,84 @@
+id: f13-just-organic-labels
+day: 36
+slot: A
+format: reel
+style: just
+series: label_breakdown
+cta_keyword: GUIDE
+topic: 'Label Reel: "100% organic", "organic" and "made with organic" (USDA AMS)'
+hooks:
+- style: myth
+  say: '"Organic" on the label? It can be 95%.'
+  screen: Organic can mean 95%
+- style: question
+  say: '"Made with organic"... is that organic?'
+  screen: '"Made with organic" = organic?'
+- style: number
+  say: Three organic labels, three different percentages.
+  screen: 3 organic labels, 3 numbers
+chosen_hook: 0
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"100% organic"?'
+  big: 100%
+  after: Every ingredient, not counting salt and water.
+  source: USDA AMS organic labeling
+  secs: 3.2
+  say: '"One hundred percent organic"? Every ingredient. Except salt and water.'
+- photo_query: eggs carton
+  photo_id: 379406
+  small: Just "organic"?
+  big: 95%
+  after: At least 95% organic ingredients.
+  source: USDA AMS organic labeling
+  secs: 3.0
+  say: Just "organic"? At least ninety-five percent.
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"Made with organic"?'
+  big: 70%
+  after: At least 70%. No USDA seal allowed.
+  source: USDA AMS organic labeling
+  secs: 3.2
+  say: '"Made with organic"? Seventy percent. And it can''t use the USDA seal.'
+- bg: field
+  small: 'Look for the seal:'
+  big: 95%+
+  after: Only the top two labels can show it.
+  wordmark: true
+  secs: 3.2
+  say: So the seal? Only shows up on the top two.
+caption: 'USDA AMS organic labels:
+
+
+  100% organic: every ingredient organic (salt and water don''t count)
+
+  Organic: at least 95% organic ingredients
+
+  Made with organic ___: at least 70%, and no USDA organic seal anywhere on the package
+
+
+  Only the first two can carry the USDA organic seal.'
+cta: Did you know organic could mean 95%?
+first_comment: 'Source: USDA AMS, Labeling Organic Products (ams.usda.gov), read Dec 27, 2026.'
+claims:
+- id: organic
+  text: 100% organic, organic (95%+), made with organic (70%+, no seal)
+  type: definition
+  sources:
+  - url: https://www.ams.usda.gov/rules-regulations/organic/labeling
+    checked: '2026-12-27'
+    kind: standard
+    evidence: 'USDA AMS organic labeling (read 2026-12-27): ''100 percent organic'' = 100% organic ingredients (excluding
+      salt and water); ''organic'' = at least 95% organic ingredients; both may show the USDA organic seal. ''Made
+      with organic ___'' = at least 70% organic ingredients; must not show the USDA seal anywhere. Under 70%: may
+      list organic ingredients but no seal and no ''organic'' on the main panel.'
+series_label: LABEL BREAKDOWN
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

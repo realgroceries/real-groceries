@@ -1,0 +1,105 @@
+id: f12-tags-us-average-chili
+day: 34
+slot: A
+format: reel
+style: tags
+series: smart_tip
+series_label: 2027 BUDGET
+cta_keyword: GUIDE
+topic: 'Price-tag Reel: chili for four at US average prices, November 2026 ($12.36, BLS)'
+hooks:
+- style: number
+  say: 'Chili for four at America''s average prices: $12.36.'
+  screen: 'Chili for 4: $12.36'
+- style: question
+  say: What does a pot of chili cost at average US prices?
+  screen: What does chili cost?
+- style: myth
+  say: Tomatoes went up 38%. Chili still costs about $3 a bowl.
+  screen: 'Chili: about $3 a bowl'
+chosen_hook: 0
+header: Chili at US prices
+subheader: BLS averages, November 2026
+items:
+- short: 1 lb ground beef
+  cost: $6.76
+  name: Ground beef, 100% beef, $6.76 a pound
+  photo_query: raw ground beef
+  photo_id: 783564
+  say: A pound of ground beef... six seventy-six.
+- short: 1 lb dried beans
+  cost: $1.62
+  name: Dried beans, $1.62 a pound
+  photo_query: dried pinto beans
+  say: A pound of dried beans, a dollar sixty-two.
+- short: 1 lb tomatoes
+  cost: $2.53
+  name: Field-grown tomatoes, $2.53 a pound
+  photo_query: fresh tomatoes
+  say: A pound of tomatoes, two fifty-three.
+- short: 4 oz cheddar
+  cost: $1.45
+  name: Cheddar, $5.78 a pound
+  photo_query: cheddar cheese block
+  say: And four ounces of cheddar... a dollar forty-five.
+plate_query: bowl of chili
+plate_line: Chili for four
+total: $12.36
+total_sub: $3.09 a bowl, at US average prices
+question: What does yours cost?
+source: BLS average prices, US city average, Nov 2026 (FRED). National averages, not Austin shelf prices.
+say_intro: Here's a pot of chili for four at America's average grocery prices...
+say_plate: Twelve thirty-six. About three bucks a bowl. What does yours cost?
+caption: '1 lb ground beef $6.76 + 1 lb dried beans $1.62 + 1 lb tomatoes $2.53 + 4 oz cheddar $1.45 = $12.36 for
+  four, $3.09 a bowl.
+
+
+  BLS US city average prices for November 2026: ground beef $6.76/lb, dried beans $1.62/lb, field-grown tomatoes
+  $2.53/lb, cheddar $5.78/lb. Spices and onions not included. National averages, not Austin shelf prices.'
+cta: What goes in your chili?
+first_comment: 'Source: BLS average price data via FRED (APU0000703112, APU0000714233, APU0000712311, APU0000710212),
+  read Dec 27, 2026.'
+claims:
+- id: beef
+  text: US average ground beef $6.761/lb, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000703112.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, ground beef, 100% beef, per lb, US city average (read 2026-12-27): Dec
+      2025 6.687; Nov 2026 6.761'
+- id: beans
+  text: US average dried beans $1.615/lb, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000714233.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec
+      2025 1.689; Nov 2026 1.615'
+- id: tomatoes
+  text: US average tomatoes $2.532/lb, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712311.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec
+      2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532'
+- id: cheddar
+  text: US average cheddar $5.783/lb, Nov 2026
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000710212.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, cheddar cheese, natural, per lb, US city average (read 2026-12-27): Dec
+      2025 5.789; Nov 2026 5.783'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

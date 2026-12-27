@@ -1,0 +1,34 @@
+id: x61-frozen-leftovers
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Frozen leftovers don't go bad
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c39-frozen-leftovers-safe
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Frozen leftovers don't go bad
+beats:
+- gen: holiday-ham-dinner
+  small: 'Leftovers in the freezer, best within:'
+  big: 3-4 MONTHS
+  after: For flavor and moisture.
+  source: USDA FSIS leftovers guide
+  secs: 3.4
+- gen: holiday-ham-dinner
+  small: After that, USDA says they're
+  big: STILL SAFE
+  after: Just drier.
+  source: USDA FSIS leftovers guide
+  secs: 3.4
+caption: 'USDA FSIS: leftovers keep 3 to 4 months frozen for best quality; frozen leftovers are safe indefinitely
+  but lose moisture and flavor.'
+cta: What's the oldest thing in your freezer?
+avoid_near:
+- c39-frozen-leftovers-safe
+- x26-freezer-quality

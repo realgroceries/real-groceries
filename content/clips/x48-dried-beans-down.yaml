@@ -1,0 +1,35 @@
+id: x48-dried-beans-down
+format: reel
+style: just
+series: better_swaps
+series_label: BETTER SWAPS
+topic: Dried beans got cheaper
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v35-potatoes-up-beans-down
+claim_ids:
+- beans
+hook:
+  style: myth
+  screen: Dried beans got cheaper
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Dried beans per lb, US average:'
+  big: $1.62
+  after: Nov 2026. Down from $1.69.
+  source: BLS average prices
+  secs: 3.6
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: 'Ground beef per lb, same month:'
+  big: $6.76
+  after: Beans cost about a quarter.
+  source: BLS average prices
+  secs: 3.4
+caption: 'BLS average prices, Nov 2026: dried beans $1.62 a pound (from $1.69 in Dec 2025); ground beef $6.76.'
+cta: Beans in your chili or all beef?
+avoid_near:
+- v35-potatoes-up-beans-down
+- f14-tiers-us-average-produce-protein

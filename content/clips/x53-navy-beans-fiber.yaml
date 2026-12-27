@@ -1,0 +1,35 @@
+id: x53-navy-beans-fiber
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'Navy beans: 9.6 grams of fiber in half a cup'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v34-fiber-countdown
+claim_ids:
+- fiber
+hook:
+  style: myth
+  screen: 'Navy beans: 9.6 grams of fiber in half a cup'
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Navy beans, 1/2 cup cooked:'
+  big: 9.6 g
+  after: Of fiber.
+  source: DietaryGuidelines.gov fiber table
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Lentils, 1/2 cup cooked:'
+  big: 7.8 g
+  after: 'Black beans: 7.5 g.'
+  source: DietaryGuidelines.gov fiber table
+  secs: 3.4
+caption: 'DietaryGuidelines.gov fiber table: navy beans 9.6 g per 1/2 cup cooked, lentils 7.8 g, black beans 7.5
+  g.'
+cta: Beans or lentils this week?
+avoid_near:
+- v34-fiber-countdown

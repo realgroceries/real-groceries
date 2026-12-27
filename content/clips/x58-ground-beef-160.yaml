@@ -1,0 +1,34 @@
+id: x58-ground-beef-160
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Ground beef needs 160°F
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c34-ground-beef-160
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Ground beef needs 160°F
+beats:
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: 'Ground beef or pork:'
+  big: 160°F
+  after: Check with a thermometer.
+  source: FoodSafety.gov safe temperature chart
+  secs: 3.4
+- photo_query: raw pork chops
+  photo_id: 6961797
+  small: 'Steaks, chops and roasts:'
+  big: 145°F
+  after: Then rest 3 minutes.
+  source: FoodSafety.gov safe temperature chart
+  secs: 3.4
+caption: 'FoodSafety.gov: ground beef and pork 160°F; steaks, chops and roasts 145°F with a 3-minute rest.'
+cta: Do you use a thermometer?
+avoid_near:
+- c34-ground-beef-160

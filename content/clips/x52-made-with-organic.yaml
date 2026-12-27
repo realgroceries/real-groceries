@@ -1,0 +1,36 @@
+id: x52-made-with-organic
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: '"Made with organic" can''t use the USDA seal'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- f13-just-organic-labels
+claim_ids:
+- organic
+hook:
+  style: myth
+  screen: '"Made with organic" can''t use the USDA seal'
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: '"Made with organic"?'
+  big: 70%
+  after: At least 70% organic ingredients.
+  source: USDA AMS organic labeling
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: The USDA organic seal?
+  big: NOT ALLOWED
+  after: Only 95% and up can use it.
+  source: USDA AMS organic labeling
+  secs: 3.4
+caption: 'USDA AMS: ''made with organic'' products need at least 70% organic ingredients and can''t show the USDA
+  organic seal.'
+cta: Do you look for the seal?
+avoid_near:
+- f13-just-organic-labels
+- v39-organic-label-myths

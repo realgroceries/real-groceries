@@ -1,0 +1,59 @@
+id: c35-poultry-165
+day: 35
+slot: C
+format: reel
+series: smart_tip
+topic: 'All chicken and turkey: 165°F'
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Every kind of chicken: 165°F.'
+  screen: 'All poultry: 165°F'
+- style: question
+  say: Does chicken breast and chicken thigh need the same temp?
+  screen: Breast vs thigh temp?
+- style: myth
+  say: Ground chicken isn't 160°F like ground beef.
+  screen: 'Ground chicken: 165°F'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: 'All chicken and turkey: 165°F'
+- visual: fact
+  kicker: Whole bird or pieces
+  screen: 165°F
+  say: All poultry is done at one sixty-five.
+- visual: fact
+  kicker: Ground chicken or turkey
+  screen: 165°F too
+  say: Ground chicken too. Not one sixty.
+- visual: fact
+  kicker: Leftovers
+  screen: 165°F
+  say: And reheat leftovers to one sixty-five.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: all poultry, including ground poultry, 165°F; leftovers 165°F.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.'
+claims:
+- id: fs
+  text: All poultry 165F
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures
+    checked: '2026-12-27'
+    kind: standard
+    evidence: 'Safe minimum internal temperatures (read 2026-12-27): ground beef and pork 160°F; beef, pork, veal,
+      lamb steaks, chops, roasts 145°F with a 3-minute rest; all poultry 165°F; egg dishes 160°F; leftovers and
+      casseroles 165°F; fish 145°F.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

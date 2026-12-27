@@ -1,0 +1,35 @@
+id: x46-tomatoes-up-38
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Tomatoes went up 38% in a year
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v33-tomatoes-up-38
+claim_ids:
+- tomatoes
+hook:
+  style: myth
+  screen: Tomatoes went up 38% in a year
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Tomatoes per lb, US average, Dec 2025:'
+  big: $1.84
+  after: 'Nov 2026: $2.53.'
+  source: BLS average prices
+  secs: 3.6
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: That's
+  big: UP 38%
+  after: The biggest jump we track.
+  source: BLS average prices
+  secs: 3.2
+caption: 'BLS average prices: field-grown tomatoes went from $1.84 a pound (Dec 2025) to $2.53 (Nov 2026).'
+cta: Did you notice tomatoes?
+avoid_near:
+- v33-tomatoes-up-38
+- v38-staples-up-down

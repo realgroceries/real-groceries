@@ -1,0 +1,36 @@
+id: x51-organic-95
+format: reel
+style: just
+series: label_breakdown
+series_label: LABEL BREAKDOWN
+topic: '"Organic" can mean 95%'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- f13-just-organic-labels
+claim_ids:
+- organic
+hook:
+  style: myth
+  screen: '"Organic" can mean 95%'
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: Just "organic" on the label?
+  big: 95%
+  after: At least 95% organic ingredients.
+  source: USDA AMS organic labeling
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: Only "100% organic" means
+  big: EVERY INGREDIENT
+  after: Salt and water don't count.
+  source: USDA AMS organic labeling
+  secs: 3.4
+caption: 'USDA AMS: ''organic'' means at least 95% organic ingredients; ''100% organic'' means every ingredient,
+  excluding salt and water.'
+cta: Did you know organic could mean 95%?
+avoid_near:
+- f13-just-organic-labels
+- v39-organic-label-myths

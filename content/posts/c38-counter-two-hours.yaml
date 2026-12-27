@@ -1,0 +1,61 @@
+id: c38-counter-two-hours
+day: 38
+slot: C
+format: reel
+series: smart_tip
+topic: The 2-hour rule for leftovers
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 2 hours on the counter. That's it.
+  screen: 2 hours max
+- style: question
+  say: Left dinner out overnight?
+  screen: Out overnight?
+- style: warning
+  say: Above 90°F, it's only 1 hour.
+  screen: 'Hot day: 1 hour'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: The 2-hour rule for leftovers
+- visual: fact
+  kicker: Room temp
+  screen: 2 hours
+  say: Refrigerate leftovers within two hours.
+- visual: fact
+  kicker: Above 90°F
+  screen: 1 hour
+  say: If it's over ninety, one hour.
+- visual: fact
+  kicker: Past that
+  screen: Toss it
+  say: Past that? Toss it.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'USDA FSIS: refrigerate leftovers within 2 hours; discard perishable food left out more than 2 hours, or
+  1 hour above 90°F.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.'
+claims:
+- id: fs
+  text: Two-hour rule
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+    checked: '2026-12-27'
+    kind: standard
+    evidence: 'FSIS Leftovers and Food Safety (read 2026-12-27): refrigerate leftovers within 2 hours; discard perishables
+      left out more than 2 hours, or 1 hour above 90°F; leftovers keep 3 to 4 days in the fridge or 3 to 4 months
+      frozen; frozen leftovers are safe indefinitely but lose moisture and flavor; reheat to 165°F; bring sauces,
+      soups and gravies to a rolling boil.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

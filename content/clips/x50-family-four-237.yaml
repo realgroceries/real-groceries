@@ -1,0 +1,33 @@
+id: x50-family-four-237
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'USDA''s thrifty plan for a family of four: $237 a week'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v32-grocery-budget-ladder
+claim_ids:
+- plans
+hook:
+  style: myth
+  screen: 'USDA''s thrifty plan for a family of four: $237 a week'
+beats:
+- gen: three-plates-spread
+  small: 'USDA thrifty plan, family of four, a week:'
+  big: $237
+  after: Two adults, kids 6 to 11.
+  source: USDA Cost of Food, Nov 2026
+  secs: 3.6
+- gen: three-plates-spread
+  small: That's a month of
+  big: $1,028
+  after: November 2026 figures.
+  source: USDA Cost of Food, Nov 2026
+  secs: 3.2
+caption: 'USDA Cost of Food, November 2026: the thrifty plan for a reference family of four (two adults 20 to 50,
+  kids 6 to 8 and 9 to 11) costs $237.10 a week, $1,027.60 a month.'
+cta: What does your family spend?
+avoid_near:
+- v32-grocery-budget-ladder

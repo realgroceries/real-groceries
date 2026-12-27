@@ -1,0 +1,35 @@
+id: x47-potatoes-up-13
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Potatoes went up 13%
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v35-potatoes-up-beans-down
+claim_ids:
+- potatoes
+hook:
+  style: myth
+  screen: Potatoes went up 13%
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'White potatoes per lb, US average, Dec 2025:'
+  big: 85¢
+  after: 'Nov 2026: 96¢.'
+  source: BLS average prices
+  secs: 3.6
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: That's
+  big: UP 13%
+  after: Still under $1 a pound.
+  source: BLS average prices
+  secs: 3.2
+caption: 'BLS average prices: white potatoes went from $0.85 a pound (Dec 2025) to $0.96 (Nov 2026).'
+cta: Potatoes still your cheap staple?
+avoid_near:
+- v35-potatoes-up-beans-down
+- v38-staples-up-down

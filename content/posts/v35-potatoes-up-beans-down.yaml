@@ -1,0 +1,80 @@
+id: v35-potatoes-up-beans-down
+day: 38
+slot: A
+format: reel
+series: smart_tip
+series_label: 2027 BUDGET
+topic: Potatoes rose 13% in a year while dried beans fell 4% (BLS averages)
+hooks:
+- style: number
+  say: Potatoes went up 13%. Dried beans got cheaper.
+  screen: 'Potatoes: up 13%'
+- style: question
+  say: Which pantry staple got cheaper this year?
+  screen: What got cheaper?
+- style: myth
+  say: The cheapest staples didn't all go up.
+  screen: Not every staple went up
+chosen_hook: 0
+beats:
+- visual: bars
+  screen: Potatoes, a pound
+  data:
+  - label: Dec 2025
+    value: 0.85
+  - label: Nov 2026
+    value: 0.96
+    hi: true
+  source: BLS average price, potatoes, white, US city average (FRED)
+  say: Potatoes went up thirteen percent. Eighty-five cents a pound... now ninety-six.
+- visual: bars
+  screen: Dried beans, a pound
+  data:
+  - label: Dec 2025
+    value: 1.69
+  - label: Nov 2026
+    value: 1.62
+    hi: true
+  source: BLS average price, beans, dried, US city average (FRED)
+  say: Dried beans? Down four. A sixty-nine to a sixty-two.
+- visual: cta
+  screen: Potatoes or beans this week?
+  sub: National averages, BLS
+  say: So... potatoes or beans this week?
+caption: 'US average prices from the Bureau of Labor Statistics:
+
+
+  White potatoes: $0.85/lb (Dec 2025) to $0.96/lb (Nov 2026), up 13%
+
+  Dried beans: $1.69 to $1.62 a pound, down 4%
+
+
+  National averages, not Austin shelf prices.'
+cta: Which staple got pricier at your store?
+first_comment: 'Source: BLS average price data via FRED (APU0000712112, APU0000714233), read Dec 27, 2026.'
+claims:
+- id: potatoes
+  text: Potatoes $0.847 to $0.957/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712112.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, potatoes, white, per lb, US city average (read 2026-12-27): Dec 2025
+      0.847; Nov 2026 0.957'
+- id: beans
+  text: Dried beans $1.689 to $1.615/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000714233.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec
+      2025 1.689; Nov 2026 1.615'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

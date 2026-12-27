@@ -388,11 +388,16 @@ def main():
     #     photo posts); captions keep 5 hashtags; the TikTok-only slot C never burns evergreen posts;
     #     cancelling removes both.
     from rg.publisher import tiktok_caption
-    fb3, d_tt = FakeBuffer(), dt.date(2027, 1, 9)  # calendar day 33 (test start Dec 8): A and B, no written slot-C post
+    fb3, d_tt = FakeBuffer(), dt.date(2027, 1, 9)  # calendar day 33 (test start Dec 8): written A and B; its C post is hidden below
     cfg_tt = dict(cfg, buffer_tiktok_channel_id="tt-channel", tiktok_extra_slot=True)
     ever_before = len(ledger.Ledger(False).used_post_ids())
-    pipeline.prepare(cfg_tt, d_tt, False, ENGINE, today=dt.date(2026, 12, 8))
-    pipeline.schedule(cfg_tt, d_tt, False, fb3)
+    real_for_slot = posts.for_slot  # hide any written C post so the day stands for "no written slot-C post"
+    posts.for_slot = lambda day, slot: None if slot == "C" else real_for_slot(day, slot)
+    try:
+        pipeline.prepare(cfg_tt, d_tt, False, ENGINE, today=dt.date(2026, 12, 8))
+        pipeline.schedule(cfg_tt, d_tt, False, fb3)
+    finally:
+        posts.for_slot = real_for_slot
     lg = ledger.Ledger(False)
     day = {k: e for k, e in lg.entries.items() if k.startswith(str(d_tt)) and e.get("state") == "scheduled"}
     tt_posts = [fb3.queue[e["tiktok_id"]] for e in day.values() if e.get("tiktok_id") in fb3.queue]

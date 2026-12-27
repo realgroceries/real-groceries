@@ -1,0 +1,33 @@
+id: x49-thrifty-vs-liberal
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'USDA''s grocery budgets for two: $146 to $234'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v32-grocery-budget-ladder
+claim_ids:
+- plans
+hook:
+  style: myth
+  screen: 'USDA''s grocery budgets for two: $146 to $234'
+beats:
+- gen: three-plates-spread
+  small: 'USDA thrifty plan, two adults, a week:'
+  big: $146
+  after: 'Low-cost: $152.'
+  source: USDA Cost of Food, Nov 2026
+  secs: 3.6
+- gen: three-plates-spread
+  small: 'Liberal plan, same two adults:'
+  big: $234
+  after: 'Moderate: $188.'
+  source: USDA Cost of Food, Nov 2026
+  secs: 3.4
+caption: 'USDA Cost of Food, November 2026, two adults 20 to 50 with the +10% two-person adjustment: thrifty about
+  $146 a week, low-cost $152, moderate $188, liberal $234.'
+cta: Which budget are you?
+avoid_near:
+- v32-grocery-budget-ladder

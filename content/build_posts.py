@@ -3630,6 +3630,478 @@ for _p in POSTS:
         _p["day"] = _MOVES27[_p["id"]]
 
 
+# =========================================================== WEEKLY RUN DEC 27 (Sunday content run)
+# The device browser was offline a third Sunday: no store-site prices, and farm prices read today would be over 7 days
+# old by Jan 4-10. Tags/tiers use BLS national averages via FRED (labelled national, not Austin shelf prices).
+# Trend picks used: grocery spend ladder (USDA food plans), one mover one number (tomatoes), fiber countdown best last.
+D27 = "2026-12-27"
+
+
+def fred27(series, title, values):
+    return src("https://fred.stlouisfed.org/data/" + series + ".txt", "government_data",
+               "BLS average price via FRED, " + title + ", US city average (read " + D27 + "): " + values, D27)
+
+
+B27 = {
+    "tomatoes": fred27("APU0000712311", "tomatoes, field grown, per lb", "Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"),
+    "beans": fred27("APU0000714233", "beans, dried, any type, per lb", "Dec 2025 1.689; Nov 2026 1.615"),
+    "beef": fred27("APU0000703112", "ground beef, 100% beef, per lb", "Dec 2025 6.687; Nov 2026 6.761"),
+    "cheddar": fred27("APU0000710212", "cheddar cheese, natural, per lb", "Dec 2025 5.789; Nov 2026 5.783"),
+    "bananas": fred27("APU0000711211", "bananas, per lb", "Dec 2025 0.656; Nov 2026 0.645"),
+    "oranges": fred27("APU0000711311", "oranges, navel, per lb", "Dec 2025 1.570; Sep 2026 1.723 (latest)"),
+    "eggs": fred27("APU0000708111", "eggs, grade A large, per dozen", "Dec 2025 2.712; Nov 2026 2.301"),
+    "potatoes": fred27("APU0000712112", "potatoes, white, per lb", "Dec 2025 0.847; Nov 2026 0.957"),
+    "rice": fred27("APU0000701312", "rice, white, long grain, uncooked, per lb", "Dec 2025 1.076; Nov 2026 1.115"),
+}
+S27 = {
+    "food_plans": src("https://www.fna.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports",
+                      "government_data",
+                      "USDA Cost of Food, November 2026 (page updated Dec 16, 2026, read " + D27 + "), weekly cost per person, "
+                      "ages 20-50: Thrifty female $58.80, male $73.90; Low-Cost female $64.10, male $73.70; Moderate-Cost "
+                      "female $78.20, male $92.40; Liberal female $99.90, male $112.90. Footnote: costs are for individuals "
+                      "in 4-person households; 2-person households add 10% after summing. Couple with +10%: Thrifty $145.97, "
+                      "Low-Cost $151.58, Moderate $187.66, Liberal $234.08 a week. Thrifty reference family of four: "
+                      "$237.10 a week, $1,027.60 a month.", D27),
+    "organic": src("https://www.ams.usda.gov/rules-regulations/organic/labeling", "standard",
+                   "USDA AMS organic labeling (read " + D27 + "): '100 percent organic' = 100% organic ingredients "
+                   "(excluding salt and water); 'organic' = at least 95% organic ingredients; both may show the USDA "
+                   "organic seal. 'Made with organic ___' = at least 70% organic ingredients; must not show the USDA seal "
+                   "anywhere. Under 70%: may list organic ingredients but no seal and no 'organic' on the main panel.", D27),
+    "fiber": src("https://www.dietaryguidelines.gov/resources/2020-2025-dietary-guidelines-online-materials/food-sources-select-nutrients/food-0",
+                 "standard",
+                 "Food Sources of Dietary Fiber, grams per standard portion (read " + D27 + "): navy beans 1/2 cup 9.6; "
+                 "lentils 1/2 cup 7.8; pinto beans 1/2 cup 7.7; black beans 1/2 cup 7.5; chickpeas 1/2 cup 6.3; kidney "
+                 "beans 1/2 cup 5.7; white beans 1/2 cup 5.7; black-eyed peas 1/2 cup 5.6; green peas 1 cup 8.8; canned "
+                 "pumpkin 1 cup 7.1; Brussels sprouts 1 cup 6.4; sweet potato 1 cup 6.3; winter squash 1 cup 5.7; broccoli "
+                 "cooked 1 cup 5.2; collard greens 1 cup 4.8; spinach cooked 1 cup 4.3; baked potato with skin 1 medium "
+                 "3.9; mushrooms cooked 1 cup 3.4; red bell pepper raw 1 cup 3.1; turnip cooked 1 cup 3.1; onions cooked "
+                 "1 cup 2.9; beets cooked 1 cup 2.8; raspberries 1 cup 8.0; blackberries 1 cup 7.6; pear 1 medium 5.5; "
+                 "kiwifruit 1 cup 5.4; grapefruit 1 fruit 5.0; avocado 1/2 cup 5.0; orange 1 medium 3.7; banana 1 medium "
+                 "3.2; strawberries 1 cup 3.0; pumpkin seeds 1 oz 5.2; almonds 1 oz 3.5.", D27),
+    "cold": src("https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts", "standard",
+                "Cold food storage chart (read " + D27 + "), fridge / freezer: raw eggs in shell 3-5 weeks / don't freeze "
+                "in shell; hard-cooked eggs 1 week / don't freeze; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 "
+                "months; pizza 3-4 days / 1-2 months; cooked meat or poultry leftovers 3-4 days / 2-6 months; whole "
+                "chicken or turkey 1-2 days / 1 year; poultry pieces 1-2 days / 9 months; steaks, chops, roasts 3-5 days / "
+                "4-12 months; ground meats 1-2 days / 3-4 months; hot dogs opened 1 week / 1-2 months; luncheon meat "
+                "opened or deli sliced 3-5 days / 1-2 months. Freezer times are for quality; food kept at 0°F can be kept "
+                "indefinitely.", D27),
+    "temps": src("https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures", "standard",
+                 "Safe minimum internal temperatures (read " + D27 + "): ground beef and pork 160°F; beef, pork, veal, lamb "
+                 "steaks, chops, roasts 145°F with a 3-minute rest; all poultry 165°F; egg dishes 160°F; leftovers and "
+                 "casseroles 165°F; fish 145°F.", D27),
+    "leftovers": src("https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+                     "standard",
+                     "FSIS Leftovers and Food Safety (read " + D27 + "): refrigerate leftovers within 2 hours; discard "
+                     "perishables left out more than 2 hours, or 1 hour above 90°F; leftovers keep 3 to 4 days in the "
+                     "fridge or 3 to 4 months frozen; frozen leftovers are safe indefinitely but lose moisture and flavor; "
+                     "reheat to 165°F; bring sauces, soups and gravies to a rolling boil.", D27),
+}
+SRC27 = "Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026."
+NAT27 = "National averages, not Austin shelf prices."
+
+# ---- v29 (Jan 3): trend scout, don't give away #1 in the hook
+for _p in POSTS:
+    if _p["id"] == "v29-countdown-cheapest-protein":
+        _p["chosen_hook"] = 1
+
+# ---- Jan 4 A: grocery spend ladder (trend pick 1)
+post(id="v32-grocery-budget-ladder", day=33, slot="A", format="reel", series="smart_tip", series_label="2027 BUDGET",
+     topic="Grocery spend ladder: USDA's four weekly food budgets for two adults, November 2026",
+     hooks=[H("question", "Two adults, one week of groceries. USDA has four budgets... which one are you?",
+              "Which grocery budget are you?"),
+            H("number", "USDA says two adults spend $146 to $234 a week on food.", "$146 to $234 a week"),
+            H("myth", "There's no one normal grocery bill. USDA has four.", "USDA has 4 grocery budgets")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA food plans, two adults 20-50, Nov 2026"},
+         {"visual": "bars", "screen": "A week of groceries for two", "data": [
+             {"label": "Thrifty", "value": 146}, {"label": "Low-cost", "value": 152},
+             {"label": "Moderate", "value": 188}, {"label": "Liberal", "value": 234, "hi": True}],
+          "source": "USDA Cost of Food, November 2026",
+          "say": "So USDA prices out four grocery budgets. For two adults... thrifty is about one forty-six a week. "
+                 "Low-cost, one fifty-two. Moderate, one eighty-eight. And liberal? Two thirty-four."},
+         {"visual": "fact", "kicker": "Family of four", "screen": "$237 a week", "sub": "Thrifty plan, two kids 6-11",
+          "say": "A family of four on the thrifty plan? Two thirty-seven a week."},
+         {"visual": "cta", "screen": "Which one are you?", "sub": "National USDA figures",
+          "say": "So... which one are you?"}],
+     caption="USDA's four food plans, November 2026, for two adults aged 20 to 50 (USDA's +10% for a two-person "
+             "household):\n\nThrifty: about $146 a week\nLow-cost: about $152\nModerate: about $188\nLiberal: about $234"
+             "\n\nThrifty plan for a family of four (two kids, 6 to 11): $237.10 a week. National figures.",
+     cta="Which one are you? Tell us in the comments.",
+     first_comment="Source: USDA Food and Nutrition Service, Cost of Food monthly reports, November 2026, read Dec 27, 2026.",
+     claims=[claim("plans", "Couple weekly: thrifty $145.97, low-cost $151.58, moderate $187.66, liberal $234.08; "
+                   "thrifty family of four $237.10", "general", S27["food_plans"])])
+
+# ---- Jan 5 A (Tuesday tags): chili night at US average prices
+post(id="f12-tags-us-average-chili", day=34, slot="A", format="reel", style="tags", series="smart_tip",
+     series_label="2027 BUDGET", cta_keyword="GUIDE",
+     topic="Price-tag Reel: chili for four at US average prices, November 2026 ($12.36, BLS)",
+     hooks=[H("number", "Chili for four at America's average prices: $12.36.", "Chili for 4: $12.36"),
+            H("question", "What does a pot of chili cost at average US prices?", "What does chili cost?"),
+            H("myth", "Tomatoes went up 38%. Chili still costs about $3 a bowl.", "Chili: about $3 a bowl")],
+     chosen_hook=0,
+     header="Chili at US prices", subheader="BLS averages, November 2026",
+     items=[
+         {"short": "1 lb ground beef", "cost": "$6.76", "name": "Ground beef, 100% beef, $6.76 a pound",
+          "photo_query": "raw ground beef", "photo_id": 783564, "say": "A pound of ground beef... six seventy-six."},
+         {"short": "1 lb dried beans", "cost": "$1.62", "name": "Dried beans, $1.62 a pound",
+          "photo_query": "dried pinto beans", "say": "A pound of dried beans, a dollar sixty-two."},
+         {"short": "1 lb tomatoes", "cost": "$2.53", "name": "Field-grown tomatoes, $2.53 a pound",
+          "photo_query": "fresh tomatoes", "say": "A pound of tomatoes, two fifty-three."},
+         {"short": "4 oz cheddar", "cost": "$1.45", "name": "Cheddar, $5.78 a pound",
+          "photo_query": "cheddar cheese block", "say": "And four ounces of cheddar... a dollar forty-five."}],
+     plate_query="bowl of chili", plate_line="Chili for four", total="$12.36",
+     total_sub="$3.09 a bowl, at US average prices", question="What does yours cost?",
+     source="BLS average prices, US city average, Nov 2026 (FRED). " + NAT27,
+     say_intro="Here's a pot of chili for four at America's average grocery prices...",
+     say_plate="Twelve thirty-six. About three bucks a bowl. What does yours cost?",
+     caption="1 lb ground beef $6.76 + 1 lb dried beans $1.62 + 1 lb tomatoes $2.53 + 4 oz cheddar $1.45 = $12.36 for "
+             "four, $3.09 a bowl.\n\nBLS US city average prices for November 2026: ground beef $6.76/lb, dried beans "
+             "$1.62/lb, field-grown tomatoes $2.53/lb, cheddar $5.78/lb. Spices and onions not included. " + NAT27,
+     cta="What goes in your chili?",
+     first_comment="Source: BLS average price data via FRED (APU0000703112, APU0000714233, APU0000712311, "
+                   "APU0000710212), read Dec 27, 2026.",
+     claims=[claim("beef", "US average ground beef $6.761/lb, Nov 2026", "general", B27["beef"]),
+             claim("beans", "US average dried beans $1.615/lb, Nov 2026", "general", B27["beans"]),
+             claim("tomatoes", "US average tomatoes $2.532/lb, Nov 2026", "general", B27["tomatoes"]),
+             claim("cheddar", "US average cheddar $5.783/lb, Nov 2026", "general", B27["cheddar"])])
+
+# ---- Jan 6 A: one mover, one number (trend pick 2)
+post(id="v33-tomatoes-up-38", day=35, slot="A", format="reel", series="smart_tip", series_label="2027 BUDGET",
+     topic="Tomatoes went up 38% in a year while eggs fell 15% (BLS averages)",
+     hooks=[H("number", "Eggs got cheaper. Tomatoes went up 38%.", "Tomatoes: up 38%"),
+            H("question", "What got way more expensive this year?", "What went up the most?"),
+            H("myth", "Not every price went down with eggs.", "Not everything got cheaper")], chosen_hook=0,
+     beats=[
+         {"visual": "bars", "screen": "Tomatoes, a pound", "data": [
+             {"label": "Dec 2025", "value": 1.84}, {"label": "Nov 2026", "value": 2.53, "hi": True}],
+          "source": "BLS average price, tomatoes, field grown, US city average (FRED)",
+          "say": "Tomatoes went up thirty-eight percent. A dollar eighty-four a pound... now two fifty-three."},
+         {"visual": "bars", "screen": "Eggs, a dozen", "data": [
+             {"label": "Dec 2025", "value": 2.71}, {"label": "Nov 2026", "value": 2.30, "hi": True}],
+          "source": "BLS average price, eggs, grade A large, US city average (FRED)",
+          "say": "Eggs went the other way. Down fifteen."},
+         {"visual": "cta", "screen": "Noticed tomatoes?", "sub": "National averages, BLS",
+          "say": "Did you notice?"}],
+     caption="US average prices from the Bureau of Labor Statistics:\n\nField-grown tomatoes: $1.84/lb (Dec 2025) to "
+             "$2.53/lb (Nov 2026), up 38%\nEggs, grade A large: $2.71 to $2.30 a dozen, down 15%\n\n" + NAT27,
+     cta="What did you pay for tomatoes this week, and where?",
+     first_comment="Source: BLS average price data via FRED (APU0000712311, APU0000708111), read Dec 27, 2026.",
+     claims=[claim("tomatoes", "Tomatoes $1.840 to $2.532/lb", "general", B27["tomatoes"]),
+             claim("eggs", "Eggs $2.712 to $2.301", "general", B27["eggs"])])
+
+# ---- Jan 7 A (Thursday just): organic label tiers
+post(id="f13-just-organic-labels", day=36, slot="A", format="reel", style="just", series="label_breakdown",
+     cta_keyword="GUIDE",
+     topic='Label Reel: "100% organic", "organic" and "made with organic" (USDA AMS)',
+     hooks=[H("myth", '"Organic" on the label? It can be 95%.', "Organic can mean 95%"),
+            H("question", '"Made with organic"... is that organic?', '"Made with organic" = organic?'),
+            H("number", "Three organic labels, three different percentages.", "3 organic labels, 3 numbers")],
+     chosen_hook=0,
+     beats=[
+         {"photo_query": "grocery shelves", "photo_id": 949913, "small": '"100% organic"?', "big": "100%",
+          "after": "Every ingredient, not counting salt and water.", "source": "USDA AMS organic labeling", "secs": 3.2,
+          "say": '"One hundred percent organic"? Every ingredient. Except salt and water.'},
+         {"photo_query": "eggs carton", "photo_id": 379406, "small": 'Just "organic"?', "big": "95%",
+          "after": "At least 95% organic ingredients.", "source": "USDA AMS organic labeling", "secs": 3.0,
+          "say": 'Just "organic"? At least ninety-five percent.'},
+         {"photo_query": "grocery shelves", "photo_id": 949913, "small": '"Made with organic"?', "big": "70%",
+          "after": "At least 70%. No USDA seal allowed.", "source": "USDA AMS organic labeling", "secs": 3.2,
+          "say": '"Made with organic"? Seventy percent. And it can\'t use the USDA seal.'},
+         {"bg": "field", "small": "Look for the seal:", "big": "95%+",
+          "after": "Only the top two labels can show it.", "wordmark": True, "secs": 3.2,
+          "say": "So the seal? Only shows up on the top two."}],
+     caption="USDA AMS organic labels:\n\n100% organic: every ingredient organic (salt and water don't count)\n"
+             "Organic: at least 95% organic ingredients\nMade with organic ___: at least 70%, and no USDA organic seal "
+             "anywhere on the package\n\nOnly the first two can carry the USDA organic seal.",
+     cta="Did you know organic could mean 95%?",
+     first_comment="Source: USDA AMS, Labeling Organic Products (ams.usda.gov), read Dec 27, 2026.",
+     claims=[claim("organic", "100% organic, organic (95%+), made with organic (70%+, no seal)", "definition",
+                   S27["organic"])])
+
+# ---- Jan 8 A: fiber countdown, best saved for last (trend pick 3)
+post(id="v34-fiber-countdown", day=37, slot="A", format="reel", series="smart_tip", series_label="2027 BUDGET",
+     topic="Countdown: five groceries by grams of fiber per serving, most last (DietaryGuidelines.gov)",
+     hooks=[H("number", "Five groceries ranked by fiber. Number one is a pantry staple.", "#1 is a pantry staple"),
+            H("question", "Which grocery has the most fiber per serving?", "Most fiber per serving?"),
+            H("myth", "Most of the fiber in your cart isn't in the bread aisle.", "It's not the bread aisle")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "Grams of fiber per serving"},
+         {"visual": "fact", "kicker": "#5", "screen": "Broccoli 5.2 g", "sub": "1 cup, cooked",
+          "say": "Number five... a cup of cooked broccoli. Five point two grams."},
+         {"visual": "fact", "kicker": "#4", "screen": "Black beans 7.5 g", "sub": "1/2 cup, cooked",
+          "say": "Four, black beans. Seven and a half, in half a cup."},
+         {"visual": "fact", "kicker": "#3", "screen": "Lentils 7.8 g", "sub": "1/2 cup, cooked",
+          "say": "Three, lentils. Seven point eight."},
+         {"visual": "fact", "kicker": "#2", "screen": "Raspberries 8 g", "sub": "1 cup",
+          "say": "Two... a cup of raspberries. Eight grams."},
+         {"visual": "fact", "kicker": "#1", "screen": "Navy beans 9.6 g", "sub": "1/2 cup, cooked",
+          "say": "And number one? Navy beans. Nine point six grams in half a cup."},
+         {"visual": "cta", "screen": "Which one's in your cart?", "sub": "DietaryGuidelines.gov fiber table",
+          "say": "So... which one's already in your cart?"}],
+     caption="Grams of fiber per standard serving, from the Dietary Guidelines food-source table:\n\n5. Broccoli, cooked, "
+             "1 cup: 5.2 g\n4. Black beans, cooked, 1/2 cup: 7.5 g\n3. Lentils, cooked, 1/2 cup: 7.8 g\n2. Raspberries, 1 "
+             "cup: 8.0 g\n1. Navy beans, cooked, 1/2 cup: 9.6 g",
+     cta="Which one do you buy most?",
+     first_comment="Source: DietaryGuidelines.gov, Food Sources of Dietary Fiber, read Dec 27, 2026.",
+     claims=[claim("fiber", "Fiber per serving: broccoli 5.2, black beans 7.5, lentils 7.8, raspberries 8.0, navy beans 9.6",
+                   "general", S27["fiber"])])
+
+# ---- Jan 9 A: two more movers
+post(id="v35-potatoes-up-beans-down", day=38, slot="A", format="reel", series="smart_tip", series_label="2027 BUDGET",
+     topic="Potatoes rose 13% in a year while dried beans fell 4% (BLS averages)",
+     hooks=[H("number", "Potatoes went up 13%. Dried beans got cheaper.", "Potatoes: up 13%"),
+            H("question", "Which pantry staple got cheaper this year?", "What got cheaper?"),
+            H("myth", "The cheapest staples didn't all go up.", "Not every staple went up")], chosen_hook=0,
+     beats=[
+         {"visual": "bars", "screen": "Potatoes, a pound", "data": [
+             {"label": "Dec 2025", "value": 0.85}, {"label": "Nov 2026", "value": 0.96, "hi": True}],
+          "source": "BLS average price, potatoes, white, US city average (FRED)",
+          "say": "Potatoes went up thirteen percent. Eighty-five cents a pound... now ninety-six."},
+         {"visual": "bars", "screen": "Dried beans, a pound", "data": [
+             {"label": "Dec 2025", "value": 1.69}, {"label": "Nov 2026", "value": 1.62, "hi": True}],
+          "source": "BLS average price, beans, dried, US city average (FRED)",
+          "say": "Dried beans? Down four. A sixty-nine to a sixty-two."},
+         {"visual": "cta", "screen": "Potatoes or beans this week?", "sub": "National averages, BLS",
+          "say": "So... potatoes or beans this week?"}],
+     caption="US average prices from the Bureau of Labor Statistics:\n\nWhite potatoes: $0.85/lb (Dec 2025) to $0.96/lb "
+             "(Nov 2026), up 13%\nDried beans: $1.69 to $1.62 a pound, down 4%\n\n" + NAT27,
+     cta="Which staple got pricier at your store?",
+     first_comment="Source: BLS average price data via FRED (APU0000712112, APU0000714233), read Dec 27, 2026.",
+     claims=[claim("potatoes", "Potatoes $0.847 to $0.957/lb", "general", B27["potatoes"]),
+             claim("beans", "Dried beans $1.689 to $1.615/lb", "general", B27["beans"])])
+
+# ---- Jan 10 A: leftovers rules
+post(id="v36-leftovers-rules", day=39, slot="A", format="reel", series="smart_tip", series_label="FOOD SAFETY",
+     topic="Leftovers: refrigerate within 2 hours, eat in 3 to 4 days, reheat to 165°F (USDA FSIS)",
+     hooks=[H("number", "Leftovers get 2 hours on the counter. Then 4 days.", "2 hours, then 4 days"),
+            H("question", "How long are leftovers really good?", "How long are leftovers good?"),
+            H("myth", "Letting food cool on the counter first? Not past 2 hours.", "Don't wait to refrigerate")],
+     chosen_hook=0,
+     beats=[
+         {"visual": "title", "say": "", "screen": "", "sub": "USDA FSIS leftovers rules"},
+         {"visual": "fact", "kicker": "Counter", "screen": "2 hours", "sub": "1 hour above 90°F",
+          "say": "Leftovers get two hours out. One hour if it's over ninety."},
+         {"visual": "fact", "kicker": "Fridge", "screen": "3 to 4 days", "sub": "Or freeze them",
+          "say": "In the fridge? Three to four days."},
+         {"visual": "fact", "kicker": "Reheat", "screen": "165°F", "sub": "Soups and gravy: rolling boil",
+          "say": "And reheat to one sixty-five. Soups and gravy, a rolling boil."},
+         {"visual": "cta", "screen": "Send this to your leftover person", "sub": "USDA FSIS",
+          "say": "Send this to whoever keeps leftovers too long."}],
+     caption="USDA FSIS on leftovers: refrigerate within 2 hours (1 hour if it's above 90°F). Leftovers keep 3 to 4 days "
+             "in the fridge or 3 to 4 months frozen for best quality. Reheat to 165°F, and bring soups and gravies to a "
+             "rolling boil.",
+     cta="What's the oldest leftover in your fridge right now?",
+     first_comment="Source: USDA FSIS, Leftovers and Food Safety, read Dec 27, 2026.",
+     claims=[claim("leftovers", "2-hour rule, 3-4 days, reheat to 165F", "definition", S27["leftovers"])])
+
+# ---- Jan 6 B: leftovers myth/fact (feeds the Stories quiz)
+post(id="v37-leftovers-myths", day=35, slot="B", format="carousel", series="smart_tip", series_label="FOOD SAFETY",
+     topic="Myth or fact: leftovers (USDA FSIS)",
+     hooks=[H("myth", "Leftovers don't last a week.", "Leftovers don't last a week"),
+            H("question", "Do you let food cool before the fridge?", "Cool it first?"),
+            H("number", "3 leftover myths, 1 number to remember: 165°F.", "3 leftover myths")], chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "gen_photo", "photo": "holiday-ham-dinner", "sub": "Myth or fact: leftovers"},
+         {"type": "myth_fact", "myth": "Leftovers are good for a week",
+          "fact": "3 to 4 days in the fridge. Freeze them for longer.",
+          "myth_query": "refrigerator food", "fact_query": "food storage containers", "source": "USDA FSIS, Leftovers and Food Safety"},
+         {"type": "myth_fact", "myth": "Let food cool on the counter first",
+          "fact": "Refrigerate within 2 hours. 1 hour above 90°F.",
+          "myth_query": "kitchen counter food", "fact_query": "refrigerator", "source": "USDA FSIS, Leftovers and Food Safety"},
+         {"type": "myth_fact", "myth": "Frozen leftovers go bad",
+          "fact": "They're safe indefinitely. They lose moisture and flavor over time.",
+          "myth_query": "freezer food", "fact_query": "frozen food containers", "source": "USDA FSIS, Leftovers and Food Safety"},
+         {"type": "text", "title": "Reheating?",
+          "body": "Bring leftovers to 165°F. Bring soups, sauces and gravy to a rolling boil.",
+          "source": "USDA FSIS, Leftovers and Food Safety"},
+         {"type": "cta", "title": "Which one surprised you?", "body": KEYWORD_CTA}],
+     caption="USDA FSIS on leftovers:\n\nFridge: 3 to 4 days. Freezer: 3 to 4 months for best quality.\nRefrigerate "
+             "within 2 hours, or 1 hour above 90°F.\nFrozen leftovers stay safe indefinitely but lose moisture and "
+             "flavor.\nReheat to 165°F; soups and gravies to a rolling boil.",
+     cta=KEYWORD_CTA,
+     first_comment="Source: USDA FSIS, Leftovers and Food Safety, read Dec 27, 2026.",
+     claims=[claim("leftovers", "Leftover times, 2-hour rule, freezing, reheating", "definition", S27["leftovers"])])
+
+# ---- Jan 7 B: what changed in a year, pantry and produce (BLS)
+post(id="v38-staples-up-down", day=36, slot="B", format="carousel", series="smart_tip", series_label="2027 BUDGET",
+     topic="Up or down since last December: tomatoes, potatoes, rice, beef, cheddar, bananas, dried beans, eggs (BLS)",
+     hooks=[H("number", "Tomatoes up 38%. Eggs down 15%.", "Tomatoes +38%, eggs -15%"),
+            H("question", "What went up at the grocery store this year?", "What went up this year?"),
+            H("myth", "Cheddar didn't move at all this year.", "Cheddar didn't move")], chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "gen_photo", "photo": "oats-rice-carrots-spread", "sub": "Up or down since last December?"},
+         {"type": "text", "title": "Went up",
+          "body": "Tomatoes +38% ($1.84 to $2.53/lb)\nPotatoes +13% ($0.85 to $0.96/lb)\nRice +4% ($1.08 to $1.12/lb)\n"
+                  "Ground beef +1% ($6.69 to $6.76/lb)",
+          "source": "BLS average prices, Dec 2025 vs Nov 2026"},
+         {"type": "text", "title": "Flat or down",
+          "body": "Cheddar 0% ($5.79 to $5.78/lb)\nBananas -2% ($0.66 to $0.65/lb)\nDried beans -4% ($1.69 to $1.62/lb)\n"
+                  "Eggs -15% ($2.71 to $2.30/dozen)",
+          "source": "BLS average prices, Dec 2025 vs Nov 2026"},
+         {"type": "cta", "title": "What should we track next?", "body": KEYWORD_CTA}],
+     caption="US average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:\n\nUp: tomatoes +38%, "
+             "potatoes +13%, white rice +4%, ground beef +1%\nFlat or down: cheddar 0%, bananas -2%, dried beans -4%, "
+             "eggs -15%\n\n" + NAT27,
+     cta="Save this for your next grocery list.",
+     first_comment="Source: BLS average price data via FRED, read Dec 27, 2026.",
+     claims=[claim("tomatoes", "Tomatoes $1.840 to $2.532/lb", "general", B27["tomatoes"]),
+             claim("potatoes", "Potatoes $0.847 to $0.957/lb", "general", B27["potatoes"]),
+             claim("rice", "Rice $1.076 to $1.115/lb", "general", B27["rice"]),
+             claim("beef", "Ground beef $6.687 to $6.761/lb", "general", B27["beef"]),
+             claim("cheddar", "Cheddar $5.789 to $5.783/lb", "general", B27["cheddar"]),
+             claim("bananas", "Bananas $0.656 to $0.645/lb", "general", B27["bananas"]),
+             claim("beans", "Dried beans $1.689 to $1.615/lb", "general", B27["beans"]),
+             claim("eggs", "Eggs $2.712 to $2.301", "general", B27["eggs"])])
+
+# ---- Jan 9 B (Saturday tiers): produce and protein per pound at US averages
+post(id="f14-tiers-us-average-produce-protein", day=38, slot="B", format="carousel", style="tiers", series="smart_tip",
+     series_label="2027 BUDGET", cta_keyword="GUIDE",
+     topic="Budget, middle or splurge at US average prices: produce and protein per lb (BLS)",
+     hooks=[H("number", "Bananas: 65 cents a pound. Tomatoes: $2.53.", "Bananas 65¢, tomatoes $2.53"),
+            H("question", "Cheapest produce per pound in America?", "Cheapest produce per pound?"),
+            H("myth", "Dried beans cost a quarter of ground beef per pound.", "Beans: 1/4 the price of beef")],
+     chosen_hook=0,
+     source="BLS average prices via FRED, Dec 27, 2026",
+     slides=[
+         {"type": "gen_photo", "photo": "three-plates-spread", "sub": "Budget, middle or splurge? US average prices per pound"},
+         {"type": "tiers", "title": "Produce", "photo_query": "fresh produce", "columns": [
+             {"photo_query": "bananas bunch", "price": "$0.65", "unit": "per lb", "name": "Bananas (Nov)"},
+             {"photo_query": "navel oranges", "price": "$1.72", "unit": "per lb", "name": "Navel oranges (Sep, latest)"},
+             {"photo_query": "fresh tomatoes", "price": "$2.53", "unit": "per lb", "name": "Field-grown tomatoes (Nov)"}],
+          "takeaway": "Tomatoes cost nearly 4x bananas"},
+         {"type": "tiers", "title": "Protein", "photo_query": "protein foods", "columns": [
+             {"photo_query": "dried pinto beans", "price": "$1.62", "unit": "per lb", "name": "Dried beans (Nov)"},
+             {"photo_query": "cheddar cheese block", "price": "$5.78", "unit": "per lb", "name": "Cheddar cheese (Nov)"},
+             {"photo_query": "raw ground beef", "photo_id": 783564, "price": "$6.76", "unit": "per lb",
+              "name": "Ground beef, 100% beef (Nov)"}],
+          "takeaway": "Dried beans: a quarter of ground beef per pound"},
+         {"type": "cta", "title": "Want Austin prices?", "body": KEYWORD_CTA}],
+     caption="Budget, middle or splurge, at US average prices from the Bureau of Labor Statistics (per pound).\n\nProduce: "
+             "bananas $0.65 (Nov), navel oranges $1.72 (Sep, latest), field-grown tomatoes $2.53 (Nov)\nProtein: dried "
+             "beans $1.62, cheddar $5.78, ground beef $6.76 (Nov)\n\n" + NAT27,
+     cta="Which tier is in your cart this week?",
+     first_comment="Source: BLS average price data via FRED, read Dec 27, 2026.",
+     claims=[claim("produce", "Bananas $0.645, oranges $1.723 (Sep), tomatoes $2.532 per lb", "general",
+                   B27["bananas"], B27["oranges"], B27["tomatoes"]),
+             claim("protein", "Dried beans $1.615, cheddar $5.783, ground beef $6.761 per lb", "general",
+                   B27["beans"], B27["cheddar"], B27["beef"])])
+
+# ---- Jan 10 B: organic labels myth/fact
+post(id="v39-organic-label-myths", day=39, slot="B", format="carousel", series="label_breakdown",
+     topic="Myth or fact: organic labels (USDA AMS)",
+     hooks=[H("myth", '"Organic" doesn\'t always mean 100%.', "Organic ≠ always 100%"),
+            H("number", "3 organic labels: 100%, 95% and 70%.", "100%, 95%, 70%"),
+            H("question", "Is \"made with organic\" really organic?", "Made with organic = organic?")], chosen_hook=0,
+     slideshow=False,
+     slides=[
+         {"type": "gen_photo", "photo": "baby-carrots-bowl", "sub": "Myth or fact: organic labels"},
+         {"type": "myth_fact", "myth": '"Organic" means 100% organic',
+          "fact": 'At least 95%. Only "100% organic" means every ingredient.',
+          "myth_query": "grocery store aisle", "fact_query": "organic vegetables", "source": "USDA AMS, organic labeling"},
+         {"type": "myth_fact", "myth": '"Made with organic" can show the USDA seal',
+          "fact": "No. It needs 70% organic ingredients and can't use the seal anywhere.",
+          "myth_query": "food packaging", "fact_query": "grocery shopping", "source": "USDA AMS, organic labeling"},
+         {"type": "myth_fact", "myth": "Salt and water count toward the percentage",
+          "fact": "They don't. USDA leaves them out of the organic percentage.",
+          "myth_query": "salt", "fact_query": "glass of water", "source": "USDA AMS, organic labeling"},
+         {"type": "cta", "title": "Which one surprised you?", "body": KEYWORD_CTA}],
+     caption="USDA AMS organic labels:\n\n100% organic: every ingredient, salt and water excluded\nOrganic: at least 95%\n"
+             "Made with organic ___: at least 70%, and no USDA organic seal\n\nOnly the first two can carry the seal.",
+     cta=KEYWORD_CTA,
+     first_comment="Source: USDA AMS, Labeling Organic Products, read Dec 27, 2026.",
+     claims=[claim("organic", "Organic label percentages and the seal rule", "definition", S27["organic"])])
+
+
+def safety_c27(pid, day, topic, hooks, beats, caption, claim_text, source):
+    post(id=pid, day=day, slot="C", format="reel", series="smart_tip", topic=topic, hashtags=TT_TAGS,
+         hooks=[H(*h) for h in hooks],
+         beats=[{"visual": "title", "say": "", "screen": "", "sub": topic}]
+               + [{"visual": "fact", "kicker": k, "screen": sc, "say": sa} for k, sc, sa in beats]
+               + [{"visual": "cta", "screen": "Send this to whoever's cooking", "sub": FOLLOW,
+                   "say": "Send this to whoever's cooking."}],
+         caption=caption, cta="Follow for more grocery tips.", first_comment=SRC27,
+         claims=[claim("fs", claim_text, "definition", source)])
+
+
+# ---- TikTok slot C, Jan 4 - Jan 10
+safety_c27("c33-raw-eggs-five-weeks", 33, "Raw eggs keep 3 to 5 weeks in the fridge",
+           [("number", "Raw eggs last 3 to 5 weeks in the fridge.", "Raw eggs: 3-5 weeks"),
+            ("question", "How long are eggs good in the fridge?", "How long are eggs good?"),
+            ("warning", "Don't freeze eggs in the shell.", "Don't freeze them in the shell")],
+           [("Raw, in shell", "3 to 5 weeks", "Raw eggs in the shell keep three to five weeks in the fridge."),
+            ("Hard-cooked", "1 week", "Hard-cooked eggs? One week."),
+            ("Freezer", "Not in the shell", "Freezing? Beat them first. Never in the shell.")],
+           "FoodSafety.gov: raw eggs in shell 3 to 5 weeks in the fridge; hard-cooked eggs 1 week; don't freeze eggs "
+           "in the shell.", "Egg storage times", S27["cold"])
+safety_c27("c34-ground-beef-160", 34, "Ground beef is done at 160°F",
+           [("number", "Ground beef: 160°F. Steak: 145°F.", "Ground beef: 160°F"),
+            ("question", "Why does a burger need a higher temp than a steak?", "Burger vs steak temp"),
+            ("myth", "Color doesn't tell you a burger is done.", "Use a thermometer")],
+           [("Ground beef or pork", "160°F", "Ground beef and pork are done at one sixty."),
+            ("Steaks, chops, roasts", "145°F", "Steaks, chops and roasts, one forty-five..."),
+            ("Then", "Rest 3 minutes", "plus a three minute rest.")],
+           "FoodSafety.gov: ground beef and pork 160°F; steaks, chops and roasts 145°F with a 3-minute rest.",
+           "Ground meat 160F, whole cuts 145F plus rest", S27["temps"])
+safety_c27("c35-poultry-165", 35, "All chicken and turkey: 165°F",
+           [("number", "Every kind of chicken: 165°F.", "All poultry: 165°F"),
+            ("question", "Does chicken breast and chicken thigh need the same temp?", "Breast vs thigh temp?"),
+            ("myth", "Ground chicken isn't 160°F like ground beef.", "Ground chicken: 165°F")],
+           [("Whole bird or pieces", "165°F", "All poultry is done at one sixty-five."),
+            ("Ground chicken or turkey", "165°F too", "Ground chicken too. Not one sixty."),
+            ("Leftovers", "165°F", "And reheat leftovers to one sixty-five.")],
+           "FoodSafety.gov: all poultry, including ground poultry, 165°F; leftovers 165°F.",
+           "All poultry 165F", S27["temps"])
+safety_c27("c36-pizza-four-days", 36, "Leftover pizza: 3 to 4 days in the fridge",
+           [("number", "Leftover pizza: 3 to 4 days.", "Leftover pizza: 3-4 days"),
+            ("question", "How long is leftover pizza good?", "How long is pizza good?"),
+            ("warning", "Pizza left out overnight? Toss it.", "Out overnight? Toss it")],
+           [("Fridge", "3 to 4 days", "Leftover pizza keeps three to four days in the fridge."),
+            ("Freezer", "1 to 2 months", "Frozen, one to two months for best quality."),
+            ("Counter", "2 hours max", "And don't leave it out more than two hours.")],
+           "FoodSafety.gov: pizza 3 to 4 days in the fridge, 1 to 2 months frozen. USDA FSIS: refrigerate within 2 "
+           "hours.", "Pizza leftovers storage", S27["cold"], )
+safety_c27("c37-bacon-one-week", 37, "Bacon keeps 1 week in the fridge",
+           [("number", "Bacon: 1 week in the fridge.", "Bacon: 1 week"),
+            ("question", "How long does bacon last after you open it?", "How long does bacon last?"),
+            ("warning", "Raw sausage only gets 1 to 2 days.", "Sausage: 1-2 days")],
+           [("Bacon", "1 week", "Bacon keeps a week in the fridge."),
+            ("Freezer", "1 month", "Frozen, a month for best quality."),
+            ("Raw sausage", "1 to 2 days", "Raw sausage? Only one to two days.")],
+           "FoodSafety.gov: bacon 1 week in the fridge, 1 month frozen; raw sausage 1 to 2 days, 1 to 2 months frozen.",
+           "Bacon and sausage storage", S27["cold"])
+safety_c27("c38-counter-two-hours", 38, "The 2-hour rule for leftovers",
+           [("number", "2 hours on the counter. That's it.", "2 hours max"),
+            ("question", "Left dinner out overnight?", "Out overnight?"),
+            ("warning", "Above 90°F, it's only 1 hour.", "Hot day: 1 hour")],
+           [("Room temp", "2 hours", "Refrigerate leftovers within two hours."),
+            ("Above 90°F", "1 hour", "If it's over ninety, one hour."),
+            ("Past that", "Toss it", "Past that? Toss it.")],
+           "USDA FSIS: refrigerate leftovers within 2 hours; discard perishable food left out more than 2 hours, or 1 "
+           "hour above 90°F.", "Two-hour rule", S27["leftovers"])
+safety_c27("c39-frozen-leftovers-safe", 39, "Frozen leftovers are safe indefinitely",
+           [("myth", "Frozen leftovers don't go bad. They just taste worse.", "Frozen ≠ unsafe"),
+            ("number", "Leftovers: 3 to 4 days fridge, 3 to 4 months freezer.", "3-4 days, 3-4 months"),
+            ("question", "Is that 6-month-old frozen chili safe?", "6-month-old frozen chili?")],
+           [("Fridge", "3 to 4 days", "Leftovers keep three to four days in the fridge."),
+            ("Freezer", "3 to 4 months", "Frozen, three to four months for best quality."),
+            ("After that", "Safe, less flavor", "After that? Still safe. Just drier and less flavor.")],
+           "USDA FSIS: leftovers 3 to 4 days in the fridge or 3 to 4 months frozen; frozen leftovers are safe "
+           "indefinitely but lose moisture and flavor.", "Frozen leftovers quality vs safety", S27["leftovers"])
+
+# ---- Moves (Dec 27 weekly run): posts that fail verification on their dates go past the 14-day window
+_MOVES27B = {"d09a-grass-fed": 45, "d15b-peanut-butter-labels": 46, "d14a-two-week-recap": 47,
+             "f01-tags-heb-breakfast": 48, "d10a-farm-veg-sweet-potato": 49}
+for _p in POSTS:
+    if _p["id"] in _MOVES27B:
+        _p["day"] = _MOVES27B[_p["id"]]
+
+
+
 def write():
     (HERE / "retired").mkdir(exist_ok=True)
     for d in ("posts", "evergreen", "retired"):

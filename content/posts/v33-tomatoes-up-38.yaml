@@ -1,0 +1,80 @@
+id: v33-tomatoes-up-38
+day: 35
+slot: A
+format: reel
+series: smart_tip
+series_label: 2027 BUDGET
+topic: Tomatoes went up 38% in a year while eggs fell 15% (BLS averages)
+hooks:
+- style: number
+  say: Eggs got cheaper. Tomatoes went up 38%.
+  screen: 'Tomatoes: up 38%'
+- style: question
+  say: What got way more expensive this year?
+  screen: What went up the most?
+- style: myth
+  say: Not every price went down with eggs.
+  screen: Not everything got cheaper
+chosen_hook: 0
+beats:
+- visual: bars
+  screen: Tomatoes, a pound
+  data:
+  - label: Dec 2025
+    value: 1.84
+  - label: Nov 2026
+    value: 2.53
+    hi: true
+  source: BLS average price, tomatoes, field grown, US city average (FRED)
+  say: Tomatoes went up thirty-eight percent. A dollar eighty-four a pound... now two fifty-three.
+- visual: bars
+  screen: Eggs, a dozen
+  data:
+  - label: Dec 2025
+    value: 2.71
+  - label: Nov 2026
+    value: 2.3
+    hi: true
+  source: BLS average price, eggs, grade A large, US city average (FRED)
+  say: Eggs went the other way. Down fifteen.
+- visual: cta
+  screen: Noticed tomatoes?
+  sub: National averages, BLS
+  say: Did you notice?
+caption: 'US average prices from the Bureau of Labor Statistics:
+
+
+  Field-grown tomatoes: $1.84/lb (Dec 2025) to $2.53/lb (Nov 2026), up 38%
+
+  Eggs, grade A large: $2.71 to $2.30 a dozen, down 15%
+
+
+  National averages, not Austin shelf prices.'
+cta: What did you pay for tomatoes this week, and where?
+first_comment: 'Source: BLS average price data via FRED (APU0000712311, APU0000708111), read Dec 27, 2026.'
+claims:
+- id: tomatoes
+  text: Tomatoes $1.840 to $2.532/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712311.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec
+      2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532'
+- id: eggs
+  text: Eggs $2.712 to $2.301
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000708111.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-27): Dec
+      2025 2.712; Nov 2026 2.301'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

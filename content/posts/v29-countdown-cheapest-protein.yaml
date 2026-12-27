@@ -15,7 +15,7 @@ hooks:
 - style: myth
   say: Chicken breast isn't the cheapest chicken.
   screen: Breast isn't the cheapest
-chosen_hook: 0
+chosen_hook: 1
 beats:
 - visual: title
   say: ''

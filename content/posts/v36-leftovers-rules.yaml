@@ -1,0 +1,66 @@
+id: v36-leftovers-rules
+day: 39
+slot: A
+format: reel
+series: smart_tip
+series_label: FOOD SAFETY
+topic: 'Leftovers: refrigerate within 2 hours, eat in 3 to 4 days, reheat to 165°F (USDA FSIS)'
+hooks:
+- style: number
+  say: Leftovers get 2 hours on the counter. Then 4 days.
+  screen: 2 hours, then 4 days
+- style: question
+  say: How long are leftovers really good?
+  screen: How long are leftovers good?
+- style: myth
+  say: Letting food cool on the counter first? Not past 2 hours.
+  screen: Don't wait to refrigerate
+chosen_hook: 0
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: USDA FSIS leftovers rules
+- visual: fact
+  kicker: Counter
+  screen: 2 hours
+  sub: 1 hour above 90°F
+  say: Leftovers get two hours out. One hour if it's over ninety.
+- visual: fact
+  kicker: Fridge
+  screen: 3 to 4 days
+  sub: Or freeze them
+  say: In the fridge? Three to four days.
+- visual: fact
+  kicker: Reheat
+  screen: 165°F
+  sub: 'Soups and gravy: rolling boil'
+  say: And reheat to one sixty-five. Soups and gravy, a rolling boil.
+- visual: cta
+  screen: Send this to your leftover person
+  sub: USDA FSIS
+  say: Send this to whoever keeps leftovers too long.
+caption: 'USDA FSIS on leftovers: refrigerate within 2 hours (1 hour if it''s above 90°F). Leftovers keep 3 to 4
+  days in the fridge or 3 to 4 months frozen for best quality. Reheat to 165°F, and bring soups and gravies to a
+  rolling boil.'
+cta: What's the oldest leftover in your fridge right now?
+first_comment: 'Source: USDA FSIS, Leftovers and Food Safety, read Dec 27, 2026.'
+claims:
+- id: leftovers
+  text: 2-hour rule, 3-4 days, reheat to 165F
+  type: definition
+  sources:
+  - url: https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+    checked: '2026-12-27'
+    kind: standard
+    evidence: 'FSIS Leftovers and Food Safety (read 2026-12-27): refrigerate leftovers within 2 hours; discard perishables
+      left out more than 2 hours, or 1 hour above 90°F; leftovers keep 3 to 4 days in the fridge or 3 to 4 months
+      frozen; frozen leftovers are safe indefinitely but lose moisture and flavor; reheat to 165°F; bring sauces,
+      soups and gravies to a rolling boil.'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

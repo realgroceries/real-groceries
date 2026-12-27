@@ -1,0 +1,38 @@
+id: x62-chili-1236
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Chili for four costs $12.36 at US average prices
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- f12-tags-us-average-chili
+claim_ids:
+- beef
+- beans
+- tomatoes
+- cheddar
+hook:
+  style: myth
+  screen: Chili for four costs $12.36 at US average prices
+beats:
+- photo_query: raw ground beef
+  photo_id: 783564
+  small: 'Beef, beans, tomatoes and cheddar for four, US average:'
+  big: $12.36
+  after: Nov 2026, BLS.
+  source: BLS average prices
+  secs: 3.8
+- photo_query: raw ground beef
+  photo_id: 6018373
+  small: That's a bowl for
+  big: $3.09
+  after: Spices not included.
+  source: BLS average prices
+  secs: 3.2
+caption: 'BLS average prices, Nov 2026: 1 lb ground beef $6.76, 1 lb dried beans $1.62, 1 lb tomatoes $2.53, 4 oz
+  cheddar $1.45 = $12.36 for four.'
+cta: What goes in your chili?
+avoid_near:
+- f12-tags-us-average-chili

@@ -1,0 +1,35 @@
+id: x63-cheddar-flat
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Cheddar didn't move all year
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v38-staples-up-down
+claim_ids:
+- cheddar
+- eggs
+hook:
+  style: myth
+  screen: Cheddar didn't move all year
+beats:
+- gen: american-slices-vs-cheddar
+  small: 'Cheddar per lb, US average, Dec 2025:'
+  big: $5.79
+  after: 'Nov 2026: $5.78.'
+  source: BLS average prices
+  secs: 3.6
+- photo_query: eggs carton
+  photo_id: 379406
+  small: 'Eggs over the same year:'
+  big: DOWN 15%
+  after: $2.71 to $2.30 a dozen.
+  source: BLS average prices
+  secs: 3.4
+caption: 'BLS average prices: cheddar went from $5.79 a pound (Dec 2025) to $5.78 (Nov 2026); eggs from $2.71 to
+  $2.30 a dozen.'
+cta: Did cheese feel cheaper to you?
+avoid_near:
+- v38-staples-up-down

@@ -1,0 +1,35 @@
+id: x55-leftovers-four-days
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Leftovers get 3 to 4 days
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v36-leftovers-rules
+claim_ids:
+- leftovers
+hook:
+  style: myth
+  screen: Leftovers get 3 to 4 days
+beats:
+- gen: holiday-ham-dinner
+  small: 'Leftovers in the fridge:'
+  big: 3-4 DAYS
+  after: Then freeze or toss.
+  source: USDA FSIS leftovers guide
+  secs: 3.4
+- gen: holiday-ham-dinner
+  small: 'Reheat leftovers to:'
+  big: 165°F
+  after: 'Soups: a rolling boil.'
+  source: USDA FSIS leftovers guide
+  secs: 3.4
+caption: 'USDA FSIS: leftovers keep 3 to 4 days in the fridge; reheat to 165°F and bring soups and gravies to a
+  rolling boil.'
+cta: How long do your leftovers last?
+avoid_near:
+- v36-leftovers-rules
+- v37-leftovers-myths
+- x40-ham-leftovers

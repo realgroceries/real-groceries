@@ -1,0 +1,35 @@
+id: x57-raw-eggs-weeks
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Raw eggs keep up to 5 weeks
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c33-raw-eggs-five-weeks
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: Raw eggs keep up to 5 weeks
+beats:
+- photo_query: eggs carton
+  photo_id: 379406
+  small: 'Raw eggs in the shell, in the fridge:'
+  big: 3-5 WEEKS
+  after: Don't freeze them in the shell.
+  source: FoodSafety.gov cold storage chart
+  secs: 3.4
+- photo_query: eggs carton
+  photo_id: 379406
+  small: 'Hard-cooked eggs:'
+  big: 1 WEEK
+  after: In the fridge.
+  source: FoodSafety.gov cold storage chart
+  secs: 3.2
+caption: 'FoodSafety.gov: raw eggs in shell keep 3 to 5 weeks in the fridge; hard-cooked eggs 1 week.'
+cta: How old are the eggs in your fridge?
+avoid_near:
+- c33-raw-eggs-five-weeks
+- x27-eggs-weeks

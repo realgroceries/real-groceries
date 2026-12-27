@@ -1,0 +1,137 @@
+id: v38-staples-up-down
+day: 36
+slot: B
+format: carousel
+series: smart_tip
+series_label: 2027 BUDGET
+topic: 'Up or down since last December: tomatoes, potatoes, rice, beef, cheddar, bananas, dried beans, eggs (BLS)'
+hooks:
+- style: number
+  say: Tomatoes up 38%. Eggs down 15%.
+  screen: Tomatoes +38%, eggs -15%
+- style: question
+  say: What went up at the grocery store this year?
+  screen: What went up this year?
+- style: myth
+  say: Cheddar didn't move at all this year.
+  screen: Cheddar didn't move
+chosen_hook: 0
+slideshow: false
+slides:
+- type: gen_photo
+  photo: oats-rice-carrots-spread
+  sub: Up or down since last December?
+- type: text
+  title: Went up
+  body: 'Tomatoes +38% ($1.84 to $2.53/lb)
+
+    Potatoes +13% ($0.85 to $0.96/lb)
+
+    Rice +4% ($1.08 to $1.12/lb)
+
+    Ground beef +1% ($6.69 to $6.76/lb)'
+  source: BLS average prices, Dec 2025 vs Nov 2026
+- type: text
+  title: Flat or down
+  body: 'Cheddar 0% ($5.79 to $5.78/lb)
+
+    Bananas -2% ($0.66 to $0.65/lb)
+
+    Dried beans -4% ($1.69 to $1.62/lb)
+
+    Eggs -15% ($2.71 to $2.30/dozen)'
+  source: BLS average prices, Dec 2025 vs Nov 2026
+- type: cta
+  title: What should we track next?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'US average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:
+
+
+  Up: tomatoes +38%, potatoes +13%, white rice +4%, ground beef +1%
+
+  Flat or down: cheddar 0%, bananas -2%, dried beans -4%, eggs -15%
+
+
+  National averages, not Austin shelf prices.'
+cta: Save this for your next grocery list.
+first_comment: 'Source: BLS average price data via FRED, read Dec 27, 2026.'
+claims:
+- id: tomatoes
+  text: Tomatoes $1.840 to $2.532/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712311.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec
+      2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532'
+- id: potatoes
+  text: Potatoes $0.847 to $0.957/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712112.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, potatoes, white, per lb, US city average (read 2026-12-27): Dec 2025
+      0.847; Nov 2026 0.957'
+- id: rice
+  text: Rice $1.076 to $1.115/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000701312.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, rice, white, long grain, uncooked, per lb, US city average (read 2026-12-27):
+      Dec 2025 1.076; Nov 2026 1.115'
+- id: beef
+  text: Ground beef $6.687 to $6.761/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000703112.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, ground beef, 100% beef, per lb, US city average (read 2026-12-27): Dec
+      2025 6.687; Nov 2026 6.761'
+- id: cheddar
+  text: Cheddar $5.789 to $5.783/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000710212.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, cheddar cheese, natural, per lb, US city average (read 2026-12-27): Dec
+      2025 5.789; Nov 2026 5.783'
+- id: bananas
+  text: Bananas $0.656 to $0.645/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000711211.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, bananas, per lb, US city average (read 2026-12-27): Dec 2025 0.656; Nov
+      2026 0.645'
+- id: beans
+  text: Dried beans $1.689 to $1.615/lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000714233.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec
+      2025 1.689; Nov 2026 1.615'
+- id: eggs
+  text: Eggs $2.712 to $2.301
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000708111.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-27): Dec
+      2025 2.712; Nov 2026 2.301'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

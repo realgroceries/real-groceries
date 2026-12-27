@@ -1,0 +1,63 @@
+id: c33-raw-eggs-five-weeks
+day: 33
+slot: C
+format: reel
+series: smart_tip
+topic: Raw eggs keep 3 to 5 weeks in the fridge
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: Raw eggs last 3 to 5 weeks in the fridge.
+  screen: 'Raw eggs: 3-5 weeks'
+- style: question
+  say: How long are eggs good in the fridge?
+  screen: How long are eggs good?
+- style: warning
+  say: Don't freeze eggs in the shell.
+  screen: Don't freeze them in the shell
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Raw eggs keep 3 to 5 weeks in the fridge
+- visual: fact
+  kicker: Raw, in shell
+  screen: 3 to 5 weeks
+  say: Raw eggs in the shell keep three to five weeks in the fridge.
+- visual: fact
+  kicker: Hard-cooked
+  screen: 1 week
+  say: Hard-cooked eggs? One week.
+- visual: fact
+  kicker: Freezer
+  screen: Not in the shell
+  say: Freezing? Beat them first. Never in the shell.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: raw eggs in shell 3 to 5 weeks in the fridge; hard-cooked eggs 1 week; don''t freeze eggs
+  in the shell.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.'
+claims:
+- id: fs
+  text: Egg storage times
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-27'
+    kind: standard
+    evidence: 'Cold food storage chart (read 2026-12-27), fridge / freezer: raw eggs in shell 3-5 weeks / don''t
+      freeze in shell; hard-cooked eggs 1 week / don''t freeze; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2
+      months; pizza 3-4 days / 1-2 months; cooked meat or poultry leftovers 3-4 days / 2-6 months; whole chicken
+      or turkey 1-2 days / 1 year; poultry pieces 1-2 days / 9 months; steaks, chops, roasts 3-5 days / 4-12 months;
+      ground meats 1-2 days / 3-4 months; hot dogs opened 1 week / 1-2 months; luncheon meat opened or deli sliced
+      3-5 days / 1-2 months. Freezer times are for quality; food kept at 0°F can be kept indefinitely.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

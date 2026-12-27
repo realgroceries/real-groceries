@@ -1,0 +1,62 @@
+id: c37-bacon-one-week
+day: 37
+slot: C
+format: reel
+series: smart_tip
+topic: Bacon keeps 1 week in the fridge
+hashtags:
+- '#groceryshopping'
+- '#foodlabels'
+- '#austin'
+- '#grocerytips'
+hooks:
+- style: number
+  say: 'Bacon: 1 week in the fridge.'
+  screen: 'Bacon: 1 week'
+- style: question
+  say: How long does bacon last after you open it?
+  screen: How long does bacon last?
+- style: warning
+  say: Raw sausage only gets 1 to 2 days.
+  screen: 'Sausage: 1-2 days'
+beats:
+- visual: title
+  say: ''
+  screen: ''
+  sub: Bacon keeps 1 week in the fridge
+- visual: fact
+  kicker: Bacon
+  screen: 1 week
+  say: Bacon keeps a week in the fridge.
+- visual: fact
+  kicker: Freezer
+  screen: 1 month
+  say: Frozen, a month for best quality.
+- visual: fact
+  kicker: Raw sausage
+  screen: 1 to 2 days
+  say: Raw sausage? Only one to two days.
+- visual: cta
+  screen: Send this to whoever's cooking
+  sub: Follow @realgroceries for Austin grocery prices.
+  say: Send this to whoever's cooking.
+caption: 'FoodSafety.gov: bacon 1 week in the fridge, 1 month frozen; raw sausage 1 to 2 days, 1 to 2 months frozen.'
+cta: Follow for more grocery tips.
+first_comment: 'Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.'
+claims:
+- id: fs
+  text: Bacon and sausage storage
+  type: definition
+  sources:
+  - url: https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts
+    checked: '2026-12-27'
+    kind: standard
+    evidence: 'Cold food storage chart (read 2026-12-27), fridge / freezer: raw eggs in shell 3-5 weeks / don''t
+      freeze in shell; hard-cooked eggs 1 week / don''t freeze; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2
+      months; pizza 3-4 days / 1-2 months; cooked meat or poultry leftovers 3-4 days / 2-6 months; whole chicken
+      or turkey 1-2 days / 1 year; poultry pieces 1-2 days / 9 months; steaks, chops, roasts 3-5 days / 4-12 months;
+      ground meats 1-2 days / 3-4 months; hot dogs opened 1 week / 1-2 months; luncheon meat opened or deli sliced
+      3-5 days / 1-2 months. Freezer times are for quality; food kept at 0°F can be kept indefinitely.'
+series_label: SMART GROCERY TIP
+requires_footage_approval: false
+verification_gaps: []

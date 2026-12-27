@@ -1,0 +1,34 @@
+id: x56-two-hour-rule
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: Leftovers get 2 hours on the counter
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v36-leftovers-rules
+claim_ids:
+- leftovers
+hook:
+  style: myth
+  screen: Leftovers get 2 hours on the counter
+beats:
+- gen: holiday-ham-dinner
+  small: 'Food left out at room temp:'
+  big: 2 HOURS
+  after: Then refrigerate it.
+  source: USDA FSIS leftovers guide
+  secs: 3.4
+- gen: holiday-ham-dinner
+  small: Above 90°F?
+  big: 1 HOUR
+  after: Then it goes in the trash.
+  source: USDA FSIS leftovers guide
+  secs: 3.4
+caption: 'USDA FSIS: refrigerate leftovers within 2 hours; discard perishables left out more than 2 hours, or 1
+  hour above 90°F.'
+cta: Ever left dinner out overnight?
+avoid_near:
+- v36-leftovers-rules
+- v37-leftovers-myths

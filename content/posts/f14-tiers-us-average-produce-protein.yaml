@@ -1,0 +1,120 @@
+id: f14-tiers-us-average-produce-protein
+day: 38
+slot: B
+format: carousel
+style: tiers
+series: smart_tip
+series_label: 2027 BUDGET
+cta_keyword: GUIDE
+topic: 'Budget, middle or splurge at US average prices: produce and protein per lb (BLS)'
+hooks:
+- style: number
+  say: 'Bananas: 65 cents a pound. Tomatoes: $2.53.'
+  screen: Bananas 65¢, tomatoes $2.53
+- style: question
+  say: Cheapest produce per pound in America?
+  screen: Cheapest produce per pound?
+- style: myth
+  say: Dried beans cost a quarter of ground beef per pound.
+  screen: 'Beans: 1/4 the price of beef'
+chosen_hook: 0
+source: BLS average prices via FRED, Dec 27, 2026
+slides:
+- type: gen_photo
+  photo: three-plates-spread
+  sub: Budget, middle or splurge? US average prices per pound
+- type: tiers
+  title: Produce
+  photo_query: fresh produce
+  columns:
+  - photo_query: bananas bunch
+    price: $0.65
+    unit: per lb
+    name: Bananas (Nov)
+  - photo_query: navel oranges
+    price: $1.72
+    unit: per lb
+    name: Navel oranges (Sep, latest)
+  - photo_query: fresh tomatoes
+    price: $2.53
+    unit: per lb
+    name: Field-grown tomatoes (Nov)
+  takeaway: Tomatoes cost nearly 4x bananas
+- type: tiers
+  title: Protein
+  photo_query: protein foods
+  columns:
+  - photo_query: dried pinto beans
+    price: $1.62
+    unit: per lb
+    name: Dried beans (Nov)
+  - photo_query: cheddar cheese block
+    price: $5.78
+    unit: per lb
+    name: Cheddar cheese (Nov)
+  - photo_query: raw ground beef
+    photo_id: 783564
+    price: $6.76
+    unit: per lb
+    name: Ground beef, 100% beef (Nov)
+  takeaway: 'Dried beans: a quarter of ground beef per pound'
+- type: cta
+  title: Want Austin prices?
+  body: Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.
+caption: 'Budget, middle or splurge, at US average prices from the Bureau of Labor Statistics (per pound).
+
+
+  Produce: bananas $0.65 (Nov), navel oranges $1.72 (Sep, latest), field-grown tomatoes $2.53 (Nov)
+
+  Protein: dried beans $1.62, cheddar $5.78, ground beef $6.76 (Nov)
+
+
+  National averages, not Austin shelf prices.'
+cta: Which tier is in your cart this week?
+first_comment: 'Source: BLS average price data via FRED, read Dec 27, 2026.'
+claims:
+- id: produce
+  text: Bananas $0.645, oranges $1.723 (Sep), tomatoes $2.532 per lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000711211.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, bananas, per lb, US city average (read 2026-12-27): Dec 2025 0.656; Nov
+      2026 0.645'
+  - url: https://fred.stlouisfed.org/data/APU0000711311.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, oranges, navel, per lb, US city average (read 2026-12-27): Dec 2025 1.570;
+      Sep 2026 1.723 (latest)'
+  - url: https://fred.stlouisfed.org/data/APU0000712311.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec
+      2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532'
+- id: protein
+  text: Dried beans $1.615, cheddar $5.783, ground beef $6.761 per lb
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000714233.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec
+      2025 1.689; Nov 2026 1.615'
+  - url: https://fred.stlouisfed.org/data/APU0000710212.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, cheddar cheese, natural, per lb, US city average (read 2026-12-27): Dec
+      2025 5.789; Nov 2026 5.783'
+  - url: https://fred.stlouisfed.org/data/APU0000703112.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED, ground beef, 100% beef, per lb, US city average (read 2026-12-27): Dec
+      2025 6.687; Nov 2026 6.761'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

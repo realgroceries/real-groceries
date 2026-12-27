@@ -1,0 +1,35 @@
+id: x54-raspberries-fiber
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: A cup of raspberries has 8 grams of fiber
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- v34-fiber-countdown
+claim_ids:
+- fiber
+hook:
+  style: myth
+  screen: A cup of raspberries has 8 grams of fiber
+beats:
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'Raspberries, 1 cup:'
+  big: 8 g
+  after: Of fiber.
+  source: DietaryGuidelines.gov fiber table
+  secs: 3.4
+- photo_query: grocery shelves
+  photo_id: 949913
+  small: 'A medium banana:'
+  big: 3.2 g
+  after: 'Strawberries, 1 cup: 3.0 g.'
+  source: DietaryGuidelines.gov fiber table
+  secs: 3.4
+caption: 'DietaryGuidelines.gov fiber table: raspberries 8.0 g per cup, a medium banana 3.2 g, strawberries 3.0
+  g per cup.'
+cta: Which fruit do you buy most?
+avoid_near:
+- v34-fiber-countdown

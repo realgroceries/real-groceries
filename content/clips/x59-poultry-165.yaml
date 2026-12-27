@@ -1,0 +1,32 @@
+id: x59-poultry-165
+format: reel
+style: just
+series: smart_tip
+series_label: SMART TIP
+topic: 'Every kind of chicken: 165°F'
+cta_keyword: GUIDE
+priority: 5
+claims_from:
+- c35-poultry-165
+claim_ids:
+- fs
+hook:
+  style: myth
+  screen: 'Every kind of chicken: 165°F'
+beats:
+- gen: raw-chicken-cuts
+  small: 'Chicken, any cut:'
+  big: 165°F
+  after: Breasts, thighs, wings, whole.
+  source: FoodSafety.gov safe temperature chart
+  secs: 3.4
+- gen: raw-chicken-cuts
+  small: 'Ground chicken or turkey:'
+  big: 165°F
+  after: Not 160 like ground beef.
+  source: FoodSafety.gov safe temperature chart
+  secs: 3.4
+caption: 'FoodSafety.gov: all poultry, including ground poultry, is safe at 165°F.'
+cta: Did you know ground chicken needs 165?
+avoid_near:
+- c35-poultry-165
