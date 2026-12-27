@@ -3192,13 +3192,16 @@
   "content_hash": "b98f5c01c6e9be1f",
   "due_at_utc": "2026-12-27T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-27-V2.json",
+  "permalink": "https://www.instagram.com/reel/Dhd2cJzBzjO/",
   "post_id": "x04-eggs-fridge-door",
-  "state": "scheduled",
+  "sent_at": "2026-12-27T21:05:48.662Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-27T21:00:00.000Z",
   "tiktok_id": "6b2988f8c68fac9a27b64ce7",
-  "updated_at_utc": "2026-12-21T20:15:52+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724092367254359310",
+  "updated_at_utc": "2026-12-27T21:10:03+00:00"
  },
  "2026-12-27:V3": {
   "buffer_id": "6b2988f93b65396bbb8a7744",
