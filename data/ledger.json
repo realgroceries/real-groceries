@@ -3174,14 +3174,16 @@
   "content_hash": "014eac37335ae1a5",
   "due_at_utc": "2026-12-27T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-27-V1.json",
+  "permalink": "https://www.instagram.com/reel/Dhdbx9mimRD/",
   "post_id": "x03-two-hour-rule",
-  "state": "scheduled",
+  "sent_at": "2026-12-27T17:19:23.627Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-27T17:00:00.000Z",
   "tiktok_id": "6b2988f7c68fac9a27b64cd6",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724031741437955341",
-  "updated_at_utc": "2026-12-27T17:10:31+00:00"
+  "updated_at_utc": "2026-12-27T18:06:08+00:00"
  },
  "2026-12-27:V2": {
   "buffer_id": "6b2988f755f9eed0a5c75d01",
