@@ -3623,6 +3623,12 @@ for _p in POSTS:
     if _p["id"] in _MOVES20:
         _p["day"] = _MOVES20[_p["id"]]
 
+# ---- Moves (Dec 27 performance review): price-change Reel up (v24 and x25 beat the Instagram median), v03 and v29 back
+_MOVES27 = {"v30-butter-cheaper-milk-up": 28, "v03-four-label-myths": 31, "v29-countdown-cheapest-protein": 32}
+for _p in POSTS:
+    if _p["id"] in _MOVES27:
+        _p["day"] = _MOVES27[_p["id"]]
+
 
 def write():
     (HERE / "retired").mkdir(exist_ok=True)

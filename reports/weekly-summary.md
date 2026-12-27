@@ -1,18 +1,20 @@
-# Real Groceries week of Dec 14, 2026
+# Real Groceries week of Dec 21, 2026
 
-Dec 14 to 20: 13 Instagram posts with 284 views and 250 reach. 23 TikToks with 455 views, down from 2,468 last week, partly from the Dec 18 photo outage. No follower counts yet.
+Dec 21 to 26: 17 Instagram posts, 326 views, 285 reach. 30 TikToks, 133 views, down from 1,014 the week before. TikTok's median post got 1 view. No follower counts yet.
 
-Top posts:
-1. Thaw turkey math, Instagram Reel: 131 reach. Number hook, dated holiday question.
-2. Just labels, hormones and gluten, Instagram Reel: 89 reach. Surprise in the first line.
-3. Thermometer spots, TikTok carousel: 94 views.
+Top posts, all Instagram Reels:
+1. Eggs down, beef flat: 108 reach. A price change with a surprise.
+2. "Just" labels, turkey and apples: 92 reach. Its sister post hit 89.
+3. No-hormones clip: 37 reach..
 
-On TikTok, date and food-safety clips won (sell-by 75, use-by 57, two-hour rule 48, leftovers 44). Egg and meat label clips lost, 2 to 14 views across 5 posts.
+Price-tag breakfast Reels lost twice, with 3 and 4 reach. Photo grids got 1 to 3. TikTok is too low to name a winner.
 
-I moved no posts. The last evergreen post went out today, so pushing back the weak label Reels on Dec 30 and 31 would leave empty slots. Price posts after Dec 27 need fresh store prices first. Content run: fill the open slots from Dec 28.
+I moved the butter and milk price Reel up to Dec 30. Label myths goes to Jan 2 and the protein countdown to Jan 3.
 
-Posting times stay the same. Trends to try: the New Year's lucky plate at 3 Austin stores, and a countdown that saves the best for last.
+Tuesday Reels move from 3 PM to 9 AM, based on three 9 AM posts. Content run: from Jan 5 that lands 30 minutes after the 8:30 clip, so move the clip.
 
-Comments to answer: 0. Austin asks: 0.
+Trends to try: the grocery spend ladder and one mover, one number.
 
-For you: the Dec 27 carousel still carries the How It Was Raised label. Say if it should come off.
+Comments waiting: 1. Austin asks: 0.
+
+For you: run TikTok Studio's Account check, and decide on cutting TikTok clips from 4 to 2 a day. I recommend it.
