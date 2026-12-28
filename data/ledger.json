@@ -3087,14 +3087,17 @@
   "content_hash": "86d2db99416d54f6",
   "due_at_utc": "2026-12-28T03:30:00.000Z",
   "manifest": "data/manifests/2026-12-27-B.json",
+  "permalink": "https://www.instagram.com/p/Dhei0RMDiam/",
   "post_id": "d11b-hens-four-questions",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-28T03:32:28.532Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-28T03:30:00.000Z",
   "tiktok_id": "6b2a53274922e6db937d8295",
-  "updated_at_utc": "2026-12-22T10:38:31+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724192170642541838",
+  "updated_at_utc": "2026-12-28T04:43:22+00:00"
  },
  "2026-12-27:C": {
   "buffer_id": "6b30e7efd03096894374ace3",
@@ -3166,14 +3169,16 @@
   "buffer_id": "6b29038918b726ae31c8ddc6",
   "due_at_utc": "2026-12-28T03:40:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4061841019997625090",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d11b-hens-four-questions",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-28T03:40:10.139Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-27/S3/story-new-d11b-hens-four-questions.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-27/S3/story-new-d11b-hens-four-questions.jpg",
-  "updated_at_utc": "2026-12-21T10:46:33+00:00"
+  "updated_at_utc": "2026-12-28T04:43:22+00:00"
  },
  "2026-12-27:V1": {
   "buffer_id": "6b2988f6863ca9cf1dde62db",
