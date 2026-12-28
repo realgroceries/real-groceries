@@ -4193,3 +4193,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-27T19:17:17+00:00,live,2026-12-27,V3,x06-fresh-chicken,,,published,6b2988f93b65396bbb8a7744,,https://tiktok.com/@realgroceries/video/7724061955022966030,,,
 2026-12-27T21:10:02+00:00,live,2026-12-27,V2,x04-eggs-fridge-door,,,tiktok_published,6b2988f8c68fac9a27b64ce7,,https://tiktok.com/@realgroceries/video/7724092367254359310,,,
 2026-12-27T21:10:03+00:00,live,2026-12-27,V2,x04-eggs-fridge-door,,,published,6b2988f755f9eed0a5c75d01,,https://www.instagram.com/reel/Dhd2cJzBzjO/,,,
+2026-12-28T00:08:39+00:00,live,2026-12-27,G,gr04-safe-temps,,,published,6b2988f555f9eed0a5c75c7d,,https://www.instagram.com/p/DheHbwdDN9a/,,,
+2026-12-28T00:08:39+00:00,live,2026-12-27,V4,x07-product-of-usa,,,published,6b2988fa863ca9cf1dde631f,,https://tiktok.com/@realgroceries/video/7724130358484077838,,,
