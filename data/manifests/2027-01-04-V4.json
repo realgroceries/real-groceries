@@ -1,0 +1,95 @@
+{
+ "key": "2027-01-04:V4",
+ "date": "2027-01-04",
+ "slot": "V4",
+ "post_id": "x51-organic-95",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "\"Organic\" can mean 95%",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "\"Organic\" can mean 95%",
+  "say": "\"Organic\" can mean 95%"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "\"Organic\" can mean 95%",
+   "say": "\"Organic\" can mean 95%"
+  },
+  {
+   "style": "myth",
+   "screen": "\"Organic\" can mean 95%",
+   "say": "\"Organic\" can mean 95%"
+  },
+  {
+   "style": "myth",
+   "screen": "\"Organic\" can mean 95%",
+   "say": "\"Organic\" can mean 95%"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA AMS: 'organic' means at least 95% organic ingredients; '100% organic' means every ingredient, excluding salt and water.\n\nDid you know organic could mean 95%?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA AMS, Labeling Organic Products (ams.usda.gov), read Dec 27, 2026.",
+ "cta": "Did you know organic could mean 95%?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Just \"organic\" on the label?",
+   "big": "95%",
+   "after": "At least 95% organic ingredients.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Only \"100% organic\" means",
+   "big": "EVERY INGREDIENT",
+   "after": "Salt and water don't count.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "organic",
+   "text": "100% organic, organic (95%+), made with organic (70%+, no seal)",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "USDA AMS organic labeling (read 2026-12-27): '100 percent organic' = 100% organic ingredients (excluding salt and water); 'organic' = at least 95% organic ingredients; both may show the USDA organic seal. 'Made with organic ___' = at least 70% organic ingredients; must not show the USDA seal anywhere. Under 70%: may list organic ingredients but no seal and no 'organic' on the main panel."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V4/x51-organic-95.mp4"
+ ],
+ "due_at_utc": "2027-01-05T04:00:00.000Z",
+ "content_hash": "091d719ed35d0f28",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V4/x51-organic-95.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V4/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

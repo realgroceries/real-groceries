@@ -2,112 +2,134 @@
  "key": "2027-01-03:A",
  "date": "2027-01-03",
  "slot": "A",
- "post_id": "v30-butter-cheaper-milk-up",
+ "post_id": "v29-countdown-cheapest-protein",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Butter fell 15% in 2026 while milk rose 3% (BLS averages)",
- "hook_index": 0,
+ "topic": "Countdown: five proteins by US average price per pound, cheapest last (BLS)",
+ "hook_index": 1,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "say": "Butter got cheaper this year. Milk didn't.",
-  "screen": "Butter got cheaper. Milk didn't."
+  "style": "question",
+  "say": "What's the cheapest meat per pound in America?",
+  "screen": "Cheapest meat per pound?"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "say": "Butter got cheaper this year. Milk didn't.",
-   "screen": "Butter got cheaper. Milk didn't."
-  },
-  {
    "style": "number",
-   "say": "Butter: 68 cents a pound cheaper than last December.",
-   "screen": "Butter: 68\u00a2 cheaper"
+   "say": "Five proteins by price per pound. Number one is $1.70.",
+   "screen": "#1 is $1.70 a pound"
   },
   {
    "style": "question",
-   "say": "Did you notice butter got cheaper?",
-   "screen": "Butter got cheaper?"
+   "say": "What's the cheapest meat per pound in America?",
+   "screen": "Cheapest meat per pound?"
+  },
+  {
+   "style": "myth",
+   "say": "Chicken breast isn't the cheapest chicken.",
+   "screen": "Breast isn't the cheapest"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices from the Bureau of Labor Statistics:\n\nButter, stick: $4.41/lb (Dec 2025) to $3.73/lb (Nov 2026), down 15%\nWhole milk: $4.05 to $4.19 a gallon, up 3%\n\nNational averages, not Austin shelf prices.\n\nWhat did you pay for butter this week, and where?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average price per pound, November 2026 (BLS):\n\n5. Ground beef $6.76\n4. Sliced bacon $6.36\n3. Boneless chicken breast $4.02\n2. Whole chicken $2.01\n1. Bone-in chicken legs $1.70\n\nNational averages, not Austin shelf prices.\n\nWhich one do you buy most?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Source: BLS average price data via FRED (APU0000FS1101, APU0000709112), read Dec 20, 2026.",
- "cta": "What did you pay for butter this week, and where?",
+ "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
+ "cta": "Which one do you buy most?",
  "beats": [
   {
    "visual": "title",
    "say": "",
    "screen": "",
-   "sub": "US average prices, Dec 2025 vs Nov 2026"
+   "sub": "US average price per pound, Nov 2026"
   },
   {
-   "visual": "bars",
-   "screen": "Butter, a pound",
-   "data": [
-    {
-     "label": "Dec 2025",
-     "value": 4.41
-    },
-    {
-     "label": "Nov 2026",
-     "value": 3.73,
-     "hi": true
-    }
-   ],
-   "source": "BLS average price, butter, stick, US city average (FRED)",
-   "say": "So butter... actually got cheaper. Four forty-one a pound last December. Three seventy-three now."
+   "visual": "fact",
+   "kicker": "#5",
+   "screen": "Ground beef $6.76",
+   "say": "Number five... ground beef, six seventy-six a pound."
   },
   {
-   "visual": "bars",
-   "screen": "Whole milk, a gallon",
-   "data": [
-    {
-     "label": "Dec 2025",
-     "value": 4.05
-    },
-    {
-     "label": "Nov 2026",
-     "value": 4.19,
-     "hi": true
-    }
-   ],
-   "source": "BLS average price, whole milk, US city average (FRED)",
-   "say": "Milk went the other way. Four oh five... to four nineteen."
+   "visual": "fact",
+   "kicker": "#4",
+   "screen": "Bacon $6.36",
+   "say": "Four, bacon. Six thirty-six."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#3",
+   "screen": "Chicken breast $4.02",
+   "say": "Three, boneless chicken breast, four oh two."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#2",
+   "screen": "Whole chicken $2.01",
+   "say": "Two... a whole chicken. Two oh one."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#1",
+   "screen": "Chicken legs $1.70",
+   "sub": "Bone-in",
+   "say": "And number one? Bone-in chicken legs. A dollar seventy."
   },
   {
    "visual": "cta",
-   "screen": "Stocking up on butter?",
-   "sub": "Tell us what you paid",
-   "say": "So... are you stocking up on butter?"
+   "screen": "Which one do you buy most?",
+   "sub": "National averages, BLS",
+   "say": "So which one's in your cart most?"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "butter",
-   "text": "Butter $4.408 to $3.727/lb",
+   "id": "beef",
+   "text": "Ground beef $6.761/lb",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000FS1101.txt",
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
      "checked": "2026-12-20",
      "kind": "government_data",
-     "evidence": "BLS average price via FRED, butter, stick, per lb, US city average (read 2026-12-20): Dec 2025 4.408; Nov 2026 3.727"
+     "evidence": "BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec 2025 6.687; Nov 2026 6.761"
     }
    ]
   },
   {
-   "id": "milk",
-   "text": "Milk $4.047 to $4.187/gal",
+   "id": "bacon",
+   "text": "Bacon $6.359/lb",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000709112.txt",
+     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
      "checked": "2026-12-20",
      "kind": "government_data",
-     "evidence": "BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20): Dec 2025 4.047; Nov 2026 4.187"
+     "evidence": "BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760; Nov 2026 6.359"
+    }
+   ]
+  },
+  {
+   "id": "chicken",
+   "text": "Chicken breast $4.021, whole $2.014, legs $1.698 per lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000FF1101.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20): Dec 2025 4.153; Nov 2026 4.021"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000706111.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec 2025 2.020; Nov 2026 2.014"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000706212.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec 2025 1.725; Nov 2026 1.698"
     }
    ]
   }
@@ -115,23 +137,28 @@
  "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/v30-butter-cheaper-milk-up-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/v29-countdown-cheapest-protein-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2027-01-04T02:00:00.000Z",
- "content_hash": "5c8288523d9a5756",
+ "content_hash": "cdbd2c1abce7df4c",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/v30-butter-cheaper-milk-up-elkdnRe2-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/v29-countdown-cheapest-protein-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/cover.jpg",
-  "seconds": 19.8,
+  "seconds": 26.2,
   "thumbnail_offset_ms": 500,
-  "length_ok": false,
+  "length_ok": true,
   "voice_engine": "elevenlabs",
   "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
   "photos": {
-   "0": "pixabay:7474084"
+   "0": "pixabay:7474084",
+   "1": "pixabay:7024550",
+   "2": "pixabay:6594694",
+   "3": "pixabay:10047287",
+   "4": "pixabay:6494621",
+   "5": "pixabay:3070851"
   },
   "photo_search": true,
   "music": "bed-04.mp3",

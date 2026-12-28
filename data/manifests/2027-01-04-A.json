@@ -1,0 +1,126 @@
+{
+ "key": "2027-01-04:A",
+ "date": "2027-01-04",
+ "slot": "A",
+ "post_id": "v32-grocery-budget-ladder",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Grocery spend ladder: USDA's four weekly food budgets for two adults, November 2026",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "Two adults, one week of groceries. USDA has four budgets... which one are you?",
+  "screen": "Which grocery budget are you?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Two adults, one week of groceries. USDA has four budgets... which one are you?",
+   "screen": "Which grocery budget are you?"
+  },
+  {
+   "style": "number",
+   "say": "USDA says two adults spend $146 to $234 a week on food.",
+   "screen": "$146 to $234 a week"
+  },
+  {
+   "style": "myth",
+   "say": "There's no one normal grocery bill. USDA has four.",
+   "screen": "USDA has 4 grocery budgets"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA's four food plans, November 2026, for two adults aged 20 to 50 (USDA's +10% for a two-person household):\n\nThrifty: about $146 a week\nLow-cost: about $152\nModerate: about $188\nLiberal: about $234\n\nThrifty plan for a family of four (two kids, 6 to 11): $237.10 a week. National figures.\n\nWhich one are you? Tell us in the comments.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA Food and Nutrition Service, Cost of Food monthly reports, November 2026, read Dec 27, 2026.",
+ "cta": "Which one are you? Tell us in the comments.",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "USDA food plans, two adults 20-50, Nov 2026"
+  },
+  {
+   "visual": "bars",
+   "screen": "A week of groceries for two",
+   "data": [
+    {
+     "label": "Thrifty",
+     "value": 146
+    },
+    {
+     "label": "Low-cost",
+     "value": 152
+    },
+    {
+     "label": "Moderate",
+     "value": 188
+    },
+    {
+     "label": "Liberal",
+     "value": 234,
+     "hi": true
+    }
+   ],
+   "source": "USDA Cost of Food, November 2026",
+   "say": "So USDA prices out four grocery budgets. For two adults... thrifty is about one forty-six a week. Low-cost, one fifty-two. Moderate, one eighty-eight. And liberal? Two thirty-four."
+  },
+  {
+   "visual": "fact",
+   "kicker": "Family of four",
+   "screen": "$237 a week",
+   "sub": "Thrifty plan, two kids 6-11",
+   "say": "A family of four on the thrifty plan? Two thirty-seven a week."
+  },
+  {
+   "visual": "cta",
+   "screen": "Which one are you?",
+   "sub": "National USDA figures",
+   "say": "So... which one are you?"
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "plans",
+   "text": "Couple weekly: thrifty $145.97, low-cost $151.58, moderate $187.66, liberal $234.08; thrifty family of four $237.10",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.fna.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "USDA Cost of Food, November 2026 (page updated Dec 16, 2026, read 2026-12-27), weekly cost per person, ages 20-50: Thrifty female $58.80, male $73.90; Low-Cost female $64.10, male $73.70; Moderate-Cost female $78.20, male $92.40; Liberal female $99.90, male $112.90. Footnote: costs are for individuals in 4-person households; 2-person households add 10% after summing. Couple with +10%: Thrifty $145.97, Low-Cost $151.58, Moderate $187.66, Liberal $234.08 a week. Thrifty reference family of four: $237.10 a week, $1,027.60 a month."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/A/v32-grocery-budget-ladder-el1TpbWa-m4.mp4"
+ ],
+ "due_at_utc": "2027-01-05T00:00:00.000Z",
+ "content_hash": "ea9fca9f05b2b3bd",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/A/v32-grocery-budget-ladder-el1TpbWa-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/A/cover.jpg",
+  "seconds": 28.8,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "1TpbWaJ30f9Hwyf07tsg",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:317497",
+   "2": "pixabay:7024550"
+  },
+  "photo_search": true,
+  "music": "bed-03.mp3",
+  "style": "m4"
+ }
+}

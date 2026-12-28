@@ -1,0 +1,95 @@
+{
+ "key": "2027-01-04:V3",
+ "date": "2027-01-04",
+ "slot": "V3",
+ "post_id": "x48-dried-beans-down",
+ "format": "reel",
+ "series": "better_swaps",
+ "topic": "Dried beans got cheaper",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Dried beans got cheaper",
+  "say": "Dried beans got cheaper"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Dried beans got cheaper",
+   "say": "Dried beans got cheaper"
+  },
+  {
+   "style": "myth",
+   "screen": "Dried beans got cheaper",
+   "say": "Dried beans got cheaper"
+  },
+  {
+   "style": "myth",
+   "screen": "Dried beans got cheaper",
+   "say": "Dried beans got cheaper"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices, Nov 2026: dried beans $1.62 a pound (from $1.69 in Dec 2025); ground beef $6.76.\n\nBeans in your chili or all beef?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED (APU0000712112, APU0000714233), read Dec 27, 2026.",
+ "cta": "Beans in your chili or all beef?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Dried beans per lb, US average:",
+   "big": "$1.62",
+   "after": "Nov 2026. Down from $1.69.",
+   "source": "BLS average prices",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "raw ground beef",
+   "photo_id": 783564,
+   "small": "Ground beef per lb, same month:",
+   "big": "$6.76",
+   "after": "Beans cost about a quarter.",
+   "source": "BLS average prices",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "beans",
+   "text": "Dried beans $1.689 to $1.615/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000714233.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec 2025 1.689; Nov 2026 1.615"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V3/x48-dried-beans-down.mp4"
+ ],
+ "due_at_utc": "2027-01-04T21:30:00.000Z",
+ "content_hash": "73993486a770f446",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V3/x48-dried-beans-down.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V3/cover.jpg",
+  "seconds": 10.0,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

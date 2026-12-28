@@ -2,180 +2,137 @@
  "key": "2026-12-30:A",
  "date": "2026-12-30",
  "slot": "A",
- "post_id": "v03-four-label-myths",
+ "post_id": "v30-butter-cheaper-milk-up",
  "format": "reel",
- "series": "label_breakdown",
- "topic": "Four more grocery label myths, corrected with USDA sources",
+ "series": "smart_tip",
+ "topic": "Butter fell 15% in 2026 while milk rose 3% (BLS averages)",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "Four grocery labels that fool a lot of people. Number two is sneaky.",
-  "screen": "4 label myths in 30 seconds"
+  "style": "myth",
+  "say": "Butter got cheaper this year. Milk didn't.",
+  "screen": "Butter got cheaper. Milk didn't."
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "Four grocery labels that fool a lot of people. Number two is sneaky.",
-   "screen": "4 label myths in 30 seconds"
+   "style": "myth",
+   "say": "Butter got cheaper this year. Milk didn't.",
+   "screen": "Butter got cheaper. Milk didn't."
   },
   {
-   "style": "myth",
-   "say": "'Fresh' chicken doesn't mean what you think.",
-   "screen": "'Fresh' isn't what you think"
+   "style": "number",
+   "say": "Butter: 68 cents a pound cheaper than last December.",
+   "screen": "Butter: 68\u00a2 cheaper"
   },
   {
    "style": "question",
-   "say": "How many of these did you believe?",
-   "screen": "How many did you believe?"
+   "say": "Did you notice butter got cheaper?",
+   "screen": "Butter got cheaper?"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFour label myths, corrected:\n1. Cage-free hens roam inside a barn; outdoor access isn't required (USDA AMS).\n2. 'Fresh' poultry has never been below 26\u00b0F (FSIS).\n3. Since Jan 1, 2026, 'Product of USA' on meat, poultry and eggs means born, raised, slaughtered and processed in the US (FSIS).\n4. 'Best if Used By' is about flavor or quality, not safety (FSIS).\n\nDid you think it was TRUE or FALSE? Comment before you scroll.\nComment the number that got you.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices from the Bureau of Labor Statistics:\n\nButter, stick: $4.41/lb (Dec 2025) to $3.73/lb (Nov 2026), down 15%\nWhole milk: $4.05 to $4.19 a gallon, up 3%\n\nNational averages, not Austin shelf prices.\n\nWhat did you pay for butter this week, and where?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Sources: USDA AMS shell egg Q&A; FSIS Meat and Poultry Labeling Terms; Federal Register Mar 18, 2024; FSIS Food Product Dating. Checked Dec 2 to 3, 2026.",
- "cta": "Did you think it was TRUE or FALSE? Comment before you scroll.\nComment the number that got you.",
+ "first_comment": "Source: BLS average price data via FRED (APU0000FS1101, APU0000709112), read Dec 20, 2026.",
+ "cta": "What did you pay for butter this week, and where?",
  "beats": [
   {
-   "visual": "slide",
+   "visual": "title",
    "say": "",
    "screen": "",
-   "slide": {
-    "type": "photo_title",
-    "title": "",
-    "sub": "Corrected with USDA sources",
-    "photo_query": "supermarket"
-   }
+   "sub": "US average prices, Dec 2025 vs Nov 2026"
   },
   {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "Cage-free hens go outside",
-    "fact": "Cage-free hens roam inside the barn. Outdoor access isn't required.",
-    "myth_query": "hens farm",
-    "fact_query": "chicken barn",
-    "source": "USDA AMS shell egg Q&A"
-   },
-   "say": "One. Cage-free? Inside a barn. They never have to go outside."
+   "visual": "bars",
+   "screen": "Butter, a pound",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 4.41
+    },
+    {
+     "label": "Nov 2026",
+     "value": 3.73,
+     "hi": true
+    }
+   ],
+   "source": "BLS average price, butter, stick, US city average (FRED)",
+   "say": "So butter... actually got cheaper. Four forty-one a pound last December. Three seventy-three now."
   },
   {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "\"Fresh\" chicken was packed today",
-    "fact": "\"Fresh\" means it was never below 26\u00b0F.",
-    "myth_query": "raw chicken",
-    "fact_query": "thermometer",
-    "source": "USDA FSIS, Meat and Poultry Labeling Terms"
-   },
-   "say": "Two. Fresh chicken. It just means it never went below twenty-six degrees. Nothing about when it was packed."
-  },
-  {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "\"Product of USA\" just means packed here",
-    "fact": "Since 2026: born, raised, slaughtered and processed in the US.",
-    "myth_query": "meat counter",
-    "fact_query": "cattle ranch",
-    "source": "USDA FSIS final rule, Mar 18, 2024"
-   },
-   "say": "Three. Product of USA on meat? As of 2026, it means born, raised, slaughtered and processed here. All of it."
-  },
-  {
-   "visual": "slide",
-   "slide": {
-    "type": "myth_fact",
-    "myth": "Best if Used By is a safety date",
-    "fact": "It's about best flavor or quality, not safety.",
-    "myth_query": "food packaging",
-    "fact_query": "refrigerator food",
-    "source": "USDA FSIS, Food Product Dating"
-   },
-   "say": "And four. Best if used by. That's flavor and quality... not safety."
+   "visual": "bars",
+   "screen": "Whole milk, a gallon",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 4.05
+    },
+    {
+     "label": "Nov 2026",
+     "value": 4.19,
+     "hi": true
+    }
+   ],
+   "source": "BLS average price, whole milk, US city average (FRED)",
+   "say": "Milk went the other way. Four oh five... to four nineteen."
   },
   {
    "visual": "cta",
-   "screen": "Which one got you?",
-   "sub": "Follow @realgroceries for Austin grocery prices.",
-   "say": "Okay, which number got you?"
+   "screen": "Stocking up on butter?",
+   "sub": "Tell us what you paid",
+   "say": "So... are you stocking up on butter?"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "cf",
-   "text": "Cage-free: indoors, no outdoor requirement",
-   "type": "definition",
+   "id": "butter",
+   "text": "Butter $4.408 to $3.727/lb",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/publications/qa-shell-eggs",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "USDA AMS shell egg Q&A: cage-free hens roam vertically and horizontally in indoor barns; free-range adds outdoor access; pack date is day of year (001 = Jan 1); shell color does not affect quality"
+     "url": "https://fred.stlouisfed.org/data/APU0000FS1101.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, butter, stick, per lb, US city average (read 2026-12-20): Dec 2025 4.408; Nov 2026 3.727"
     }
    ]
   },
   {
-   "id": "fresh",
-   "text": "'Fresh' poultry never below 26F",
-   "type": "definition",
+   "id": "milk",
+   "text": "Milk $4.047 to $4.187/gal",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/es/node/3311",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS labeling terms: hormones are not allowed in raising hogs or poultry, so 'no hormones added' on pork or poultry must say federal regulations prohibit hormones; 'no antibiotics added' allowed with producer documentation; 'fresh' poultry has never been below 26 F"
-    }
-   ]
-  },
-  {
-   "id": "pusa",
-   "text": "Product of USA = born, raised, slaughtered, processed in US; from Jan 1, 2026",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS final rule, Mar 18, 2024: 'Product of USA' and 'Made in the USA' on meat, poultry and egg products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026"
-    }
-   ]
-  },
-  {
-   "id": "bibu",
-   "text": "Best if Used By = quality, not safety",
-   "type": "definition",
-   "sources": [
-    {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
+     "url": "https://fred.stlouisfed.org/data/APU0000709112.txt",
+     "checked": "2026-12-20",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, milk, fresh, whole, fortified, per gallon, US city average (read 2026-12-20): Dec 2025 4.047; Nov 2026 4.187"
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/A/v03-four-label-myths-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/A/v30-butter-cheaper-milk-up-elkdnRe2-m4.mp4"
  ],
  "due_at_utc": "2026-12-30T18:00:00.000Z",
- "content_hash": "5ad4b04a64b9aa72",
+ "content_hash": "5c8288523d9a5756",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/A/v03-four-label-myths-elkdnRe2-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/A/v30-butter-cheaper-milk-up-elkdnRe2-m4.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/A/cover.jpg",
-  "seconds": 36.6,
+  "seconds": 19.7,
   "thumbnail_offset_ms": 500,
-  "length_ok": true,
+  "length_ok": false,
   "voice_engine": "elevenlabs",
   "voice_id": "kdnRe2koJdOK4Ovxn2DI",
   "voice_model": "eleven_v4",
-  "photos": {},
+  "photos": {
+   "0": "pixabay:7474084"
+  },
   "photo_search": true,
   "music": "bed-03.mp3",
   "style": "m4"

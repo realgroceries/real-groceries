@@ -3271,7 +3271,7 @@
   "updated_at_utc": "2026-12-21T10:46:36+00:00"
  },
  "2026-12-28:C": {
-  "buffer_id": "6b30e7f1d03096894374acea",
+  "buffer_id": "6b323d9a292e10551fd21b2b",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "00f5e780f53198d8",
@@ -3281,7 +3281,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-27T10:26:57+00:00"
+  "updated_at_utc": "2026-12-28T10:44:43+00:00"
  },
  "2026-12-28:G": {
   "buffer_id": "6b2988fb863ca9cf1dde6776",
@@ -3423,7 +3423,7 @@
   "updated_at_utc": "2026-12-22T10:38:38+00:00"
  },
  "2026-12-29:C": {
-  "buffer_id": "6b30e7f23e18cd5004a03c06",
+  "buffer_id": "6b323d9c71989f398813f84e",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "33ba4a771a25a436",
@@ -3433,7 +3433,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-27T10:26:59+00:00"
+  "updated_at_utc": "2026-12-28T10:44:44+00:00"
  },
  "2026-12-29:G": {
   "buffer_id": "6b2a5330450091ed15fe36ed",
@@ -3545,19 +3545,20 @@
   "updated_at_utc": "2026-12-22T10:38:44+00:00"
  },
  "2026-12-30:A": {
-  "buffer_id": "6b2ba4d5bb9e79a598e8c44d",
+  "buffer_id": "6b323d9ef9cc51f51ecfc8b8",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "5ad4b04a64b9aa72",
+  "content_hash": "5c8288523d9a5756",
   "due_at_utc": "2026-12-30T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-30-A.json",
-  "post_id": "v03-four-label-myths",
+  "post_id": "v30-butter-cheaper-milk-up",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-31T04:00:00.000Z",
-  "tiktok_id": "6b2ba4d5b205fc5c2e38d83d",
-  "updated_at_utc": "2026-12-23T10:39:17+00:00"
+  "tiktok_id": "6b323d9ff9cc51f51ecfc8b9",
+  "updated_at_utc": "2026-12-28T10:44:47+00:00"
  },
  "2026-12-30:B": {
   "buffer_id": "6b2ba4d6b205fc5c2e38d83f",
@@ -3575,7 +3576,7 @@
   "updated_at_utc": "2026-12-23T10:39:19+00:00"
  },
  "2026-12-30:C": {
-  "buffer_id": "6b30e7f4e1a66c0620b3b398",
+  "buffer_id": "6b323da05e47106afe62ebb4",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b59136789d68bf1a",
@@ -3585,7 +3586,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-27T10:27:00+00:00"
+  "updated_at_utc": "2026-12-28T10:44:48+00:00"
  },
  "2026-12-30:G": {
   "buffer_id": "6b2ba4d897ccd0c07eebb595",
@@ -3603,18 +3604,18 @@
   "updated_at_utc": "2026-12-23T10:39:21+00:00"
  },
  "2026-12-30:S1": {
-  "alt": "New Reel: 4 label myths in 30 seconds",
-  "buffer_id": "6b2cf75ef4651c6202efea8e",
+  "alt": "New Reel: Butter got cheaper. Milk didn't.",
+  "buffer_id": "6b323da15e47106afe62ebb7",
   "due_at_utc": "2026-12-30T18:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
-  "post_id": "story-reel:v03-four-label-myths",
+  "post_id": "story-reel:v30-butter-cheaper-milk-up",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/S1/story-reel-v03-four-label-myths.jpg",
-  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-30/S1/story-reel-v03-four-label-myths.jpg",
-  "updated_at_utc": "2026-12-24T10:43:42+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-30/S1/story-reel-v30-butter-cheaper-milk-up.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-30/S1/story-reel-v30-butter-cheaper-milk-up.jpg",
+  "updated_at_utc": "2026-12-28T10:44:49+00:00"
  },
  "2026-12-30:S2": {
   "alt": "True or false: Cage-free hens go outside",
@@ -3727,7 +3728,7 @@
   "updated_at_utc": "2026-12-24T10:43:46+00:00"
  },
  "2026-12-31:C": {
-  "buffer_id": "6b30e7f5d03096894374acf1",
+  "buffer_id": "6b323da3566862e1b5c245b4",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b9e556ab55e9566d",
@@ -3737,7 +3738,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-27T10:27:01+00:00"
+  "updated_at_utc": "2026-12-28T10:44:51+00:00"
  },
  "2026-12-31:G": {
   "buffer_id": "6b2cf76719ced2050aabd820",
@@ -3879,7 +3880,7 @@
   "updated_at_utc": "2026-12-25T10:35:40+00:00"
  },
  "2027-01-01:C": {
-  "buffer_id": "6b30e7f7bdeb193644a626ad",
+  "buffer_id": "6b323da4566862e1b5c245c7",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1e974eff8825e20d",
@@ -3889,7 +3890,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-27T10:27:03+00:00"
+  "updated_at_utc": "2026-12-28T10:44:52+00:00"
  },
  "2027-01-01:G": {
   "buffer_id": "6b2e46ff2b0a871074c5200a",
@@ -4016,19 +4017,20 @@
   "updated_at_utc": "2026-12-25T10:35:42+00:00"
  },
  "2027-01-02:A": {
-  "buffer_id": "6b2f963b2b0a8710743580cb",
+  "buffer_id": "6b323da61ba997d516419e48",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "86fa9b7e1d29759a",
+  "content_hash": "5ad4b04a64b9aa72",
   "due_at_utc": "2027-01-03T02:00:00.000Z",
   "manifest": "data/manifests/2027-01-02-A.json",
-  "post_id": "v29-countdown-cheapest-protein",
+  "post_id": "v03-four-label-myths",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2027-01-02T23:00:00.000Z",
-  "tiktok_id": "6b2f963c1190b2fe84fbab0c",
-  "updated_at_utc": "2026-12-26T10:26:04+00:00"
+  "tiktok_id": "6b323da6db0813d082c60962",
+  "updated_at_utc": "2026-12-28T10:44:54+00:00"
  },
  "2027-01-02:B": {
   "buffer_id": "6b2f963db240e18b87e3e8a0",
@@ -4046,7 +4048,7 @@
   "updated_at_utc": "2026-12-26T10:26:05+00:00"
  },
  "2027-01-02:C": {
-  "buffer_id": "6b30e7f8099bea9d03f68ac4",
+  "buffer_id": "6b323da7292e10551fd21e59",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "66a6f1dea8a6814e",
@@ -4056,7 +4058,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-27T10:27:04+00:00"
+  "updated_at_utc": "2026-12-28T10:44:56+00:00"
  },
  "2027-01-02:G": {
   "buffer_id": "6b2f963f2b0a8710743582fa",
@@ -4074,18 +4076,18 @@
   "updated_at_utc": "2026-12-26T10:26:07+00:00"
  },
  "2027-01-02:S1": {
-  "alt": "New Reel: #1 is $1.70 a pound",
-  "buffer_id": "6b30e7f93e18cd5004a03e9b",
+  "alt": "New Reel: 4 label myths in 30 seconds",
+  "buffer_id": "6b323da8292e10551fd21e5c",
   "due_at_utc": "2027-01-03T02:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
-  "post_id": "story-reel:v29-countdown-cheapest-protein",
+  "post_id": "story-reel:v03-four-label-myths",
   "replaces": null,
   "state": "scheduled",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/S1/story-reel-v29-countdown-cheapest-protein.jpg",
-  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-02/S1/story-reel-v29-countdown-cheapest-protein.jpg",
-  "updated_at_utc": "2026-12-27T10:27:05+00:00"
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/S1/story-reel-v03-four-label-myths.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-02/S1/story-reel-v03-four-label-myths.jpg",
+  "updated_at_utc": "2026-12-28T10:44:57+00:00"
  },
  "2027-01-02:S2": {
   "alt": "Tonight at 9:30 PM: Chicken: $1.70 or $4.02?",
@@ -4168,19 +4170,20 @@
   "updated_at_utc": "2026-12-26T10:26:12+00:00"
  },
  "2027-01-03:A": {
-  "buffer_id": "6b30e7fb7ef1858d850ae657",
+  "buffer_id": "6b323daadb0813d082c609c2",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "5c8288523d9a5756",
+  "content_hash": "cdbd2c1abce7df4c",
   "due_at_utc": "2027-01-04T02:00:00.000Z",
   "manifest": "data/manifests/2027-01-03-A.json",
-  "post_id": "v30-butter-cheaper-milk-up",
+  "post_id": "v29-countdown-cheapest-protein",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2027-01-03T15:00:00.000Z",
-  "tiktok_id": "6b30e7fccd21efd262813056",
-  "updated_at_utc": "2026-12-27T10:27:08+00:00"
+  "tiktok_id": "6b323daadb0813d082c609c4",
+  "updated_at_utc": "2026-12-28T10:44:58+00:00"
  },
  "2027-01-03:B": {
   "buffer_id": "6b30e7fd7b4f623d925f6440",
@@ -4198,15 +4201,17 @@
   "updated_at_utc": "2026-12-27T10:27:09+00:00"
  },
  "2027-01-03:C": {
-  "buffer_id": "6b30e7febdeb193644a6311d",
+  "buffer_id": "6b323dabdb0813d082c60a4b",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "962df2af7dcaa92b",
   "due_at_utc": "2027-01-04T02:00:00.000Z",
   "manifest": "data/manifests/2027-01-03-C.json",
   "post_id": "c32-salads-dont-freeze",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-27T10:27:10+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-28T10:44:59+00:00"
  },
  "2027-01-03:G": {
   "buffer_id": "6b30e7ffd03096894374af3d",
@@ -4224,43 +4229,46 @@
   "updated_at_utc": "2026-12-27T10:27:11+00:00"
  },
  "2027-01-03:S1": {
-  "alt": "New Reel: Butter got cheaper. Milk didn't.",
-  "buffer_id": null,
+  "alt": "New Reel: Cheapest meat per pound?",
+  "buffer_id": "6b323dac566862e1b5c246cb",
   "due_at_utc": "2027-01-04T02:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
-  "post_id": "story-reel:v30-butter-cheaper-milk-up",
+  "post_id": "story-reel:v29-countdown-cheapest-protein",
   "replaces": null,
-  "state": "prepared",
-  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/S1/story-reel-v30-butter-cheaper-milk-up.jpg",
-  "updated_at_utc": "2026-12-27T10:25:04+00:00"
+  "state": "scheduled",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/S1/story-reel-v29-countdown-cheapest-protein.jpg",
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-03/S1/story-reel-v29-countdown-cheapest-protein.jpg",
+  "updated_at_utc": "2026-12-28T10:45:00+00:00"
  },
  "2027-01-03:S2": {
   "alt": "True or false: Past the sell-by date means toss it",
-  "buffer_id": null,
+  "buffer_id": "6b323dad5e47106afe62ed38",
   "due_at_utc": "2027-01-03T15:00:00.000Z",
   "kind": "story",
   "poll": true,
   "poll_pinged": false,
   "post_id": "story-myth:v31-date-labels-myths",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/S2/story-myth-v31-date-labels-myths.jpg",
-  "updated_at_utc": "2026-12-27T10:25:04+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-03/S2/story-myth-v31-date-labels-myths.jpg",
+  "updated_at_utc": "2026-12-28T10:45:01+00:00"
  },
  "2027-01-03:S3": {
   "alt": "False. Sell-by tells the store how long to display it. It isn't a safety date.",
-  "buffer_id": null,
+  "buffer_id": "6b323dad71989f398813fbae",
   "due_at_utc": "2027-01-04T03:40:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reveal:v31-date-labels-myths",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/S3/story-reveal-v31-date-labels-myths.jpg",
-  "updated_at_utc": "2026-12-27T10:25:04+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-03/S3/story-reveal-v31-date-labels-myths.jpg",
+  "updated_at_utc": "2026-12-28T10:45:01+00:00"
  },
  "2027-01-03:V1": {
   "buffer_id": "6b30e800bdeb193644a6315c",
@@ -4313,5 +4321,152 @@
   "post_id": "x20-organic-porch",
   "state": "scheduled",
   "updated_at_utc": "2026-12-27T10:27:14+00:00"
+ },
+ "2027-01-04:A": {
+  "buffer_id": "6b323dafdb0813d082c60fc1",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "ea9fca9f05b2b3bd",
+  "due_at_utc": "2027-01-05T00:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-A.json",
+  "post_id": "v32-grocery-budget-ladder",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-04T19:00:00.000Z",
+  "tiktok_id": "6b323db1db0813d082c60fee",
+  "updated_at_utc": "2026-12-28T10:45:05+00:00"
+ },
+ "2027-01-04:B": {
+  "buffer_id": "6b323db35e47106afe62f144",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "fdaa0fc55e5f5268",
+  "due_at_utc": "2027-01-05T02:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-B.json",
+  "post_id": "d14b-free-guide",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-05T02:00:00.000Z",
+  "tiktok_id": "6b323db3292e10551fd223e6",
+  "updated_at_utc": "2026-12-28T10:45:07+00:00"
+ },
+ "2027-01-04:C": {
+  "buffer_id": "6b323db55e47106afe62f17e",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "f3a531eb002e5d0b",
+  "due_at_utc": "2027-01-05T00:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-C.json",
+  "post_id": "c33-raw-eggs-five-weeks",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-28T10:45:09+00:00"
+ },
+ "2027-01-04:G": {
+  "buffer_id": "6b323db5292e10551fd225c3",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "18426e00225b135a",
+  "due_at_utc": "2027-01-04T21:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-G.json",
+  "post_id": "gr12-fiber-beans-fruit",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-04T16:00:00.000Z",
+  "tiktok_id": "6b323db6db0813d082c61173",
+  "updated_at_utc": "2026-12-28T10:45:10+00:00"
+ },
+ "2027-01-04:S1": {
+  "alt": "New Reel: Which grocery budget are you?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-05T00:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:v32-grocery-budget-ladder",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/S1/story-reel-v32-grocery-budget-ladder.jpg",
+  "updated_at_utc": "2026-12-28T10:42:53+00:00"
+ },
+ "2027-01-04:S2": {
+  "alt": "Tonight at 8 PM: Want one list of Austin markets, farms and pickups?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-04T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d14b-free-guide",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/S2/story-teaser-d14b-free-guide.jpg",
+  "updated_at_utc": "2026-12-28T10:42:53+00:00"
+ },
+ "2027-01-04:S3": {
+  "alt": "New post: Want one list of Austin markets, farms and pickups?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-05T02:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d14b-free-guide",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/S3/story-new-d14b-free-guide.jpg",
+  "updated_at_utc": "2026-12-28T10:42:53+00:00"
+ },
+ "2027-01-04:V1": {
+  "buffer_id": "6b323db6566862e1b5c253a8",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "5da0a7bbb245096c",
+  "due_at_utc": "2027-01-04T14:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-V1.json",
+  "post_id": "x46-tomatoes-up-38",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-04T14:00:00.000Z",
+  "tiktok_id": "6b323db7292e10551fd22618",
+  "updated_at_utc": "2026-12-28T10:45:11+00:00"
+ },
+ "2027-01-04:V2": {
+  "buffer_id": "6b323db8c62895d0de66b33d",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "94e62890d79e9db3",
+  "due_at_utc": "2027-01-04T17:30:00.000Z",
+  "manifest": "data/manifests/2027-01-04-V2.json",
+  "post_id": "x47-potatoes-up-13",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-04T17:30:00.000Z",
+  "tiktok_id": "6b323db9566862e1b5c25589",
+  "updated_at_utc": "2026-12-28T10:45:13+00:00"
+ },
+ "2027-01-04:V3": {
+  "buffer_id": "6b323db9f9cc51f51ecfd55c",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "73993486a770f446",
+  "due_at_utc": "2027-01-04T21:30:00.000Z",
+  "manifest": "data/manifests/2027-01-04-V3.json",
+  "post_id": "x48-dried-beans-down",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-28T10:45:14+00:00"
+ },
+ "2027-01-04:V4": {
+  "buffer_id": "6b323dba566862e1b5c2558c",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "091d719ed35d0f28",
+  "due_at_utc": "2027-01-05T04:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-V4.json",
+  "post_id": "x51-organic-95",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-28T10:45:14+00:00"
  }
 }

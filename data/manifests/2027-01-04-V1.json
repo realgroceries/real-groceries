@@ -1,0 +1,95 @@
+{
+ "key": "2027-01-04:V1",
+ "date": "2027-01-04",
+ "slot": "V1",
+ "post_id": "x46-tomatoes-up-38",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Tomatoes went up 38% in a year",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Tomatoes went up 38% in a year",
+  "say": "Tomatoes went up 38% in a year"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Tomatoes went up 38% in a year",
+   "say": "Tomatoes went up 38% in a year"
+  },
+  {
+   "style": "myth",
+   "screen": "Tomatoes went up 38% in a year",
+   "say": "Tomatoes went up 38% in a year"
+  },
+  {
+   "style": "myth",
+   "screen": "Tomatoes went up 38% in a year",
+   "say": "Tomatoes went up 38% in a year"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: field-grown tomatoes went from $1.84 a pound (Dec 2025) to $2.53 (Nov 2026).\n\nDid you notice tomatoes?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED (APU0000712311, APU0000708111), read Dec 27, 2026.",
+ "cta": "Did you notice tomatoes?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Tomatoes per lb, US average, Dec 2025:",
+   "big": "$1.84",
+   "after": "Nov 2026: $2.53.",
+   "source": "BLS average prices",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "That's",
+   "big": "UP 38%",
+   "after": "The biggest jump we track.",
+   "source": "BLS average prices",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "tomatoes",
+   "text": "Tomatoes $1.840 to $2.532/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/x46-tomatoes-up-38.mp4"
+ ],
+ "due_at_utc": "2027-01-04T14:00:00.000Z",
+ "content_hash": "5da0a7bbb245096c",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/x46-tomatoes-up-38.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

@@ -1,0 +1,95 @@
+{
+ "key": "2027-01-04:V2",
+ "date": "2027-01-04",
+ "slot": "V2",
+ "post_id": "x47-potatoes-up-13",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Potatoes went up 13%",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Potatoes went up 13%",
+  "say": "Potatoes went up 13%"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Potatoes went up 13%",
+   "say": "Potatoes went up 13%"
+  },
+  {
+   "style": "myth",
+   "screen": "Potatoes went up 13%",
+   "say": "Potatoes went up 13%"
+  },
+  {
+   "style": "myth",
+   "screen": "Potatoes went up 13%",
+   "say": "Potatoes went up 13%"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: white potatoes went from $0.85 a pound (Dec 2025) to $0.96 (Nov 2026).\n\nPotatoes still your cheap staple?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average price data via FRED (APU0000712112, APU0000714233), read Dec 27, 2026.",
+ "cta": "Potatoes still your cheap staple?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "White potatoes per lb, US average, Dec 2025:",
+   "big": "85\u00a2",
+   "after": "Nov 2026: 96\u00a2.",
+   "source": "BLS average prices",
+   "secs": 3.6
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "That's",
+   "big": "UP 13%",
+   "after": "Still under $1 a pound.",
+   "source": "BLS average prices",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "potatoes",
+   "text": "Potatoes $0.847 to $0.957/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712112.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, potatoes, white, per lb, US city average (read 2026-12-27): Dec 2025 0.847; Nov 2026 0.957"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/x47-potatoes-up-13.mp4"
+ ],
+ "due_at_utc": "2027-01-04T17:30:00.000Z",
+ "content_hash": "94e62890d79e9db3",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/x47-potatoes-up-13.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-02.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
