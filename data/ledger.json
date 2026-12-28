@@ -3291,14 +3291,16 @@
   "content_hash": "260b70b9f33d9f15",
   "due_at_utc": "2026-12-28T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-28-G.json",
+  "permalink": "https://www.instagram.com/p/Dhgby90mVPA/",
   "post_id": "gr01-more-than-banana",
-  "state": "scheduled",
+  "sent_at": "2026-12-28T21:09:59.950Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-28T16:00:00.000Z",
   "tiktok_id": "6b2988fc863ca9cf1dde6778",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724386815519608077",
-  "updated_at_utc": "2026-12-28T16:28:42+00:00"
+  "updated_at_utc": "2026-12-28T21:15:42+00:00"
  },
  "2026-12-28:S1": {
   "alt": "New Reel: Black-eyed peas: +2,959%",
