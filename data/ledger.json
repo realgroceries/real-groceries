@@ -3349,13 +3349,16 @@
   "content_hash": "07813eb5e4313c5d",
   "due_at_utc": "2026-12-28T14:00:00.000Z",
   "manifest": "data/manifests/2026-12-28-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhfrvYIoPgW/",
   "post_id": "x09-dont-wash-turkey",
-  "state": "scheduled",
+  "sent_at": "2026-12-28T14:14:21.605Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-28T14:00:00.000Z",
   "tiktok_id": "6b2988fd3b65396bbb8a7857",
-  "updated_at_utc": "2026-12-21T20:15:57+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724355915696164109",
+  "updated_at_utc": "2026-12-28T15:24:20+00:00"
  },
  "2026-12-28:V2": {
   "buffer_id": "6b2988fec68fac9a27b64e7c",
