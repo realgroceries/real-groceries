@@ -3368,13 +3368,16 @@
   "content_hash": "122238258a3cd97c",
   "due_at_utc": "2026-12-28T17:30:00.000Z",
   "manifest": "data/manifests/2026-12-28-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhgD01tNNxw/",
   "post_id": "x10-counter-thaw",
-  "state": "scheduled",
+  "sent_at": "2026-12-28T17:45:07.707Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-28T17:30:00.000Z",
   "tiktok_id": "6b2988fe3b65396bbb8a7859",
-  "updated_at_utc": "2026-12-21T20:15:58+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724409449917517069",
+  "updated_at_utc": "2026-12-28T18:19:30+00:00"
  },
  "2026-12-28:V3": {
   "buffer_id": "6b2988ff9fbd59a090a1a973",
