@@ -33,9 +33,9 @@ anything that changed, and posts it. Otherwise it writes the kit for this week's
 | Week of | Topic | Page for the update | Why |
 |---|---|---|---|
 | Dec 14 | Where to buy local lamb | /farms/?item=lamb | Lamb is the most searched item in the farm finder (GoatCounter) |
-| Dec 28 | Same 15 groceries at 4 Austin stores: which is cheapest? | /basket/ | Same-cart post had our longest TikTok watch. Needs store prices read that week |
+| Jan 4 | Same 15 groceries at 4 Austin stores: which is cheapest? | /basket/ | Same-cart post had our longest TikTok watch. Needs store prices read that week |
 | Dec 21 | Local beef: what do you pay per pound? | /meat/ | Meat guide has 7 priced farms (moved up Dec 21: store prices couldn't be re-read that day) |
-| Jan 4 | Which farmers markets are open on weekdays? | /map/ | Market map |
+| Dec 28 | Which farmers markets are open on weekdays? | /map/ | Market map (moved up Dec 28: store prices couldn't be re-read that day) |
 | Jan 11 | Local honey or milk (pick the one with more checked sellers) | /farms/ | Farm finder |
 
 Kits are saved to the project folder `community/reddit/`, not this public repo (they name John's account).
