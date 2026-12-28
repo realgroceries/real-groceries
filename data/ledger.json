@@ -3389,9 +3389,11 @@
   "content_hash": "7be47fcb2dfad882",
   "due_at_utc": "2026-12-28T21:30:00.000Z",
   "manifest": "data/manifests/2026-12-28-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7724470531940011278",
   "post_id": "x08-no-antibiotics",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-21T20:15:59+00:00"
+  "sent_at": "2026-12-28T21:31:36.753Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-28T22:17:32+00:00"
  },
  "2026-12-28:V4": {
   "buffer_id": "6b2988ff55f9eed0a5c760e7",
