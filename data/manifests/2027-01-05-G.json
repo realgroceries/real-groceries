@@ -1,0 +1,175 @@
+{
+ "key": "2027-01-05:G",
+ "date": "2027-01-05",
+ "slot": "G",
+ "post_id": "gr13-fiber-vegetables",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Grams of fiber per serving: vegetables, seeds and nuts (DietaryGuidelines.gov table)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Brussels sprouts: 6.4 grams of fiber a cup",
+  "screen": "Vegetable Fiber Per Cup"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Brussels sprouts: 6.4 grams of fiber a cup",
+   "screen": "Vegetable Fiber Per Cup"
+  },
+  {
+   "style": "question",
+   "say": "Which vegetables have the most fiber?",
+   "screen": "Most Fiber Per Cup?"
+  },
+  {
+   "style": "myth",
+   "say": "A baked potato with skin has almost 4 grams of fiber",
+   "screen": "Potatoes Have Fiber Too"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nGrams of fiber per standard serving, from the Dietary Guidelines food-source table (cooked unless noted).\n\nPer cup: Brussels sprouts 6.4, sweet potato 6.3, winter squash 5.7, broccoli 5.2, collard greens 4.8, spinach 4.3, mushrooms 3.4, raw red bell pepper 3.1, turnips 3.1, onions 2.9, beets 2.8. A medium baked potato with skin: 3.9.\n\nPumpkin seeds 5.2 and almonds 3.5 per ounce.\n\nFood photos are AI images.\n\n#austin #atx #austinfood #groceryshopping #foodtips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "mint",
+   "title": "Vegetable Fiber Per Serving",
+   "sub": "Grams per serving, cooked unless noted",
+   "items": [
+    {
+     "photo": "brussels-sprouts",
+     "label": "Brussels sprouts",
+     "value": "6.4 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "sweet-potato-cooked",
+     "label": "Sweet potato",
+     "value": "6.3 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "butternut-squash",
+     "label": "Winter squash",
+     "value": "5.7 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "broccoli-cooked",
+     "label": "Broccoli",
+     "value": "5.2 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "collard-greens",
+     "label": "Collard greens",
+     "value": "4.8 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "cooked-spinach",
+     "label": "Spinach",
+     "value": "4.3 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "baked-potato",
+     "label": "Baked potato, skin on",
+     "value": "3.9 g",
+     "note": "1 medium"
+    },
+    {
+     "photo": "mushrooms",
+     "label": "Mushrooms",
+     "value": "3.4 g",
+     "note": "1 cup"
+    },
+    {
+     "photo": "red-bell-pepper",
+     "label": "Red bell pepper, raw",
+     "value": "3.1 g",
+     "note": "1 cup"
+    }
+   ],
+   "source": "DietaryGuidelines.gov, Food Sources of Dietary Fiber"
+  },
+  {
+   "type": "food_grid",
+   "bg": "butter",
+   "title": "More Fiber Picks",
+   "sub": "Grams per serving",
+   "items": [
+    {
+     "photo": "pumpkin-seeds",
+     "label": "Pumpkin seeds",
+     "value": "5.2 g",
+     "note": "1 oz"
+    },
+    {
+     "photo": "almonds",
+     "label": "Almonds",
+     "value": "3.5 g",
+     "note": "1 oz"
+    },
+    {
+     "photo": "turnips",
+     "label": "Turnips",
+     "value": "3.1 g",
+     "note": "1 cup cooked"
+    },
+    {
+     "photo": "onions",
+     "label": "Onions",
+     "value": "2.9 g",
+     "note": "1 cup cooked"
+    },
+    {
+     "photo": "beets",
+     "label": "Beets",
+     "value": "2.8 g",
+     "note": "1 cup cooked"
+    }
+   ],
+   "source": "DietaryGuidelines.gov, Food Sources of Dietary Fiber"
+  }
+ ],
+ "sources": [
+  {
+   "id": "fiber",
+   "text": "Fiber grams per serving, vegetables, seeds and nuts",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.dietaryguidelines.gov/resources/2020-2025-dietary-guidelines-online-materials/food-sources-select-nutrients/food-0",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "Food Sources of Dietary Fiber, grams per standard portion (read 2026-12-27): navy beans 1/2 cup 9.6; lentils 1/2 cup 7.8; pinto beans 1/2 cup 7.7; black beans 1/2 cup 7.5; chickpeas 1/2 cup 6.3; kidney beans 1/2 cup 5.7; white beans 1/2 cup 5.7; black-eyed peas 1/2 cup 5.6; green peas 1 cup 8.8; canned pumpkin 1 cup 7.1; Brussels sprouts 1 cup 6.4; sweet potato 1 cup 6.3; winter squash 1 cup 5.7; broccoli cooked 1 cup 5.2; collard greens 1 cup 4.8; spinach cooked 1 cup 4.3; baked potato with skin 1 medium 3.9; mushrooms cooked 1 cup 3.4; red bell pepper raw 1 cup 3.1; turnip cooked 1 cup 3.1; onions cooked 1 cup 2.9; beets cooked 1 cup 2.8; raspberries 1 cup 8.0; blackberries 1 cup 7.6; pear 1 medium 5.5; kiwifruit 1 cup 5.4; grapefruit 1 fruit 5.0; avocado 1/2 cup 5.0; orange 1 medium 3.7; banana 1 medium 3.2; strawberries 1 cup 3.0; pumpkin seeds 1 oz 5.2; almonds 1 oz 3.5."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/G/gr13-fiber-vegetables-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/G/gr13-fiber-vegetables-02.jpg"
+ ],
+ "due_at_utc": "2027-01-05T19:00:00.000Z",
+ "content_hash": "3d7139055b861c0e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/G/gr13-fiber-vegetables-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/G/gr13-fiber-vegetables-02.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

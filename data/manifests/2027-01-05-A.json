@@ -1,0 +1,115 @@
+{
+ "key": "2027-01-05:A",
+ "date": "2027-01-05",
+ "slot": "A",
+ "post_id": "f12-tags-us-average-chili",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Price-tag Reel: chili for four at US average prices, November 2026 ($12.36, BLS)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Chili for four at America's average prices: $12.36.",
+  "screen": "Chili for 4: $12.36"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Chili for four at America's average prices: $12.36.",
+   "screen": "Chili for 4: $12.36"
+  },
+  {
+   "style": "question",
+   "say": "What does a pot of chili cost at average US prices?",
+   "screen": "What does chili cost?"
+  },
+  {
+   "style": "myth",
+   "say": "Tomatoes went up 38%. Chili still costs about $3 a bowl.",
+   "screen": "Chili: about $3 a bowl"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\n1 lb ground beef $6.76 + 1 lb dried beans $1.62 + 1 lb tomatoes $2.53 + 4 oz cheddar $1.45 = $12.36 for four, $3.09 a bowl.\n\nBLS US city average prices for November 2026: ground beef $6.76/lb, dried beans $1.62/lb, field-grown tomatoes $2.53/lb, cheddar $5.78/lb. Spices and onions not included. National averages, not Austin shelf prices.\n\nWhat goes in your chili?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: BLS average price data via FRED (APU0000703112, APU0000714233, APU0000712311, APU0000710212), read Dec 27, 2026.",
+ "cta": "What goes in your chili?",
+ "beats": null,
+ "slides": null,
+ "sources": [
+  {
+   "id": "beef",
+   "text": "US average ground beef $6.761/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, ground beef, 100% beef, per lb, US city average (read 2026-12-27): Dec 2025 6.687; Nov 2026 6.761"
+    }
+   ]
+  },
+  {
+   "id": "beans",
+   "text": "US average dried beans $1.615/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000714233.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec 2025 1.689; Nov 2026 1.615"
+    }
+   ]
+  },
+  {
+   "id": "tomatoes",
+   "text": "US average tomatoes $2.532/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
+    }
+   ]
+  },
+  {
+   "id": "cheddar",
+   "text": "US average cheddar $5.783/lb, Nov 2026",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000710212.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, cheddar cheese, natural, per lb, US city average (read 2026-12-27): Dec 2025 5.789; Nov 2026 5.783"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/f12-tags-us-average-chili.mp4"
+ ],
+ "due_at_utc": "2027-01-05T15:00:00.000Z",
+ "content_hash": "5f56679e4eb42107",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/f12-tags-us-average-chili.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/cover.jpg",
+  "seconds": 25.3,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "CJwaa6QLx3f9LXu0uBeq",
+  "style": "m4",
+  "format_style": "tags",
+  "photo_search": true
+ }
+}

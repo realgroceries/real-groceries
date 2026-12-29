@@ -1,0 +1,95 @@
+{
+ "key": "2027-01-05:V2",
+ "date": "2027-01-05",
+ "slot": "V2",
+ "post_id": "x53-navy-beans-fiber",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Navy beans: 9.6 grams of fiber in half a cup",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Navy beans: 9.6 grams of fiber in half a cup",
+  "say": "Navy beans: 9.6 grams of fiber in half a cup"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Navy beans: 9.6 grams of fiber in half a cup",
+   "say": "Navy beans: 9.6 grams of fiber in half a cup"
+  },
+  {
+   "style": "myth",
+   "screen": "Navy beans: 9.6 grams of fiber in half a cup",
+   "say": "Navy beans: 9.6 grams of fiber in half a cup"
+  },
+  {
+   "style": "myth",
+   "screen": "Navy beans: 9.6 grams of fiber in half a cup",
+   "say": "Navy beans: 9.6 grams of fiber in half a cup"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nDietaryGuidelines.gov fiber table: navy beans 9.6 g per 1/2 cup cooked, lentils 7.8 g, black beans 7.5 g.\n\nBeans or lentils this week?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: DietaryGuidelines.gov, Food Sources of Dietary Fiber, read Dec 27, 2026.",
+ "cta": "Beans or lentils this week?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Navy beans, 1/2 cup cooked:",
+   "big": "9.6 g",
+   "after": "Of fiber.",
+   "source": "DietaryGuidelines.gov fiber table",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "Lentils, 1/2 cup cooked:",
+   "big": "7.8 g",
+   "after": "Black beans: 7.5 g.",
+   "source": "DietaryGuidelines.gov fiber table",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fiber",
+   "text": "Fiber per serving: broccoli 5.2, black beans 7.5, lentils 7.8, raspberries 8.0, navy beans 9.6",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.dietaryguidelines.gov/resources/2020-2025-dietary-guidelines-online-materials/food-sources-select-nutrients/food-0",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "Food Sources of Dietary Fiber, grams per standard portion (read 2026-12-27): navy beans 1/2 cup 9.6; lentils 1/2 cup 7.8; pinto beans 1/2 cup 7.7; black beans 1/2 cup 7.5; chickpeas 1/2 cup 6.3; kidney beans 1/2 cup 5.7; white beans 1/2 cup 5.7; black-eyed peas 1/2 cup 5.6; green peas 1 cup 8.8; canned pumpkin 1 cup 7.1; Brussels sprouts 1 cup 6.4; sweet potato 1 cup 6.3; winter squash 1 cup 5.7; broccoli cooked 1 cup 5.2; collard greens 1 cup 4.8; spinach cooked 1 cup 4.3; baked potato with skin 1 medium 3.9; mushrooms cooked 1 cup 3.4; red bell pepper raw 1 cup 3.1; turnip cooked 1 cup 3.1; onions cooked 1 cup 2.9; beets cooked 1 cup 2.8; raspberries 1 cup 8.0; blackberries 1 cup 7.6; pear 1 medium 5.5; kiwifruit 1 cup 5.4; grapefruit 1 fruit 5.0; avocado 1/2 cup 5.0; orange 1 medium 3.7; banana 1 medium 3.2; strawberries 1 cup 3.0; pumpkin seeds 1 oz 5.2; almonds 1 oz 3.5."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V2/x53-navy-beans-fiber.mp4"
+ ],
+ "due_at_utc": "2027-01-06T03:00:00.000Z",
+ "content_hash": "d507bf0c4eebf8ce",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V2/x53-navy-beans-fiber.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

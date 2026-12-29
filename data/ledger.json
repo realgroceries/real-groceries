@@ -3450,7 +3450,7 @@
   "updated_at_utc": "2026-12-22T10:38:38+00:00"
  },
  "2026-12-29:C": {
-  "buffer_id": "6b323d9c71989f398813f84e",
+  "buffer_id": "6b338ea0e37a0bfc402b4088",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "33ba4a771a25a436",
@@ -3460,7 +3460,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:44+00:00"
+  "updated_at_utc": "2026-12-29T10:42:40+00:00"
  },
  "2026-12-29:G": {
   "buffer_id": "6b2a5330450091ed15fe36ed",
@@ -3603,7 +3603,7 @@
   "updated_at_utc": "2026-12-23T10:39:19+00:00"
  },
  "2026-12-30:C": {
-  "buffer_id": "6b323da05e47106afe62ebb4",
+  "buffer_id": "6b338ea1e37a0bfc402b40ad",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b59136789d68bf1a",
@@ -3613,7 +3613,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:48+00:00"
+  "updated_at_utc": "2026-12-29T10:42:41+00:00"
  },
  "2026-12-30:G": {
   "buffer_id": "6b2ba4d897ccd0c07eebb595",
@@ -3755,7 +3755,7 @@
   "updated_at_utc": "2026-12-24T10:43:46+00:00"
  },
  "2026-12-31:C": {
-  "buffer_id": "6b323da3566862e1b5c245b4",
+  "buffer_id": "6b338ea3763edd3dfbab5e18",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b9e556ab55e9566d",
@@ -3765,7 +3765,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:51+00:00"
+  "updated_at_utc": "2026-12-29T10:42:43+00:00"
  },
  "2026-12-31:G": {
   "buffer_id": "6b2cf76719ced2050aabd820",
@@ -3907,7 +3907,7 @@
   "updated_at_utc": "2026-12-25T10:35:40+00:00"
  },
  "2027-01-01:C": {
-  "buffer_id": "6b323da4566862e1b5c245c7",
+  "buffer_id": "6b338ea4ac03a6e03cea8b4d",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1e974eff8825e20d",
@@ -3917,7 +3917,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:52+00:00"
+  "updated_at_utc": "2026-12-29T10:42:44+00:00"
  },
  "2027-01-01:G": {
   "buffer_id": "6b2e46ff2b0a871074c5200a",
@@ -4075,7 +4075,7 @@
   "updated_at_utc": "2026-12-26T10:26:05+00:00"
  },
  "2027-01-02:C": {
-  "buffer_id": "6b323da7292e10551fd21e59",
+  "buffer_id": "6b338ea5e37a0bfc402b42a3",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "66a6f1dea8a6814e",
@@ -4085,7 +4085,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:56+00:00"
+  "updated_at_utc": "2026-12-29T10:42:45+00:00"
  },
  "2027-01-02:G": {
   "buffer_id": "6b2f963f2b0a8710743582fa",
@@ -4228,7 +4228,7 @@
   "updated_at_utc": "2026-12-27T10:27:09+00:00"
  },
  "2027-01-03:C": {
-  "buffer_id": "6b323dabdb0813d082c60a4b",
+  "buffer_id": "6b338ea72bca1ac9cd06fdaa",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "962df2af7dcaa92b",
@@ -4238,7 +4238,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:59+00:00"
+  "updated_at_utc": "2026-12-29T10:42:47+00:00"
  },
  "2027-01-03:G": {
   "buffer_id": "6b30e7ffd03096894374af3d",
@@ -4380,15 +4380,17 @@
   "updated_at_utc": "2026-12-28T10:45:07+00:00"
  },
  "2027-01-04:C": {
-  "buffer_id": "6b323db55e47106afe62f17e",
+  "buffer_id": "6b338ea8ac03a6e03cea90b8",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "f3a531eb002e5d0b",
   "due_at_utc": "2027-01-05T00:00:00.000Z",
   "manifest": "data/manifests/2027-01-04-C.json",
   "post_id": "c33-raw-eggs-five-weeks",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-28T10:45:09+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-29T10:42:48+00:00"
  },
  "2027-01-04:G": {
   "buffer_id": "6b323db5292e10551fd225c3",
@@ -4407,42 +4409,45 @@
  },
  "2027-01-04:S1": {
   "alt": "New Reel: Which grocery budget are you?",
-  "buffer_id": null,
+  "buffer_id": "6b338ea9800a22049c099801",
   "due_at_utc": "2027-01-05T00:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v32-grocery-budget-ladder",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/S1/story-reel-v32-grocery-budget-ladder.jpg",
-  "updated_at_utc": "2026-12-28T10:42:53+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-04/S1/story-reel-v32-grocery-budget-ladder.jpg",
+  "updated_at_utc": "2026-12-29T10:42:49+00:00"
  },
  "2027-01-04:S2": {
   "alt": "Tonight at 8 PM: Want one list of Austin markets, farms and pickups?",
-  "buffer_id": null,
+  "buffer_id": "6b338ea9a874f0eeaaa6dd5b",
   "due_at_utc": "2027-01-04T13:30:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:d14b-free-guide",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/S2/story-teaser-d14b-free-guide.jpg",
-  "updated_at_utc": "2026-12-28T10:42:53+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-04/S2/story-teaser-d14b-free-guide.jpg",
+  "updated_at_utc": "2026-12-29T10:42:50+00:00"
  },
  "2027-01-04:S3": {
   "alt": "New post: Want one list of Austin markets, farms and pickups?",
-  "buffer_id": null,
+  "buffer_id": "6b338eaa763edd3dfbab5e94",
   "due_at_utc": "2027-01-05T02:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-new:d14b-free-guide",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/S3/story-new-d14b-free-guide.jpg",
-  "updated_at_utc": "2026-12-28T10:42:53+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-04/S3/story-new-d14b-free-guide.jpg",
+  "updated_at_utc": "2026-12-29T10:42:50+00:00"
  },
  "2027-01-04:V1": {
   "buffer_id": "6b323db6566862e1b5c253a8",
@@ -4495,5 +4500,152 @@
   "post_id": "x51-organic-95",
   "state": "scheduled",
   "updated_at_utc": "2026-12-28T10:45:14+00:00"
+ },
+ "2027-01-05:A": {
+  "buffer_id": "6b338eabac03a6e03cea90c1",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "5f56679e4eb42107",
+  "due_at_utc": "2027-01-05T15:00:00.000Z",
+  "manifest": "data/manifests/2027-01-05-A.json",
+  "post_id": "f12-tags-us-average-chili",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-05T12:00:00.000Z",
+  "tiktok_id": "6b338eab763edd3dfbab5e96",
+  "updated_at_utc": "2026-12-29T10:42:51+00:00"
+ },
+ "2027-01-05:B": {
+  "buffer_id": "6b338eab763edd3dfbab5e9d",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "4cf6f38d2c49c1d3",
+  "due_at_utc": "2027-01-06T01:00:00.000Z",
+  "manifest": "data/manifests/2027-01-05-B.json",
+  "post_id": "d13b-ask-sold-out",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-06T01:00:00.000Z",
+  "tiktok_id": "6b338eac2bca1ac9cd06ff4c",
+  "updated_at_utc": "2026-12-29T10:42:52+00:00"
+ },
+ "2027-01-05:C": {
+  "buffer_id": "6b338ead763edd3dfbab5e9f",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "9621f18ab89e706c",
+  "due_at_utc": "2027-01-05T21:00:00.000Z",
+  "manifest": "data/manifests/2027-01-05-C.json",
+  "post_id": "c34-ground-beef-160",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-29T10:42:53+00:00"
+ },
+ "2027-01-05:G": {
+  "buffer_id": "6b338eadac03a6e03cea90cb",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "3d7139055b861c0e",
+  "due_at_utc": "2027-01-05T19:00:00.000Z",
+  "manifest": "data/manifests/2027-01-05-G.json",
+  "post_id": "gr13-fiber-vegetables",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-05T16:30:00.000Z",
+  "tiktok_id": "6b338ead800a22049c099bc2",
+  "updated_at_utc": "2026-12-29T10:42:53+00:00"
+ },
+ "2027-01-05:S1": {
+  "alt": "New Reel: Chili for 4: $12.36",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-05T15:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:f12-tags-us-average-chili",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/S1/story-reel-f12-tags-us-average-chili.jpg",
+  "updated_at_utc": "2026-12-29T10:40:55+00:00"
+ },
+ "2027-01-05:S2": {
+  "alt": "Tonight at 7 PM: What sold out at your farmers market last weekend?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-05T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:d13b-ask-sold-out",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/S2/story-teaser-d13b-ask-sold-out.jpg",
+  "updated_at_utc": "2026-12-29T10:40:55+00:00"
+ },
+ "2027-01-05:S3": {
+  "alt": "New post: What sold out at your farmers market last weekend?",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-06T01:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:d13b-ask-sold-out",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/S3/story-new-d13b-ask-sold-out.jpg",
+  "updated_at_utc": "2026-12-29T10:40:55+00:00"
+ },
+ "2027-01-05:V1": {
+  "buffer_id": "6b338eae763edd3dfbab5ea1",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "aea0c2869921ec05",
+  "due_at_utc": "2027-01-05T14:30:00.000Z",
+  "manifest": "data/manifests/2027-01-05-V1.json",
+  "post_id": "x52-made-with-organic",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-05T14:30:00.000Z",
+  "tiktok_id": "6b338eaea874f0eeaaa6df62",
+  "updated_at_utc": "2026-12-29T10:42:54+00:00"
+ },
+ "2027-01-05:V2": {
+  "buffer_id": "6b338eaf800a22049c099bc7",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "d507bf0c4eebf8ce",
+  "due_at_utc": "2027-01-06T03:00:00.000Z",
+  "manifest": "data/manifests/2027-01-05-V2.json",
+  "post_id": "x53-navy-beans-fiber",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-06T03:00:00.000Z",
+  "tiktok_id": "6b338eaf763edd3dfbab5fbf",
+  "updated_at_utc": "2026-12-29T10:42:56+00:00"
+ },
+ "2027-01-05:V3": {
+  "buffer_id": "6b338eb0800a22049c099c19",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "f517bd9e1aeee5e9",
+  "due_at_utc": "2027-01-05T19:30:00.000Z",
+  "manifest": "data/manifests/2027-01-05-V3.json",
+  "post_id": "x54-raspberries-fiber",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-29T10:42:56+00:00"
+ },
+ "2027-01-05:V4": {
+  "buffer_id": "6b338eb1e37a0bfc402b478b",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "2b1768cc9a4002e1",
+  "due_at_utc": "2027-01-05T23:00:00.000Z",
+  "manifest": "data/manifests/2027-01-05-V4.json",
+  "post_id": "x42-infant-formula-only",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-29T10:42:57+00:00"
  }
 }

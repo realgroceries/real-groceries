@@ -1,0 +1,95 @@
+{
+ "key": "2027-01-05:V1",
+ "date": "2027-01-05",
+ "slot": "V1",
+ "post_id": "x52-made-with-organic",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "\"Made with organic\" can't use the USDA seal",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "\"Made with organic\" can't use the USDA seal",
+  "say": "\"Made with organic\" can't use the USDA seal"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "\"Made with organic\" can't use the USDA seal",
+   "say": "\"Made with organic\" can't use the USDA seal"
+  },
+  {
+   "style": "myth",
+   "screen": "\"Made with organic\" can't use the USDA seal",
+   "say": "\"Made with organic\" can't use the USDA seal"
+  },
+  {
+   "style": "myth",
+   "screen": "\"Made with organic\" can't use the USDA seal",
+   "say": "\"Made with organic\" can't use the USDA seal"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA AMS: 'made with organic' products need at least 70% organic ingredients and can't show the USDA organic seal.\n\nDo you look for the seal?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA AMS, Labeling Organic Products (ams.usda.gov), read Dec 27, 2026.",
+ "cta": "Do you look for the seal?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "\"Made with organic\"?",
+   "big": "70%",
+   "after": "At least 70% organic ingredients.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.4
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "The USDA organic seal?",
+   "big": "NOT ALLOWED",
+   "after": "Only 95% and up can use it.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "organic",
+   "text": "100% organic, organic (95%+), made with organic (70%+, no seal)",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "USDA AMS organic labeling (read 2026-12-27): '100 percent organic' = 100% organic ingredients (excluding salt and water); 'organic' = at least 95% organic ingredients; both may show the USDA organic seal. 'Made with organic ___' = at least 70% organic ingredients; must not show the USDA seal anywhere. Under 70%: may list organic ingredients but no seal and no 'organic' on the main panel."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/x52-made-with-organic.mp4"
+ ],
+ "due_at_utc": "2027-01-05T14:30:00.000Z",
+ "content_hash": "aea0c2869921ec05",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/x52-made-with-organic.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
