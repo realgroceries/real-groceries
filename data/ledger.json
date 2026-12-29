@@ -3584,9 +3584,11 @@
   "content_hash": "6151145c3308d17d",
   "due_at_utc": "2026-12-29T23:00:00.000Z",
   "manifest": "data/manifests/2026-12-29-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7724865899123068173",
   "post_id": "x30-use-by",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-22T10:38:44+00:00"
+  "sent_at": "2026-12-29T23:06:03.553Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-29T23:09:05+00:00"
  },
  "2026-12-30:A": {
   "buffer_id": "6b323d9ef9cc51f51ecfc8b8",
