@@ -3249,13 +3249,15 @@
   "content_hash": "4aaab9baafa6ccc2",
   "due_at_utc": "2026-12-29T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-28-A.json",
+  "permalink": "https://www.instagram.com/reel/DhgwMPWApwV/",
   "post_id": "v27-black-eyed-peas-spike",
-  "state": "scheduled",
+  "sent_at": "2026-12-29T00:10:28.725Z",
+  "state": "published",
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-28T19:00:00.000Z",
   "tiktok_id": "6b29038be7de651886babe53",
   "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7724433222758632718",
-  "updated_at_utc": "2026-12-28T19:28:22+00:00"
+  "updated_at_utc": "2026-12-29T00:23:46+00:00"
  },
  "2026-12-28:B": {
   "buffer_id": "6b29038b2d2c746c58d0327b",
@@ -3278,11 +3280,13 @@
   "content_hash": "00f5e780f53198d8",
   "due_at_utc": "2026-12-29T00:00:00.000Z",
   "manifest": "data/manifests/2026-12-28-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7724509416384417037",
   "post_id": "c26-sell-by-store",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-29T00:03:34.001Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-28T10:44:43+00:00"
+  "updated_at_utc": "2026-12-29T00:23:46+00:00"
  },
  "2026-12-28:G": {
   "buffer_id": "6b2988fb863ca9cf1dde6776",
@@ -3307,14 +3311,16 @@
   "buffer_id": "6b2a532ac25139f5a6e7731c",
   "due_at_utc": "2026-12-29T00:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4062465123607718346",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v27-black-eyed-peas-spike",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-29T00:20:08.747Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-28/S1/story-reel-v27-black-eyed-peas-spike.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-28/S1/story-reel-v27-black-eyed-peas-spike.jpg",
-  "updated_at_utc": "2026-12-22T10:38:35+00:00"
+  "updated_at_utc": "2026-12-29T00:23:46+00:00"
  },
  "2026-12-28:S2": {
   "alt": "Tonight at 8 PM: What's one grocery you'd buy straight from a farm?",
