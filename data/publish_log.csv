@@ -4564,3 +4564,4 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-29T10:42:56+00:00,live,2027-01-05,V2,x53-navy-beans-fiber,,,tiktok_scheduled,6b338eaf763edd3dfbab5fbf,2027-01-06T03:00:00.000Z,,,,
 2026-12-29T10:42:56+00:00,live,2027-01-05,V3,x54-raspberries-fiber,reel,smart_tip,scheduled,6b338eb0800a22049c099c19,2027-01-05T19:30:00.000Z,,A cup of raspberries has 8 grams of fiber,f517bd9e1aeee5e9,
 2026-12-29T10:42:57+00:00,live,2027-01-05,V4,x42-infant-formula-only,reel,label_breakdown,scheduled,6b338eb1e37a0bfc402b478b,2027-01-05T23:00:00.000Z,,The only date federal law requires,2b1768cc9a4002e1,
+2026-12-29T12:22:03+00:00,live,2026-12-29,A,f09-tags-us-average-breakfast,,,tiktok_published,6b2a532d450091ed15fe3634,,https://tiktok.com/@realgroceries/video/7724696098136165645,,,
