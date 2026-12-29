@@ -3490,14 +3490,16 @@
   "buffer_id": "6b2ba4d3f246ed45ed117bb6",
   "due_at_utc": "2026-12-29T21:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4063099367720267778",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:f09-tags-us-average-breakfast",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-29T21:20:16.542Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2026-12-29/S1/story-reel-f09-tags-us-average-breakfast.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2026-12-29/S1/story-reel-f09-tags-us-average-breakfast.jpg",
-  "updated_at_utc": "2026-12-23T10:39:15+00:00"
+  "updated_at_utc": "2026-12-29T22:13:53+00:00"
  },
  "2026-12-29:S2": {
   "alt": "Tonight at 7 PM: Which egg label means what?",
