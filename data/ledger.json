@@ -3565,9 +3565,11 @@
   "content_hash": "ee719e41edea5a80",
   "due_at_utc": "2026-12-29T19:30:00.000Z",
   "manifest": "data/manifests/2026-12-29-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7724810873277058317",
   "post_id": "x19-pasture-raised",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-22T10:38:43+00:00"
+  "sent_at": "2026-12-29T19:32:40.007Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-29T20:21:48+00:00"
  },
  "2026-12-29:V4": {
   "buffer_id": "6b2a53340a319e7d22874c49",
