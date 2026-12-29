@@ -4393,3 +4393,6 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-29T00:23:46+00:00,live,2026-12-28,A,v27-black-eyed-peas-spike,,,published,6b29038ae68c80fa912e8f60,,https://www.instagram.com/reel/DhgwMPWApwV/,,,
 2026-12-29T00:23:46+00:00,live,2026-12-28,C,c26-sell-by-store,,,published,6b323d9a292e10551fd21b2b,,https://tiktok.com/@realgroceries/video/7724509416384417037,,,
 2026-12-29T00:23:46+00:00,live,2026-12-28,S1,story-reel:v27-black-eyed-peas-spike,,,published,6b2a532ac25139f5a6e7731c,,https://www.instagram.com/stories/realgroceries/4062465123607718346,,,
+2026-12-29T02:53:52+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,,,tiktok_published,6b29038c18b726ae31c8ddc7,,https://tiktok.com/@realgroceries/video/7724540652620352798,,,
+2026-12-29T02:53:52+00:00,live,2026-12-28,B,d04b-ask-buy-from-farm,,,published,6b29038b2d2c746c58d0327b,,https://www.instagram.com/p/Dhg9wWyEd_8/,,,
+2026-12-29T02:53:52+00:00,live,2026-12-28,S3,story-new:d04b-ask-buy-from-farm,,,published,6b2a532b706b0a7980843b8a,,https://www.instagram.com/stories/realgroceries/4062520531621861835,,,
