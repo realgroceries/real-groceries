@@ -66,7 +66,7 @@ Measure: average watch over video length.
 
 - Holiday clips are queued after the holiday: gravy (Jan 1), turkey thaw math (Jan 3). Swap them.
 - Clips x33 and x35 (Jan 1) use the same BLS meat prices as v29 (Jan 2). Space them out.
-- Recommend 2 TikTok clips a day instead of 4 until the median recovers. John's call, unanswered since Dec 22.
+- TikTok stays at 4 clips a day (John, Dec 29). Write about 28 new clips a week so old ones don't repeat.
 
 ## Ranking vs the Format bank
 
