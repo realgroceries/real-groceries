@@ -3734,13 +3734,16 @@
   "content_hash": "14d24e83f6d38cf9",
   "due_at_utc": "2026-12-30T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-30-V2.json",
+  "permalink": "https://www.instagram.com/reel/DhllHvDhSOC/",
   "post_id": "x14-spiral-ham-days",
-  "state": "scheduled",
+  "sent_at": "2026-12-30T21:10:29.346Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-30T21:00:00.000Z",
   "tiktok_id": "6b2ba4dcf246ed45ed117bd3",
-  "updated_at_utc": "2026-12-23T10:39:24+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7725206113032883469",
+  "updated_at_utc": "2026-12-30T21:18:35+00:00"
  },
  "2026-12-30:V3": {
   "buffer_id": "6b2ba4ddbb9e79a598e8c5e1",
