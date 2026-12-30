@@ -62,7 +62,7 @@ window.RG_MEAT = [
       { cut: "beef_ribeye", label: "Ribeye, 2 steaks, 2.3-2.4 lb", price: 114.0, lbLo: 2.3, lbHi: 2.4 }
     ],
     also: "Beef value pack: 10 lb for $130 ($13/lb).",
-    buy: "Order on Austin Farmers Market at least 7 days ahead. Delivery Tue or Thu 3-7pm, Sat 10am-2pm: free over $25, else $10. Free pickup Sundays 9am-1pm at Leona Botanical Cafe (Sunset Valley).",
+    buy: "Order on Austin Farmers Market at least 7 days ahead. Delivery Tue or Thu 3-7pm, Sat 10am-2pm: free over $25, else $10. Free pickup Sundays 10am-2pm (winter hours) at Leona Botanical Cafe (Sunset Valley).",
     addr: "", src: "https://austinfarmersmarket.com/collections/brangus-best", checked: "2026-12-08" },
   { id: "shirttail", name: "Shirttail Creek Farm", where: "Preorder, pick up at Mueller market", raised: "Grass-fed beef, pastured pork and chicken",
     status: "verified", how: ["preorder", "market"],

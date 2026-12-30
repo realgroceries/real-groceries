@@ -34,7 +34,7 @@ window.RG_EGGS = [
     src: "https://store.guerrillagrocers.com/collections/all", checked: "2026-12-08" },
   { id: "hatheart", name: "Hat and Heart Farm", where: "Austin Farmers Market (online), delivered", what: "Pasture-raised eggs, 1 dozen",
     price: 9.5, priceFrom: true, count: 12, status: "verified", how: ["delivery", "preorder"],
-    buy: "Order on Austin Farmers Market at least 7 days ahead. Delivery Tue or Thu 3-7pm, Sat 10am-2pm: free over $25, else $10. Free pickup Sundays 9am-1pm at Leona Botanical Cafe (Sunset Valley).",
+    buy: "Order on Austin Farmers Market at least 7 days ahead. Delivery Tue or Thu 3-7pm, Sat 10am-2pm: free over $25, else $10. Free pickup Sundays 10am-2pm (winter hours) at Leona Botanical Cafe (Sunset Valley).",
     addr: "",
     src: "https://austinfarmersmarket.com/collections/dairy-eggs", checked: "2026-12-08" },
   { id: "shirttail", name: "Shirttail Creek Farm", where: "Preorder, pick up at Mueller market", what: "Pastured eggs, corn and soy free, 1 dozen",
