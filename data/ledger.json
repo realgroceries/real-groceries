@@ -3605,14 +3605,16 @@
   "content_hash": "5c8288523d9a5756",
   "due_at_utc": "2026-12-30T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-30-A.json",
+  "permalink": "https://www.instagram.com/reel/DhlQ11XOVjQ/",
   "post_id": "v30-butter-cheaper-milk-up",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-30T18:14:53.060Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2026-12-31T04:00:00.000Z",
   "tiktok_id": "6b323d9ff9cc51f51ecfc8b9",
-  "updated_at_utc": "2026-12-28T10:44:47+00:00"
+  "updated_at_utc": "2026-12-30T18:16:22+00:00"
  },
  "2026-12-30:B": {
   "buffer_id": "6b2ba4d6b205fc5c2e38d83f",
@@ -3636,11 +3638,13 @@
   "content_hash": "b59136789d68bf1a",
   "due_at_utc": "2026-12-30T18:00:00.000Z",
   "manifest": "data/manifests/2026-12-30-C.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7725158945282592013",
   "post_id": "c28-opened-hot-dogs-deli",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2026-12-30T18:03:30.043Z",
+  "state": "published",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:06+00:00"
+  "updated_at_utc": "2026-12-30T18:16:23+00:00"
  },
  "2026-12-30:G": {
   "buffer_id": "6b2ba4d897ccd0c07eebb595",
