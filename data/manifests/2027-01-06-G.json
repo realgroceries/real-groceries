@@ -1,0 +1,176 @@
+{
+ "key": "2027-01-06:G",
+ "date": "2027-01-06",
+ "slot": "G",
+ "post_id": "gr14-fridge-freezer-chart",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "Fridge and freezer times for 9 common foods (FoodSafety.gov chart): screenshot this",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "Screenshot this before you clean out the fridge",
+  "screen": "Screenshot This Fridge Chart"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Screenshot this before you clean out the fridge",
+   "screen": "Screenshot This Fridge Chart"
+  },
+  {
+   "style": "number",
+   "say": "Raw ground beef: 1 to 2 days in the fridge",
+   "screen": "Ground Beef: 1-2 Days"
+  },
+  {
+   "style": "myth",
+   "say": "Eggs last way longer than you think",
+   "screen": "Eggs Last 3-5 Weeks"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov cold storage chart.\n\nFridge (40\u00b0F or below): raw eggs 3 to 5 weeks; bacon and opened hot dogs 1 week; opened deli meat and steaks or chops 3 to 5 days; cooked leftovers 3 to 4 days; raw ground meat, chicken pieces and sausage 1 to 2 days.\n\nFreezer (0\u00b0F): steaks and chops 4 to 12 months, chicken pieces 9 months, ground meat 3 to 4 months, cooked leftovers 2 to 6 months, hot dogs, deli meat and raw sausage 1 to 2 months, bacon 1 month. Freezer times are for quality; frozen food stays safe indefinitely at 0\u00b0F.\n\nFood photos are AI images.\n\n#austin #atx #austinfood #groceryshopping #foodtips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "sky",
+   "title": "How Long In The Fridge",
+   "sub": "FoodSafety.gov, at 40\u00b0F or below",
+   "items": [
+    {
+     "photo": "eggs-carton",
+     "label": "Raw eggs",
+     "value": "3-5 weeks"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Bacon",
+     "value": "1 week"
+    },
+    {
+     "photo": "hot-dogs",
+     "label": "Hot dogs, opened",
+     "value": "1 week"
+    },
+    {
+     "photo": "deli-turkey",
+     "label": "Deli meat, opened",
+     "value": "3-5 days"
+    },
+    {
+     "photo": "raw-steak",
+     "label": "Steaks and chops",
+     "value": "3-5 days"
+    },
+    {
+     "photo": "leftovers-container",
+     "label": "Leftovers",
+     "value": "3-4 days"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Ground meat",
+     "value": "1-2 days"
+    },
+    {
+     "photo": "raw-chicken-thighs",
+     "label": "Raw chicken",
+     "value": "1-2 days"
+    },
+    {
+     "photo": "sausage-links",
+     "label": "Raw sausage",
+     "value": "1-2 days"
+    }
+   ],
+   "source": "FoodSafety.gov, cold food storage chart"
+  },
+  {
+   "type": "food_grid",
+   "bg": "lavender",
+   "title": "How Long In The Freezer",
+   "sub": "Best quality at 0\u00b0F. Safe indefinitely.",
+   "items": [
+    {
+     "photo": "raw-steak",
+     "label": "Steaks and chops",
+     "value": "4-12 months"
+    },
+    {
+     "photo": "raw-chicken-thighs",
+     "label": "Chicken pieces",
+     "value": "9 months"
+    },
+    {
+     "photo": "raw-ground-beef",
+     "label": "Ground meat",
+     "value": "3-4 months"
+    },
+    {
+     "photo": "leftovers-container",
+     "label": "Cooked leftovers",
+     "value": "2-6 months"
+    },
+    {
+     "photo": "hot-dogs",
+     "label": "Hot dogs",
+     "value": "1-2 months"
+    },
+    {
+     "photo": "deli-turkey",
+     "label": "Deli meat",
+     "value": "1-2 months"
+    },
+    {
+     "photo": "sausage-links",
+     "label": "Raw sausage",
+     "value": "1-2 months"
+    },
+    {
+     "photo": "raw-bacon",
+     "label": "Bacon",
+     "value": "1 month"
+    }
+   ],
+   "source": "FoodSafety.gov, cold food storage chart"
+  }
+ ],
+ "sources": [
+  {
+   "id": "cold",
+   "text": "Fridge and freezer times, nine foods",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-27), fridge / freezer: raw eggs in shell 3-5 weeks / don't freeze in shell; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; cooked meat or poultry leftovers 3-4 days / 2-6 months; poultry pieces 1-2 days / 9 months; steaks, chops, roasts 3-5 days / 4-12 months; ground meats 1-2 days / 3-4 months; hot dogs opened 1 week / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months. Freezer times are for quality; food kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/G/gr14-fridge-freezer-chart-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/G/gr14-fridge-freezer-chart-02.jpg"
+ ],
+ "due_at_utc": "2027-01-06T16:00:00.000Z",
+ "content_hash": "6d8d02fd80ada1a1",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/G/gr14-fridge-freezer-chart-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/G/gr14-fridge-freezer-chart-02.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

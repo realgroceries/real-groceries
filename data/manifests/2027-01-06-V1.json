@@ -1,0 +1,94 @@
+{
+ "key": "2027-01-06:V1",
+ "date": "2027-01-06",
+ "slot": "V1",
+ "post_id": "x60-bacon-sausage",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Raw sausage lasts 2 days, bacon lasts a week",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Raw sausage lasts 2 days, bacon lasts a week",
+  "say": "Raw sausage lasts 2 days, bacon lasts a week"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Raw sausage lasts 2 days, bacon lasts a week",
+   "say": "Raw sausage lasts 2 days, bacon lasts a week"
+  },
+  {
+   "style": "myth",
+   "screen": "Raw sausage lasts 2 days, bacon lasts a week",
+   "say": "Raw sausage lasts 2 days, bacon lasts a week"
+  },
+  {
+   "style": "myth",
+   "screen": "Raw sausage lasts 2 days, bacon lasts a week",
+   "say": "Raw sausage lasts 2 days, bacon lasts a week"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov: bacon keeps 1 week in the fridge and 1 month frozen; raw sausage 1 to 2 days and 1 to 2 months frozen.\n\nBacon or sausage this weekend?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.",
+ "cta": "Bacon or sausage this weekend?",
+ "beats": [
+  {
+   "photo_query": "raw bacon slices",
+   "photo_id": 1110577,
+   "small": "Bacon in the fridge:",
+   "big": "1 WEEK",
+   "after": "Freezer: 1 month.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  },
+  {
+   "gen": "pork-sausage-plate",
+   "small": "Raw sausage in the fridge:",
+   "big": "1-2 DAYS",
+   "after": "Freezer: 1 to 2 months.",
+   "source": "FoodSafety.gov cold storage chart",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Bacon and sausage storage",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "Cold food storage chart (read 2026-12-27), fridge / freezer: raw eggs in shell 3-5 weeks / don't freeze in shell; hard-cooked eggs 1 week / don't freeze; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; pizza 3-4 days / 1-2 months; cooked meat or poultry leftovers 3-4 days / 2-6 months; whole chicken or turkey 1-2 days / 1 year; poultry pieces 1-2 days / 9 months; steaks, chops, roasts 3-5 days / 4-12 months; ground meats 1-2 days / 3-4 months; hot dogs opened 1 week / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months. Freezer times are for quality; food kept at 0\u00b0F can be kept indefinitely."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/x60-bacon-sausage.mp4"
+ ],
+ "due_at_utc": "2027-01-06T14:00:00.000Z",
+ "content_hash": "777ea99005421cbb",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/x60-bacon-sausage.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

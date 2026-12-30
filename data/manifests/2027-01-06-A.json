@@ -1,0 +1,132 @@
+{
+ "key": "2027-01-06:A",
+ "date": "2027-01-06",
+ "slot": "A",
+ "post_id": "v33-tomatoes-up-38",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Tomatoes went up 38% in a year while eggs fell 15% (BLS averages)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Eggs got cheaper. Tomatoes went up 38%.",
+  "screen": "Tomatoes: up 38%"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Eggs got cheaper. Tomatoes went up 38%.",
+   "screen": "Tomatoes: up 38%"
+  },
+  {
+   "style": "question",
+   "say": "What got way more expensive this year?",
+   "screen": "What went up the most?"
+  },
+  {
+   "style": "myth",
+   "say": "Not every price went down with eggs.",
+   "screen": "Not everything got cheaper"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices from the Bureau of Labor Statistics:\n\nField-grown tomatoes: $1.84/lb (Dec 2025) to $2.53/lb (Nov 2026), up 38%\nEggs, grade A large: $2.71 to $2.30 a dozen, down 15%\n\nNational averages, not Austin shelf prices.\n\nWhat did you pay for tomatoes this week, and where?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: BLS average price data via FRED (APU0000712311, APU0000708111), read Dec 27, 2026.",
+ "cta": "What did you pay for tomatoes this week, and where?",
+ "beats": [
+  {
+   "visual": "bars",
+   "screen": "Tomatoes, a pound",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 1.84
+    },
+    {
+     "label": "Nov 2026",
+     "value": 2.53,
+     "hi": true
+    }
+   ],
+   "source": "BLS average price, tomatoes, field grown, US city average (FRED)",
+   "say": "Tomatoes went up thirty-eight percent. A dollar eighty-four a pound... now two fifty-three."
+  },
+  {
+   "visual": "bars",
+   "screen": "Eggs, a dozen",
+   "data": [
+    {
+     "label": "Dec 2025",
+     "value": 2.71
+    },
+    {
+     "label": "Nov 2026",
+     "value": 2.3,
+     "hi": true
+    }
+   ],
+   "source": "BLS average price, eggs, grade A large, US city average (FRED)",
+   "say": "Eggs went the other way. Down fifteen."
+  },
+  {
+   "visual": "cta",
+   "screen": "Noticed tomatoes?",
+   "sub": "National averages, BLS",
+   "say": "Did you notice?"
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "tomatoes",
+   "text": "Tomatoes $1.840 to $2.532/lb",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
+    }
+   ]
+  },
+  {
+   "id": "eggs",
+   "text": "Eggs $2.712 to $2.301",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-27): Dec 2025 2.712; Nov 2026 2.301"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/v33-tomatoes-up-38-elOF8ayc-m4.mp4"
+ ],
+ "due_at_utc": "2027-01-06T18:00:00.000Z",
+ "content_hash": "d139989108760585",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/v33-tomatoes-up-38-elOF8ayc-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/cover.jpg",
+  "seconds": 10.6,
+  "thumbnail_offset_ms": 500,
+  "length_ok": false,
+  "voice_engine": "elevenlabs",
+  "voice_id": "OF8aycveTXJGiYWzf5IN",
+  "voice_model": "eleven_v4",
+  "photos": {},
+  "photo_search": true,
+  "music": "bed-01.mp3",
+  "style": "m4"
+ }
+}

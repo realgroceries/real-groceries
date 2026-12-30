@@ -1,0 +1,93 @@
+{
+ "key": "2027-01-06:V2",
+ "date": "2027-01-06",
+ "slot": "V2",
+ "post_id": "x61-frozen-leftovers",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Frozen leftovers don't go bad",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "Frozen leftovers don't go bad",
+  "say": "Frozen leftovers don't go bad"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "Frozen leftovers don't go bad",
+   "say": "Frozen leftovers don't go bad"
+  },
+  {
+   "style": "myth",
+   "screen": "Frozen leftovers don't go bad",
+   "say": "Frozen leftovers don't go bad"
+  },
+  {
+   "style": "myth",
+   "screen": "Frozen leftovers don't go bad",
+   "say": "Frozen leftovers don't go bad"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA FSIS: leftovers keep 3 to 4 months frozen for best quality; frozen leftovers are safe indefinitely but lose moisture and flavor.\n\nWhat's the oldest thing in your freezer?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.",
+ "cta": "What's the oldest thing in your freezer?",
+ "beats": [
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "Leftovers in the freezer, best within:",
+   "big": "3-4 MONTHS",
+   "after": "For flavor and moisture.",
+   "source": "USDA FSIS leftovers guide",
+   "secs": 3.4
+  },
+  {
+   "gen": "holiday-ham-dinner",
+   "small": "After that, USDA says they're",
+   "big": "STILL SAFE",
+   "after": "Just drier.",
+   "source": "USDA FSIS leftovers guide",
+   "secs": 3.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fs",
+   "text": "Frozen leftovers quality vs safety",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "FSIS Leftovers and Food Safety (read 2026-12-27): refrigerate leftovers within 2 hours; discard perishables left out more than 2 hours, or 1 hour above 90\u00b0F; leftovers keep 3 to 4 days in the fridge or 3 to 4 months frozen; frozen leftovers are safe indefinitely but lose moisture and flavor; reheat to 165\u00b0F; bring sauces, soups and gravies to a rolling boil."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V2/x61-frozen-leftovers.mp4"
+ ],
+ "due_at_utc": "2027-01-06T21:00:00.000Z",
+ "content_hash": "420b0e61d13b9c07",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V2/x61-frozen-leftovers.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-03.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}
