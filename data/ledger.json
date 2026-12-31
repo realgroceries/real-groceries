@@ -3831,13 +3831,15 @@
   "content_hash": "75b32aac49cebba3",
   "due_at_utc": "2026-12-31T17:00:00.000Z",
   "manifest": "data/manifests/2026-12-31-G.json",
+  "permalink": "https://www.instagram.com/p/DhnwmRNGzr-/",
   "post_id": "gr03-vitamin-c-iron",
-  "state": "scheduled",
+  "sent_at": "2026-12-31T17:31:35.475Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2027-01-01T00:30:00.000Z",
   "tiktok_id": "6b2cf767a67e7d5caa87ec73",
-  "updated_at_utc": "2026-12-24T10:43:51+00:00"
+  "updated_at_utc": "2026-12-31T18:18:13+00:00"
  },
  "2026-12-31:S1": {
   "alt": "New Reel: That's just for the STORE",
