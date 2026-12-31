@@ -3942,9 +3942,11 @@
   "content_hash": "e596034ca11f5806",
   "due_at_utc": "2026-12-31T21:00:00.000Z",
   "manifest": "data/manifests/2026-12-31-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7725577212941864205",
   "post_id": "x23-natural-meat",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-24T10:43:56+00:00"
+  "sent_at": "2026-12-31T21:06:14.345Z",
+  "state": "published",
+  "updated_at_utc": "2026-12-31T21:15:22+00:00"
  },
  "2027-01-01:A": {
   "buffer_id": "6b2e46fbb153ef714d1ebcf3",
