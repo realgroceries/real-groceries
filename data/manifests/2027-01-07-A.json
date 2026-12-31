@@ -1,0 +1,116 @@
+{
+ "key": "2027-01-07:A",
+ "date": "2027-01-07",
+ "slot": "A",
+ "post_id": "f13-just-organic-labels",
+ "format": "reel",
+ "series": "label_breakdown",
+ "topic": "Label Reel: \"100% organic\", \"organic\" and \"made with organic\" (USDA AMS)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "say": "\"Organic\" on the label? It can be 95%.",
+  "screen": "Organic can mean 95%"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "say": "\"Organic\" on the label? It can be 95%.",
+   "screen": "Organic can mean 95%"
+  },
+  {
+   "style": "question",
+   "say": "\"Made with organic\"... is that organic?",
+   "screen": "\"Made with organic\" = organic?"
+  },
+  {
+   "style": "number",
+   "say": "Three organic labels, three different percentages.",
+   "screen": "3 organic labels, 3 numbers"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA AMS organic labels:\n\n100% organic: every ingredient organic (salt and water don't count)\nOrganic: at least 95% organic ingredients\nMade with organic ___: at least 70%, and no USDA organic seal anywhere on the package\n\nOnly the first two can carry the USDA organic seal.\n\nDid you know organic could mean 95%?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: USDA AMS, Labeling Organic Products (ams.usda.gov), read Dec 27, 2026.",
+ "cta": "Did you know organic could mean 95%?",
+ "beats": [
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "\"100% organic\"?",
+   "big": "100%",
+   "after": "Every ingredient, not counting salt and water.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.2,
+   "say": "\"One hundred percent organic\"? Every ingredient. Except salt and water."
+  },
+  {
+   "photo_query": "eggs carton",
+   "photo_id": 379406,
+   "small": "Just \"organic\"?",
+   "big": "95%",
+   "after": "At least 95% organic ingredients.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.0,
+   "say": "Just \"organic\"? At least ninety-five percent."
+  },
+  {
+   "photo_query": "grocery shelves",
+   "photo_id": 949913,
+   "small": "\"Made with organic\"?",
+   "big": "70%",
+   "after": "At least 70%. No USDA seal allowed.",
+   "source": "USDA AMS organic labeling",
+   "secs": 3.2,
+   "say": "\"Made with organic\"? Seventy percent. And it can't use the USDA seal."
+  },
+  {
+   "bg": "field",
+   "small": "Look for the seal:",
+   "big": "95%+",
+   "after": "Only the top two labels can show it.",
+   "wordmark": true,
+   "secs": 3.2,
+   "say": "So the seal? Only shows up on the top two."
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "organic",
+   "text": "100% organic, organic (95%+), made with organic (70%+, no seal)",
+   "type": "definition",
+   "sources": [
+    {
+     "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "USDA AMS organic labeling (read 2026-12-27): '100 percent organic' = 100% organic ingredients (excluding salt and water); 'organic' = at least 95% organic ingredients; both may show the USDA organic seal. 'Made with organic ___' = at least 70% organic ingredients; must not show the USDA seal anywhere. Under 70%: may list organic ingredients but no seal and no 'organic' on the main panel."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/A/f13-just-organic-labels.mp4"
+ ],
+ "due_at_utc": "2027-01-07T15:00:00.000Z",
+ "content_hash": "71a7fb9e0e7e3f49",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/A/f13-just-organic-labels.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/A/cover.jpg",
+  "seconds": 19.6,
+  "music": "bed-01.mp3",
+  "stock_photos": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "kdnRe2koJdOK4Ovxn2DI",
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

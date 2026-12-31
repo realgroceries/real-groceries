@@ -1,0 +1,153 @@
+{
+ "key": "2027-01-07:G",
+ "date": "2027-01-07",
+ "slot": "G",
+ "post_id": "gr15-produce-prices-2026",
+ "format": "carousel",
+ "series": "smart_tip",
+ "topic": "US average produce and dried bean prices, November 2026, and the change since December 2025 (BLS)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Tomatoes went up 38% in a year",
+  "screen": "Produce Prices Now"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Tomatoes went up 38% in a year",
+   "screen": "Produce Prices Now"
+  },
+  {
+   "style": "question",
+   "say": "Which produce got pricier this year?",
+   "screen": "What Went Up?"
+  },
+  {
+   "style": "myth",
+   "say": "Bananas are still 65 cents a pound",
+   "screen": "Bananas: Still 65\u00a2"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices, November 2026 (BLS): bananas $0.65/lb, white potatoes $0.96/lb, dried beans $1.62/lb, field-grown tomatoes $2.53/lb.\n\nSince December 2025: tomatoes up 38%, potatoes up 13%, bananas down 2%, dried beans down 4%.\n\nNational averages, not Austin shelf prices. Food photos are AI images.\n\n#austin #atx #austinfood #groceryshopping #foodtips",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "food_grid",
+   "bg": "butter",
+   "title": "Produce Prices Now",
+   "sub": "US average price, November 2026",
+   "items": [
+    {
+     "photo": "bananas",
+     "label": "Bananas",
+     "value": "$0.65",
+     "note": "per lb"
+    },
+    {
+     "photo": "potatoes-raw",
+     "label": "White potatoes",
+     "value": "$0.96",
+     "note": "per lb"
+    },
+    {
+     "photo": "pinto-beans",
+     "label": "Dried beans",
+     "value": "$1.62",
+     "note": "per lb"
+    },
+    {
+     "photo": "tomatoes",
+     "label": "Tomatoes",
+     "value": "$2.53",
+     "note": "per lb"
+    }
+   ],
+   "source": "BLS average prices, US city average (FRED). Not Austin shelf prices."
+  },
+  {
+   "type": "food_grid",
+   "bg": "blush",
+   "title": "Up Or Down Since Last December",
+   "sub": "Dec 2025 to Nov 2026, US average",
+   "items": [
+    {
+     "photo": "tomatoes",
+     "label": "Tomatoes",
+     "value": "+38%"
+    },
+    {
+     "photo": "potatoes-raw",
+     "label": "White potatoes",
+     "value": "+13%"
+    },
+    {
+     "photo": "bananas",
+     "label": "Bananas",
+     "value": "-2%"
+    },
+    {
+     "photo": "pinto-beans",
+     "label": "Dried beans",
+     "value": "-4%"
+    }
+   ],
+   "source": "BLS average prices, US city average (FRED)"
+  }
+ ],
+ "sources": [
+  {
+   "id": "bls",
+   "text": "US average prices Nov 2026 and change from Dec 2025, four items",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000711211.txt",
+     "checked": "2026-12-27",
+     "kind": "government",
+     "evidence": "Bananas per lb (read 2026-12-27): Dec 2025 0.656, Nov 2026 0.645"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712112.txt",
+     "checked": "2026-12-27",
+     "kind": "government",
+     "evidence": "Potatoes white per lb (read 2026-12-27): Dec 2025 0.847, Nov 2026 0.957"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000714233.txt",
+     "checked": "2026-12-27",
+     "kind": "government",
+     "evidence": "Beans dried per lb (read 2026-12-27): Dec 2025 1.689, Nov 2026 1.615"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
+     "checked": "2026-12-27",
+     "kind": "government",
+     "evidence": "Tomatoes field grown per lb (read 2026-12-27): Dec 2025 1.840, Nov 2026 2.532"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/G/gr15-produce-prices-2026-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/G/gr15-produce-prices-2026-02.jpg"
+ ],
+ "due_at_utc": "2027-01-07T17:00:00.000Z",
+ "content_hash": "d76cb7e87c23d3d6",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/G/gr15-produce-prices-2026-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/G/gr15-produce-prices-2026-02.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

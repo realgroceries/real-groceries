@@ -3808,7 +3808,7 @@
   "updated_at_utc": "2026-12-24T10:43:46+00:00"
  },
  "2026-12-31:C": {
-  "buffer_id": "6b34ded3ea7c68aecb13b912",
+  "buffer_id": "6b36318bbb0f54f22dceb1fb",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "b9e556ab55e9566d",
@@ -3818,7 +3818,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:08+00:00"
+  "updated_at_utc": "2026-12-31T10:42:19+00:00"
  },
  "2026-12-31:G": {
   "buffer_id": "6b2cf76719ced2050aabd820",
@@ -3960,7 +3960,7 @@
   "updated_at_utc": "2026-12-25T10:35:40+00:00"
  },
  "2027-01-01:C": {
-  "buffer_id": "6b34ded5816c717eb797d67c",
+  "buffer_id": "6b36318c5871fb99d5cdc210",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "1e974eff8825e20d",
@@ -3970,7 +3970,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:09+00:00"
+  "updated_at_utc": "2026-12-31T10:42:20+00:00"
  },
  "2027-01-01:G": {
   "buffer_id": "6b2e46ff2b0a871074c5200a",
@@ -4082,19 +4082,20 @@
   "updated_at_utc": "2026-12-25T10:35:47+00:00"
  },
  "2027-01-01:W": {
-  "buffer_id": "6b2e46fe1444d0e1aa3f97ce",
+  "buffer_id": "6b36318ebb0f54f22dceb21c",
   "by_hand": false,
   "channel": "instagram",
-  "content_hash": "fa6f4166470c4783",
+  "content_hash": "67b8ebc36643272f",
   "due_at_utc": "2027-01-01T15:00:00.000Z",
   "manifest": "data/manifests/2027-01-01-W.json",
   "post_id": "wknd-2027-01-02",
+  "replaces": null,
   "state": "scheduled",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2027-01-01T16:00:00.000Z",
-  "tiktok_id": "6b2e46fe2b0a871074c52008",
-  "updated_at_utc": "2026-12-25T10:35:42+00:00"
+  "tiktok_id": "6b36318f066df54c8202e7f4",
+  "updated_at_utc": "2026-12-31T10:42:23+00:00"
  },
  "2027-01-02:A": {
   "buffer_id": "6b323da61ba997d516419e48",
@@ -4128,7 +4129,7 @@
   "updated_at_utc": "2026-12-26T10:26:05+00:00"
  },
  "2027-01-02:C": {
-  "buffer_id": "6b34ded6f825697b22b74655",
+  "buffer_id": "6b3631915871fb99d5cdc6b1",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "66a6f1dea8a6814e",
@@ -4138,7 +4139,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:10+00:00"
+  "updated_at_utc": "2026-12-31T10:42:25+00:00"
  },
  "2027-01-02:G": {
   "buffer_id": "6b2f963f2b0a8710743582fa",
@@ -4281,7 +4282,7 @@
   "updated_at_utc": "2026-12-27T10:27:09+00:00"
  },
  "2027-01-03:C": {
-  "buffer_id": "6b34ded8929979eff7ba9623",
+  "buffer_id": "6b363192066df54c8202e808",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "962df2af7dcaa92b",
@@ -4291,7 +4292,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:12+00:00"
+  "updated_at_utc": "2026-12-31T10:42:26+00:00"
  },
  "2027-01-03:G": {
   "buffer_id": "6b30e7ffd03096894374af3d",
@@ -4433,7 +4434,7 @@
   "updated_at_utc": "2026-12-28T10:45:07+00:00"
  },
  "2027-01-04:C": {
-  "buffer_id": "6b34ded983506ddadd36ed57",
+  "buffer_id": "6b3631942d966fc1e320f7e8",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "f3a531eb002e5d0b",
@@ -4443,7 +4444,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:13+00:00"
+  "updated_at_utc": "2026-12-31T10:42:28+00:00"
  },
  "2027-01-04:G": {
   "buffer_id": "6b323db5292e10551fd225c3",
@@ -4585,7 +4586,7 @@
   "updated_at_utc": "2026-12-29T10:42:52+00:00"
  },
  "2027-01-05:C": {
-  "buffer_id": "6b34dedb131484acae7446c9",
+  "buffer_id": "6b3631961ce30ac4b76a6092",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "9621f18ab89e706c",
@@ -4595,7 +4596,7 @@
   "replaces": null,
   "state": "scheduled",
   "tiktok_id": null,
-  "updated_at_utc": "2026-12-30T10:37:15+00:00"
+  "updated_at_utc": "2026-12-31T10:42:30+00:00"
  },
  "2027-01-05:G": {
   "buffer_id": "6b338eadac03a6e03cea90cb",
@@ -4737,15 +4738,17 @@
   "updated_at_utc": "2026-12-30T10:37:21+00:00"
  },
  "2027-01-06:C": {
-  "buffer_id": "6b34dee1816c717eb797d88b",
+  "buffer_id": "6b3631981ce30ac4b76a609c",
   "by_hand": false,
   "channel": "tiktok",
   "content_hash": "8f6ba1bc675f8d9b",
   "due_at_utc": "2027-01-06T18:00:00.000Z",
   "manifest": "data/manifests/2027-01-06-C.json",
   "post_id": "c35-poultry-165",
+  "replaces": null,
   "state": "scheduled",
-  "updated_at_utc": "2026-12-30T10:37:21+00:00"
+  "tiktok_id": null,
+  "updated_at_utc": "2026-12-31T10:42:32+00:00"
  },
  "2027-01-06:G": {
   "buffer_id": "6b34dee2f825697b22b74925",
@@ -4764,42 +4767,45 @@
  },
  "2027-01-06:S1": {
   "alt": "New Reel: Tomatoes: up 38%",
-  "buffer_id": null,
+  "buffer_id": "6b3631995871fb99d5cdc7fe",
   "due_at_utc": "2027-01-06T18:20:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v33-tomatoes-up-38",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/S1/story-reel-v33-tomatoes-up-38.jpg",
-  "updated_at_utc": "2026-12-30T10:35:02+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-06/S1/story-reel-v33-tomatoes-up-38.jpg",
+  "updated_at_utc": "2026-12-31T10:42:33+00:00"
  },
  "2027-01-06:S2": {
   "alt": "True or false: Leftovers are good for a week",
-  "buffer_id": null,
+  "buffer_id": "6b36319a5871fb99d5cdc800",
   "due_at_utc": "2027-01-06T15:00:00.000Z",
   "kind": "story",
   "poll": true,
   "poll_pinged": false,
   "post_id": "story-myth:v37-leftovers-myths",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/S2/story-myth-v37-leftovers-myths.jpg",
-  "updated_at_utc": "2026-12-30T10:35:02+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-06/S2/story-myth-v37-leftovers-myths.jpg",
+  "updated_at_utc": "2026-12-31T10:42:34+00:00"
  },
  "2027-01-06:S3": {
   "alt": "False. 3 to 4 days in the fridge. Freeze them for longer.",
-  "buffer_id": null,
+  "buffer_id": "6b36319abb0f54f22dceb38a",
   "due_at_utc": "2027-01-07T00:10:00.000Z",
   "kind": "story",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reveal:v37-leftovers-myths",
   "replaces": null,
-  "state": "prepared",
+  "state": "scheduled",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/S3/story-reveal-v37-leftovers-myths.jpg",
-  "updated_at_utc": "2026-12-30T10:35:02+00:00"
+  "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-06/S3/story-reveal-v37-leftovers-myths.jpg",
+  "updated_at_utc": "2026-12-31T10:42:34+00:00"
  },
  "2027-01-06:V1": {
   "buffer_id": "6b34dee3816c717eb797d88d",
@@ -4852,5 +4858,152 @@
   "post_id": "x06-fresh-chicken",
   "state": "scheduled",
   "updated_at_utc": "2026-12-30T10:37:26+00:00"
+ },
+ "2027-01-07:A": {
+  "buffer_id": "6b36319b6fcef7f14c7a4d30",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "71a7fb9e0e7e3f49",
+  "due_at_utc": "2027-01-07T15:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-A.json",
+  "post_id": "f13-just-organic-labels",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-07T19:00:00.000Z",
+  "tiktok_id": "6b36319b2d966fc1e320f9fa",
+  "updated_at_utc": "2026-12-31T10:42:36+00:00"
+ },
+ "2027-01-07:B": {
+  "buffer_id": "6b36319c1ce30ac4b76a60ab",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "a7e1a884b9994c3e",
+  "due_at_utc": "2027-01-07T19:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-B.json",
+  "post_id": "v38-staples-up-down",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-08T04:00:00.000Z",
+  "tiktok_id": "6b36319d6fcef7f14c7a4d5d",
+  "updated_at_utc": "2026-12-31T10:42:37+00:00"
+ },
+ "2027-01-07:C": {
+  "buffer_id": "6b36319e2d966fc1e320fa04",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "3b2b2a22a8391354",
+  "due_at_utc": "2027-01-07T15:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-C.json",
+  "post_id": "c36-pizza-four-days",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-31T10:42:38+00:00"
+ },
+ "2027-01-07:G": {
+  "buffer_id": "6b36319e2d966fc1e320fa0c",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "d76cb7e87c23d3d6",
+  "due_at_utc": "2027-01-07T17:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-G.json",
+  "post_id": "gr15-produce-prices-2026",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-08T00:30:00.000Z",
+  "tiktok_id": "6b36319fbb0f54f22dceb3bd",
+  "updated_at_utc": "2026-12-31T10:42:39+00:00"
+ },
+ "2027-01-07:S1": {
+  "alt": "New Reel: Organic can mean 95%",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-07T15:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:f13-just-organic-labels",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/S1/story-reel-f13-just-organic-labels.jpg",
+  "updated_at_utc": "2026-12-31T10:40:01+00:00"
+ },
+ "2027-01-07:S2": {
+  "alt": "Tonight at 1 PM: Tomatoes +38%, eggs -15%",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-07T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:v38-staples-up-down",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/S2/story-teaser-v38-staples-up-down.jpg",
+  "updated_at_utc": "2026-12-31T10:40:01+00:00"
+ },
+ "2027-01-07:S3": {
+  "alt": "New post: Tomatoes +38%, eggs -15%",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-07T19:10:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:v38-staples-up-down",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/S3/story-new-v38-staples-up-down.jpg",
+  "updated_at_utc": "2026-12-31T10:40:01+00:00"
+ },
+ "2027-01-07:V1": {
+  "buffer_id": "6b3631a0066df54c8202ea4f",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "548e41a352db0acf",
+  "due_at_utc": "2027-01-07T23:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-V1.json",
+  "post_id": "x31-bacon-down-2026",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-07T23:00:00.000Z",
+  "tiktok_id": "6b3631a01ce30ac4b76a60d1",
+  "updated_at_utc": "2026-12-31T10:42:40+00:00"
+ },
+ "2027-01-07:V2": {
+  "buffer_id": "6b3631a0bb0f54f22dceb3bf",
+  "by_hand": false,
+  "channel": "instagram",
+  "content_hash": "59decca2a7ac280c",
+  "due_at_utc": "2027-01-08T02:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-V2.json",
+  "post_id": "x32-chicken-legs-cheapest",
+  "state": "scheduled",
+  "tiktok_as_video": false,
+  "tiktok_by_hand": false,
+  "tiktok_due_utc": "2027-01-08T02:00:00.000Z",
+  "tiktok_id": "6b3631a11ce30ac4b76a60d3",
+  "updated_at_utc": "2026-12-31T10:42:41+00:00"
+ },
+ "2027-01-07:V3": {
+  "buffer_id": "6b3631a2897ea29066027de3",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "6c17df3cebee4f94",
+  "due_at_utc": "2027-01-07T17:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-V3.json",
+  "post_id": "x07-product-of-usa",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-31T10:42:42+00:00"
+ },
+ "2027-01-07:V4": {
+  "buffer_id": "6b3631a2bb0f54f22dceb56d",
+  "by_hand": false,
+  "channel": "tiktok",
+  "content_hash": "7be47fcb2dfad882",
+  "due_at_utc": "2027-01-07T21:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-V4.json",
+  "post_id": "x08-no-antibiotics",
+  "state": "scheduled",
+  "updated_at_utc": "2026-12-31T10:42:43+00:00"
  }
 }

@@ -4762,3 +4762,173 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-31T01:40:57+00:00,live,2026-12-30,S3,story-new:d07b-austin-markets,,,published,6b2cf75fb187c1e57cb5975a,,https://www.instagram.com/stories/realgroceries/4063911659676380131,,,
 2026-12-31T03:28:24+00:00,live,2026-12-30,V4,x05-no-hormones-every-hog,,,published,6b2ba4def246ed45ed117bd7,,https://tiktok.com/@realgroceries/video/7725282939491093774,,,
 2026-12-31T04:33:12+00:00,live,2026-12-30,A,v30-butter-cheaper-milk-up,,,tiktok_published,6b323d9ff9cc51f51ecfc8b9,,https://tiktok.com/@realgroceries/video/7725313381846011149,,,
+2026-12-31T10:37:38+00:00,live,2026-12-31,C,c29-soups-stews,,,revoice_marked,6b34ded3ea7c68aecb13b912,,,,,calendar now has c29-soups-stews (slides changed)
+2026-12-31T10:37:42+00:00,live,2027-01-01,C,c30-ground-vs-steak,,,revoice_marked,6b34ded5816c717eb797d67c,,,,,calendar now has c30-ground-vs-steak (slides changed)
+2026-12-31T10:37:42+00:00,live,2027-01-01,W,wknd-2027-01-02,,,revoice_marked,6b2e46fe1444d0e1aa3f97ce,,,,,calendar now has wknd-2027-01-02 (map data changed)
+2026-12-31T10:37:45+00:00,live,2027-01-02,C,c31-chicken-freezer-year,,,revoice_marked,6b34ded6f825697b22b74655,,,,,calendar now has c31-chicken-freezer-year (slides changed)
+2026-12-31T10:37:49+00:00,live,2027-01-03,C,c32-salads-dont-freeze,,,revoice_marked,6b34ded8929979eff7ba9623,,,,,calendar now has c32-salads-dont-freeze (slides changed)
+2026-12-31T10:37:52+00:00,live,2027-01-04,C,c33-raw-eggs-five-weeks,,,revoice_marked,6b34ded983506ddadd36ed57,,,,,calendar now has c33-raw-eggs-five-weeks (slides changed)
+2026-12-31T10:37:56+00:00,live,2027-01-05,C,c34-ground-beef-160,,,revoice_marked,6b34dedb131484acae7446c9,,,,,calendar now has c34-ground-beef-160 (slides changed)
+2026-12-31T10:37:59+00:00,live,2027-01-06,C,c35-poultry-165,,,revoice_marked,6b34dee1816c717eb797d88b,,,,,calendar now has c35-poultry-165 (slides changed)
+2026-12-31T10:38:00+00:00,live,2026-12-31,A,f10-just-date-labels,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:00+00:00,live,2026-12-31,B,v12-bowls-roast-beef,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2026-12-31,C,c29-soups-stews,carousel,smart_tip,prepared,,2026-12-31T15:00:00.000Z,,Big pot of peas?,b9e556ab55e9566d,
+2026-12-31T10:38:01+00:00,live,2026-12-31,G,gr03-vitamin-c-iron,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2026-12-31,V1,x15-eggnog,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2026-12-31,V2,x11-leftovers-four-days,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2026-12-31,V3,x24-gatorade-sugar,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2026-12-31,V4,x23-natural-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:01+00:00,live,2027-01-01,B,d10b-ask-find-locally,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:02+00:00,live,2027-01-01,C,c30-ground-vs-steak,carousel,smart_tip,prepared,,2027-01-01T12:00:00.000Z,,Ground beef goes first,1e974eff8825e20d,
+2026-12-31T10:38:03+00:00,live,2027-01-01,W,wknd-2027-01-02,carousel,weekend,prepared,,2027-01-01T15:00:00.000Z,,Where to buy local food in Austin this weekend,67b8ebc36643272f,
+2026-12-31T10:38:03+00:00,live,2027-01-01,G,gr09-us-prices-2026,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-01,V1,x16-gravy-boil,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-01,V2,x25-eggs-down-2026,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-01,V3,x33-whole-chicken-vs-breast,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-01,V4,x35-sirloin-vs-ground,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,A,v03-four-label-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,B,f11-tiers-us-average-meat,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,C,c31-chicken-freezer-year,carousel,smart_tip,prepared,,2027-01-03T02:00:00.000Z,,How long in the freezer?,66a6f1dea8a6814e,
+2026-12-31T10:38:03+00:00,live,2027-01-02,G,gr07-magnesium-zinc,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,V1,x26-freezer-quality,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,V2,x27-eggs-weeks,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,V3,x18-free-range,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-02,V4,x01-sell-by-store,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-03,A,v29-countdown-cheapest-protein,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:03+00:00,live,2027-01-03,B,v31-date-labels-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-03,C,c32-salads-dont-freeze,carousel,smart_tip,prepared,,2027-01-04T02:00:00.000Z,,How long does it last?,962df2af7dcaa92b,
+2026-12-31T10:38:04+00:00,live,2027-01-03,G,gr08-folate-vitamin-a,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-03,V1,x28-bacon-ground-beef,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-03,V2,x29-turkey-thaw-math,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-03,V3,x02-best-if-used-by,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-03,V4,x20-organic-porch,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-04,A,v32-grocery-budget-ladder,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:04+00:00,live,2027-01-04,B,d14b-free-guide,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-04,C,c33-raw-eggs-five-weeks,carousel,smart_tip,prepared,,2027-01-05T00:00:00.000Z,,How long are eggs good?,f3a531eb002e5d0b,
+2026-12-31T10:38:05+00:00,live,2027-01-04,G,gr12-fiber-beans-fruit,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-04,V1,x46-tomatoes-up-38,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-04,V2,x47-potatoes-up-13,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-04,V3,x48-dried-beans-down,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-04,V4,x51-organic-95,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-05,A,f12-tags-us-average-chili,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:05+00:00,live,2027-01-05,B,d13b-ask-sold-out,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-05,C,c34-ground-beef-160,carousel,smart_tip,prepared,,2027-01-05T21:00:00.000Z,,Burger vs steak temp,9621f18ab89e706c,
+2026-12-31T10:38:06+00:00,live,2027-01-05,K,,,,no_post,,,,,,no fresh basket prices
+2026-12-31T10:38:06+00:00,live,2027-01-05,G,gr13-fiber-vegetables,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-05,V1,x52-made-with-organic,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-05,V2,x53-navy-beans-fiber,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-05,V3,x54-raspberries-fiber,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-05,V4,x42-infant-formula-only,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-06,A,v33-tomatoes-up-38,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:06+00:00,live,2027-01-06,B,v37-leftovers-myths,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:07+00:00,live,2027-01-06,C,c35-poultry-165,carousel,smart_tip,prepared,,2027-01-06T18:00:00.000Z,,Breast vs thigh temp?,8f6ba1bc675f8d9b,
+2026-12-31T10:38:07+00:00,live,2027-01-06,G,gr14-fridge-freezer-chart,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:07+00:00,live,2027-01-06,V1,x60-bacon-sausage,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:07+00:00,live,2027-01-06,V2,x61-frozen-leftovers,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:07+00:00,live,2027-01-06,V3,x43-freeze-by,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:07+00:00,live,2027-01-06,V4,x06-fresh-chicken,,,skip_already_handled,,,,,,scheduled
+2026-12-31T10:38:47+00:00,live,2027-01-07,A,f13-just-organic-labels,reel,label_breakdown,prepared,,2027-01-07T15:00:00.000Z,,Organic can mean 95%,71a7fb9e0e7e3f49,
+2026-12-31T10:38:48+00:00,live,2027-01-07,B,v38-staples-up-down,carousel,smart_tip,prepared,,2027-01-07T19:00:00.000Z,,"Tomatoes +38%, eggs -15%",a7e1a884b9994c3e,
+2026-12-31T10:38:48+00:00,live,2027-01-07,C,c36-pizza-four-days,carousel,smart_tip,prepared,,2027-01-07T15:00:00.000Z,,How long is pizza good?,3b2b2a22a8391354,
+2026-12-31T10:38:48+00:00,live,2027-01-07,G,gr15-produce-prices-2026,carousel,smart_tip,prepared,,2027-01-07T17:00:00.000Z,,Produce Prices Now,d76cb7e87c23d3d6,
+2026-12-31T10:39:08+00:00,live,2027-01-07,V1,x31-bacon-down-2026,reel,smart_tip,prepared,,2027-01-07T23:00:00.000Z,,Bacon got cheaper in 2026,548e41a352db0acf,
+2026-12-31T10:39:26+00:00,live,2027-01-07,V2,x32-chicken-legs-cheapest,reel,smart_tip,prepared,,2027-01-08T02:00:00.000Z,,The cheapest meat per pound in the US,59decca2a7ac280c,
+2026-12-31T10:39:44+00:00,live,2027-01-07,V3,x07-product-of-usa,reel,label_breakdown,prepared,,2027-01-07T17:00:00.000Z,,The Product of USA rule for meat,6c17df3cebee4f94,
+2026-12-31T10:40:01+00:00,live,2027-01-07,V4,x08-no-antibiotics,reel,label_breakdown,prepared,,2027-01-07T21:00:00.000Z,,What backs up 'no antibiotics added',7be47fcb2dfad882,
+2026-12-31T10:40:01+00:00,live,2027-01-07,S1,story-reel:f13-just-organic-labels,story,,prepared,,2027-01-07T15:20:00.000Z,,,,
+2026-12-31T10:40:01+00:00,live,2027-01-07,S2,story-teaser:v38-staples-up-down,story,,prepared,,2027-01-07T13:30:00.000Z,,,,
+2026-12-31T10:40:01+00:00,live,2027-01-07,S3,story-new:v38-staples-up-down,story,,prepared,,2027-01-07T19:10:00.000Z,,,,
+2026-12-31T10:40:07+00:00,live,2026-12-31,C,c29-soups-stews,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:13+00:00,live,2027-01-01,C,c30-ground-vs-steak,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:22+00:00,live,2027-01-01,W,wknd-2027-01-02,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:28+00:00,live,2027-01-02,C,c31-chicken-freezer-year,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:33+00:00,live,2027-01-03,C,c32-salads-dont-freeze,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:39+00:00,live,2027-01-04,C,c33-raw-eggs-five-weeks,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:44+00:00,live,2027-01-05,C,c34-ground-beef-160,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:50+00:00,live,2027-01-06,C,c35-poultry-165,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:54+00:00,live,2027-01-07,B,v38-staples-up-down,,,tiktok_video_ready,,,,,,
+2026-12-31T10:40:59+00:00,live,2027-01-07,C,c36-pizza-four-days,,,tiktok_video_ready,,,,,,
+2026-12-31T10:41:03+00:00,live,2027-01-07,G,gr15-produce-prices-2026,,,tiktok_video_ready,,,,,,
+2026-12-31T10:42:18+00:00,live,2026-12-31,A,f10-just-date-labels,,,skip_duplicate,6b2cf760cf4001168b6f4bec,,,,,already in Buffer
+2026-12-31T10:42:18+00:00,live,2026-12-31,B,v12-bowls-roast-beef,,,skip_duplicate,6b2cf7612880381f194e6b40,,,,,already in Buffer
+2026-12-31T10:42:18+00:00,live,2026-12-31,C,c29-soups-stews,,,revoice_replaced,6b34ded3ea7c68aecb13b912,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:19+00:00,live,2026-12-31,C,c29-soups-stews,carousel,smart_tip,scheduled,6b36318bbb0f54f22dceb1fb,2026-12-31T15:00:00.000Z,,Big pot of peas?,b9e556ab55e9566d,
+2026-12-31T10:42:19+00:00,live,2026-12-31,G,gr03-vitamin-c-iron,,,skip_duplicate,6b2cf76719ced2050aabd820,,,,,already in Buffer
+2026-12-31T10:42:19+00:00,live,2026-12-31,V1,x15-eggnog,,,skip_duplicate,6b2cf768f3f624c49fd607b6,,,,,already in Buffer
+2026-12-31T10:42:19+00:00,live,2026-12-31,V2,x11-leftovers-four-days,,,skip_duplicate,6b2cf76acf4001168b6f4d5a,,,,,already in Buffer
+2026-12-31T10:42:19+00:00,live,2026-12-31,V3,x24-gatorade-sugar,,,skip_duplicate,6b2cf76bf3f624c49fd607f8,,,,,already in Buffer
+2026-12-31T10:42:19+00:00,live,2026-12-31,V4,x23-natural-meat,,,skip_duplicate,6b2cf76cb187c1e57cb59a73,,,,,already in Buffer
+2026-12-31T10:42:19+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,skip_duplicate,6b2e46fbb153ef714d1ebcf3,,,,,already in Buffer
+2026-12-31T10:42:19+00:00,live,2027-01-01,B,d10b-ask-find-locally,,,skip_duplicate,6b2e46fc2b0a871074c52005,,,,,already in Buffer
+2026-12-31T10:42:20+00:00,live,2027-01-01,C,c30-ground-vs-steak,,,revoice_replaced,6b34ded5816c717eb797d67c,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:20+00:00,live,2027-01-01,C,c30-ground-vs-steak,carousel,smart_tip,scheduled,6b36318c5871fb99d5cdc210,2027-01-01T12:00:00.000Z,,Ground beef goes first,1e974eff8825e20d,
+2026-12-31T10:42:22+00:00,live,2027-01-01,W,wknd-2027-01-02,,,revoice_replaced,6b2e46fe1444d0e1aa3f97ce,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:22+00:00,live,2027-01-01,W,wknd-2027-01-02,carousel,weekend,scheduled,6b36318ebb0f54f22dceb21c,2027-01-01T15:00:00.000Z,,Where to buy local food in Austin this weekend,67b8ebc36643272f,
+2026-12-31T10:42:23+00:00,live,2027-01-01,W,wknd-2027-01-02,,,tiktok_scheduled,6b36318f066df54c8202e7f4,2027-01-01T16:00:00.000Z,,,,
+2026-12-31T10:42:23+00:00,live,2027-01-01,G,gr09-us-prices-2026,,,skip_duplicate,6b2e46ff2b0a871074c5200a,,,,,already in Buffer
+2026-12-31T10:42:23+00:00,live,2027-01-01,V1,x16-gravy-boil,,,skip_duplicate,6b2e47003b7750b7ea826133,,,,,already in Buffer
+2026-12-31T10:42:23+00:00,live,2027-01-01,V2,x25-eggs-down-2026,,,skip_duplicate,6b2e47016a8dfd2bf7bb02cf,,,,,already in Buffer
+2026-12-31T10:42:23+00:00,live,2027-01-01,V3,x33-whole-chicken-vs-breast,,,skip_duplicate,6b2e47023b7750b7ea8265d1,,,,,already in Buffer
+2026-12-31T10:42:23+00:00,live,2027-01-01,V4,x35-sirloin-vs-ground,,,skip_duplicate,6b2e47031190b2fe848b8674,,,,,already in Buffer
+2026-12-31T10:42:24+00:00,live,2027-01-02,A,v03-four-label-myths,,,skip_duplicate,6b323da61ba997d516419e48,,,,,already in Buffer
+2026-12-31T10:42:24+00:00,live,2027-01-02,B,f11-tiers-us-average-meat,,,skip_duplicate,6b2f963db240e18b87e3e8a0,,,,,already in Buffer
+2026-12-31T10:42:24+00:00,live,2027-01-02,C,c31-chicken-freezer-year,,,revoice_replaced,6b34ded6f825697b22b74655,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:25+00:00,live,2027-01-02,C,c31-chicken-freezer-year,carousel,smart_tip,scheduled,6b3631915871fb99d5cdc6b1,2027-01-03T02:00:00.000Z,,How long in the freezer?,66a6f1dea8a6814e,
+2026-12-31T10:42:25+00:00,live,2027-01-02,G,gr07-magnesium-zinc,,,skip_duplicate,6b2f963f2b0a8710743582fa,,,,,already in Buffer
+2026-12-31T10:42:25+00:00,live,2027-01-02,V1,x26-freezer-quality,,,skip_duplicate,6b2f96406a8dfd2bf72b2140,,,,,already in Buffer
+2026-12-31T10:42:25+00:00,live,2027-01-02,V2,x27-eggs-weeks,,,skip_duplicate,6b2f96429150bd720aa2a18a,,,,,already in Buffer
+2026-12-31T10:42:25+00:00,live,2027-01-02,V3,x18-free-range,,,skip_duplicate,6b2f96436a8dfd2bf72b2164,,,,,already in Buffer
+2026-12-31T10:42:25+00:00,live,2027-01-02,V4,x01-sell-by-store,,,skip_duplicate,6b2f96443b7750b7eaf1340c,,,,,already in Buffer
+2026-12-31T10:42:25+00:00,live,2027-01-03,A,v29-countdown-cheapest-protein,,,skip_duplicate,6b323daadb0813d082c609c2,,,,,already in Buffer
+2026-12-31T10:42:25+00:00,live,2027-01-03,B,v31-date-labels-myths,,,skip_duplicate,6b30e7fd7b4f623d925f6440,,,,,already in Buffer
+2026-12-31T10:42:26+00:00,live,2027-01-03,C,c32-salads-dont-freeze,,,revoice_replaced,6b34ded8929979eff7ba9623,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:26+00:00,live,2027-01-03,C,c32-salads-dont-freeze,carousel,smart_tip,scheduled,6b363192066df54c8202e808,2027-01-04T02:00:00.000Z,,How long does it last?,962df2af7dcaa92b,
+2026-12-31T10:42:26+00:00,live,2027-01-03,G,gr08-folate-vitamin-a,,,skip_duplicate,6b30e7ffd03096894374af3d,,,,,already in Buffer
+2026-12-31T10:42:26+00:00,live,2027-01-03,V1,x28-bacon-ground-beef,,,skip_duplicate,6b30e800bdeb193644a6315c,,,,,already in Buffer
+2026-12-31T10:42:26+00:00,live,2027-01-03,V2,x29-turkey-thaw-math,,,skip_duplicate,6b30e8013e18cd5004a04305,,,,,already in Buffer
+2026-12-31T10:42:26+00:00,live,2027-01-03,V3,x02-best-if-used-by,,,skip_duplicate,6b30e801d03096894374af60,,,,,already in Buffer
+2026-12-31T10:42:27+00:00,live,2027-01-03,V4,x20-organic-porch,,,skip_duplicate,6b30e802e1a66c0620b3b6d0,,,,,already in Buffer
+2026-12-31T10:42:27+00:00,live,2027-01-04,A,v32-grocery-budget-ladder,,,skip_duplicate,6b323dafdb0813d082c60fc1,,,,,already in Buffer
+2026-12-31T10:42:27+00:00,live,2027-01-04,B,d14b-free-guide,,,skip_duplicate,6b323db35e47106afe62f144,,,,,already in Buffer
+2026-12-31T10:42:28+00:00,live,2027-01-04,C,c33-raw-eggs-five-weeks,,,revoice_replaced,6b34ded983506ddadd36ed57,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:28+00:00,live,2027-01-04,C,c33-raw-eggs-five-weeks,carousel,smart_tip,scheduled,6b3631942d966fc1e320f7e8,2027-01-05T00:00:00.000Z,,How long are eggs good?,f3a531eb002e5d0b,
+2026-12-31T10:42:28+00:00,live,2027-01-04,G,gr12-fiber-beans-fruit,,,skip_duplicate,6b323db5292e10551fd225c3,,,,,already in Buffer
+2026-12-31T10:42:28+00:00,live,2027-01-04,V1,x46-tomatoes-up-38,,,skip_duplicate,6b323db6566862e1b5c253a8,,,,,already in Buffer
+2026-12-31T10:42:28+00:00,live,2027-01-04,V2,x47-potatoes-up-13,,,skip_duplicate,6b323db8c62895d0de66b33d,,,,,already in Buffer
+2026-12-31T10:42:28+00:00,live,2027-01-04,V3,x48-dried-beans-down,,,skip_duplicate,6b323db9f9cc51f51ecfd55c,,,,,already in Buffer
+2026-12-31T10:42:28+00:00,live,2027-01-04,V4,x51-organic-95,,,skip_duplicate,6b323dba566862e1b5c2558c,,,,,already in Buffer
+2026-12-31T10:42:29+00:00,live,2027-01-05,A,f12-tags-us-average-chili,,,skip_duplicate,6b338eabac03a6e03cea90c1,,,,,already in Buffer
+2026-12-31T10:42:29+00:00,live,2027-01-05,B,d13b-ask-sold-out,,,skip_duplicate,6b338eab763edd3dfbab5e9d,,,,,already in Buffer
+2026-12-31T10:42:29+00:00,live,2027-01-05,C,c34-ground-beef-160,,,revoice_replaced,6b34dedb131484acae7446c9,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:30+00:00,live,2027-01-05,C,c34-ground-beef-160,carousel,smart_tip,scheduled,6b3631961ce30ac4b76a6092,2027-01-05T21:00:00.000Z,,Burger vs steak temp,9621f18ab89e706c,
+2026-12-31T10:42:30+00:00,live,2027-01-05,G,gr13-fiber-vegetables,,,skip_duplicate,6b338eadac03a6e03cea90cb,,,,,already in Buffer
+2026-12-31T10:42:30+00:00,live,2027-01-05,V1,x52-made-with-organic,,,skip_duplicate,6b338eae763edd3dfbab5ea1,,,,,already in Buffer
+2026-12-31T10:42:30+00:00,live,2027-01-05,V2,x53-navy-beans-fiber,,,skip_duplicate,6b338eaf800a22049c099bc7,,,,,already in Buffer
+2026-12-31T10:42:30+00:00,live,2027-01-05,V3,x54-raspberries-fiber,,,skip_duplicate,6b338eb0800a22049c099c19,,,,,already in Buffer
+2026-12-31T10:42:30+00:00,live,2027-01-05,V4,x42-infant-formula-only,,,skip_duplicate,6b338eb1e37a0bfc402b478b,,,,,already in Buffer
+2026-12-31T10:42:31+00:00,live,2027-01-06,A,v33-tomatoes-up-38,,,skip_duplicate,6b34dedf929979eff7ba9685,,,,,already in Buffer
+2026-12-31T10:42:31+00:00,live,2027-01-06,B,v37-leftovers-myths,,,skip_duplicate,6b34dee0f4fbbd13cc41dcbd,,,,,already in Buffer
+2026-12-31T10:42:31+00:00,live,2027-01-06,C,c35-poultry-165,,,revoice_replaced,6b34dee1816c717eb797d88b,,,,,old-voice post removed; new render queued next
+2026-12-31T10:42:32+00:00,live,2027-01-06,C,c35-poultry-165,carousel,smart_tip,scheduled,6b3631981ce30ac4b76a609c,2027-01-06T18:00:00.000Z,,Breast vs thigh temp?,8f6ba1bc675f8d9b,
+2026-12-31T10:42:32+00:00,live,2027-01-06,G,gr14-fridge-freezer-chart,,,skip_duplicate,6b34dee2f825697b22b74925,,,,,already in Buffer
+2026-12-31T10:42:32+00:00,live,2027-01-06,V1,x60-bacon-sausage,,,skip_duplicate,6b34dee3816c717eb797d88d,,,,,already in Buffer
+2026-12-31T10:42:32+00:00,live,2027-01-06,V2,x61-frozen-leftovers,,,skip_duplicate,6b34dee4131484acae74482b,,,,,already in Buffer
+2026-12-31T10:42:32+00:00,live,2027-01-06,V3,x43-freeze-by,,,skip_duplicate,6b34dee5816c717eb797d8bf,,,,,already in Buffer
+2026-12-31T10:42:32+00:00,live,2027-01-06,V4,x06-fresh-chicken,,,skip_duplicate,6b34dee6ea7c68aecb13bcf6,,,,,already in Buffer
+2026-12-31T10:42:33+00:00,live,2027-01-06,S1,story-reel:v33-tomatoes-up-38,story,,scheduled,6b3631995871fb99d5cdc7fe,,,,,
+2026-12-31T10:42:34+00:00,live,2027-01-06,S2,story-myth:v37-leftovers-myths,story,,scheduled,6b36319a5871fb99d5cdc800,,,,,
+2026-12-31T10:42:34+00:00,live,2027-01-06,S3,story-reveal:v37-leftovers-myths,story,,scheduled,6b36319abb0f54f22dceb38a,,,,,
+2026-12-31T10:42:35+00:00,live,2027-01-07,A,f13-just-organic-labels,reel,label_breakdown,scheduled,6b36319b6fcef7f14c7a4d30,2027-01-07T15:00:00.000Z,,Organic can mean 95%,71a7fb9e0e7e3f49,
+2026-12-31T10:42:36+00:00,live,2027-01-07,A,f13-just-organic-labels,,,tiktok_scheduled,6b36319b2d966fc1e320f9fa,2027-01-07T19:00:00.000Z,,,,
+2026-12-31T10:42:36+00:00,live,2027-01-07,B,v38-staples-up-down,carousel,smart_tip,scheduled,6b36319c1ce30ac4b76a60ab,2027-01-07T19:00:00.000Z,,"Tomatoes +38%, eggs -15%",a7e1a884b9994c3e,
+2026-12-31T10:42:37+00:00,live,2027-01-07,B,v38-staples-up-down,,,tiktok_scheduled,6b36319d6fcef7f14c7a4d5d,2027-01-08T04:00:00.000Z,,,,
+2026-12-31T10:42:38+00:00,live,2027-01-07,C,c36-pizza-four-days,carousel,smart_tip,scheduled,6b36319e2d966fc1e320fa04,2027-01-07T15:00:00.000Z,,How long is pizza good?,3b2b2a22a8391354,
+2026-12-31T10:42:38+00:00,live,2027-01-07,G,gr15-produce-prices-2026,carousel,smart_tip,scheduled,6b36319e2d966fc1e320fa0c,2027-01-07T17:00:00.000Z,,Produce Prices Now,d76cb7e87c23d3d6,
+2026-12-31T10:42:39+00:00,live,2027-01-07,G,gr15-produce-prices-2026,,,tiktok_scheduled,6b36319fbb0f54f22dceb3bd,2027-01-08T00:30:00.000Z,,,,
+2026-12-31T10:42:40+00:00,live,2027-01-07,V1,x31-bacon-down-2026,reel,smart_tip,scheduled,6b3631a0066df54c8202ea4f,2027-01-07T23:00:00.000Z,,Bacon got cheaper in 2026,548e41a352db0acf,
+2026-12-31T10:42:40+00:00,live,2027-01-07,V1,x31-bacon-down-2026,,,tiktok_scheduled,6b3631a01ce30ac4b76a60d1,2027-01-07T23:00:00.000Z,,,,
+2026-12-31T10:42:41+00:00,live,2027-01-07,V2,x32-chicken-legs-cheapest,reel,smart_tip,scheduled,6b3631a0bb0f54f22dceb3bf,2027-01-08T02:00:00.000Z,,The cheapest meat per pound in the US,59decca2a7ac280c,
+2026-12-31T10:42:41+00:00,live,2027-01-07,V2,x32-chicken-legs-cheapest,,,tiktok_scheduled,6b3631a11ce30ac4b76a60d3,2027-01-08T02:00:00.000Z,,,,
+2026-12-31T10:42:42+00:00,live,2027-01-07,V3,x07-product-of-usa,reel,label_breakdown,scheduled,6b3631a2897ea29066027de3,2027-01-07T17:00:00.000Z,,The Product of USA rule for meat,6c17df3cebee4f94,
+2026-12-31T10:42:43+00:00,live,2027-01-07,V4,x08-no-antibiotics,reel,label_breakdown,scheduled,6b3631a2bb0f54f22dceb56d,2027-01-07T21:00:00.000Z,,What backs up 'no antibiotics added',7be47fcb2dfad882,
