@@ -4101,9 +4101,11 @@
   "content_hash": "ccda534b2b9f7b85",
   "due_at_utc": "2027-01-01T14:00:00.000Z",
   "manifest": "data/manifests/2027-01-01-V3.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7725840210944085278",
   "post_id": "x33-whole-chicken-vs-breast",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-25T10:35:46+00:00"
+  "sent_at": "2027-01-01T14:07:26.235Z",
+  "state": "published",
+  "updated_at_utc": "2027-01-01T14:29:14+00:00"
  },
  "2027-01-01:V4": {
   "buffer_id": "6b2e47031190b2fe848b8674",
