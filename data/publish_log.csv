@@ -4945,3 +4945,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2026-12-31T23:13:18+00:00,live,2026-12-31,V1,x15-eggnog,,,tiktok_published,6b2cf769cf4001168b6f4d58,,https://tiktok.com/@realgroceries/video/7725608184173432095,,,
 2026-12-31T23:13:18+00:00,live,2026-12-31,V1,x15-eggnog,,,published,6b2cf768f3f624c49fd607b6,,https://www.instagram.com/reel/DhoX3XRFZfS/,,,
 2027-01-01T01:48:40+00:00,live,2026-12-31,G,gr03-vitamin-c-iron,,,tiktok_published,6b2cf767a67e7d5caa87ec73,,https://tiktok.com/@realgroceries/video/7725630281310375182,,,
+2027-01-01T03:29:23+00:00,live,2026-12-31,V2,x11-leftovers-four-days,,,tiktok_published,6b2cf76acf4001168b6f4d5c,,https://tiktok.com/@realgroceries/video/7725654033079323918,,,
+2027-01-01T03:29:23+00:00,live,2026-12-31,V2,x11-leftovers-four-days,,,published,6b2cf76acf4001168b6f4d5a,,https://www.instagram.com/reel/DhosHtawGtT/,,,
