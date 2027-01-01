@@ -4071,13 +4071,16 @@
   "content_hash": "366ba1480d877b34",
   "due_at_utc": "2027-01-01T18:00:00.000Z",
   "manifest": "data/manifests/2027-01-01-V1.json",
+  "permalink": "https://www.instagram.com/reel/DhqbAMahn8H/",
   "post_id": "x16-gravy-boil",
-  "state": "scheduled",
+  "sent_at": "2027-01-01T18:19:48.319Z",
+  "state": "published",
   "tiktok_as_video": false,
   "tiktok_by_hand": false,
   "tiktok_due_utc": "2027-01-01T18:00:00.000Z",
   "tiktok_id": "6b2e4700b153ef714d1ebcf9",
-  "updated_at_utc": "2026-12-25T10:35:44+00:00"
+  "tiktok_permalink": "https://tiktok.com/@realgroceries/video/7725903066892963085",
+  "updated_at_utc": "2027-01-01T19:24:21+00:00"
  },
  "2027-01-01:V2": {
   "buffer_id": "6b2e47016a8dfd2bf7bb02cf",
