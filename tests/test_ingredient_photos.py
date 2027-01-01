@@ -7,11 +7,11 @@ import yaml
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from rg import render  # noqa: E402
 
-POSTS = Path(__file__).resolve().parent.parent / "content" / "posts"
+CONTENT = Path(__file__).resolve().parent.parent / "content"  # retired posts count too: the slide type stays supported
 
 
 def _photo_slides():
-    for f in sorted(POSTS.glob("*.yaml")):
+    for f in sorted([*CONTENT.glob("posts/*.yaml"), *CONTENT.glob("retired/*.yaml")]):
         post = yaml.safe_load(f.read_text())
         for i, sp in enumerate(post.get("slides") or [], 1):
             if sp.get("type") in ("bowls", "inside") and sp.get("photos"):

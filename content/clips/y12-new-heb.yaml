@@ -1,0 +1,46 @@
+id: y12-new-heb
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: new-heb
+topic: A new H-E-B is coming to Southeast Austin
+cta_keyword: GUIDE
+priority: 3
+hook:
+  style: local
+  screen: Southeast Austin is getting an H-E-B
+beats:
+- kind: hook
+  bg: tomato
+  text: Southeast Austin is getting an H-E-B
+  size: 124
+  photo: glass-of-milk
+  secs: 3.2
+- kind: map
+  bg: butter
+  text: Here's the corner
+  pins:
+  - name: McKinney Falls & Wm Cannon
+    lat: 30.1846
+    lng: -97.7361
+    note: late 2027
+  secs: 3.8
+  source: Community Impact; Spectrum News, Dec 2025
+caption: H-E-B plans a store of about 115,000 square feet at McKinney Falls Parkway and William Cannon. The company
+  said late 2027, and it hasn't set an opening date.
+cta: What does your side of town need?
+first_comment: 'Sources: Community Impact (Nov 27, 2024) and state filing TABS2026007994, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: New H-E-B at McKinney Falls and William Cannon, late 2027, 115,285 sq ft
+  type: general
+  sources:
+  - url: https://communityimpact.com/austin/south-central-austin/business/2024/11/27/h-e-b-to-open-new-southeast-austin-store-in-late-2027
+    checked: '2027-01-01'
+    kind: general
+    evidence: H-E-B to open Southeast Austin store late 2027, McKinney Falls Pkwy and William Cannon
+  - url: https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026007994
+    checked: '2027-01-01'
+    kind: government_data
+    evidence: 115,285 sq ft filing; completion Oct 20 2027

@@ -1,0 +1,46 @@
+id: y13-two-farms-one-shop
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: local-pastures
+topic: Two farms opened their own store in Austin
+cta_keyword: MEAT
+priority: 5
+hook:
+  style: local
+  screen: Two farms opened their own store
+beats:
+- kind: hook
+  bg: butter
+  text: Two farms opened their own store
+  photo: pork-chop
+  secs: 3.0
+- kind: map
+  bg: forest
+  text: Two spots in town
+  pins:
+  - name: 5501 N Lamar
+    lat: 30.3232
+    lng: -97.728
+    note: daily 9-7
+  - name: 1301 W Oltorf
+    lat: 30.2453
+    lng: -97.7684
+    note: M-F 11-6
+  secs: 3.8
+  source: localpastures.farm, Jan 1, 2027
+caption: Belle Vie Farm and Shirttail Creek Farm run Local Pastures, a farm store with two Austin locations. Pork,
+  chicken, duck and grass-finished beef. N Lamar is open daily 9 to 7. Oltorf is 11 to 6 on weekdays and 10 to 4
+  on weekends.
+cta: North or south?
+first_comment: 'Source: localpastures.farm, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Farm store by Belle Vie and Shirttail Creek, two locations
+  type: general
+  sources:
+  - url: https://www.localpastures.farm/
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Farm store from Belle Vie Farm and Shirttail Creek Farm; 5501 N Lamar B110 daily 9am-7pm; 1301 W Oltorf

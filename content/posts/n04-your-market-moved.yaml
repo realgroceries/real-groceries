@@ -1,0 +1,127 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n04-your-market-moved
+day: 32
+subject: market-moves
+cta_keyword: MAP
+bg: butter
+topic: Austin farmers markets that moved, switched days or just opened
+hooks:
+- style: warning
+  say: Your farmers market may have moved
+  screen: Your farmers market may have moved
+- style: number
+  say: 5 Austin market changes to know
+  screen: 5 Austin market changes
+- style: question
+  say: Is your market still there?
+  screen: Is your market still there?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: 5 changes around Austin. Check before you drive.
+  photos:
+  - farm-stand
+- type: bold_item
+  bg: tomato
+  photo: veg-crate
+  kicker: MERGED
+  title: Downtown market
+  lines:
+  - Joined the Toney Burger market on Dec 5.
+  - Saturdays 9 to 1, 3200 Jones Rd.
+- type: bold_item
+  bg: forest
+  photo: carrots
+  kicker: MOVED
+  title: Lakeline to Bell
+  lines:
+  - Texas Farmers' Market is now in Cedar Park.
+  - Saturdays 9 to 1, 200 S Bell Blvd.
+- type: bold_item
+  bg: sky
+  photo: orange
+  kicker: NEW DAY
+  title: The Domain
+  lines:
+  - Sundays noon to 4. It used to be Saturdays.
+  - One vendor lists another move mid-January, so check first.
+- type: bold_item
+  bg: pink
+  photo: herbs
+  kicker: NEW
+  title: Zilker Elementary
+  lines:
+  - Second Sunday of the month, 10 to 2.
+  - 'Next one: Jan 10, 1900 Bluebonnet Ln.'
+- type: bold_item
+  bg: lilac
+  photo: cabbage
+  kicker: OPENS JAN 3
+  title: Hutto, at the Lowe's
+  lines:
+  - Every Sunday 11 to 3.
+  - 201 Ed Schmidt Blvd.
+caption: 'Five market changes around Austin. Downtown merged into Toney Burger (Saturdays 9 to 1). Texas Farmers''
+  Market left Lakeline for Bell Blvd in Cedar Park. The Domain runs Sundays noon to 4. Zilker Elementary hosts one
+  every second Sunday. Hutto gets a new Sunday market at the Lowe''s.
+
+
+  Save this before your next market run.'
+cta: Which market do you go to?
+first_comment: 'Sources: each market''s own site, checked Dec 30, 2026 to Jan 1, 2027.'
+claims:
+- id: sfc
+  text: Downtown market merged into Toney Burger Dec 5
+  type: general
+  sources:
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd; downtown market merged in Dec 5 2026; SNAP
+      matched $1 for $1 up to $30
+- id: bell
+  text: TFM Lakeline is now at Bell
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/bell/
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park; the market that used to be at Lakeline
+- id: domain
+  text: Domain market Sundays 12-4
+  type: general
+  sources:
+  - url: https://www.domainfarmersmarket.com
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Every Sunday 12-4 PM at the Domain
+- id: zilker
+  text: Zilker market 2nd Sundays, next Jan 10
+  type: general
+  sources:
+  - url: https://zilkermarket.org
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 2nd Sundays 10am-2pm, 1900 Bluebonnet Ln; next market Jan 10
+- id: hutto
+  text: Hutto market opens Jan 3, Sundays 11-3
+  type: general
+  sources:
+  - url: https://farmergeorge.market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Hutto Farmers Market, Lowe's, 201 Ed Schmidt Blvd, every Sunday 11am-3pm, grand opening Jan 3 2027;
+      Round Rock Saturdays 10am-2pm, 2111 N I-35; South Austin last Sundays from Jan 31; Shoal Creek Lowe's first
+      Sundays from Feb 7; RR 620 N Lowe's second Sundays from Feb 14; all 11am-3pm
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

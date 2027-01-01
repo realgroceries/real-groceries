@@ -1,0 +1,46 @@
+id: y10-three-hours
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: green-gate
+topic: Green Gate Farms opens its stand for three hours a week
+cta_keyword: MAP
+priority: 2
+post_from: '2027-01-07'
+hook:
+  style: local
+  screen: Open 3 hours a week
+beats:
+- kind: hook
+  bg: orange
+  text: Open 3 hours a week
+  photo: farm-stand
+  secs: 3.0
+- kind: rows
+  bg: forest
+  text: Green Gate Farms
+  rows:
+  - - Day
+    - Saturday
+  - - Hours
+    - 9 to noon
+  - - Where
+    - 8254 Canoga Ave
+  source: greengatefarms.net, Jan 1, 2027
+  photo: eggs-carton
+  secs: 4.4
+caption: Green Gate Farms in far East Austin opens its barn stand on Saturdays from 9 AM to noon. Certified organic
+  vegetables, eggs, flowers and honey at 8254 Canoga Ave.
+cta: Worth an early Saturday?
+first_comment: 'Source: greengatefarms.net, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Saturday stand 9-12, 8254 Canoga Ave, organic
+  type: general
+  sources:
+  - url: https://greengatefarms.net
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Farm stand Saturdays 9-12, Bergstrom Barn, 8254 Canoga Ave; certified organic; vegetables, eggs, flowers,
+      honey

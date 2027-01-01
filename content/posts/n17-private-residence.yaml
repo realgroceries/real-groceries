@@ -1,0 +1,70 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n17-private-residence
+day: 39
+subject: cottage-food
+cta_keyword: MAP
+topic: What 'produced in a private residence' means on Texas food
+hooks:
+- style: question
+  say: Ever seen this line on a box of cookies?
+  screen: '"Produced in a private residence"'
+- style: myth
+  say: That label isn't a warning sign.
+  screen: That label isn't a red flag
+- style: local
+  say: Your market cookies came from a home kitchen.
+  screen: Baked in someone's kitchen
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: pink
+  text: '"Produced in a private residence"'
+  photo: cookie-box
+  size: 110
+  say: Ever bought cookies at a market, and seen this on the label? Produced in a private residence.
+- kind: hook
+  bg: sky
+  text: Someone's own kitchen
+  sub: Texas law lets home cooks sell food.
+  photo: flour-sack
+  say: It means somebody made them at home, and Texas law makes them tell you.
+- kind: rows
+  bg: butter
+  text: The home kitchen rules
+  photo: cookie-box
+  source: Texas DSHS, cottage food page, Jan 1, 2027
+  rows:
+  - - No inspection
+    - and the label says so
+  - - Sales cap
+    - $150,000 a year
+  - - Sold at
+    - markets, stands, stores
+  say: No state inspection, and the label has to say so. They can sell up to a hundred and fifty thousand dollars
+    a year. So... who's the best home baker in Austin?
+caption: '"Produced in a private residence" on a label means the food came from a home kitchen under Texas cottage
+  food law. Nobody inspects it, and the label has to say that. Home producers can sell at farmers markets, farm
+  stands and stores, up to $150,000 a year.'
+cta: Who's the best home baker in Austin? Tag them.
+first_comment: 'Source: Texas DSHS cottage food production page, checked Jan 1, 2027.'
+claims:
+- id: law
+  text: Cottage food label line, no inspection, $150,000 cap, where sold
+  type: general
+  sources:
+  - url: https://www.dshs.texas.gov/retail-food-establishments/permits-retail-food-establishments/texas-cottage-food-production
+    checked: '2027-01-01'
+    kind: standard
+    evidence: 'Label line: THIS PRODUCT WAS PRODUCED IN A PRIVATE RESIDENCE THAT IS NOT SUBJECT TO GOVERNMENTAL
+      LICENSING OR INSPECTION. Income cap $150,000; may sell at farmers markets, farm stands and stores'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -163,14 +163,15 @@ def main(argv=None):
                 continue
             out = OUT / "format-samples" / p["id"]
             p["end"] = pipeline.keyword_end(cfg, p)
-            if p.get("style") == "clean":
+            if p.get("style") in ("clean", "bold") and p.get("slides"):
                 hook = p["hooks"][p.get("chosen_hook", 0)]
                 p["slides"][0] = dict(p["slides"][0], title=hook["screen"])
                 print(p["id"], render.render_carousel(p, out))
             elif p.get("style") == "tiers":
                 print(p["id"], formats.render_tiers_carousel(p, out))
             else:
-                fn = formats.render_just if p.get("style") == "just" else formats.render_tags
+                from . import bold
+                fn = {"just": formats.render_just, "bold": bold.render_bold}.get(p.get("style"), formats.render_tags)
                 db = cfg["music"]["under_voice_db"] if p.get("voice") else -4.0
                 print(p["id"], json.dumps(fn(p, out, render.pick_track(p["id"]), db,
                                                 dict(cfg["voice"], **({"elevenlabs_voice_id": p["voice_id"]} if p.get("voice_id") else {})))))

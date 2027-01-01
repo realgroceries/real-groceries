@@ -1,0 +1,40 @@
+id: y06-sugarcane
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: desi-brothers
+topic: The Austin grocery store that presses sugar cane juice
+cta_keyword: GUIDE
+priority: 4
+hook:
+  style: local
+  screen: This grocery store presses sugar cane juice
+beats:
+- kind: hook
+  bg: forest
+  text: This grocery store presses sugar cane juice
+  size: 120
+  photo: sugarcane-juice
+  secs: 3.4
+- kind: hook
+  bg: orange
+  text: And makes fresh roti
+  source: Community Impact, May 2022
+  sub: Desi Brothers, W William Cannon and W Parmer
+  photo: roti-stack
+  secs: 3.4
+caption: Desi Brothers on W William Cannon and W Parmer sells South Asian groceries, with fresh roti and sugar cane
+  juice pressed in the store, per Community Impact (2022).
+cta: Best Indian grocery in Austin?
+first_comment: 'Source: Community Impact, May 27, 2022.'
+claims:
+- id: h
+  text: Fresh roti and sugar cane juice at two Austin stores
+  type: general
+  sources:
+  - url: https://communityimpact.com/austin/northwest-austin/2022/05/27/south-asian-grocery-store-cafeteria-has-two-austin-locations
+    checked: '2027-01-01'
+    kind: general
+    evidence: 'Community Impact, May 27 2022: Desi Brothers, 3421 W William Cannon and 2506 W Parmer, daily 10am-9pm;
+      fresh roti, sugar cane juice, spices, dals'

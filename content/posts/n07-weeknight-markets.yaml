@@ -1,0 +1,89 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n07-weeknight-markets
+day: 34
+subject: weeknight-markets
+cta_keyword: MAP
+topic: Farmers markets near Austin on Wednesday and Thursday afternoons
+hooks:
+- style: myth
+  say: Farmers markets aren't only a weekend thing.
+  screen: Farmers markets. On a weeknight.
+- style: local
+  say: Three markets you can hit after work.
+  screen: 3 markets after work
+- style: question
+  say: Did you know you can go on a Wednesday?
+  screen: A market on a Wednesday?
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: forest
+  text: Farmers markets. On a weeknight.
+  photo: broccoli
+  say: You don't have to get up on Saturday. There are farmers markets around here... on weeknights.
+- kind: map
+  bg: lilac
+  text: Three to try this week
+  pins:
+  - name: Dripping Springs
+    lat: 30.2189
+    lng: -98.0879
+    note: Wed 3-6 PM
+  - name: Lakeway
+    lat: 30.338
+    lng: -97.9716
+    note: Wed 4-8 PM
+  - name: Steiner Ranch
+    lat: 30.3688
+    lng: -97.893
+    note: Thu 4-7 PM
+  say: Wednesday, Dripping Springs, three to six. Also Wednesday, Lakeway, four to eight. And Thursday, Steiner
+    Ranch, four to seven.
+- kind: hook
+  bg: orange
+  text: Who's going?
+  sub: No alarm clock needed.
+  photos:
+  - carrots
+  - eggs-carton
+  say: No alarm clock needed. Which one's closest to you?
+caption: 'Weeknight farmers markets around Austin:
+
+  Wed 3 to 6 PM, Dripping Springs Ranch Park
+
+  Wed 4 to 8 PM, Lakeway Nights, 2300 Lohmans Spur
+
+  Thu 4 to 7 PM, Lone Star at Steiner Ranch
+
+
+  Check the market''s page if the weather looks bad.'
+cta: Which one's closest to you?
+first_comment: 'Sources: each market''s own site, checked Dec 30, 2026.'
+claims:
+- id: hours
+  text: Weekday market days and hours
+  type: general
+  sources:
+  - url: https://www.drippingspringstx.gov/farmersmarket
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Wednesdays 3-6pm, 1042 Event Center Dr, year-round
+  - url: https://lakewaynightsmarket.org
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Wednesdays 4-8pm, 2300 Lohmans Spur Rd
+  - url: https://lonestarfarmersmarket.com
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Steiner Ranch Thursdays 4-7pm, 2900 N Quinlan Park Rd; Springdale General Sundays 10am-2pm
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,101 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n08-preorder-deadlines
+day: 34
+subject: farm-preorders
+cta_keyword: MAP
+bg: lilac
+topic: Order deadlines for picking up farm food at Austin markets
+hooks:
+- style: warning
+  say: Farm food sells out. Order by these times.
+  screen: Order your farm food by...
+- style: number
+  say: 5 farm order deadlines
+  screen: 5 farm order deadlines
+- style: question
+  say: Did you miss the cutoff?
+  screen: Did you miss the cutoff?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: 5 farms, 5 cutoffs. Pick up at the weekend market.
+  photos:
+  - eggs-carton
+  - raw-bacon
+  - beets
+- type: bold_rows
+  bg: cream
+  title: Thursday
+  photo: sweet-potatoes-raw
+  sub: Text the farm
+  rows:
+  - - Noon
+    - 'Munkebo Farm, Manor: beef, pork, eggs'
+  - - 5 PM
+    - 'Bernhardt''s Farm, Elgin: vegetables, pickles'
+  - - 6 PM
+    - 'Smith & Smith Farms: pork, lamb, chicken'
+- type: bold_rows
+  bg: tomato
+  title: Friday
+  photo: sausage-links
+  sub: Order online
+  rows:
+  - - Noon
+    - 'Richardson Farms: beef, pork, eggs'
+  - - 2:30 PM
+    - 'Belle Vie Farm: duck, sausage, pâtés'
+- type: bold_item
+  bg: forest
+  photo: farm-stand
+  title: Then pick it up
+  lines:
+  - 'Richardson: Barton Creek or Wolf Ranch market, Saturday.'
+  - The other four sell at Texas Farmers' Market. Confirm Bell or Mueller when you order.
+caption: 'Five farms that take orders before the weekend.
+
+
+  Thursday: Munkebo by noon, Bernhardt''s by 5 PM, Smith & Smith by 6 PM. Friday: Richardson by noon, Belle Vie
+  by 2:30 PM.
+
+
+  Order first and your eggs are waiting for you.'
+cta: Do you preorder, or take your chances?
+first_comment: 'Sources: Texas Farmers'' Market vendor pages and Richardson Farms order form, checked Jan 1, 2027.'
+claims:
+- id: cutoffs
+  text: Farm preorder cutoffs
+  type: general
+  sources:
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Order by Friday noon for Saturday pickup at Barton Creek or Wolf Ranch market
+  - url: https://texasfarmersmarket.org/bell-vendors/munkebo-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Preorder by text by Thursday noon; 80 acres in Manor
+  - url: https://texasfarmersmarket.org/mueller-market-vendors/bernhardts-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Preorder by text by Thursday 5pm; Elgin
+  - url: https://texasfarmersmarket.org/bell-vendors/smith-and-smith-farms
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Preorder by Thursday 6pm; Burlington
+  - url: https://texasfarmersmarket.org/bell-vendors/belle-vie-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Preorder online by Friday 2:30pm; Thrall
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

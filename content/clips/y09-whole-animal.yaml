@@ -1,0 +1,45 @@
+id: y09-whole-animal
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: radius
+topic: The East 7th butcher that buys whole animals
+cta_keyword: MEAT
+priority: 4
+hook:
+  style: local
+  screen: A butcher that buys the whole animal
+beats:
+- kind: hook
+  bg: tomato
+  text: A butcher that buys the whole animal
+  size: 124
+  photo: ribeye-raw
+  secs: 3.2
+- kind: rows
+  bg: cream
+  text: Radius
+  rows:
+  - - Where
+    - 1912 E 7th St
+  - - Open
+    - daily 10 to 8
+  - - Also
+    - Texas produce and dairy
+  source: eatradius.com, Jan 1, 2027
+  photo: sausage-links
+  secs: 4.4
+caption: Radius on East 7th is a whole-animal butcher and a grocery stocked from Texas farms. They call it a farmers
+  market every day. Open 10 AM to 8 PM.
+cta: What cut should we ask for?
+first_comment: 'Source: eatradius.com, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Whole-animal butcher and grocery, daily 10-8
+  type: general
+  sources:
+  - url: https://www.eatradius.com
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: '''A farmer''s market every day''; whole-animal butcher and grocery, 1912 E 7th St, daily 10am-8pm'

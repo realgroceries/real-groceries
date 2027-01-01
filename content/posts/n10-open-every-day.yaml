@@ -1,0 +1,107 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n10-open-every-day
+day: 35
+subject: daily-farm-stores
+cta_keyword: MAP
+bg: tomato
+topic: Farm stores around Austin that are open every day
+hooks:
+- style: local
+  say: Missed the market? These farm stores are open daily
+  screen: 'Missed the market? Open every day:'
+- style: number
+  say: 4 farm stores open 7 days
+  screen: 4 farm stores open 7 days
+- style: question
+  say: Need farm eggs on a Tuesday?
+  screen: Farm eggs on a Tuesday?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: 4 places for local food, 7 days a week
+  photos:
+  - eggs-carton
+  - raw-steak
+- type: bold_map
+  bg: cream
+  title: Where they are
+  pins:
+  - name: Local Pastures, N Lamar
+    lat: 30.3232
+    lng: -97.728
+    note: 9 to 7
+  - name: Radius, E 7th
+    lat: 30.2626
+    lng: -97.7218
+    note: 10 to 8
+  - name: Guerrilla Grocers
+    lat: 30.2077
+    lng: -97.751
+    note: 6 to 8, wknd 9 to 2
+  - name: Coyote Creek, Elgin
+    lat: 30.3613
+    lng: -97.4294
+    note: 9 to sunset
+- type: bold_rows
+  bg: butter
+  title: What they sell
+  photo: pork-chop
+  rows:
+  - - Local Pastures
+    - pork, chicken, duck, beef
+  - - Radius
+    - Texas meat, produce, dairy
+  - - Guerrilla
+    - beef, eggs, produce
+  - - Coyote Creek
+    - pasture-raised eggs
+- type: bold_item
+  bg: forest
+  photo: eggs-carton
+  kicker: GOOD TO KNOW
+  title: Two work differently
+  lines:
+  - 'Guerrilla: reserve online first.'
+  - 'Coyote Creek: no cashier. Pay the box.'
+caption: 'Four places to buy local food any day of the week: Local Pastures on N Lamar (9 to 7), Radius on E 7th
+  (10 to 8), Guerrilla Grocers on Freidrich Ln (reserve online) and Coyote Creek Farm''s honor store in Elgin (9
+  to sunset).
+
+
+  Save it for the week you miss the market.'
+cta: Which one's on your side of town?
+first_comment: 'Sources: each store''s own site, checked Dec 30, 2026 to Jan 1, 2027.'
+claims:
+- id: stores
+  text: Hours and goods at four daily farm stores
+  type: general
+  sources:
+  - url: https://www.localpastures.farm/
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Farm store from Belle Vie Farm and Shirttail Creek Farm; 5501 N Lamar B110 daily 9am-7pm; 1301 W Oltorf
+  - url: https://www.eatradius.com
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: '''A farmer''s market every day''; whole-animal butcher and grocery, 1912 E 7th St, daily 10am-8pm'
+  - url: https://guerrillagrocers.com
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Reserve online, pick up from fridges inside 10th Planet Austin, 4509 Freidrich Ln Ste 210; Mon-Fri
+      6am-8pm, Sat-Sun 9am-2pm; quarter cow $1,250
+  - url: https://www.coyotecreekfarm.com
+    checked: '2026-12-30'
+    kind: farm_storefront
+    evidence: Self-serve honor store on the farm, 13817 Klaus Ln, Elgin, daily 9am to sunset
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

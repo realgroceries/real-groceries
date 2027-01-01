@@ -1,0 +1,46 @@
+id: y18-radish
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: watermelon-radish
+topic: The ugliest radish at the market has the best inside
+cta_keyword: MAP
+priority: 6
+hook:
+  style: local
+  screen: Ugly outside. Pink inside.
+beats:
+- kind: hook
+  bg: cream
+  text: Ugly outside. Pink inside.
+  photo: watermelon-radish
+  secs: 3.0
+- kind: rows
+  bg: forest
+  text: Watermelon radish
+  rows:
+  - - Grown by
+    - Bernhardt's Farm, Elgin
+  - - Listed at
+    - Bell and Mueller
+  - - Try it
+    - raw, sliced, salted
+  source: Texas Farmers' Market list, Jan 2-3
+  photo: turnips
+  secs: 4.4
+caption: Watermelon radish looks plain until you cut it. Bernhardt's Farm in Elgin listed it for the Bell and Mueller
+  markets on January 2 and 3.
+cta: Have you tried one?
+first_comment: 'Source: Texas Farmers'' Market list, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Bernhardt's listed watermelon radish for Jan 2-3
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/fresh-at-the-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 'Lists for Bell (Sat Jan 2) and Mueller (Sun Jan 3): Munkebo Farm black garlic; Growtopia oyster,
+      lion''s mane, trumpet, chestnut mushrooms; HiFi Mycology mushrooms; Emadi Acres sunchokes, fresh ginger, citrus;
+      Bernhardt''s daikon and watermelon radish; Vermillion living lettuce, hothouse tomatoes'

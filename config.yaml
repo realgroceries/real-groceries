@@ -8,7 +8,7 @@
 live_mode: false        # RG_LIVE_MODE. false = dry run: nothing is sent to Buffer.
 paused: false           # RG_PAUSED. true = schedule nothing new and alert once.
 third_post_enabled: false  # RG_THIRD_POST. true = slot C posts to Instagram too.
-tiktok_extra_slot: true    # slot C (8:30 PM) posts a TikTok-only Reel when the calendar has one
+tiktok_extra_slot: false   # slot C: a TikTok-only Reel. Off since Jan 1 2027 (John: "repetitive"): it needed seven more posts a week and got filler
 tiktok_c_photos: true      # Dec 9 2026: slot C goes to TikTok as a photo carousel made from its Reel (TikTok photo posts out-pull our videos)
 
 # ---- Schedule --------------------------------------------------------------
@@ -46,23 +46,24 @@ tiktok_times_by_weekday:   # TikTok copies of the Instagram Reel (A) and carouse
 clips:                  # extra short music-only clip Reels (rg/clips.py, content/clips/; John Dec 14 2026: "post like 5-10 videos a day")
   enabled: true           # false = back to the old 2 IG / 3 TikTok posts a day
   instagram_slots: [V1, V2]   # these clip slots post to Instagram and mirror to TikTok at the same time; the rest are TikTok only
-  repeat_after_days: 21   # a clip with no price claim can run again after this many days; price clips run once
-  repeat_floor_days: 5    # if no clip is free, a non-price clip last used this many days ago fills the slot (oldest first); null = leave the slot empty
+  repeat_after_days: 90   # a clip with no price claim can run again after this many days; price clips run once
+  repeat_floor_days: null    # if no clip is free, a non-price clip last used this many days ago fills the slot (oldest first); null = leave the slot empty
   max_per_series_per_day: 2
+  # Two clips a day since Jan 1 2027 (was four, and most were reruns). Add V3/V4 back once new clips outnumber slots.
   # Central time. Picked so every Instagram and TikTok post that day stays at least ~1.5 h from the next one
   # (A, B, C, K, W times above). Adding a slot here (V5, V6...) adds a clip a day; remove one to post less.
   times_by_weekday:
-    mon: {V1: "08:00", V2: "11:30", V3: "15:30", V4: "22:00"}
-    tue: {V1: "08:30", V2: "21:00", V3: "13:30", V4: "17:00"}
-    wed: {V1: "08:00", V2: "15:00", V3: "10:00", V4: "20:00"}
-    thu: {V1: "17:00", V2: "20:00", V3: "11:00", V4: "15:00"}
-    fri: {V1: "12:00", V2: "16:00", V3: "08:00", V4: "14:00"}
-    sat: {V1: "10:00", V2: "14:00", V3: "12:00", V4: "08:30"}
-    sun: {V1: "11:00", V2: "15:00", V3: "13:00", V4: "17:30"}
+    mon: {V1: "08:00", V2: "11:30"}
+    tue: {V1: "08:30", V2: "21:00"}
+    wed: {V1: "08:00", V2: "15:00"}
+    thu: {V1: "17:00", V2: "20:00"}
+    fri: {V1: "12:00", V2: "16:00"}
+    sat: {V1: "10:00", V2: "14:00"}
+    sun: {V1: "11:00", V2: "15:00"}
 grids:                  # daily 3x3 food photo grid carousel, slot G (rg/grids.py, content/grids/; John Dec 14 2026: one a day)
-  enabled: true           # false = no grid post
+  enabled: false          # no grid post. Off since Jan 1 2027: grids reached 1-3 people each and reran the same storage and vitamin facts
   repeat_after_days: 60   # a grid with no price claim can run again after this many days; price grids run once
-  repeat_floor_days: 7    # if no grid is free, a non-price grid last used this many days ago fills slot G (oldest first); null = leave it empty
+  repeat_floor_days: null    # if no grid is free, a non-price grid last used this many days ago fills slot G (oldest first); null = leave it empty
   # Instagram time per weekday (Central), picked to sit 1+ h from the other Instagram posts that day; the TikTok
   # photo copy goes at tiktok_times_by_weekday. Remove a weekday to skip it.
   times_by_weekday: {mon: "15:00", tue: "13:00", wed: "10:00", thu: "11:00", fri: "18:30", sat: "17:00", sun: "17:30"}
@@ -83,6 +84,10 @@ time_tuning:
   min_posts_per_hour: 2   # an hour needs this many 48 h snapshots before it counts
   min_lift: 1.2           # best hour must beat the slot's median reach by 20%...
   max_drop: 0.8           # ...and the weakest weekday time must sit 20% below it
+variety:                # rg/variety.py (John, Jan 1 2027: "Repetitive and the topic of holiday foods")
+  from: 2027-01-02        # first date the rules apply to
+  min_gap_days: 14        # a subject can't come back in any slot within this many days
+  block_holidays: true    # posts that mention a holiday food or holiday don't run
 stories:                # daily Instagram Stories made from that day's posts (rg/stories.py)
   enabled: true
   quiz_time: "07:30"    # quiz Story; the Reel nudge goes 20 min after slot A, the answer 10 min after slot B

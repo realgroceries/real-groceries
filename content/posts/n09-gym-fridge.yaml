@@ -1,0 +1,87 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n09-gym-fridge
+day: 35
+subject: guerrilla-grocers
+cta_keyword: MEAT
+topic: The Austin grocery pickup that's inside a gym
+hooks:
+- style: local
+  say: There's a grocery store in Austin inside a jiu-jitsu gym.
+  screen: Austin's grocery store is in a gym
+- style: question
+  say: Would you buy your steak at a gym?
+  screen: Steak from a gym fridge?
+- style: number
+  say: A quarter cow costs $1,250.
+  screen: 'A quarter cow: $1,250'
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: sky
+  text: These groceries are inside a gym
+  photo: open-fridge
+  say: You can buy local beef in Austin... from a fridge inside a jiu-jitsu gym. I'm not kidding.
+- kind: rows
+  bg: butter
+  text: How it works
+  rows:
+  - - 1. Reserve
+    - on their site
+  - - 2. Walk in
+    - Freidrich Ln, South Austin
+  - - 3. Grab it
+    - from the fridge
+  photo: eggs-carton
+  say: It's called Guerrilla Grocers. You reserve online, walk in, and grab it from the fridge.
+- kind: hook
+  bg: tomato
+  text: A quarter cow
+  sub: Yes, they list one.
+  photo: ribeye-raw
+  price: $1,250
+  say: They even list a quarter cow. Twelve hundred and fifty dollars.
+- kind: rows
+  bg: forest
+  text: Open 7 days
+  photo: raw-steak
+  source: guerrillagrocers.com, Jan 1, 2027
+  rows:
+  - - Mon-Fri
+    - 6 AM to 8 PM
+  - - Sat-Sun
+    - 9 AM to 2 PM
+  say: Weekdays it's open at six in the morning. Would you buy your steak at a gym?
+caption: 'Guerrilla Grocers sells local beef, eggs and produce from fridges inside 10th Planet Austin, a jiu-jitsu
+  gym at 4509 Freidrich Ln. Reserve online, then grab it. Mon to Fri 6 AM to 8 PM, Sat and Sun 9 to 2.
+
+
+  A quarter cow was listed at $1,250 on Jan 1.'
+cta: Would you buy your steak at a gym?
+first_comment: 'Source: guerrillagrocers.com, checked Jan 1, 2027.'
+claims:
+- id: how
+  text: Fridges inside 10th Planet Austin, hours
+  type: general
+  sources:
+  - &id001
+    url: https://guerrillagrocers.com
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Reserve online, pick up from fridges inside 10th Planet Austin, 4509 Freidrich Ln Ste 210; Mon-Fri
+      6am-8pm, Sat-Sun 9am-2pm; quarter cow $1,250
+- id: price
+  text: Quarter cow $1,250
+  type: price
+  sources:
+  - *id001
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

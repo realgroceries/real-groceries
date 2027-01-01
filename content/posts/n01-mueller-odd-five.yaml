@@ -1,0 +1,99 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n01-mueller-odd-five
+day: 31
+subject: mueller-finds
+cta_keyword: MAP
+topic: Five things at the Mueller farmers market you won't see on a normal shelf
+hooks:
+- style: local
+  say: I read the whole vendor list for Mueller tomorrow. Five things stopped me.
+  screen: 5 odd things at Mueller tomorrow
+- style: question
+  say: Have you ever cooked a mushroom that looks like a pom-pom?
+  screen: The pom-pom mushroom
+- style: number
+  say: Five things to try at Mueller.
+  screen: 5 things to try at Mueller
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: pink
+  text: 5 odd things at Mueller tomorrow
+  photos:
+  - watermelon-radish
+  - lions-mane
+  say: I read the whole vendor list for the Mueller farmers market tomorrow... and five things stopped me.
+- kind: hook
+  bg: forest
+  text: Black garlic
+  sub: Munkebo Farm, Manor
+  photo: black-garlic
+  say: One. Black garlic, from Munkebo Farm in Manor.
+- kind: hook
+  bg: lilac
+  text: Lion's mane
+  sub: Growtopia
+  photo: lions-mane
+  say: Two. Lion's mane. It's a mushroom... and it looks like a pom-pom.
+- kind: hook
+  bg: butter
+  text: Watermelon radish
+  sub: Bernhardt's Farm, Elgin
+  photo: watermelon-radish
+  say: Three. Watermelon radish. Plain on the outside, hot pink in the middle.
+- kind: hook
+  bg: sky
+  text: Living lettuce
+  sub: Vermillion Farms
+  photo: living-lettuce
+  say: Four. Living lettuce from Vermillion Farms.
+- kind: rows
+  bg: tomato
+  text: And number five...
+  rows:
+  - - Sunchokes
+    - Emadi Acres, Lockhart
+  - - Sunday
+    - 10 AM to 2 PM
+  - - Where
+    - 2006 Philomena St
+  photo: sweet-potatoes-raw
+  say: And five, sunchokes, from a half acre farm in Lockhart. Which one are you trying first?
+caption: 'Five things vendors listed for the Mueller farmers market on Sunday, Jan 3: black garlic (Munkebo Farm),
+  lion''s mane (Growtopia), watermelon radish (Bernhardt''s Farm), living lettuce (Vermillion Farms) and sunchokes
+  (Emadi Acres).
+
+
+  Sundays 10 AM to 2 PM, 2006 Philomena St. Lists change, so go early.'
+cta: Which one would you try first?
+first_comment: 'Source: Texas Farmers'' Market, Fresh at the Market list for Jan 3, checked Jan 1, 2027.'
+claims:
+- id: list
+  text: Vendors list these five items for Mueller on Jan 3
+  type: availability
+  sources:
+  - url: https://texasfarmersmarket.org/fresh-at-the-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 'Lists for Bell (Sat Jan 2) and Mueller (Sun Jan 3): Munkebo Farm black garlic; Growtopia oyster,
+      lion''s mane, trumpet, chestnut mushrooms; HiFi Mycology mushrooms; Emadi Acres sunchokes, fresh ginger, citrus;
+      Bernhardt''s daikon and watermelon radish; Vermillion living lettuce, hothouse tomatoes'
+- id: hours
+  text: Mueller market Sundays 10-2, 2006 Philomena St
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Sundays 10am-2pm, 2006 Philomena St, year-round; 120+ vendors; producers from within 150 miles
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

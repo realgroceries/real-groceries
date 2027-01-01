@@ -1,0 +1,44 @@
+id: y08-shoppers-own-it
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: wheatsville
+topic: Wheatsville Co-op is an Austin grocery store owned by its shoppers
+cta_keyword: GUIDE
+priority: 4
+hook:
+  style: local
+  screen: Shoppers own this grocery store
+beats:
+- kind: hook
+  bg: pink
+  text: Shoppers own this grocery store
+  photo: bananas
+  secs: 3.0
+- kind: rows
+  bg: forest
+  text: Wheatsville Co-op
+  rows:
+  - - Since
+    - '1976'
+  - - Where
+    - 4001 S Lamar
+  - - Open
+    - 7 AM to 10 PM
+  source: wheatsville.coop, Jan 1, 2027
+  photo: avocado
+  secs: 4.4
+caption: Wheatsville is a community-owned grocery co-op. It started in 1976, and the S Lamar store is open 7 AM
+  to 10 PM.
+cta: Are you an owner?
+first_comment: 'Source: wheatsville.coop, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Community owned since 1976, 4001 S Lamar, 7am-10pm
+  type: general
+  sources:
+  - url: https://wheatsville.coop/co-op
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Community owned and operated since 1976; 4001 S Lamar, 7am-10pm

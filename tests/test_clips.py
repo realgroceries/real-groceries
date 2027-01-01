@@ -1,4 +1,4 @@
-"""Clip Reels (rg/clips.py, slots V1-V4). Run: python -m pytest tests/test_clips.py"""
+"""Clip Reels (rg/clips.py, slots V1 and V2). Run: python -m pytest tests/test_clips.py"""
 import copy
 import datetime as dt
 import sys
@@ -10,12 +10,14 @@ sys.path.insert(0, str(ROOT))
 from rg import clips, config, grids, pipeline, verify  # noqa: E402
 from rg.ledger import Ledger  # noqa: E402
 
-MON = dt.date(2026, 12, 21)
+MON = dt.date(2027, 1, 4)
+NOW = dt.date(2027, 1, 2)  # the clips' evidence was fresh then
 
 
 def cfg():
     c = copy.deepcopy(config.load())
     c["_tuned_times"] = {}
+    c["variety"] = dict(c["variety"], **{"from": None})  # tests/test_variety.py covers the variety rules
     c["buffer_tiktok_channel_id"] = c.get("buffer_tiktok_channel_id") or "tt"
     return c
 
@@ -28,22 +30,22 @@ def _mins(hhmm):
 def test_every_clip_loads_and_verifies():
     c = cfg()
     all_clips = clips.load_all()
-    assert len(all_clips) >= 28
+    assert len(all_clips) >= 18
     ids = [x["id"] for x in all_clips]
     assert len(ids) == len(set(ids))
     for x in all_clips:
-        assert x["style"] == "just" and x["music_only"] and x["claims"], x["id"]
-        assert len(x["beats"]) >= 2 and all(b.get("big") for b in x["beats"]), x["id"]
-        r = verify.check(x, c, MON)
+        assert x["style"] in ("just", "bold") and x["music_only"] and x["claims"], x["id"]
+        assert len(x["beats"]) >= 2 and x.get("subject"), x["id"]
+        r = verify.check(x, c, dt.date.fromisoformat(x["post_from"]) if x.get("post_from") else NOW)
         assert r.ok, (x["id"], r.errors)
 
 
 def test_slots_and_networks():
     c = cfg()
     slots = pipeline.slots_for(c, MON)
-    assert slots[:3] == ["A", "B", "C"] and [s for s in slots if s.startswith("V")] == ["V1", "V2", "V3", "V4"]
+    assert slots == ["A", "B", "V1", "V2"]
     assert not pipeline.tiktok_only(c, "V1") and not pipeline.tiktok_only(c, "V2")
-    assert pipeline.tiktok_only(c, "V3") and pipeline.tiktok_only(c, "V4")
+    assert pipeline.tiktok_only(c, "V3")  # a clip slot not listed in instagram_slots
     c["clips"]["enabled"] = False
     assert not any(s.startswith("V") for s in pipeline.slots_for(c, MON))
 
@@ -68,7 +70,7 @@ def test_times_keep_posts_apart():
             times.sort()
             gaps = [b - a for a, b in zip(times, times[1:])]
             assert min(gaps) >= 75, (d, name, times)
-        assert len(tt) >= 7  # TikTok: A + 4 clips (5 videos) beside the B and C photo posts
+        assert len(tt) >= 4 and len(ig) >= 4  # A, B and two clips on both apps
 
 
 def test_pick_rotates_and_respects_repeat(tmp_path):
@@ -76,16 +78,16 @@ def test_pick_rotates_and_respects_repeat(tmp_path):
     led = Ledger(False, base=tmp_path)
     used = set()
     picked = []
-    for slot in ("V1", "V2", "V3", "V4"):
+    for slot in ("V1", "V2"):
         p = clips.pick(c, led, MON, slot, used)
         assert p is not None
         used.add(p["id"])
         picked.append(p)
         led.put(f"{MON}:{slot}", state="scheduled", post_id=p["id"])
-    assert len({p["id"] for p in picked}) == 4
+    assert len({p["id"] for p in picked}) == 2
     series = [p["series"] for p in picked]
     assert max(series.count(s) for s in series) <= c["clips"]["max_per_series_per_day"]
-    # next day: none of yesterday's clips come back (28-day repeat)
+    # next day: none of yesterday's clips come back (repeat_after_days)
     nxt = MON + dt.timedelta(days=1)
     p = clips.pick(c, led, nxt, "V1", set())
     assert p["id"] not in used
@@ -106,7 +108,7 @@ def test_repeat_window(tmp_path):
 def test_repeat_floor_fills_slot_oldest_first(tmp_path):
     """Dec 20 2026: when no clip is free, a clip used repeat_floor_days+ ago fills the slot."""
     c = cfg()
-    floor = c["clips"]["repeat_floor_days"]
+    floor = c["clips"]["repeat_floor_days"] = 5  # off in config since Jan 1 2027
     pool = [x for x in clips.load_all() if not clips.has_price(x)]
     led = Ledger(False, base=tmp_path)
     for i, x in enumerate(clips.load_all()):
@@ -123,15 +125,15 @@ def test_repeat_floor_fills_slot_oldest_first(tmp_path):
     assert pool
 
 
-def test_source_post_nearby_blocks_clip(tmp_path):
+def test_source_post_nearby_blocks_clip(tmp_path, monkeypatch):
     c = cfg()
     led = Ledger(False, base=tmp_path)
-    led.put(f"{MON}:A", state="scheduled", post_id="c12-two-hour-rule")
-    seen = set()
-    for slot in ("V1", "V2", "V3", "V4"):
-        p = clips.pick(c, led, MON + dt.timedelta(days=1), slot, seen)
-        seen.add(p["id"])
-    assert "x03-two-hour-rule" not in seen
+    led.put(f"{MON}:A", state="scheduled", post_id="n05-72-tortillas")
+    first = clips.pick(c, led, MON + dt.timedelta(days=1), "V1", set())["id"]
+    orig = clips.load_all
+    monkeypatch.setattr(clips, "load_all", lambda: [dict(x, avoid_near=["n05-72-tortillas"]) if x["id"] == first else x
+                                                    for x in orig()])
+    assert clips.pick(c, led, MON + dt.timedelta(days=1), "V1", set())["id"] != first
 
 
 def test_instagram_opt_out(tmp_path):
@@ -149,8 +151,8 @@ def test_instagram_opt_out(tmp_path):
 
 
 def test_prepare_and_schedule_clip_slots(tmp_path):
-    """Full dry run of one Friday: clips land in V1-V4 music-only, W keeps the weekend post,
-    V1/V2 go to Instagram with a TikTok copy, V3/V4 go to TikTok only."""
+    """Full dry run of one Friday: clips land in V1 and V2 music-only, W keeps the weekend post,
+    and both clips go to Instagram with a TikTok copy."""
     sys.path.insert(0, str(ROOT / "tests"))
     from test_weekend import FRI, _sandbox
     from rg import ledger as ledger_mod
@@ -162,14 +164,11 @@ def test_prepare_and_schedule_clip_slots(tmp_path):
     led = ledger_mod.Ledger(False)
     assert led.get(f"{FRI}:W")["post_id"].startswith("wknd-")
     ids = set()
-    for slot in ("V1", "V2", "V3", "V4"):
+    for slot in ("V1", "V2"):
         e = led.get(f"{FRI}:{slot}")
-        assert e and e["state"] == "scheduled" and e["post_id"].startswith("x"), (slot, e)
+        assert e and e["state"] == "scheduled" and e["post_id"].startswith("y"), (slot, e)
         ids.add(e["post_id"])
         m = pipeline.load_manifest(e["manifest"])
         assert m["format"] == "reel" and not m["ai_voice"] and m["media"]["voice_engine"] == "none"
-        if slot in ("V1", "V2"):
-            assert e["channel"] == "instagram" and e.get("tiktok_id")
-        else:
-            assert e["channel"] == "tiktok" and not e.get("tiktok_id")
-    assert len(ids) == 4
+        assert e["channel"] == "instagram" and e.get("tiktok_id")
+    assert len(ids) == 2

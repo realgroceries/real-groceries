@@ -12,11 +12,14 @@ from rg.formats import grid_photo_path  # noqa: E402
 from rg.ledger import Ledger  # noqa: E402
 
 TUE = dt.date(2026, 12, 15)
+# Grids are off since Jan 1 2027 and the old ones sit in content/grids_retired; the code stays tested.
+grids.GRIDS_DIR = ROOT / "content" / "grids_retired"
 
 
 def cfg():
     c = copy.deepcopy(config.load())
     c["_tuned_times"] = {}
+    c["grids"] = dict(c["grids"], enabled=True, repeat_floor_days=7)
     c["buffer_tiktok_channel_id"] = c.get("buffer_tiktok_channel_id") or "tt"
     return c
 

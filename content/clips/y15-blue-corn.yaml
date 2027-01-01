@@ -1,0 +1,44 @@
+id: y15-blue-corn
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: barton-springs-mill
+topic: The Dripping Springs mill that grinds blue, red and green corn
+cta_keyword: GUIDE
+priority: 4
+hook:
+  style: local
+  screen: Real corn. Real colors.
+beats:
+- kind: hook
+  bg: cream
+  text: Real corn. Real colors.
+  photo: heirloom-corn
+  secs: 3.0
+- kind: rows
+  bg: lilac
+  text: Milled in Dripping Springs
+  rows:
+  - - Blue
+    - Hopi Blue
+  - - Red
+    - Bloody Butcher
+  - - Green
+    - Oaxacan Green
+  source: Texas Highways on Barton Springs Mill
+  photo: flour-sack
+  secs: 4.4
+caption: 'Barton Springs Mill in Dripping Springs stone-mills heirloom corn and wheat. Texas Highways wrote up three
+  of its corns: Hopi Blue, Bloody Butcher Red and Oaxacan Green.'
+cta: Which color would you cook with?
+first_comment: 'Source: Texas Highways, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Hopi Blue, Bloody Butcher Red, Oaxacan Green corn
+  type: general
+  sources:
+  - url: https://texashighways.com/food-drink/barton-springs-mill-brings-previously-unavailable-grains-to-texas-bakers/
+    checked: '2027-01-01'
+    kind: general
+    evidence: 'Barton Springs Mill, Dripping Springs: heirloom corns Hopi Blue, Bloody Butcher Red, Oaxacan Green'

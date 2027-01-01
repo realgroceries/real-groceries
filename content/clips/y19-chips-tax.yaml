@@ -1,0 +1,47 @@
+id: y19-chips-tax
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: sales-tax
+topic: One bag of chips is taxed in Texas and a multi-pack isn't
+cta_keyword: GUIDE
+priority: 6
+hook:
+  style: local
+  screen: Buy one bag, pay tax
+beats:
+- kind: hook
+  bg: pink
+  text: Buy one bag, pay tax
+  photo: chips-bag
+  secs: 3.0
+- kind: versus
+  bg: butter
+  bg2: sky
+  left:
+    photo: chips-bag
+    label: One small bag
+    stamp: TAXED
+  right:
+    photo: chips-bag
+    label: A multi-pack
+    stamp: NO TAX
+    ok: true
+  source: Texas Comptroller, Publication 96-280
+  secs: 4.4
+caption: In Texas a single-serving bag of chips is taxed. A multi-pack of the same little bags isn't. The cutoff
+  for a single is under 2.5 ounces or labeled as one serving.
+cta: Did you know this?
+first_comment: 'Source: Texas Comptroller, Publication 96-280, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Individual-size snacks taxed, multi-packs not
+  type: general
+  sources:
+  - url: https://comptroller.texas.gov/taxes/publications/96-280.php
+    checked: '2027-01-01'
+    kind: government_data
+    evidence: 'Texas Comptroller Pub. 96-280: candy, ice, soft drinks taxable; individual-size snacks (under 2.5
+      oz or one serving) taxable, multi-packs not; juice over 50% not taxable; store-heated food taxable, customer-microwaved
+      not'

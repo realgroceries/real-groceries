@@ -1,0 +1,43 @@
+id: y16-tomato-price
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: tomato-price
+topic: Tomatoes cost 38% more than a year ago
+cta_keyword: GUIDE
+priority: 5
+post_from: '2027-01-06'
+hook:
+  style: local
+  screen: 'Tomatoes: up 38% in a year'
+beats:
+- kind: hook
+  bg: sky
+  text: 'Tomatoes: up 38% in a year'
+  photo: tomatoes
+  secs: 3.0
+- kind: rows
+  bg: tomato
+  text: A pound of tomatoes
+  rows:
+  - - Dec 2025
+    - $1.84
+  - - Nov 2026
+    - $2.53
+  source: BLS, US city average
+  photo: stewed-tomatoes
+  secs: 4.4
+caption: A pound of field-grown tomatoes averaged $1.84 in December 2025 and $2.53 in November 2026. US city average,
+  so your store may differ.
+cta: What are you paying?
+first_comment: 'Source: BLS average prices via FRED, checked Dec 27, 2026.'
+claims:
+- id: h
+  text: Tomatoes $1.84 to $2.53 a pound
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712311.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED: Dec 2025 1.840; Nov 2026 2.532'

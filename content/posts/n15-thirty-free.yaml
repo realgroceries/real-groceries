@@ -1,0 +1,87 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n15-thirty-free
+day: 38
+subject: snap-double
+cta_keyword: MAP
+topic: SNAP dollars double at Austin farmers markets
+hooks:
+- style: number
+  say: Thirty dollars of SNAP buys sixty dollars of produce here.
+  screen: $30 buys $60 of produce
+- style: local
+  say: Austin markets double your SNAP.
+  screen: Austin markets double SNAP
+- style: question
+  say: Did you know markets take SNAP?
+  screen: Markets take SNAP?
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: forest
+  text: $30 buys $60 of produce
+  photo: veg-crate
+  say: If you use SNAP, thirty dollars can buy sixty dollars of fruit and vegetables... at an Austin farmers market.
+- kind: rows
+  bg: cream
+  text: How to do it
+  photo: carrots
+  rows:
+  - - 1. Find
+    - the info or Food Access booth
+  - - 2. Swipe
+    - your Lone Star card
+  - - 3. Get
+    - up to $30 extra
+  say: Go to the food access booth first. Swipe your Lone Star card, and they match it, up to thirty dollars.
+- kind: rows
+  bg: tomato
+  text: Where
+  photo: orange
+  source: Texas Farmers' Market and SFC, Jan 1, 2027
+  rows:
+  - - Mueller
+    - Sunday 10 to 2
+  - - Bell
+    - Saturday 9 to 1
+  - - SFC
+    - Saturday 9 to 1
+  say: Mueller does it on Sundays. Bell and Toney Burger, on Saturdays. Who should know about this?
+caption: 'Austin farmers markets match SNAP dollars on fruit and vegetables, up to $30.
+
+
+  Mueller: Sundays 10 to 2, 2006 Philomena St
+
+  Bell: Saturdays 9 to 1, 200 S Bell Blvd, Cedar Park
+
+  SFC: Saturdays 9 to 1, 3200 Jones Rd
+
+
+  Start at the Food Access or info booth.'
+cta: Who needs to see this?
+first_comment: 'Sources: texasfarmersmarket.org/snap-wic and sustainablefoodcenter.org, checked Jan 1, 2027.'
+claims:
+- id: match
+  text: SNAP matched up to $30 for produce at TFM and SFC markets
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/snap-wic
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: SNAP dollars doubled up to $30 for fruit and vegetables every market day; start at the Food Access
+      Booth
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd; downtown market merged in Dec 5 2026; SNAP
+      matched $1 for $1 up to $30
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

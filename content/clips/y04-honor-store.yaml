@@ -1,0 +1,44 @@
+id: y04-honor-store
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: coyote-creek
+topic: Coyote Creek Farm's egg store has no cashier
+cta_keyword: EGGS
+priority: 3
+hook:
+  style: local
+  screen: This egg store has no cashier
+beats:
+- kind: hook
+  bg: butter
+  text: This egg store has no cashier
+  photo: eggs-carton
+  secs: 3.0
+- kind: rows
+  bg: forest
+  text: You just...
+  rows:
+  - - Walk in
+    - any day, 9 to sunset
+  - - Grab
+    - your eggs
+  - - Pay
+    - the box
+  source: Coyote Creek Farm, Elgin
+  photo: farm-stand
+  secs: 4.4
+caption: Coyote Creek Farm in Elgin runs a self-serve honor store. Open every day from 9 AM to sunset at 13817 Klaus
+  Ln. Nobody at the register, because there isn't one.
+cta: Would this work in your neighborhood?
+first_comment: 'Source: coyotecreekfarm.com, checked Dec 30, 2026.'
+claims:
+- id: h
+  text: Self-serve honor store, daily 9 to sunset
+  type: general
+  sources:
+  - url: https://www.coyotecreekfarm.com
+    checked: '2026-12-30'
+    kind: farm_storefront
+    evidence: Self-serve honor store on the farm, 13817 Klaus Ln, Elgin, daily 9am to sunset

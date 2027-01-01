@@ -1,0 +1,51 @@
+id: y03-january-tomatoes
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: local-tomatoes
+topic: Local tomatoes in January, grown in a hothouse
+cta_keyword: MAP
+priority: 1
+post_until: '2027-01-03'
+hook:
+  style: local
+  screen: Local tomatoes. In January.
+beats:
+- kind: hook
+  bg: forest
+  text: Local tomatoes. In January.
+  photo: tomatoes
+  secs: 3.0
+- kind: hook
+  bg: butter
+  text: 'The trick: a hothouse'
+  source: Texas Farmers' Market list for Jan 3
+  sub: Vermillion Farms lists them for Mueller. Living lettuce too.
+  photo: living-lettuce
+  secs: 3.6
+caption: Field tomatoes don't start in Texas until April. Vermillion Farms lists hothouse tomatoes for the Mueller
+  market on Sunday, Jan 3, 10 AM to 2 PM.
+cta: 'Winter tomatoes: yes or no?'
+first_comment: 'Sources: Texas Farmers'' Market list for Jan 3 and Texas A&M availability chart, checked Jan 1,
+  2027.'
+claims:
+- id: a
+  text: Vermillion lists hothouse tomatoes for Mueller Jan 3
+  type: availability
+  sources:
+  - url: https://texasfarmersmarket.org/fresh-at-the-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 'Lists for Bell (Sat Jan 2) and Mueller (Sun Jan 3): Munkebo Farm black garlic; Growtopia oyster,
+      lion''s mane, trumpet, chestnut mushrooms; HiFi Mycology mushrooms; Emadi Acres sunchokes, fresh ginger, citrus;
+      Bernhardt''s daikon and watermelon radish; Vermillion living lettuce, hothouse tomatoes'
+- id: s
+  text: Field tomatoes from April
+  type: general
+  sources:
+  - url: https://foodsafety.tamu.edu/files/2016/03/English-produce-availability-handout.pdf
+    checked: '2027-01-01'
+    kind: standard
+    evidence: 'Texas produce availability. January: beets, broccoli, cabbage, carrots, grapefruit, greens, oranges,
+      spinach, sweet potatoes, turnips. Strawberries from March, tomatoes from April'
