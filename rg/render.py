@@ -1571,6 +1571,9 @@ def slide_cuts(spec, idx, n, post):
 
 def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
+    if kind.startswith("bold_"):  # grocery-flyer look (rg/bold.py, Jan 1 2027)
+        from .bold import slide as bold_slide
+        return bold_slide(spec, idx, n, post)
     if kind == "gen_photo":  # generated food photo + labelled spread (rg/formats.py, Dec 10 2026)
         from .formats import slide_gen_photo
         return slide_gen_photo(spec, idx, n, post)
@@ -1685,7 +1688,7 @@ def render_carousel(post: dict, out_dir: Path) -> dict:
     paths = []
     for i, s in enumerate(slides, start=1):
         img = slide(s, i, len(slides), post, swipe=i > 1)
-        if post.get("style") not in ("clean", "grid"):  # clean and grid looks stay free of badges
+        if post.get("style") not in ("clean", "grid", "bold"):  # clean and grid looks stay free of badges
             img = badge(img, cover=i == 1)
         p = out_dir / f"{post['id']}-{i:02d}.jpg"
         img.save(p, quality=93)

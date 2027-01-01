@@ -1,0 +1,86 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n13-mushroom-city
+day: 37
+subject: mushrooms
+cta_keyword: MAP
+topic: The Austin mushroom farm that grows about 1,000 pounds a week
+hooks:
+- style: number
+  say: A thousand pounds of mushrooms a week. Inside Austin.
+  screen: 1,000 lb of mushrooms a week
+- style: local
+  say: Austin has a mushroom farm.
+  screen: Austin has a mushroom farm
+- style: question
+  say: Where do these come from?
+  screen: Where do these grow?
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: lilac
+  text: 1,000 lb of mushrooms a week
+  photo: oyster-mushrooms
+  say: Somebody in Austin is growing about a thousand pounds of mushrooms... every week.
+- kind: hook
+  bg: pink
+  text: Hi-Fi Mycology
+  sub: A mushroom farm in the city
+  photo: lions-mane
+  say: It's Hi-Fi Mycology. The farmers market calls it the only urban mushroom farm in town.
+- kind: rows
+  bg: butter
+  text: Find them this weekend
+  photos:
+  - oyster-mushrooms
+  - mushrooms
+  rows:
+  - - Saturday
+    - Bell, Cedar Park, 9 to 1
+  - - Sunday
+    - Mueller, 10 to 2
+  - - They sell
+    - grow kits too
+  say: Look for them at the Bell market Saturday, or Mueller on Sunday. They sell grow kits too. Would you grow
+    your own?
+caption: 'Hi-Fi Mycology grows about 1,000 pounds of mushrooms a week in Austin, and Texas Farmers'' Market calls
+  it the only urban mushroom farm in the city. They sell fresh mushrooms and grow-at-home kits.
+
+
+  They were on last weekend''s lists for Bell (Saturdays 9 to 1) and Mueller (Sundays 10 to 2).'
+cta: Would you grow your own?
+first_comment: 'Source: Texas Farmers'' Market vendor page and market lists, checked Jan 1, 2027.'
+claims:
+- id: farm
+  text: About 1,000 lb a week; only urban mushroom farm in Austin
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/bell-vendors/hifi-mycology
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: '''They grow about 1,000 pounds of mushrooms per week from their farm - the only urban mushroom farm
+      in Austin!'''
+  - url: https://texasfarmersmarket.org/fresh-at-the-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 'Lists for Bell (Sat Jan 2) and Mueller (Sun Jan 3): Munkebo Farm black garlic; Growtopia oyster,
+      lion''s mane, trumpet, chestnut mushrooms; HiFi Mycology mushrooms; Emadi Acres sunchokes, fresh ginger, citrus;
+      Bernhardt''s daikon and watermelon radish; Vermillion living lettuce, hothouse tomatoes'
+  - url: https://texasfarmersmarket.org/bell/
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park; the market that used to be at Lakeline
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Sundays 10am-2pm, 2006 Philomena St, year-round; 120+ vendors; producers from within 150 miles
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,94 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n02-texas-january
+day: 31
+subject: texas-season
+cta_keyword: MAP
+bg: orange
+topic: What Texas farms grow in January
+hooks:
+- style: local
+  say: What Texas is growing right now
+  screen: Texas is growing this right now
+- style: number
+  say: 10 Texas crops in season in January
+  screen: 10 Texas crops in season
+- style: question
+  say: Is that grapefruit from Texas?
+  screen: Is that grapefruit from Texas?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: January edition. Save it for the market.
+  photos:
+  - grapefruit
+  - beets
+  - carrots
+- type: bold_item
+  bg: pink
+  photo: grapefruit
+  kicker: CITRUS
+  title: Grapefruit and oranges
+  lines:
+  - Both are on the Texas list for January.
+- type: bold_item
+  bg: forest
+  photo: collard-greens
+  kicker: GREENS
+  title: Greens, spinach, cabbage
+  lines:
+  - Cool-weather crops. Broccoli too.
+- type: bold_item
+  bg: butter
+  photo: beets
+  kicker: ROOTS
+  title: Beets, carrots, turnips
+  lines:
+  - Sweet potatoes are on the list as well.
+- type: bold_split
+  bg: sky
+  title: Now vs. later
+  heads:
+  - JANUARY
+  - WAIT
+  left:
+  - Grapefruit
+  - Oranges
+  - Beets
+  - Broccoli
+  - Carrots
+  - Spinach
+  right:
+  - - Strawberries
+    - from March
+  - - Tomatoes
+    - from April
+  source: Texas A&M AgriLife produce availability chart. Field crops; hothouses differ.
+caption: 'In season in Texas in January: grapefruit, oranges, beets, broccoli, cabbage, carrots, greens, spinach,
+  sweet potatoes and turnips. Strawberries start in March and field tomatoes in April.
+
+
+  Buying local this weekend? This is your list.'
+cta: What's the best thing you've bought at an Austin market lately?
+first_comment: 'Source: Texas A&M produce availability chart, checked Jan 1, 2027.'
+claims:
+- id: season
+  text: Texas January produce list; strawberries from March, tomatoes from April
+  type: general
+  sources:
+  - url: https://foodsafety.tamu.edu/files/2016/03/English-produce-availability-handout.pdf
+    checked: '2027-01-01'
+    kind: standard
+    evidence: 'Texas produce availability. January: beets, broccoli, cabbage, carrots, grapefruit, greens, oranges,
+      spinach, sweet potatoes, turnips. Strawberries from March, tomatoes from April'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

@@ -1,0 +1,96 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n03-taxed-or-not
+day: 32
+subject: sales-tax
+cta_keyword: GUIDE
+topic: 'Same snack, different tax: how Texas taxes groceries'
+hooks:
+- style: question
+  say: Texas taxes one of these ice creams and not the other. Which one?
+  screen: Texas taxes ONE of these
+- style: myth
+  say: Groceries aren't all tax free in Texas.
+  screen: Groceries aren't all tax free
+- style: number
+  say: Three grocery items where size changes the tax.
+  screen: Size changes the tax
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: tomato
+  text: Texas taxes ONE of these
+  photos:
+  - ice-cream-bar
+  - ice-cream-tub
+  say: Texas taxes one of these, and not the other... Can you guess which?
+- kind: versus
+  bg: sky
+  bg2: cream
+  source: Texas Comptroller, Publication 96-280
+  left:
+    photo: ice-cream-bar
+    label: One ice cream bar
+    stamp: TAXED
+  right:
+    photo: ice-cream-tub
+    label: A whole tub
+    stamp: NO TAX
+    ok: true
+  say: A single ice cream bar? Taxed. A whole tub? No tax.
+- kind: versus
+  bg: butter
+  bg2: forest
+  source: Texas Comptroller, Publication 96-280
+  left:
+    photo: roast-chicken
+    label: The store heats it
+    stamp: TAXED
+  right:
+    photo: leftovers-container
+    label: You microwave it there
+    stamp: NO TAX
+    ok: true
+  say: If the store heats your food, it's taxed. If you use their microwave yourself... it isn't.
+- kind: versus
+  bg: pink
+  bg2: sky
+  source: Texas Comptroller, Publication 96-280
+  left:
+    photo: bag-of-ice
+    label: Bag of ice
+    stamp: TAXED
+  right:
+    photo: coffee-beans
+    label: Bag of coffee
+    stamp: NO TAX
+    ok: true
+  say: And my favorite. A bag of ice is taxed, and a bag of coffee isn't. Did you know that one?
+caption: 'Most groceries are tax free in Texas, with odd exceptions. One ice cream bar is taxed and a tub isn''t.
+  Food the store heats is taxed, and food you microwave yourself isn''t. Ice is taxed. Coffee beans aren''t.
+
+
+  From the Texas Comptroller''s grocery store guide.'
+cta: Which one surprised you?
+first_comment: 'Source: Texas Comptroller, Publication 96-280, checked Jan 1, 2027.'
+claims:
+- id: tax
+  text: Texas sales tax treatment of bars vs tubs, heated food, ice and coffee
+  type: general
+  sources:
+  - url: https://comptroller.texas.gov/taxes/publications/96-280.php
+    checked: '2027-01-01'
+    kind: government_data
+    evidence: 'Texas Comptroller Pub. 96-280: candy, ice, soft drinks taxable; individual-size snacks (under 2.5
+      oz or one serving) taxable, multi-packs not; juice over 50% not taxable; store-heated food taxable, customer-microwaved
+      not'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

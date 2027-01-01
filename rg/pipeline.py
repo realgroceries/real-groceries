@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, basket, budget, clips, grids, hooks, posts, render, stories, tiktok_fallback, tts, verify, weekend
+from . import alerts, basket, budget, clips, grids, hooks, posts, render, stories, tiktok_fallback, tts, variety, verify, weekend
 from . import tags as autotag
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
@@ -135,7 +135,7 @@ def _slideshow_day(cfg, n, slot) -> bool:
     return False
 
 
-FORMAT_STYLES = ("just", "tags")  # Reel formats from John's favorite Reels (rg/formats.py, Dec 8 2026)
+FORMAT_STYLES = ("just", "tags", "bold")  # Reel formats from John's favorite Reels (rg/formats.py, Dec 8 2026)
 
 
 def _render_format(cfg, post, out_dir, vcfg, chosen, track) -> dict:
@@ -143,7 +143,8 @@ def _render_format(cfg, post, out_dir, vcfg, chosen, track) -> dict:
     the way the original format works, and the next daily run tries the voice again."""
     from . import formats
     p = dict(post, end=keyword_end(cfg, post), voice=chosen in tts.PAID_ENGINES)
-    fn = formats.render_just if post["style"] == "just" else formats.render_tags
+    from . import bold
+    fn = {"just": formats.render_just, "tags": formats.render_tags, "bold": bold.render_bold}[post["style"]]
     db = float(cfg.get("music", {}).get("under_voice_db", -20)) if p["voice"] else -4.0
     music = track or render.pick_track(post["id"])
     media = fn(p, out_dir, music, db, voice_cfg=vcfg if p["voice"] else None)
@@ -299,11 +300,11 @@ def _queue_for_approval(post, result, live):
     p.write_text(yaml.safe_dump(data, sort_keys=True))
 
 
-def _pick_evergreen(cfg, ledger, fmt_pref, today, exclude):
+def _pick_evergreen(cfg, ledger, fmt_pref, today, exclude, date=None):
     pool = [p for p in posts.evergreen_posts() if p["id"] not in ledger.used_post_ids() | exclude]
     pool.sort(key=lambda p: (p["format"] != fmt_pref, p.get("priority", 5)))
     for p in pool:
-        if verify.check(p, cfg, today).ok:
+        if verify.check(p, cfg, today).ok and not variety.problem(cfg, ledger, p, date or today):
             return p, len(pool) - 1
     return None, 0
 
@@ -377,9 +378,13 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
                 alerts.send("Swapped to evergreen", f"{post['id']} failed verification for {key}: {swap_reason}",
                             live, "info")
                 post = None
+            elif why := variety.problem(cfg, ledger, post, date, key):
+                swapped_from, swap_reason = post["id"], why
+                alerts.send("Swapped to evergreen", f"{post['id']} breaks the variety rule for {key}: {why}", live, "info")
+                post = None
         if post is None:
             fmt = "reel" if slot == "A" else "carousel"
-            post, left = _pick_evergreen(cfg, ledger, fmt, today, used_today)
+            post, left = _pick_evergreen(cfg, ledger, fmt, today, used_today, date)
             if post is None:
                 alerts.send("Slot skipped", f"No verified post or evergreen left for {key}. Feed will skip this slot.",
                             live, "error")
@@ -806,7 +811,7 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
     engine, vid = _voice_tag(cfg)
     now = now or dt.datetime.now(dt.timezone.utc)
     ledger = Ledger(live)
-    dates = set()
+    dates = set(prune(cfg, ledger, client, now, lead_min))
     for key, e in list(ledger.entries.items()):
         if e.get("state") not in ("scheduled", "prepared") or not e.get("manifest") or not e.get("buffer_id"):
             continue
@@ -851,6 +856,57 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
                    buffer_id=e["buffer_id"],
                    detail=(f"calendar now has {moved}" if moved else "new look" if same_voice and old_style
                            else "add photos" if same_voice else f"old voice {media.get('voice_engine', 'kokoro')} -> {engine}"))
+        dates.add(key[:10])
+    return sorted(dates)
+
+
+def _gone(cfg, key: str, e: dict) -> str | None:
+    """Why a queued post should leave Buffer with nothing planned in its place, or None."""
+    date, slot, pid = dt.date.fromisoformat(key[:10]), key[11:], e.get("post_id")
+    if slot not in slots_for(cfg, date):
+        return f"slot {slot} is switched off"
+    if clips.is_clip_slot(slot):
+        return None if any(c["id"] == pid for c in clips.load_all()) else "clip retired"
+    if slot == grids.SLOT:
+        return None if any(g["id"] == pid for g in grids.load_all()) else "grid retired"
+    if slot in ("A", "B", "C") and (n := day_number(cfg, date)):
+        if posts.for_slot(n, slot) is None and all(p["id"] != pid for p in posts.calendar_posts() + posts.evergreen_posts()):
+            return "post retired"
+    return None
+
+
+def prune(cfg, ledger, client, now: dt.datetime, lead_min: int = 90) -> list[str]:
+    """Take queued posts out of Buffer when their clip, grid or post was retired or their slot was switched off
+    (Jan 1 2027: until then only calendar changes reached posts that were already queued). Slots that are still on
+    fill again in this run's prepare step. Returns the dates touched."""
+    dates = set()
+    soon = (now + dt.timedelta(minutes=lead_min)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    for key, e in list(ledger.entries.items()):
+        if not isinstance(e, dict) or not re.match(r"\d{4}-\d\d-\d\d:", key) or e.get("kind") == "story":
+            continue
+        if e.get("state") not in ("scheduled", "prepared") or (e.get("due_at_utc") or "") <= soon:
+            continue
+        why = _gone(cfg, key, e)
+        if not why:
+            continue
+        kept, failed = False, False
+        for pid in {e.get("buffer_id"), e.get("replaces"), e.get("tiktok_id")} - {None}:
+            try:
+                status = client.get(pid).get("status")
+            except PublishError:
+                continue  # already gone from Buffer
+            if status in ("sent", "sending"):
+                kept = kept or pid == e.get("buffer_id")
+                continue
+            try:
+                client.delete(pid)
+            except PublishError:
+                failed = True
+        if kept or failed:
+            continue  # the next run tries again
+        ledger.put(key, state="cancelled", buffer_id=None, tiktok_id=None, replaces=None)
+        ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="pruned", buffer_id=e.get("buffer_id"),
+                   detail=why)
         dates.add(key[:10])
     return sorted(dates)
 

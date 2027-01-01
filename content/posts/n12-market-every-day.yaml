@@ -1,0 +1,139 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n12-market-every-day
+day: 36
+subject: market-week
+cta_keyword: MAP
+bg: forest
+topic: An Austin-area farmers market for most days of the week
+hooks:
+- style: number
+  say: A farmers market for 5 days of the week
+  screen: A farmers market 5 days a week
+- style: question
+  say: What day do you shop?
+  screen: What day do you shop?
+- style: local
+  say: Austin markets by day
+  screen: Austin markets by day
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: Austin area, by day. Save this one.
+  photos:
+  - veg-crate
+- type: bold_rows
+  bg: lilac
+  title: Midweek
+  photo: honeydew
+  rows:
+  - - Tue
+    - Sun City, Georgetown, 9 to noon
+  - - Wed
+    - Dripping Springs, 3 to 6
+  - - Wed
+    - Lakeway Nights, 4 to 8
+  - - Thu
+    - Steiner Ranch, 4 to 7
+- type: bold_rows
+  bg: orange
+  title: Saturday
+  rows:
+  - - 9 to 1
+    - SFC at Toney Burger
+  - - 9 to 1
+    - Barton Creek Square
+  - - 9 to 1
+    - Bell, Cedar Park
+  - - 8:30 to 1
+    - Wolf Ranch, Georgetown
+  - - 10 to 2
+    - Round Rock
+- type: bold_rows
+  bg: sky
+  title: Sunday
+  rows:
+  - - 10 to 2
+    - Mueller
+  - - 10 to 2
+    - Lone Star, Springdale
+  - - 10 to 2
+    - Bee Cave, Galleria
+  - - 10 to 2
+    - Buda City Park
+  - - 11 to 3
+    - Hutto, at the Lowe's (new)
+caption: 'Farmers markets around Austin by day, Tuesday through Sunday. Monday and Friday are the gaps.
+
+
+  Hours from each market''s own page. Bad weather can change them.'
+cta: Saturday people or Sunday people?
+first_comment: 'Sources: each market''s own site, checked Dec 30, 2026 to Jan 1, 2027. Wolf Ranch hours from Richardson
+  Farms.'
+claims:
+- id: hours
+  text: Market hours by day
+  type: general
+  sources:
+  - url: https://sustainablefoodcenter.org/farmers-market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd; downtown market merged in Dec 5 2026; SNAP
+      matched $1 for $1 up to $30
+  - url: https://texasfarmersmarket.org/bell/
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park; the market that used to be at Lakeline
+  - url: https://texasfarmersmarket.org/mueller
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Sundays 10am-2pm, 2006 Philomena St, year-round; 120+ vendors; producers from within 150 miles
+  - url: https://lonestarfarmersmarket.com
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Steiner Ranch Thursdays 4-7pm, 2900 N Quinlan Park Rd; Springdale General Sundays 10am-2pm
+  - url: https://lakewaynightsmarket.org
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Wednesdays 4-8pm, 2300 Lohmans Spur Rd
+  - url: https://www.drippingspringstx.gov/farmersmarket
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Wednesdays 3-6pm, 1042 Event Center Dr, year-round
+  - url: https://farmergeorge.market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Hutto Farmers Market, Lowe's, 201 Ed Schmidt Blvd, every Sunday 11am-3pm, grand opening Jan 3 2027;
+      Round Rock Saturdays 10am-2pm, 2111 N I-35; South Austin last Sundays from Jan 31; Shoal Creek Lowe's first
+      Sundays from Feb 7; RR 620 N Lowe's second Sundays from Feb 14; all 11am-3pm
+  - url: https://www.richardsonfarms.com/order-form
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Order by Friday noon for Saturday pickup at Barton Creek or Wolf Ranch market
+  - url: https://bartoncreekfarmersmarket.org
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Saturdays 9-1
+  - url: https://wilcofarmersmarket.com
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Sun City Tuesdays 9-noon
+  - url: https://www.pennyvproductions.com/
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Bee Cave Sundays 10-2
+  - url: https://budafulfarmersmarket.com
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Buda Sundays 10-2
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

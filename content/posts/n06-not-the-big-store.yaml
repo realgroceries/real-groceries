@@ -1,0 +1,111 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n06-not-the-big-store
+day: 33
+subject: specialty-grocers
+cta_keyword: GUIDE
+bg: sky
+topic: Austin food shops that do one thing well
+hooks:
+- style: local
+  say: 5 Austin shops that do one thing well
+  screen: 5 Austin shops that do one thing well
+- style: question
+  say: Where do you buy fish in Austin?
+  screen: Where do you buy fish in Austin?
+- style: number
+  say: 5 stops that aren't the big store
+  screen: 5 stops that aren't the big store
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: For the thing you can't find at the big store.
+  photos:
+  - whole-snapper
+  - corn-tortillas
+  - ribeye-raw
+- type: bold_item
+  bg: tomato
+  photo: whole-snapper
+  kicker: FISH
+  title: Quality Seafood
+  lines:
+  - 5621 Airport Blvd
+  - Fish market Wed to Sat, 10:30 to 5
+- type: bold_item
+  bg: forest
+  photo: ribeye-raw
+  kicker: MEAT
+  title: Radius
+  lines:
+  - 1912 E 7th St, daily 10 to 8
+  - Whole-animal butcher with a Texas-farm grocery
+- type: bold_item
+  bg: butter
+  photo: roti-stack
+  kicker: INDIAN
+  title: Desi Brothers
+  lines:
+  - W William Cannon and W Parmer
+  - Fresh roti, spices, dals
+- type: bold_item
+  bg: orange
+  photo: corn-tortillas
+  kicker: TORTILLAS
+  title: El Milagro
+  lines:
+  - 905 E 7th St
+  - Corn, flour, fresh masa
+- type: bold_item
+  bg: pink
+  photo: eggs-carton
+  kicker: FARM STORE
+  title: Local Pastures
+  lines:
+  - 5501 N Lamar and 1301 W Oltorf
+  - 'Run by two farms: pork, duck, chicken, beef'
+caption: 'Five Austin stops for one good thing: fish at Quality Seafood, whole-animal butchery at Radius, fresh
+  roti at Desi Brothers, tortillas at El Milagro, and farm meat at Local Pastures.
+
+
+  Hours change, so check before you go.'
+cta: What's the best specialty food shop we left out?
+first_comment: 'Sources: each shop''s own site, checked Jan 1, 2027; Desi Brothers from Community Impact (May 2022).'
+claims:
+- id: shops
+  text: Shop addresses, hours and what they sell
+  type: general
+  sources:
+  - url: https://qualityseafoodmarket.com/austin-quality-seafood-market-market
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Fish market Wed-Sat 10:30am-5pm, 5621 Airport Blvd
+  - url: https://www.eatradius.com
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: '''A farmer''s market every day''; whole-animal butcher and grocery, 1912 E 7th St, daily 10am-8pm'
+  - url: https://communityimpact.com/austin/northwest-austin/2022/05/27/south-asian-grocery-store-cafeteria-has-two-austin-locations
+    checked: '2027-01-01'
+    kind: general
+    evidence: 'Community Impact, May 27 2022: Desi Brothers, 3421 W William Cannon and 2506 W Parmer, daily 10am-9pm;
+      fresh roti, sugar cane juice, spices, dals'
+  - url: https://order.online/store/tortilleria-el-milagro-austin-2819579
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: 'Tortilleria El Milagro, 905 E 7th St, online order prices: yellow corn tortillas 72 ct $5.20, 30
+      ct $2.60; fresh masa $5.50; homestyle flour 8 in 10 ct $3.41'
+  - url: https://www.localpastures.farm/
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Farm store from Belle Vie Farm and Shirttail Creek Farm; 5501 N Lamar B110 daily 9am-7pm; 1301 W Oltorf
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

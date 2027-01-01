@@ -1,0 +1,39 @@
+id: y20-masa
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: fresh-masa
+topic: You can buy fresh masa on East 7th
+cta_keyword: GUIDE
+priority: 6
+post_from: '2027-01-12'
+hook:
+  style: local
+  screen: Buy the dough. Skip the work.
+beats:
+- kind: hook
+  bg: tomato
+  text: Buy the dough. Skip the work.
+  photo: corn-tortillas
+  secs: 3.0
+- kind: hook
+  bg: butter
+  text: Fresh masa
+  sub: Tortilleria El Milagro, 905 E 7th St
+  photo: heirloom-corn
+  secs: 3.4
+caption: Tortilleria El Milagro on East 7th sells fresh masa, so you can press your own tortillas or start tamales
+  without soaking corn.
+cta: Do you make your own?
+first_comment: 'Source: El Milagro online order page, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: El Milagro sells fresh masa
+  type: general
+  sources:
+  - url: https://order.online/store/tortilleria-el-milagro-austin-2819579
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: 'Tortilleria El Milagro, 905 E 7th St, online order prices: yellow corn tortillas 72 ct $5.20, 30
+      ct $2.60; fresh masa $5.50; homestyle flour 8 in 10 ct $3.41'

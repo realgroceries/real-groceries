@@ -1,6 +1,6 @@
 """Short music-only clip Reels: extra videos every day (John, Dec 14 2026: "post like 5-10 videos a day").
 
-A clip is a 9-15 second "just"-style Reel (one label per beat over a food photo, music only, no voice), so
+A clip is a 6-12 second "bold" Reel (rg/bold.py since Jan 1 2027; older ones used "just"), music only, no voice, so
 it costs no ElevenLabs credits and posts automatically (no sound to add by hand). Clips live in
 content/clips/*.yaml and take their claims from an already-verified post (`claims_from` + `claim_ids`),
 so the evidence stays in one place and the usual verify.check gate applies on the post date.
@@ -13,6 +13,8 @@ Choosing a clip for a slot (pick):
 - a clip with no price claim may run again after clips.repeat_after_days; a price clip runs once;
 - at most clips.max_per_series_per_day clips of one series per day, never the same clip twice a day;
 - a clip whose source post (or a post in its avoid_near list) is queued within 3 days waits, so days don't repeat;
+- it must lie inside post_from/post_until, and rg/variety.py must allow it: no holiday topic, and no subject that
+  ran in any slot within variety.min_gap_days;
 - least-used first, then priority (lower first), then file order.
 """
 from __future__ import annotations
@@ -22,7 +24,7 @@ from pathlib import Path
 
 import yaml
 
-from . import posts, verify
+from . import posts, variety, verify
 from .config import ROOT
 
 CLIPS_DIR = ROOT / "content" / "clips"
@@ -122,7 +124,7 @@ def normalize(raw: dict, path: Path | None = None, index: dict | None = None) ->
 
 def load_all() -> list[dict]:
     index = _post_index()
-    return [normalize(yaml.safe_load(p.read_text()), p, index) for p in sorted(CLIPS_DIR.glob("*.yaml"))]
+    return [normalize(yaml.load(p.read_text(), Loader=posts.LOADER), p, index) for p in sorted(CLIPS_DIR.glob("*.yaml"))]
 
 
 def find(clip_id: str) -> dict:
@@ -134,6 +136,12 @@ def find(clip_id: str) -> dict:
 
 def has_price(clip: dict) -> bool:
     return any(c.get("type") == "price" for c in clip.get("claims") or [])
+
+
+def in_window(clip: dict, date: dt.date) -> bool:
+    """post_from / post_until: for news that goes stale (a market's opening day)."""
+    lo, hi = clip.get("post_from"), clip.get("post_until")
+    return not (lo and date < dt.date.fromisoformat(str(lo))) and not (hi and date > dt.date.fromisoformat(str(hi)))
 
 
 def _usage(ledger) -> tuple[dict[str, list[dt.date]], dict[str, list[dt.date]]]:
@@ -171,6 +179,7 @@ def _pick(cfg, ledger, date: dt.date, slot: str, used_today: set[str], repeat: i
     ig = on_instagram(cfg, slot)
     clip_days, post_days = _usage(ledger)
     pool = load_all()
+    idx = variety.index() if variety.active(cfg, date) else None
     series_today: dict[str, int] = {}
     for cl in pool:
         if cl["id"] in used_today:
@@ -187,7 +196,9 @@ def _pick(cfg, ledger, date: dt.date, slot: str, used_today: set[str], repeat: i
         near = cl["claims_from"] + list(cl.get("avoid_near") or [])
         if any(abs((date - d).days) <= 3 for s in near for d in post_days.get(s, [])):
             continue
-        if not verify.check(cl, cfg, date).ok:
+        if not in_window(cl, date) or not verify.check(cl, cfg, date).ok:
+            continue
+        if variety.problem(cfg, ledger, cl, date, idx=idx):
             continue
         last = max((d for d in days if d <= date), default=dt.date.min)
         ok.append((last if oldest_first else len(days), cl.get("priority", 5), cl))
@@ -200,6 +211,7 @@ def _pick(cfg, ledger, date: dt.date, slot: str, used_today: set[str], repeat: i
 def supply(cfg, ledger, start: dt.date, days: int = 14) -> dict:
     """How many verified clips are free for each of the next `days` days (for the weekly content run)."""
     pool = load_all()
+    idx = variety.index()
     clip_days, _ = _usage(ledger)
     repeat = int(ccfg(cfg).get("repeat_after_days", 21))
     out = {}
@@ -210,7 +222,7 @@ def supply(cfg, ledger, start: dt.date, days: int = 14) -> dict:
             used = clip_days.get(cl["id"], [])
             if used and (has_price(cl) or any(abs((d - u).days) < repeat for u in used)):
                 continue
-            if verify.check(cl, cfg, d).ok:
+            if in_window(cl, d) and verify.check(cl, cfg, d).ok and not variety.problem(cfg, ledger, cl, d, idx=idx):
                 free += 1
         out[str(d)] = {"free": free, "need": len(slots_for(cfg, d))}
     return out

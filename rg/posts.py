@@ -13,10 +13,13 @@ POSTS_DIR = ROOT / "content" / "posts"
 EVERGREEN_DIR = ROOT / "content" / "evergreen"
 
 
+LOADER = getattr(yaml, "CSafeLoader", yaml.SafeLoader)  # the C parser, about 8x faster
+
+
 def _load_dir(d: Path) -> list[dict]:
     posts = []
     for p in sorted(d.glob("*.yaml")):
-        post = yaml.safe_load(p.read_text())
+        post = yaml.load(p.read_text(), Loader=LOADER)
         post["_path"] = str(p.relative_to(ROOT))
         posts.append(post)
     return posts

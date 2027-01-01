@@ -1,0 +1,78 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n05-72-tortillas
+day: 33
+subject: tortillas
+cta_keyword: GUIDE
+topic: 72 corn tortillas for $5.20 from an East 7th tortilleria
+hooks:
+- style: number
+  say: Seventy-two corn tortillas, five dollars and twenty cents.
+  screen: 72 corn tortillas. $5.20.
+- style: local
+  say: There's a tortilla factory on East 7th.
+  screen: The tortilla factory on East 7th
+- style: question
+  say: How many tortillas does five bucks get you?
+  screen: How many tortillas for $5?
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: butter
+  text: 72 corn tortillas.
+  photo: corn-tortillas
+  price: $5.20
+  say: Seventy-two corn tortillas... for five dollars and twenty cents.
+- kind: hook
+  bg: tomato
+  text: About 7 cents each
+  sub: Tortilleria El Milagro, 905 E 7th St
+  photo: corn-tortillas
+  say: That's about seven cents each, at El Milagro on East Seventh.
+- kind: rows
+  bg: forest
+  text: Also on the order page
+  source: Online order prices, checked Jan 1, 2027
+  rows:
+  - - 30 corn
+    - $2.60
+  - - 10 flour, 8 inch
+    - $3.41
+  - - Fresh masa
+    - $5.50
+  photo: flour-tortillas
+  say: I checked their order page. Thirty corn, two sixty. Ten flour, three forty-one. And they sell fresh masa.
+- kind: hook
+  bg: orange
+  text: Corn or flour?
+  photos:
+  - corn-tortillas
+  - flour-tortillas
+  say: So settle it. Corn, or flour?
+caption: '72 yellow corn tortillas for $5.20 at Tortilleria El Milagro, 905 E 7th St. That''s about 7 cents each.
+
+
+  Also on their order page: 30 corn for $2.60, ten 8-inch flour for $3.41, and fresh masa for $5.50. Online order
+  prices from Jan 1, so the counter may differ.'
+cta: Corn or flour?
+first_comment: 'Source: Tortilleria El Milagro online order page, checked Jan 1, 2027.'
+claims:
+- id: price
+  text: 72 ct yellow corn $5.20; 30 ct $2.60; flour 8 in 10 ct $3.41; masa $5.50
+  type: price
+  sources:
+  - url: https://order.online/store/tortilleria-el-milagro-austin-2819579
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: 'Tortilleria El Milagro, 905 E 7th St, online order prices: yellow corn tortillas 72 ct $5.20, 30
+      ct $2.60; fresh masa $5.50; homestyle flour 8 in 10 ct $3.41'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

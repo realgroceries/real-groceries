@@ -1,0 +1,86 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n18-new-markets-2027
+day: 39
+subject: new-markets
+cta_keyword: MAP
+bg: tomato
+topic: New farmers markets opening around Austin in early 2027
+hooks:
+- style: local
+  say: New farmers markets are opening in Austin
+  screen: Austin's getting new farmers markets
+- style: number
+  say: 4 new farmers markets by mid-February
+  screen: 4 new markets by mid-February
+- style: question
+  say: Is one of these near you?
+  screen: Is one of these near you?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: 4 of them, and 3 are in Lowe's parking lots
+  photos:
+  - mushrooms
+  - red-bell-pepper
+- type: bold_item
+  bg: forest
+  photo: cabbage
+  kicker: OPEN NOW
+  title: Hutto
+  lines:
+  - Every Sunday, 11 to 3.
+  - Lowe's, 201 Ed Schmidt Blvd.
+- type: bold_item
+  bg: butter
+  photo: orange
+  kicker: FROM JAN 31
+  title: South Austin
+  lines:
+  - Last Sunday of the month, 11 to 3.
+  - They haven't announced the spot yet.
+- type: bold_item
+  bg: sky
+  photo: carrots
+  kicker: FROM FEB 7
+  title: Shoal Creek
+  lines:
+  - First Sunday of the month, 11 to 3.
+  - Lowe's, 8000 Shoal Creek Blvd.
+- type: bold_item
+  bg: pink
+  photo: beets
+  kicker: FROM FEB 14
+  title: RR 620 North
+  lines:
+  - Second Sunday of the month, 11 to 3.
+  - Lowe's, 13201 Ranch Rd 620 N.
+caption: 'The people behind the Round Rock Farmers Market list four new ones for 2027. Hutto runs every Sunday from
+  Jan 3. South Austin starts Jan 31, Shoal Creek Feb 7 and RR 620 North Feb 14, all 11 AM to 3 PM.
+
+
+  Dates come from the organizer''s site and could move.'
+cta: Which one's near you?
+first_comment: 'Source: farmergeorge.market, checked Jan 1, 2027.'
+claims:
+- id: new
+  text: 'Four new markets: Hutto Jan 3, South Austin Jan 31, Shoal Creek Feb 7, RR 620 Feb 14'
+  type: general
+  sources:
+  - url: https://farmergeorge.market
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Hutto Farmers Market, Lowe's, 201 Ed Schmidt Blvd, every Sunday 11am-3pm, grand opening Jan 3 2027;
+      Round Rock Saturdays 10am-2pm, 2111 N I-35; South Austin last Sundays from Jan 31; Shoal Creek Lowe's first
+      Sundays from Feb 7; RR 620 N Lowe's second Sundays from Feb 14; all 11am-3pm
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

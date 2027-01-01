@@ -4102,6 +4102,19 @@ for _p in POSTS:
 
 
 
+# =========================================================== REVAMP JAN 1 2027
+# John: "I want you to revamp the content." "Repetitive and the topic of holiday foods." Older posts dated day 31 or
+# later are retired and replaced by content/revamp_2027.py. New weeks go in a module like that one.
+import sys as _sys  # noqa: E402
+_sys.path.insert(0, str(HERE))
+import revamp_2027  # noqa: E402
+
+for _p in [p for p in POSTS if p["day"] >= revamp_2027.FIRST_DAY]:
+    POSTS.remove(_p)
+    RETIRED.append(_p)
+revamp_2027.build(post, H, claim)
+
+
 def write():
     (HERE / "retired").mkdir(exist_ok=True)
     for d in ("posts", "evergreen", "retired"):

@@ -1,0 +1,44 @@
+id: y11-school-lot-market
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: zilker-market
+topic: A farmers market in an elementary school parking lot
+cta_keyword: MAP
+priority: 1
+post_from: '2027-01-07'
+post_until: '2027-01-09'
+hook:
+  style: local
+  screen: There's a market in a school parking lot
+beats:
+- kind: hook
+  bg: pink
+  text: There's a market in a school parking lot
+  size: 124
+  photo: herbs
+  secs: 3.2
+- kind: map
+  bg: sky
+  text: Zilker Elementary
+  pins:
+  - name: 1900 Bluebonnet Ln
+    lat: 30.2527
+    lng: -97.7747
+    note: Sun Jan 10, 10-2
+  secs: 3.8
+  source: zilkermarket.org, Jan 1, 2027
+caption: The Zilker Farmers Market sets up in the teacher lot at Zilker Elementary on the second Sunday of each
+  month. Next one is January 10, 10 AM to 2 PM, 1900 Bluebonnet Ln.
+cta: See you there?
+first_comment: 'Source: zilkermarket.org, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Jan 10, 10-2, 1900 Bluebonnet Ln
+  type: general
+  sources:
+  - url: https://zilkermarket.org
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 2nd Sundays 10am-2pm, 1900 Bluebonnet Ln; next market Jan 10

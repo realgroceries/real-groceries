@@ -1,0 +1,106 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n14-meet-five-farms
+day: 37
+subject: farm-profiles
+cta_keyword: MAP
+bg: pink
+topic: Five farms behind the tables at Austin markets
+hooks:
+- style: local
+  say: Meet 5 farms at your Austin market
+  screen: Meet 5 farms at your Austin market
+- style: number
+  say: From half an acre to 80
+  screen: From half an acre to 80
+- style: question
+  say: Who grows your food?
+  screen: Who grows your food?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: One runs on half an acre. One runs on 80.
+  photos:
+  - carrots
+  - raw-bacon
+- type: bold_item
+  bg: butter
+  photo: turnips
+  kicker: LOCKHART
+  title: Emadi Acres
+  tag: 1/2 ACRE
+  lines:
+  - One farmer, half an acre, high tunnels for winter.
+- type: bold_item
+  bg: tomato
+  photo: raw-steak
+  kicker: MANOR
+  title: Munkebo Farm
+  tag: 80 ACRES
+  lines:
+  - Cattle and pigs on pasture, plus heirloom fruit and vegetables.
+- type: bold_item
+  bg: sky
+  photo: beets
+  kicker: ELGIN
+  title: Bernhardt's Farm
+  lines:
+  - Calls itself zero-waste. Extra vegetables become pickles, jam and kimchi.
+- type: bold_item
+  bg: forest
+  photo: sausage-links
+  kicker: THRALL
+  title: Belle Vie Farm
+  lines:
+  - Ducks, chickens and pigs, and a kitchen that makes sausage and pâtés.
+- type: bold_item
+  bg: orange
+  photo: pork-chop
+  kicker: BURLINGTON
+  title: Smith & Smith Farms
+  lines:
+  - Heritage pigs, plus cows, chickens and lambs.
+caption: 'Five farms that sell at Texas Farmers'' Market: Emadi Acres (half an acre in Lockhart), Munkebo (80 acres
+  in Manor), Bernhardt''s (zero-waste in Elgin), Belle Vie (ducks and sausage in Thrall) and Smith & Smith (heritage
+  pigs in Burlington).
+
+
+  Say hi to them this weekend.'
+cta: Who's your favorite vendor?
+first_comment: 'Source: Texas Farmers'' Market vendor pages, checked Jan 1, 2027.'
+claims:
+- id: farms
+  text: Farm descriptions from the market's vendor pages
+  type: general
+  sources:
+  - url: https://texasfarmersmarket.org/mueller-market-vendors/emadi-acres-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Run solely by Derek Emadi, half an acre in Lockhart, high tunnels
+  - url: https://texasfarmersmarket.org/bell-vendors/munkebo-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: 80-acre farm in Manor, pastured cattle and pigs, heirloom produce
+  - url: https://texasfarmersmarket.org/mueller-market-vendors/bernhardts-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Elgin, zero-waste, pickles, jam, kimchi
+  - url: https://texasfarmersmarket.org/bell-vendors/belle-vie-farm
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Thrall, ducks, chickens, turkeys, pigs; sausages and pates
+  - url: https://texasfarmersmarket.org/bell-vendors/smith-and-smith-farms
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Burlington, heritage pigs, cows, chickens, turkeys, lambs
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

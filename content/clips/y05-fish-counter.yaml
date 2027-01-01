@@ -1,0 +1,49 @@
+id: y05-fish-counter
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: quality-seafood
+topic: Austin's fish market on Airport has been around since 1938
+cta_keyword: GUIDE
+priority: 3
+hook:
+  style: local
+  screen: Austin has a fish market from 1938
+beats:
+- kind: hook
+  bg: sky
+  text: Austin has a fish market from 1938
+  size: 124
+  photo: whole-snapper
+  secs: 3.2
+- kind: rows
+  bg: tomato
+  text: Quality Seafood
+  rows:
+  - - Where
+    - 5621 Airport Blvd
+  - - Fish market
+    - Wed to Sat
+  - - Hours
+    - 10:30 to 5
+  source: qualityseafoodmarket.com, Jan 1, 2027
+  photo: oysters
+  secs: 4.4
+caption: Quality Seafood has supplied Central Texas since 1938. The fish market counter at 5621 Airport Blvd is
+  open Wednesday to Saturday, 10:30 AM to 5 PM.
+cta: What do you order there?
+first_comment: 'Sources: qualityseafoodmarket.com and gotexan.org, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Fish market hours; supplying Central Texas since 1938
+  type: general
+  sources:
+  - url: https://qualityseafoodmarket.com/austin-quality-seafood-market-market
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: Fish market Wed-Sat 10:30am-5pm, 5621 Airport Blvd
+  - url: https://gotexan.org/JOIN/Partner-Profile-Quality-Seafood
+    checked: '2027-01-01'
+    kind: general
+    evidence: Supplying Central Texas since 1938, fish filleted daily

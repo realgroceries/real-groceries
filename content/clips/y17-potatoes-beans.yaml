@@ -1,0 +1,51 @@
+id: y17-potatoes-beans
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: potato-bean-price
+topic: Potatoes went up while dried beans got cheaper
+cta_keyword: GUIDE
+priority: 5
+hook:
+  style: local
+  screen: One went up. One went down.
+beats:
+- kind: hook
+  bg: lilac
+  text: One went up. One went down.
+  photos:
+  - potatoes-raw
+  - pinto-beans
+  secs: 3.0
+- kind: versus
+  bg: orange
+  bg2: cream
+  left:
+    photo: potatoes-raw
+    label: Potatoes, a pound
+    stamp: UP 13%
+  right:
+    photo: pinto-beans
+    label: Dried beans, a pound
+    stamp: DOWN 4%
+    ok: true
+  source: BLS, US city average, Dec 2025 to Nov 2026
+  secs: 4.4
+caption: Potatoes went from $0.85 to $0.96 a pound between December 2025 and November 2026. Dried beans went from
+  $1.69 to $1.62. US city average.
+cta: Potato night or bean night?
+first_comment: 'Source: BLS average prices via FRED, checked Dec 27, 2026.'
+claims:
+- id: h
+  text: Potatoes +13%, dried beans -4%
+  type: general
+  sources:
+  - url: https://fred.stlouisfed.org/data/APU0000712112.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED: potatoes Dec 2025 0.847; Nov 2026 0.957'
+  - url: https://fred.stlouisfed.org/data/APU0000714233.txt
+    checked: '2026-12-27'
+    kind: government_data
+    evidence: 'BLS average price via FRED: dried beans Dec 2025 1.689; Nov 2026 1.615'

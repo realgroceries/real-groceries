@@ -1,0 +1,44 @@
+id: y01-domain-noon
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: domain-market
+topic: The Domain farmers market starts at noon on Sundays
+cta_keyword: MAP
+priority: 1
+post_until: '2027-01-03'
+hook:
+  style: local
+  screen: A farmers market for late sleepers
+beats:
+- kind: hook
+  bg: sky
+  text: A farmers market for late sleepers
+  photo: orange
+  secs: 3.0
+- kind: rows
+  bg: tomato
+  text: The Domain
+  rows:
+  - - Day
+    - Sunday
+  - - Starts
+    - noon
+  - - Ends
+    - 4 PM
+  source: domainfarmersmarket.com, Jan 1, 2027
+  photo: herbs
+  secs: 4.4
+caption: Most Austin markets open at 9 or 10. The Domain's runs Sundays from noon to 4 PM. Sleep in.
+cta: Early market or late market?
+first_comment: 'Source: domainfarmersmarket.com, checked Jan 1, 2027.'
+claims:
+- id: h
+  text: Domain market Sundays 12-4
+  type: general
+  sources:
+  - url: https://www.domainfarmersmarket.com
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Every Sunday 12-4 PM at the Domain

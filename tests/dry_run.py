@@ -84,6 +84,7 @@ def main():
     live_files_before = {p: p.stat().st_mtime for p in real_data.rglob("*") if p.is_file()}
     cfg = config.load()
     cfg["buffer_tiktok_channel_id"] = None  # Instagram-only by default; test 20 covers TikTok
+    cfg["tiktok_extra_slot"], cfg["variety"] = True, {}  # slot C and the old calendar; tests/test_variety.py covers the new rules
     cfg["clips"] = dict(cfg.get("clips") or {}, enabled=False)  # clip slots V1-V4 are covered by tests/test_clips.py
     cfg["grids"] = dict(cfg.get("grids") or {}, enabled=False)  # grid slot G is covered by tests/test_grids.py
     cfg.update(live_mode=False, paused=False, start_date="2026-12-08")

@@ -1,0 +1,45 @@
+id: y14-farm-store-elgin
+format: reel
+style: bold
+series: smart_tip
+series_label: AUSTIN FINDS
+subject: headlong
+topic: Headlong Farm's store in Elgin opens Fridays and Saturdays
+cta_keyword: MAP
+priority: 2
+post_from: '2027-01-06'
+hook:
+  style: local
+  screen: Baked goods. At the farm.
+beats:
+- kind: hook
+  bg: cream
+  text: Baked goods. At the farm.
+  photo: cookie-box
+  secs: 3.0
+- kind: rows
+  bg: pink
+  text: Headlong Farm store
+  rows:
+  - - Where
+    - 965 FM 3000, Elgin
+  - - Open
+    - Fri and Sat, 10 to 4
+  - - Buy
+    - eggs, veg, baked goods
+  source: headlongfarm.myshopify.com, Dec 30, 2026
+  photo: spinach-raw
+  secs: 4.4
+caption: Headlong Farm in Elgin has a store on the farm with eggs, vegetables and baked goods. Friday and Saturday,
+  10 AM to 4 PM, 965 FM 3000. Year-round.
+cta: Farm bread or bakery bread?
+first_comment: 'Source: Headlong Farm store page, checked Dec 30, 2026.'
+claims:
+- id: h
+  text: On-farm store Fri-Sat 10-4
+  type: general
+  sources:
+  - url: https://headlongfarm.myshopify.com/pages/farm-store
+    checked: '2026-12-30'
+    kind: farm_storefront
+    evidence: 'Farm store Fri-Sat 10-4, year-round: eggs, vegetables, baked goods; 965 FM 3000, Elgin'

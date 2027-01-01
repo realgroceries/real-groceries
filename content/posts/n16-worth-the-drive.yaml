@@ -1,0 +1,108 @@
+slot: B
+format: carousel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n16-worth-the-drive
+day: 38
+subject: small-town-markets
+cta_keyword: MAP
+bg: sky
+topic: Small-town farmers markets worth a drive from Austin
+hooks:
+- style: local
+  say: Small-town markets worth the drive
+  screen: Small-town markets worth the drive
+- style: number
+  say: 5 market towns near Austin
+  screen: 5 market towns near Austin
+- style: question
+  say: Up for a road trip?
+  screen: Up for a market road trip?
+chosen_hook: 0
+slides:
+- type: bold_cover
+  title: ''
+  sub: 5 towns, one tank of gas
+  photos:
+  - sweet-potatoes-raw
+  - herbs
+- type: bold_map
+  bg: cream
+  title: Pick a direction
+  pins:
+  - name: Smithville
+    lat: 30.0069
+    lng: -97.1606
+    note: Sun 10 to 2
+  - name: Bastrop
+    lat: 30.111
+    lng: -97.3122
+    note: Sat 10 to 2
+  - name: San Marcos
+    lat: 29.8828
+    lng: -97.9408
+    note: Sat 9 to 1
+  - name: Taylor
+    lat: 30.5708
+    lng: -97.4096
+    note: Sat 10 to 1
+  - name: Spicewood
+    lat: 30.4612
+    lng: -98.1589
+    note: Sun 10 to 2
+- type: bold_rows
+  bg: orange
+  title: Where to go
+  rows:
+  - - Smithville
+    - Railroad Park, off Main and 1st
+  - - Bastrop
+    - 1302 Chestnut St
+  - - San Marcos
+    - the courthouse square
+  - - Taylor
+    - Heritage Square, N Main
+  - - Spicewood
+    - 23526 TX-71 W
+caption: 'Five small-town farmers markets within a day trip of Austin.
+
+
+  Saturday: Bastrop 10 to 2, San Marcos 9 to 1, Taylor 10 to 1. Sunday: Smithville 10 to 2, Spicewood 10 to 2.
+
+
+  Make a morning of it.'
+cta: Which town should we cover next?
+first_comment: 'Sources: each market''s own page, checked Dec 30, 2026 to Jan 1, 2027.'
+claims:
+- id: towns
+  text: Small-town market days and hours
+  type: general
+  sources:
+  - url: https://smithvillemarket.com
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Sundays 10-2 Sept-May, James H. Long Railroad Park
+  - url: https://bastrop1832farmersmarket.com
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Saturdays 10-2, 1302 Chestnut St
+  - url: https://www.visitsanmarcos.com/things-to-do/shopping/farmers-market/
+    checked: '2027-01-01'
+    kind: market_organizer
+    evidence: Saturdays 9-1, downtown square
+  - url: https://hsfm-market.duckdns.org/become-a-vendor
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Taylor Saturdays 10-1
+  - url: https://pedernalesfarmersmarket.com
+    checked: '2026-12-30'
+    kind: market_organizer
+    evidence: Spicewood Sundays 10-2
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'

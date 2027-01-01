@@ -1,0 +1,69 @@
+slot: A
+format: reel
+style: bold
+series_label: AUSTIN FINDS
+series: smart_tip
+id: n11-since-1841
+day: 36
+subject: boggy-creek
+cta_keyword: MAP
+topic: Boggy Creek Farm, two miles from downtown Austin
+hooks:
+- style: number
+  say: This Austin farm goes back to eighteen forty-one.
+  screen: An Austin farm since 1841
+- style: local
+  say: There's a working farm two miles from downtown.
+  screen: A farm 2 miles from downtown
+- style: question
+  say: Have you been to the farm in East Austin?
+  screen: Have you been here?
+chosen_hook: 0
+beats:
+- kind: hook
+  bg: orange
+  text: Feeding Austin since 1841
+  photo: farm-stand
+  say: Texas joined the US in eighteen forty-five. This Austin farm? It says it's been feeding people since eighteen
+    forty-one.
+- kind: map
+  bg: cream
+  text: 2 miles from downtown
+  pins:
+  - name: Boggy Creek Farm
+    lat: 30.2619
+    lng: -97.702
+    note: 3414 Lyons Rd
+  say: It's Boggy Creek Farm. Five acres, two miles east of downtown.
+- kind: rows
+  bg: forest
+  text: The farm stand
+  photo: collard-greens
+  source: boggycreekfarm.com, Jan 1, 2027
+  rows:
+  - - Wed to Sat
+    - 8 AM to 1 PM
+  - - Buy
+    - produce, eggs, meat
+  say: The stand's open Wednesday to Saturday, eight to one. Have you been?
+caption: Boggy Creek Farm says it has been "Feeding Austin Since 1841". Five acres, two miles east of downtown,
+  with a walk-up farm stand Wednesday to Saturday, 8 AM to 1 PM, at 3414 Lyons Rd.
+cta: Have you been?
+first_comment: 'Source: boggycreekfarm.com, checked Jan 1, 2027. Texas joined the US Dec 29, 1845.'
+claims:
+- id: farm
+  text: 'Boggy Creek: since 1841, five acres, 2 miles, Wed-Sat 8-1'
+  type: general
+  sources:
+  - url: https://www.boggycreekfarm.com
+    checked: '2027-01-01'
+    kind: farm_storefront
+    evidence: '''Feeding Austin Since 1841''; five acres, two miles east of downtown; farm stand Wed-Sat 8am-1pm,
+      3414 Lyons Rd'
+requires_footage_approval: false
+verification_gaps: []
+hashtags:
+- '#austin'
+- '#atx'
+- '#austinfood'
+- '#groceryshopping'
