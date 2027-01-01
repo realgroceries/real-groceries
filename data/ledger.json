@@ -4023,28 +4023,32 @@
   "buffer_id": "6b2f96392b0a871074358080",
   "due_at_utc": "2027-01-01T12:20:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4065001872691680136",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-reel:v28-2026-in-groceries",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2027-01-01T12:20:13.331Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/S1/story-reel-v28-2026-in-groceries.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-01/S1/story-reel-v28-2026-in-groceries.jpg",
-  "updated_at_utc": "2026-12-26T10:26:01+00:00"
+  "updated_at_utc": "2027-01-01T13:37:45+00:00"
  },
  "2027-01-01:S2": {
   "alt": "Tonight at 9 PM: What do you wish you could find locally in Austin?",
   "buffer_id": "6b2f963a9150bd720aa29d7f",
   "due_at_utc": "2027-01-01T13:30:00.000Z",
   "kind": "story",
+  "permalink": "https://www.instagram.com/stories/realgroceries/4065038854273391452",
   "poll": false,
   "poll_pinged": false,
   "post_id": "story-teaser:d10b-ask-find-locally",
   "replaces": null,
-  "state": "scheduled",
+  "sent_at": "2027-01-01T13:35:21.100Z",
+  "state": "published",
   "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-01/S2/story-teaser-d10b-ask-find-locally.jpg",
   "story_url": "https://realgroceries.github.io/real-groceries/media/2027-01-01/S2/story-teaser-d10b-ask-find-locally.jpg",
-  "updated_at_utc": "2026-12-26T10:26:02+00:00"
+  "updated_at_utc": "2027-01-01T13:37:46+00:00"
  },
  "2027-01-01:S3": {
   "alt": "New post: What do you wish you could find locally in Austin?",
