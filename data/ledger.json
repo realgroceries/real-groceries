@@ -4119,9 +4119,11 @@
   "content_hash": "c697222ec33f38ac",
   "due_at_utc": "2027-01-01T20:00:00.000Z",
   "manifest": "data/manifests/2027-01-01-V4.json",
+  "permalink": "https://tiktok.com/@realgroceries/video/7725933097484553486",
   "post_id": "x35-sirloin-vs-ground",
-  "state": "scheduled",
-  "updated_at_utc": "2026-12-25T10:35:47+00:00"
+  "sent_at": "2027-01-01T20:07:23.748Z",
+  "state": "published",
+  "updated_at_utc": "2027-01-01T20:16:05+00:00"
  },
  "2027-01-01:W": {
   "buffer_id": "6b36318ebb0f54f22dceb21c",
