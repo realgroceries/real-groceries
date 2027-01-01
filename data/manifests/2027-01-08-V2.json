@@ -1,0 +1,93 @@
+{
+ "key": "2027-01-08:V2",
+ "date": "2027-01-08",
+ "slot": "V2",
+ "post_id": "x50-family-four-237",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "USDA's thrifty plan for a family of four: $237 a week",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "myth",
+  "screen": "USDA's thrifty plan for a family of four: $237 a week",
+  "say": "USDA's thrifty plan for a family of four: $237 a week"
+ },
+ "hook_options": [
+  {
+   "style": "myth",
+   "screen": "USDA's thrifty plan for a family of four: $237 a week",
+   "say": "USDA's thrifty plan for a family of four: $237 a week"
+  },
+  {
+   "style": "myth",
+   "screen": "USDA's thrifty plan for a family of four: $237 a week",
+   "say": "USDA's thrifty plan for a family of four: $237 a week"
+  },
+  {
+   "style": "myth",
+   "screen": "USDA's thrifty plan for a family of four: $237 a week",
+   "say": "USDA's thrifty plan for a family of four: $237 a week"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA Cost of Food, November 2026: the thrifty plan for a reference family of four (two adults 20 to 50, kids 6 to 8 and 9 to 11) costs $237.10 a week, $1,027.60 a month.\n\nWhat does your family spend?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: USDA Food and Nutrition Service, Cost of Food monthly reports, November 2026, read Dec 27, 2026.",
+ "cta": "What does your family spend?",
+ "beats": [
+  {
+   "gen": "three-plates-spread",
+   "small": "USDA thrifty plan, family of four, a week:",
+   "big": "$237",
+   "after": "Two adults, kids 6 to 11.",
+   "source": "USDA Cost of Food, Nov 2026",
+   "secs": 3.6
+  },
+  {
+   "gen": "three-plates-spread",
+   "small": "That's a month of",
+   "big": "$1,028",
+   "after": "November 2026 figures.",
+   "source": "USDA Cost of Food, Nov 2026",
+   "secs": 3.2
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "plans",
+   "text": "Couple weekly: thrifty $145.97, low-cost $151.58, moderate $187.66, liberal $234.08; thrifty family of four $237.10",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.fna.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "USDA Cost of Food, November 2026 (page updated Dec 16, 2026, read 2026-12-27), weekly cost per person, ages 20-50: Thrifty female $58.80, male $73.90; Low-Cost female $64.10, male $73.70; Moderate-Cost female $78.20, male $92.40; Liberal female $99.90, male $112.90. Footnote: costs are for individuals in 4-person households; 2-person households add 10% after summing. Couple with +10%: Thrifty $145.97, Low-Cost $151.58, Moderate $187.66, Liberal $234.08 a week. Thrifty reference family of four: $237.10 a week, $1,027.60 a month."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V2/x50-family-four-237.mp4"
+ ],
+ "due_at_utc": "2027-01-08T22:00:00.000Z",
+ "content_hash": "738d04b13d363926",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V2/x50-family-four-237.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-04.mp3",
+  "stock_photos": true,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "just",
+  "photo_search": true
+ }
+}

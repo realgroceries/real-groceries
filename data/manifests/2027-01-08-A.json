@@ -1,0 +1,133 @@
+{
+ "key": "2027-01-08:A",
+ "date": "2027-01-08",
+ "slot": "A",
+ "post_id": "v34-fiber-countdown",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Countdown: five groceries by grams of fiber per serving, most last (DietaryGuidelines.gov)",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "number",
+  "say": "Five groceries ranked by fiber. Number one is a pantry staple.",
+  "screen": "#1 is a pantry staple"
+ },
+ "hook_options": [
+  {
+   "style": "number",
+   "say": "Five groceries ranked by fiber. Number one is a pantry staple.",
+   "screen": "#1 is a pantry staple"
+  },
+  {
+   "style": "question",
+   "say": "Which grocery has the most fiber per serving?",
+   "screen": "Most fiber per serving?"
+  },
+  {
+   "style": "myth",
+   "say": "Most of the fiber in your cart isn't in the bread aisle.",
+   "screen": "It's not the bread aisle"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nGrams of fiber per standard serving, from the Dietary Guidelines food-source table:\n\n5. Broccoli, cooked, 1 cup: 5.2 g\n4. Black beans, cooked, 1/2 cup: 7.5 g\n3. Lentils, cooked, 1/2 cup: 7.8 g\n2. Raspberries, 1 cup: 8.0 g\n1. Navy beans, cooked, 1/2 cup: 9.6 g\n\nWhich one do you buy most?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": true,
+ "first_comment": "Source: DietaryGuidelines.gov, Food Sources of Dietary Fiber, read Dec 27, 2026.",
+ "cta": "Which one do you buy most?",
+ "beats": [
+  {
+   "visual": "title",
+   "say": "",
+   "screen": "",
+   "sub": "Grams of fiber per serving"
+  },
+  {
+   "visual": "fact",
+   "kicker": "#5",
+   "screen": "Broccoli 5.2 g",
+   "sub": "1 cup, cooked",
+   "say": "Number five... a cup of cooked broccoli. Five point two grams."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#4",
+   "screen": "Black beans 7.5 g",
+   "sub": "1/2 cup, cooked",
+   "say": "Four, black beans. Seven and a half, in half a cup."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#3",
+   "screen": "Lentils 7.8 g",
+   "sub": "1/2 cup, cooked",
+   "say": "Three, lentils. Seven point eight."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#2",
+   "screen": "Raspberries 8 g",
+   "sub": "1 cup",
+   "say": "Two... a cup of raspberries. Eight grams."
+  },
+  {
+   "visual": "fact",
+   "kicker": "#1",
+   "screen": "Navy beans 9.6 g",
+   "sub": "1/2 cup, cooked",
+   "say": "And number one? Navy beans. Nine point six grams in half a cup."
+  },
+  {
+   "visual": "cta",
+   "screen": "Which one's in your cart?",
+   "sub": "DietaryGuidelines.gov fiber table",
+   "say": "So... which one's already in your cart?"
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "fiber",
+   "text": "Fiber per serving: broccoli 5.2, black beans 7.5, lentils 7.8, raspberries 8.0, navy beans 9.6",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.dietaryguidelines.gov/resources/2020-2025-dietary-guidelines-online-materials/food-sources-select-nutrients/food-0",
+     "checked": "2026-12-27",
+     "kind": "standard",
+     "evidence": "Food Sources of Dietary Fiber, grams per standard portion (read 2026-12-27): navy beans 1/2 cup 9.6; lentils 1/2 cup 7.8; pinto beans 1/2 cup 7.7; black beans 1/2 cup 7.5; chickpeas 1/2 cup 6.3; kidney beans 1/2 cup 5.7; white beans 1/2 cup 5.7; black-eyed peas 1/2 cup 5.6; green peas 1 cup 8.8; canned pumpkin 1 cup 7.1; Brussels sprouts 1 cup 6.4; sweet potato 1 cup 6.3; winter squash 1 cup 5.7; broccoli cooked 1 cup 5.2; collard greens 1 cup 4.8; spinach cooked 1 cup 4.3; baked potato with skin 1 medium 3.9; mushrooms cooked 1 cup 3.4; red bell pepper raw 1 cup 3.1; turnip cooked 1 cup 3.1; onions cooked 1 cup 2.9; beets cooked 1 cup 2.8; raspberries 1 cup 8.0; blackberries 1 cup 7.6; pear 1 medium 5.5; kiwifruit 1 cup 5.4; grapefruit 1 fruit 5.0; avocado 1/2 cup 5.0; orange 1 medium 3.7; banana 1 medium 3.2; strawberries 1 cup 3.0; pumpkin seeds 1 oz 5.2; almonds 1 oz 3.5."
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/A/v34-fiber-countdown-el1TpbWa-m4.mp4"
+ ],
+ "due_at_utc": "2027-01-08T12:00:00.000Z",
+ "content_hash": "ee7fca031c719db4",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/A/v34-fiber-countdown-el1TpbWa-m4.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/A/cover.jpg",
+  "seconds": 31.3,
+  "thumbnail_offset_ms": 500,
+  "length_ok": true,
+  "voice_engine": "elevenlabs",
+  "voice_id": "1TpbWaJ30f9Hwyf07tsg",
+  "voice_model": "eleven_v4",
+  "photos": {
+   "0": "pixabay:839602",
+   "1": "pixabay:7357413",
+   "2": "pixabay:535206",
+   "3": "pixabay:7761505",
+   "4": "pixabay:4728754",
+   "5": "pixabay:4001907"
+  },
+  "photo_search": true,
+  "music": "bed-02.mp3",
+  "style": "m4"
+ }
+}
