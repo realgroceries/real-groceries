@@ -5325,3 +5325,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2027-01-01T19:43:01+00:00,live,2027-01-08,S1,story-reel:n13-mushroom-city,story,,scheduled,6b3801c5bb0f54f22d9cd2fe,,,,,
 2027-01-01T19:43:02+00:00,live,2027-01-08,S2,story-teaser:n14-meet-five-farms,story,,scheduled,6b3801c67dc5efb273684f34,,,,,
 2027-01-01T20:16:05+00:00,live,2027-01-01,V4,x35-sirloin-vs-ground,,,published,6b2e47031190b2fe848b8674,,https://tiktok.com/@realgroceries/video/7725933097484553486,,,
+2027-01-01T22:13:03+00:00,live,2027-01-01,V2,y01-domain-noon,,,tiktok_published,6b38018b5871fb99d597f86d,,https://tiktok.com/@realgroceries/video/7725962528274107662,,,
+2027-01-01T22:13:03+00:00,live,2027-01-01,V2,y01-domain-noon,,,published,6b38018a5871fb99d597f81d,,https://www.instagram.com/reel/Dhq049UHQi6/,,,
