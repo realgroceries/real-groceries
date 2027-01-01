@@ -5097,3 +5097,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2027-01-01T10:40:55+00:00,live,2027-01-08,V2,x50-family-four-237,,,tiktok_scheduled,6b3782b785d68a419c2462a8,2027-01-08T22:00:00.000Z,,,,
 2027-01-01T10:40:56+00:00,live,2027-01-08,V3,x17-cage-free,reel,label_breakdown,scheduled,6b3782b857624d7ef7ae1aa2,2027-01-08T14:00:00.000Z,,Cage-free means indoors,445500c1bd04a5c0,
 2027-01-01T10:40:57+00:00,live,2027-01-08,V4,x19-pasture-raised,reel,label_breakdown,scheduled,6b3782b9bb0f54f22d5e652f,2027-01-08T20:00:00.000Z,,Pasture-raised has no USDA definition,ee719e41edea5a80,
+2027-01-01T12:20:07+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,published,6b2e46fbb153ef714d1ebcf3,,https://www.instagram.com/reel/DhpxFEvyh4q/,,,
+2027-01-01T12:20:08+00:00,live,2027-01-01,C,c30-ground-vs-steak,,,published,6b36318c5871fb99d5cdc210,,https://tiktok.com/@realgroceries/video/7725808299567762702,,,
