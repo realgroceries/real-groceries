@@ -2,134 +2,117 @@
  "key": "2027-01-03:A",
  "date": "2027-01-03",
  "slot": "A",
- "post_id": "v29-countdown-cheapest-protein",
+ "post_id": "n03-taxed-or-not",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Countdown: five proteins by US average price per pound, cheapest last (BLS)",
- "hook_index": 1,
+ "topic": "Same snack, different tax: how Texas taxes groceries",
+ "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "question",
-  "say": "What's the cheapest meat per pound in America?",
-  "screen": "Cheapest meat per pound?"
+  "say": "Texas taxes one of these ice creams and not the other. Which one?",
+  "screen": "Texas taxes ONE of these"
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "Five proteins by price per pound. Number one is $1.70.",
-   "screen": "#1 is $1.70 a pound"
-  },
-  {
    "style": "question",
-   "say": "What's the cheapest meat per pound in America?",
-   "screen": "Cheapest meat per pound?"
+   "say": "Texas taxes one of these ice creams and not the other. Which one?",
+   "screen": "Texas taxes ONE of these"
   },
   {
    "style": "myth",
-   "say": "Chicken breast isn't the cheapest chicken.",
-   "screen": "Breast isn't the cheapest"
+   "say": "Groceries aren't all tax free in Texas.",
+   "screen": "Groceries aren't all tax free"
+  },
+  {
+   "style": "number",
+   "say": "Three grocery items where size changes the tax.",
+   "screen": "Size changes the tax"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average price per pound, November 2026 (BLS):\n\n5. Ground beef $6.76\n4. Sliced bacon $6.36\n3. Boneless chicken breast $4.02\n2. Whole chicken $2.01\n1. Bone-in chicken legs $1.70\n\nNational averages, not Austin shelf prices.\n\nWhich one do you buy most?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nMost groceries are tax free in Texas, with odd exceptions. One ice cream bar is taxed and a tub isn't. Food the store heats is taxed, and food you microwave yourself isn't. Ice is taxed. Coffee beans aren't.\n\nFrom the Texas Comptroller's grocery store guide.\n\nWhich one surprised you?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
- "cta": "Which one do you buy most?",
+ "first_comment": "Source: Texas Comptroller, Publication 96-280, checked Jan 1, 2027.",
+ "cta": "Which one surprised you?",
  "beats": [
   {
-   "visual": "title",
-   "say": "",
-   "screen": "",
-   "sub": "US average price per pound, Nov 2026"
+   "kind": "hook",
+   "bg": "tomato",
+   "text": "Texas taxes ONE of these",
+   "photos": [
+    "ice-cream-bar",
+    "ice-cream-tub"
+   ],
+   "say": "Texas taxes one of these, and not the other... Can you guess which?"
   },
   {
-   "visual": "fact",
-   "kicker": "#5",
-   "screen": "Ground beef $6.76",
-   "say": "Number five... ground beef, six seventy-six a pound."
+   "kind": "versus",
+   "bg": "sky",
+   "bg2": "cream",
+   "source": "Texas Comptroller, Publication 96-280",
+   "left": {
+    "photo": "ice-cream-bar",
+    "label": "One ice cream bar",
+    "stamp": "TAXED"
+   },
+   "right": {
+    "photo": "ice-cream-tub",
+    "label": "A whole tub",
+    "stamp": "NO TAX",
+    "ok": true
+   },
+   "say": "A single ice cream bar? Taxed. A whole tub? No tax."
   },
   {
-   "visual": "fact",
-   "kicker": "#4",
-   "screen": "Bacon $6.36",
-   "say": "Four, bacon. Six thirty-six."
+   "kind": "versus",
+   "bg": "butter",
+   "bg2": "forest",
+   "source": "Texas Comptroller, Publication 96-280",
+   "left": {
+    "photo": "roast-chicken",
+    "label": "The store heats it",
+    "stamp": "TAXED"
+   },
+   "right": {
+    "photo": "leftovers-container",
+    "label": "You microwave it there",
+    "stamp": "NO TAX",
+    "ok": true
+   },
+   "say": "If the store heats your food, it's taxed. If you use their microwave yourself... it isn't."
   },
   {
-   "visual": "fact",
-   "kicker": "#3",
-   "screen": "Chicken breast $4.02",
-   "say": "Three, boneless chicken breast, four oh two."
-  },
-  {
-   "visual": "fact",
-   "kicker": "#2",
-   "screen": "Whole chicken $2.01",
-   "say": "Two... a whole chicken. Two oh one."
-  },
-  {
-   "visual": "fact",
-   "kicker": "#1",
-   "screen": "Chicken legs $1.70",
-   "sub": "Bone-in",
-   "say": "And number one? Bone-in chicken legs. A dollar seventy."
-  },
-  {
-   "visual": "cta",
-   "screen": "Which one do you buy most?",
-   "sub": "National averages, BLS",
-   "say": "So which one's in your cart most?"
+   "kind": "versus",
+   "bg": "pink",
+   "bg2": "sky",
+   "source": "Texas Comptroller, Publication 96-280",
+   "left": {
+    "photo": "bag-of-ice",
+    "label": "Bag of ice",
+    "stamp": "TAXED"
+   },
+   "right": {
+    "photo": "coffee-beans",
+    "label": "Bag of coffee",
+    "stamp": "NO TAX",
+    "ok": true
+   },
+   "say": "And my favorite. A bag of ice is taxed, and a bag of coffee isn't. Did you know that one?"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "beef",
-   "text": "Ground beef $6.761/lb",
+   "id": "tax",
+   "text": "Texas sales tax treatment of bars vs tubs, heated food, ice and coffee",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
-     "checked": "2026-12-20",
+     "url": "https://comptroller.texas.gov/taxes/publications/96-280.php",
+     "checked": "2027-01-01",
      "kind": "government_data",
-     "evidence": "BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec 2025 6.687; Nov 2026 6.761"
-    }
-   ]
-  },
-  {
-   "id": "bacon",
-   "text": "Bacon $6.359/lb",
-   "type": "general",
-   "sources": [
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000704111.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, bacon, sliced, per lb, US city average (read 2026-12-20): Dec 2025 6.760; Nov 2026 6.359"
-    }
-   ]
-  },
-  {
-   "id": "chicken",
-   "text": "Chicken breast $4.021, whole $2.014, legs $1.698 per lb",
-   "type": "general",
-   "sources": [
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000FF1101.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20): Dec 2025 4.153; Nov 2026 4.021"
-    },
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000706111.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec 2025 2.020; Nov 2026 2.014"
-    },
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000706212.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec 2025 1.725; Nov 2026 1.698"
+     "evidence": "Texas Comptroller Pub. 96-280: candy, ice, soft drinks taxable; individual-size snacks (under 2.5 oz or one serving) taxable, multi-packs not; juice over 50% not taxable; store-heated food taxable, customer-microwaved not"
     }
    ]
   }
@@ -137,31 +120,22 @@
  "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/v29-countdown-cheapest-protein-elkdnRe2-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/n03-taxed-or-not.mp4"
  ],
  "due_at_utc": "2027-01-04T02:00:00.000Z",
- "content_hash": "cdbd2c1abce7df4c",
+ "content_hash": "e9601c6043570134",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/v29-countdown-cheapest-protein-elkdnRe2-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/n03-taxed-or-not.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/A/cover.jpg",
-  "seconds": 26.2,
-  "thumbnail_offset_ms": 500,
-  "length_ok": true,
+  "seconds": 24.8,
+  "music": "bed-04.mp3",
+  "stock_photos": false,
   "voice_engine": "elevenlabs",
   "voice_id": "kdnRe2koJdOK4Ovxn2DI",
-  "voice_model": "eleven_v4",
-  "photos": {
-   "0": "pixabay:7474084",
-   "1": "pixabay:7024550",
-   "2": "pixabay:6594694",
-   "3": "pixabay:10047287",
-   "4": "pixabay:6494621",
-   "5": "pixabay:3070851"
-  },
-  "photo_search": true,
-  "music": "bed-04.mp3",
-  "style": "m4"
+  "style": "m4",
+  "format_style": "bold",
+  "photo_search": true
  }
 }

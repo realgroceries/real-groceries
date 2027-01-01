@@ -5106,3 +5106,221 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2027-01-01T16:25:33+00:00,live,2027-01-01,W,wknd-2027-01-02,,,tiktok_published,6b36318f066df54c8202e7f4,,https://tiktok.com/@realgroceries/video/7725870606255770894,,,
 2027-01-01T19:24:20+00:00,live,2027-01-01,V1,x16-gravy-boil,,,tiktok_published,6b2e4700b153ef714d1ebcf9,,https://tiktok.com/@realgroceries/video/7725903066892963085,,,
 2027-01-01T19:24:21+00:00,live,2027-01-01,V1,x16-gravy-boil,,,published,6b2e47003b7750b7ea826133,,https://www.instagram.com/reel/DhqbAMahn8H/,,,
+2027-01-01T19:32:27+00:00,live,2027-01-01,G,gr09-us-prices-2026,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:28+00:00,live,2027-01-01,V2,x25-eggs-down-2026,,,pruned,,,,,,clip retired
+2027-01-01T19:32:29+00:00,live,2027-01-02,C,c31-chicken-freezer-year,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:29+00:00,live,2027-01-02,G,gr07-magnesium-zinc,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:30+00:00,live,2027-01-02,V1,x26-freezer-quality,,,pruned,,,,,,clip retired
+2027-01-01T19:32:31+00:00,live,2027-01-02,V2,x27-eggs-weeks,,,pruned,,,,,,clip retired
+2027-01-01T19:32:31+00:00,live,2027-01-02,V3,x18-free-range,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:31+00:00,live,2027-01-02,V4,x01-sell-by-store,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:32+00:00,live,2027-01-03,C,c32-salads-dont-freeze,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:33+00:00,live,2027-01-03,G,gr08-folate-vitamin-a,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:34+00:00,live,2027-01-03,V1,x28-bacon-ground-beef,,,pruned,,,,,,clip retired
+2027-01-01T19:32:35+00:00,live,2027-01-03,V2,x29-turkey-thaw-math,,,pruned,,,,,,clip retired
+2027-01-01T19:32:35+00:00,live,2027-01-03,V3,x02-best-if-used-by,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:36+00:00,live,2027-01-03,V4,x20-organic-porch,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:36+00:00,live,2027-01-04,C,c33-raw-eggs-five-weeks,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:37+00:00,live,2027-01-04,G,gr12-fiber-beans-fruit,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:38+00:00,live,2027-01-04,V1,x46-tomatoes-up-38,,,pruned,,,,,,clip retired
+2027-01-01T19:32:39+00:00,live,2027-01-04,V2,x47-potatoes-up-13,,,pruned,,,,,,clip retired
+2027-01-01T19:32:39+00:00,live,2027-01-04,V3,x48-dried-beans-down,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:40+00:00,live,2027-01-04,V4,x51-organic-95,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:40+00:00,live,2027-01-05,C,c34-ground-beef-160,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:41+00:00,live,2027-01-05,G,gr13-fiber-vegetables,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:42+00:00,live,2027-01-05,V1,x52-made-with-organic,,,pruned,,,,,,clip retired
+2027-01-01T19:32:42+00:00,live,2027-01-05,V2,x53-navy-beans-fiber,,,pruned,,,,,,clip retired
+2027-01-01T19:32:43+00:00,live,2027-01-05,V3,x54-raspberries-fiber,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:43+00:00,live,2027-01-05,V4,x42-infant-formula-only,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:44+00:00,live,2027-01-06,C,c35-poultry-165,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:44+00:00,live,2027-01-06,G,gr14-fridge-freezer-chart,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:45+00:00,live,2027-01-06,V1,x60-bacon-sausage,,,pruned,,,,,,clip retired
+2027-01-01T19:32:46+00:00,live,2027-01-06,V2,x61-frozen-leftovers,,,pruned,,,,,,clip retired
+2027-01-01T19:32:46+00:00,live,2027-01-06,V3,x43-freeze-by,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:47+00:00,live,2027-01-06,V4,x06-fresh-chicken,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:47+00:00,live,2027-01-07,C,c36-pizza-four-days,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:48+00:00,live,2027-01-07,G,gr15-produce-prices-2026,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:48+00:00,live,2027-01-07,V1,x31-bacon-down-2026,,,pruned,,,,,,clip retired
+2027-01-01T19:32:49+00:00,live,2027-01-07,V2,x32-chicken-legs-cheapest,,,pruned,,,,,,clip retired
+2027-01-01T19:32:50+00:00,live,2027-01-07,V3,x07-product-of-usa,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:50+00:00,live,2027-01-07,V4,x08-no-antibiotics,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:50+00:00,live,2027-01-08,C,c37-bacon-one-week,,,pruned,,,,,,slot C is switched off
+2027-01-01T19:32:51+00:00,live,2027-01-08,G,gr04-safe-temps,,,pruned,,,,,,slot G is switched off
+2027-01-01T19:32:52+00:00,live,2027-01-08,V1,x49-thrifty-vs-liberal,,,pruned,,,,,,clip retired
+2027-01-01T19:32:52+00:00,live,2027-01-08,V2,x50-family-four-237,,,pruned,,,,,,clip retired
+2027-01-01T19:32:53+00:00,live,2027-01-08,V3,x17-cage-free,,,pruned,,,,,,slot V3 is switched off
+2027-01-01T19:32:53+00:00,live,2027-01-08,V4,x19-pasture-raised,,,pruned,,,,,,slot V4 is switched off
+2027-01-01T19:32:53+00:00,live,2027-01-02,A,v03-four-label-myths,,,revoice_marked,6b323da61ba997d516419e48,,,,,calendar now has n01-mueller-odd-five
+2027-01-01T19:32:53+00:00,live,2027-01-02,B,f11-tiers-us-average-meat,,,revoice_marked,6b2f963db240e18b87e3e8a0,,,,,calendar now has n02-texas-january
+2027-01-01T19:32:54+00:00,live,2027-01-03,A,v29-countdown-cheapest-protein,,,revoice_marked,6b323daadb0813d082c609c2,,,,,calendar now has n03-taxed-or-not
+2027-01-01T19:32:54+00:00,live,2027-01-03,B,v31-date-labels-myths,,,revoice_marked,6b30e7fd7b4f623d925f6440,,,,,calendar now has n04-your-market-moved
+2027-01-01T19:32:54+00:00,live,2027-01-04,A,v32-grocery-budget-ladder,,,revoice_marked,6b323dafdb0813d082c60fc1,,,,,calendar now has n05-72-tortillas
+2027-01-01T19:32:54+00:00,live,2027-01-04,B,d14b-free-guide,,,revoice_marked,6b323db35e47106afe62f144,,,,,calendar now has n06-not-the-big-store
+2027-01-01T19:32:54+00:00,live,2027-01-05,A,f12-tags-us-average-chili,,,revoice_marked,6b338eabac03a6e03cea90c1,,,,,calendar now has n07-weeknight-markets
+2027-01-01T19:32:54+00:00,live,2027-01-05,B,d13b-ask-sold-out,,,revoice_marked,6b338eab763edd3dfbab5e9d,,,,,calendar now has n08-preorder-deadlines
+2027-01-01T19:32:54+00:00,live,2027-01-06,A,v33-tomatoes-up-38,,,revoice_marked,6b34dedf929979eff7ba9685,,,,,calendar now has n09-gym-fridge
+2027-01-01T19:32:55+00:00,live,2027-01-06,B,v37-leftovers-myths,,,revoice_marked,6b34dee0f4fbbd13cc41dcbd,,,,,calendar now has n10-open-every-day
+2027-01-01T19:32:55+00:00,live,2027-01-07,A,f13-just-organic-labels,,,revoice_marked,6b36319b6fcef7f14c7a4d30,,,,,calendar now has n11-since-1841
+2027-01-01T19:32:55+00:00,live,2027-01-07,B,v38-staples-up-down,,,revoice_marked,6b36319c1ce30ac4b76a60ab,,,,,calendar now has n12-market-every-day
+2027-01-01T19:32:55+00:00,live,2027-01-08,A,v34-fiber-countdown,,,revoice_marked,6b3782b05871fb99d55b03f3,,,,,calendar now has n13-mushroom-city
+2027-01-01T19:32:55+00:00,live,2027-01-08,B,v19-wtf-terms,,,revoice_marked,6b3782b14ded4d9c91e2a1a9,,,,,calendar now has n14-meet-five-farms
+2027-01-01T19:32:55+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,skip_already_handled,,,,,,published
+2027-01-01T19:32:55+00:00,live,2027-01-01,B,d10b-ask-find-locally,,,skip_already_handled,,,,,,scheduled
+2027-01-01T19:32:55+00:00,live,2027-01-01,W,wknd-2027-01-02,,,skip_already_handled,,,,,,published
+2027-01-01T19:32:55+00:00,live,2027-01-01,V1,x16-gravy-boil,,,skip_already_handled,,,,,,published
+2027-01-01T19:33:08+00:00,live,2027-01-01,V2,y01-domain-noon,reel,smart_tip,prepared,,2027-01-01T22:00:00.000Z,,A farmers market for late sleepers,3deb73426f49eef3,
+2027-01-01T19:34:05+00:00,live,2027-01-02,A,n01-mueller-odd-five,reel,smart_tip,prepared,,2027-01-03T02:00:00.000Z,,5 odd things at Mueller tomorrow,171e89b0ae4cf48e,
+2027-01-01T19:34:05+00:00,live,2027-01-02,B,n02-texas-january,carousel,smart_tip,prepared,,2027-01-03T03:30:00.000Z,,Texas is growing this right now,db555f89c2b2b6f4,
+2027-01-01T19:34:12+00:00,live,2027-01-02,V1,y02-hutto-opens,reel,smart_tip,prepared,,2027-01-02T16:00:00.000Z,,New market. Opens Jan 3.,62845ca9621793c3,
+2027-01-01T19:34:22+00:00,live,2027-01-02,V2,y03-january-tomatoes,reel,smart_tip,prepared,,2027-01-02T20:00:00.000Z,,Local tomatoes. In January.,09a5874a412ae666,
+2027-01-01T19:34:22+00:00,live,2027-01-02,S1,story-reel:n01-mueller-odd-five,story,,prepared,,2027-01-03T02:20:00.000Z,,,,replaces=6b323da8292e10551fd21e5c
+2027-01-01T19:34:22+00:00,live,2027-01-02,S2,story-teaser:n02-texas-january,story,,prepared,,2027-01-02T13:30:00.000Z,,,,replaces=6b30e7fabdeb193644a626b7
+2027-01-01T19:34:22+00:00,live,2027-01-02,S3,story-new:n02-texas-january,story,,prepared,,2027-01-03T03:40:00.000Z,,,,replaces=6b30e7fae1a66c0620b3b443
+2027-01-01T19:34:57+00:00,live,2027-01-03,A,n03-taxed-or-not,reel,smart_tip,prepared,,2027-01-04T02:00:00.000Z,,Texas taxes ONE of these,e9601c6043570134,
+2027-01-01T19:34:57+00:00,live,2027-01-03,B,n04-your-market-moved,carousel,smart_tip,prepared,,2027-01-04T03:30:00.000Z,,Your farmers market may have moved,486644cd9826e68e,
+2027-01-01T19:35:08+00:00,live,2027-01-03,V1,y04-honor-store,reel,smart_tip,prepared,,2027-01-03T17:00:00.000Z,,This egg store has no cashier,69f5a3d3ddedf6c5,
+2027-01-01T19:35:19+00:00,live,2027-01-03,V2,y05-fish-counter,reel,smart_tip,prepared,,2027-01-03T21:00:00.000Z,,Austin has a fish market from 1938,9f922d2d4a022f1f,
+2027-01-01T19:35:19+00:00,live,2027-01-03,S1,story-reel:n03-taxed-or-not,story,,prepared,,2027-01-04T02:20:00.000Z,,,,replaces=6b323dac566862e1b5c246cb
+2027-01-01T19:35:19+00:00,live,2027-01-03,S2,story-teaser:n04-your-market-moved,story,,prepared,,2027-01-03T13:30:00.000Z,,,,replaces=6b323dad5e47106afe62ed38
+2027-01-01T19:35:19+00:00,live,2027-01-03,S3,story-new:n04-your-market-moved,story,,prepared,,2027-01-04T03:40:00.000Z,,,,replaces=6b323dad71989f398813fbae
+2027-01-01T19:35:55+00:00,live,2027-01-04,A,n05-72-tortillas,reel,smart_tip,prepared,,2027-01-05T00:00:00.000Z,,72 corn tortillas. $5.20.,b0e73343e3fd84ba,
+2027-01-01T19:35:56+00:00,live,2027-01-04,B,n06-not-the-big-store,carousel,smart_tip,prepared,,2027-01-05T02:00:00.000Z,,5 Austin shops that do one thing well,b6b786815326fbe1,
+2027-01-01T19:36:02+00:00,live,2027-01-04,V1,y12-new-heb,reel,smart_tip,prepared,,2027-01-04T14:00:00.000Z,,Southeast Austin is getting an H-E-B,cca40141830bec25,
+2027-01-01T19:36:12+00:00,live,2027-01-04,V2,y06-sugarcane,reel,smart_tip,prepared,,2027-01-04T17:30:00.000Z,,This grocery store presses sugar cane juice,9b9773f7d0e8835a,
+2027-01-01T19:36:13+00:00,live,2027-01-04,S1,story-reel:n05-72-tortillas,story,,prepared,,2027-01-05T00:20:00.000Z,,,,replaces=6b338ea9800a22049c099801
+2027-01-01T19:36:13+00:00,live,2027-01-04,S2,story-teaser:n06-not-the-big-store,story,,prepared,,2027-01-04T13:30:00.000Z,,,,replaces=6b338ea9a874f0eeaaa6dd5b
+2027-01-01T19:36:13+00:00,live,2027-01-04,S3,story-new:n06-not-the-big-store,story,,prepared,,2027-01-05T02:10:00.000Z,,,,replaces=6b338eaa763edd3dfbab5e94
+2027-01-01T19:36:38+00:00,live,2027-01-05,A,n07-weeknight-markets,reel,smart_tip,prepared,,2027-01-05T15:00:00.000Z,,Farmers markets. On a weeknight.,dc8649e7fc1482e9,
+2027-01-01T19:36:38+00:00,live,2027-01-05,B,n08-preorder-deadlines,carousel,smart_tip,prepared,,2027-01-06T01:00:00.000Z,,Order your farm food by...,110ecb87078e6586,
+2027-01-01T19:36:38+00:00,live,2027-01-05,K,,,,no_post,,,,,,no fresh basket prices
+2027-01-01T19:36:48+00:00,live,2027-01-05,V1,y08-shoppers-own-it,reel,smart_tip,prepared,,2027-01-05T14:30:00.000Z,,Shoppers own this grocery store,7b3e6067579e4b18,
+2027-01-01T19:37:02+00:00,live,2027-01-05,V2,y09-whole-animal,reel,smart_tip,prepared,,2027-01-06T03:00:00.000Z,,A butcher that buys the whole animal,ac5a1c69ff0e74a3,
+2027-01-01T19:37:02+00:00,live,2027-01-05,S1,story-reel:n07-weeknight-markets,story,,prepared,,2027-01-05T15:20:00.000Z,,,,replaces=6b34dedd83506ddadd36ed8e
+2027-01-01T19:37:02+00:00,live,2027-01-05,S2,story-teaser:n08-preorder-deadlines,story,,prepared,,2027-01-05T13:30:00.000Z,,,,replaces=6b34dedd83506ddadd36ed90
+2027-01-01T19:37:02+00:00,live,2027-01-05,S3,story-new:n08-preorder-deadlines,story,,prepared,,2027-01-06T01:10:00.000Z,,,,replaces=6b34dede816c717eb797d885
+2027-01-01T19:37:38+00:00,live,2027-01-06,A,n09-gym-fridge,reel,smart_tip,prepared,,2027-01-06T18:00:00.000Z,,Austin's grocery store is in a gym,56b70ec90899d5e1,
+2027-01-01T19:37:38+00:00,live,2027-01-06,B,n10-open-every-day,carousel,smart_tip,prepared,,2027-01-07T00:00:00.000Z,,Missed the market? Open every day:,755596cfbca0dc5c,
+2027-01-01T19:37:50+00:00,live,2027-01-06,V1,y14-farm-store-elgin,reel,smart_tip,prepared,,2027-01-06T14:00:00.000Z,,Baked goods. At the farm.,dbef6b5a231ba4ff,
+2027-01-01T19:38:02+00:00,live,2027-01-06,V2,y15-blue-corn,reel,smart_tip,prepared,,2027-01-06T21:00:00.000Z,,Real corn. Real colors.,86e76e19fdcbe1e5,
+2027-01-01T19:38:02+00:00,live,2027-01-06,S1,story-reel:n09-gym-fridge,story,,prepared,,2027-01-06T18:20:00.000Z,,,,replaces=6b3631995871fb99d5cdc7fe
+2027-01-01T19:38:02+00:00,live,2027-01-06,S2,story-teaser:n10-open-every-day,story,,prepared,,2027-01-06T13:30:00.000Z,,,,replaces=6b36319a5871fb99d5cdc800
+2027-01-01T19:38:02+00:00,live,2027-01-06,S3,story-new:n10-open-every-day,story,,prepared,,2027-01-07T00:10:00.000Z,,,,replaces=6b36319abb0f54f22dceb38a
+2027-01-01T19:38:28+00:00,live,2027-01-07,A,n11-since-1841,reel,smart_tip,prepared,,2027-01-07T15:00:00.000Z,,An Austin farm since 1841,ed8e5889311d2112,
+2027-01-01T19:38:28+00:00,live,2027-01-07,B,n12-market-every-day,carousel,smart_tip,prepared,,2027-01-07T19:00:00.000Z,,A farmers market 5 days a week,27e0467d80110176,
+2027-01-01T19:38:37+00:00,live,2027-01-07,V1,y11-school-lot-market,reel,smart_tip,prepared,,2027-01-07T23:00:00.000Z,,There's a market in a school parking lot,190fa45b836d8e59,
+2027-01-01T19:38:48+00:00,live,2027-01-07,V2,y10-three-hours,reel,smart_tip,prepared,,2027-01-08T02:00:00.000Z,,Open 3 hours a week,4d58d18ffef83dc9,
+2027-01-01T19:38:48+00:00,live,2027-01-07,S1,story-reel:n11-since-1841,story,,prepared,,2027-01-07T15:20:00.000Z,,,,replaces=6b3782af57624d7ef7ae1520
+2027-01-01T19:38:48+00:00,live,2027-01-07,S2,story-teaser:n12-market-every-day,story,,prepared,,2027-01-07T13:30:00.000Z,,,,replaces=6b3782afbb0f54f22d5e636d
+2027-01-01T19:38:48+00:00,live,2027-01-07,S3,story-new:n12-market-every-day,story,,prepared,,2027-01-07T19:10:00.000Z,,,,replaces=6b3782af4ded4d9c91e2a193
+2027-01-01T19:39:25+00:00,live,2027-01-08,A,n13-mushroom-city,reel,smart_tip,prepared,,2027-01-08T12:00:00.000Z,,"1,000 lb of mushrooms a week",969bc5922e20c26d,
+2027-01-01T19:39:26+00:00,live,2027-01-08,B,n14-meet-five-farms,carousel,smart_tip,prepared,,2027-01-09T03:00:00.000Z,,Meet 5 farms at your Austin market,7df771fc0812c28b,
+2027-01-01T19:39:26+00:00,live,2027-01-08,W,wknd-2027-01-09,,,skip_already_handled,,,,,,scheduled
+2027-01-01T19:39:36+00:00,live,2027-01-08,V1,y07-150-miles,reel,smart_tip,prepared,,2027-01-08T18:00:00.000Z,,150 miles. That's the limit.,1e9b447237043cce,
+2027-01-01T19:39:44+00:00,live,2027-01-08,V2,y13-two-farms-one-shop,reel,smart_tip,prepared,,2027-01-08T22:00:00.000Z,,Two farms opened their own store,201b4aeba70ad11a,
+2027-01-01T19:39:44+00:00,live,2027-01-08,S1,story-reel:n13-mushroom-city,story,,prepared,,2027-01-08T12:20:00.000Z,,,,
+2027-01-01T19:39:44+00:00,live,2027-01-08,S2,story-teaser:n14-meet-five-farms,story,,prepared,,2027-01-08T13:30:00.000Z,,,,
+2027-01-01T19:39:44+00:00,live,2027-01-08,S3,story-new:n14-meet-five-farms,story,,prepared,,2027-01-09T03:10:00.000Z,,,,
+2027-01-01T19:39:49+00:00,live,2027-01-02,B,n02-texas-january,,,tiktok_video_ready,,,,,,
+2027-01-01T19:39:55+00:00,live,2027-01-03,B,n04-your-market-moved,,,tiktok_video_ready,,,,,,
+2027-01-01T19:40:01+00:00,live,2027-01-04,B,n06-not-the-big-store,,,tiktok_video_ready,,,,,,
+2027-01-01T19:40:05+00:00,live,2027-01-05,B,n08-preorder-deadlines,,,tiktok_video_ready,,,,,,
+2027-01-01T19:40:08+00:00,live,2027-01-06,B,n10-open-every-day,,,tiktok_video_ready,,,,,,
+2027-01-01T19:40:12+00:00,live,2027-01-07,B,n12-market-every-day,,,tiktok_video_ready,,,,,,
+2027-01-01T19:40:18+00:00,live,2027-01-08,B,n14-meet-five-farms,,,tiktok_video_ready,,,,,,
+2027-01-01T19:42:02+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,skip_duplicate,6b2e46fbb153ef714d1ebcf3,,,,,already in Buffer
+2027-01-01T19:42:02+00:00,live,2027-01-01,B,d10b-ask-find-locally,,,skip_duplicate,6b2e46fc2b0a871074c52005,,,,,already in Buffer
+2027-01-01T19:42:02+00:00,live,2027-01-01,W,wknd-2027-01-02,,,skip_duplicate,6b36318ebb0f54f22dceb21c,,,,,already in Buffer
+2027-01-01T19:42:02+00:00,live,2027-01-01,V1,x16-gravy-boil,,,skip_duplicate,6b2e47003b7750b7ea826133,,,,,already in Buffer
+2027-01-01T19:42:02+00:00,live,2027-01-01,V2,y01-domain-noon,reel,smart_tip,scheduled,6b38018a5871fb99d597f81d,2027-01-01T22:00:00.000Z,,A farmers market for late sleepers,3deb73426f49eef3,
+2027-01-01T19:42:03+00:00,live,2027-01-01,V2,y01-domain-noon,,,tiktok_scheduled,6b38018b5871fb99d597f86d,2027-01-01T22:00:00.000Z,,,,
+2027-01-01T19:42:04+00:00,live,2027-01-02,A,n01-mueller-odd-five,,,revoice_replaced,6b323da61ba997d516419e48,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:04+00:00,live,2027-01-02,A,n01-mueller-odd-five,reel,smart_tip,scheduled,6b38018cbb0f54f22d9cbb7a,2027-01-03T02:00:00.000Z,,5 odd things at Mueller tomorrow,171e89b0ae4cf48e,
+2027-01-01T19:42:05+00:00,live,2027-01-02,A,n01-mueller-odd-five,,,tiktok_scheduled,6b38018d7dc5efb273683a62,2027-01-02T23:00:00.000Z,,,,
+2027-01-01T19:42:06+00:00,live,2027-01-02,B,n02-texas-january,,,revoice_replaced,6b2f963db240e18b87e3e8a0,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:06+00:00,live,2027-01-02,B,n02-texas-january,carousel,smart_tip,scheduled,6b38018e57624d7ef7ed06b6,2027-01-03T03:30:00.000Z,,Texas is growing this right now,db555f89c2b2b6f4,
+2027-01-01T19:42:07+00:00,live,2027-01-02,B,n02-texas-january,,,tiktok_scheduled,6b38018f85d68a419c60f1aa,2027-01-03T03:30:00.000Z,,,,
+2027-01-01T19:42:08+00:00,live,2027-01-02,V1,y02-hutto-opens,reel,smart_tip,scheduled,6b38019057624d7ef7ed06b9,2027-01-02T16:00:00.000Z,,New market. Opens Jan 3.,62845ca9621793c3,
+2027-01-01T19:42:09+00:00,live,2027-01-02,V1,y02-hutto-opens,,,tiktok_scheduled,6b3801915491fab350521790,2027-01-02T16:00:00.000Z,,,,
+2027-01-01T19:42:09+00:00,live,2027-01-02,V2,y03-january-tomatoes,reel,smart_tip,scheduled,6b38019185d68a419c60f1be,2027-01-02T20:00:00.000Z,,Local tomatoes. In January.,09a5874a412ae666,
+2027-01-01T19:42:10+00:00,live,2027-01-02,V2,y03-january-tomatoes,,,tiktok_scheduled,6b38019257624d7ef7ed0727,2027-01-02T20:00:00.000Z,,,,
+2027-01-01T19:42:11+00:00,live,2027-01-02,S1,story-reel:n01-mueller-odd-five,story,,scheduled,6b38019357624d7ef7ed072b,,,,,
+2027-01-01T19:42:12+00:00,live,2027-01-02,S2,story-teaser:n02-texas-january,story,,scheduled,6b3801945491fab3505217bb,,,,,
+2027-01-01T19:42:13+00:00,live,2027-01-02,S3,story-new:n02-texas-january,story,,scheduled,6b3801955871fb99d597fae7,,,,,
+2027-01-01T19:42:14+00:00,live,2027-01-03,A,n03-taxed-or-not,,,revoice_replaced,6b323daadb0813d082c609c2,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:15+00:00,live,2027-01-03,A,n03-taxed-or-not,reel,smart_tip,scheduled,6b3801967dc5efb273683f14,2027-01-04T02:00:00.000Z,,Texas taxes ONE of these,e9601c6043570134,
+2027-01-01T19:42:15+00:00,live,2027-01-03,A,n03-taxed-or-not,,,tiktok_scheduled,6b3801974ded4d9c911eb31e,2027-01-03T15:00:00.000Z,,,,
+2027-01-01T19:42:16+00:00,live,2027-01-03,B,n04-your-market-moved,,,revoice_replaced,6b30e7fd7b4f623d925f6440,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:16+00:00,live,2027-01-03,B,n04-your-market-moved,carousel,smart_tip,scheduled,6b3801985871fb99d597fb7d,2027-01-04T03:30:00.000Z,,Your farmers market may have moved,486644cd9826e68e,
+2027-01-01T19:42:17+00:00,live,2027-01-03,B,n04-your-market-moved,,,tiktok_scheduled,6b380199bb0f54f22d9cc0c1,2027-01-04T03:30:00.000Z,,,,
+2027-01-01T19:42:17+00:00,live,2027-01-03,V1,y04-honor-store,reel,smart_tip,scheduled,6b3801995871fb99d597fb81,2027-01-03T17:00:00.000Z,,This egg store has no cashier,69f5a3d3ddedf6c5,
+2027-01-01T19:42:18+00:00,live,2027-01-03,V1,y04-honor-store,,,tiktok_scheduled,6b38019a392b2fb2d3dfe3ea,2027-01-03T17:00:00.000Z,,,,
+2027-01-01T19:42:18+00:00,live,2027-01-03,V2,y05-fish-counter,reel,smart_tip,scheduled,6b38019a5871fb99d597fb82,2027-01-03T21:00:00.000Z,,Austin has a fish market from 1938,9f922d2d4a022f1f,
+2027-01-01T19:42:19+00:00,live,2027-01-03,V2,y05-fish-counter,,,tiktok_scheduled,6b38019a4ded4d9c911eb325,2027-01-03T21:00:00.000Z,,,,
+2027-01-01T19:42:19+00:00,live,2027-01-03,S1,story-reel:n03-taxed-or-not,story,,scheduled,6b38019b5491fab350521922,,,,,
+2027-01-01T19:42:20+00:00,live,2027-01-03,S2,story-teaser:n04-your-market-moved,story,,scheduled,6b38019c5491fab350521981,,,,,
+2027-01-01T19:42:21+00:00,live,2027-01-03,S3,story-new:n04-your-market-moved,story,,scheduled,6b38019dbb0f54f22d9cc333,,,,,
+2027-01-01T19:42:22+00:00,live,2027-01-04,A,n05-72-tortillas,,,revoice_replaced,6b323dafdb0813d082c60fc1,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:22+00:00,live,2027-01-04,A,n05-72-tortillas,reel,smart_tip,scheduled,6b38019e5491fab3505219bf,2027-01-05T00:00:00.000Z,,72 corn tortillas. $5.20.,b0e73343e3fd84ba,
+2027-01-01T19:42:23+00:00,live,2027-01-04,A,n05-72-tortillas,,,tiktok_scheduled,6b38019f7dc5efb27368411b,2027-01-04T19:00:00.000Z,,,,
+2027-01-01T19:42:24+00:00,live,2027-01-04,B,n06-not-the-big-store,,,revoice_replaced,6b323db35e47106afe62f144,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:24+00:00,live,2027-01-04,B,n06-not-the-big-store,carousel,smart_tip,scheduled,6b3801a0392b2fb2d3dfe723,2027-01-05T02:00:00.000Z,,5 Austin shops that do one thing well,b6b786815326fbe1,
+2027-01-01T19:42:25+00:00,live,2027-01-04,B,n06-not-the-big-store,,,tiktok_scheduled,6b3801a157624d7ef7ed0d4e,2027-01-05T02:00:00.000Z,,,,
+2027-01-01T19:42:25+00:00,live,2027-01-04,V1,y12-new-heb,reel,smart_tip,scheduled,6b3801a14ded4d9c911eb57a,2027-01-04T14:00:00.000Z,,Southeast Austin is getting an H-E-B,cca40141830bec25,
+2027-01-01T19:42:26+00:00,live,2027-01-04,V1,y12-new-heb,,,tiktok_scheduled,6b3801a24ded4d9c911eb580,2027-01-04T14:00:00.000Z,,,,
+2027-01-01T19:42:26+00:00,live,2027-01-04,V2,y06-sugarcane,reel,smart_tip,scheduled,6b3801a27dc5efb273684122,2027-01-04T17:30:00.000Z,,This grocery store presses sugar cane juice,9b9773f7d0e8835a,
+2027-01-01T19:42:27+00:00,live,2027-01-04,V2,y06-sugarcane,,,tiktok_scheduled,6b3801a35491fab350521b93,2027-01-04T17:30:00.000Z,,,,
+2027-01-01T19:42:27+00:00,live,2027-01-04,S1,story-reel:n05-72-tortillas,story,,scheduled,6b3801a35491fab350521b9c,,,,,
+2027-01-01T19:42:28+00:00,live,2027-01-04,S2,story-teaser:n06-not-the-big-store,story,,scheduled,6b3801a485d68a419c60fdd8,,,,,
+2027-01-01T19:42:29+00:00,live,2027-01-04,S3,story-new:n06-not-the-big-store,story,,scheduled,6b3801a5bb0f54f22d9cc422,,,,,
+2027-01-01T19:42:30+00:00,live,2027-01-05,A,n07-weeknight-markets,,,revoice_replaced,6b338eabac03a6e03cea90c1,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:31+00:00,live,2027-01-05,A,n07-weeknight-markets,reel,smart_tip,scheduled,6b3801a785d68a419c60fe03,2027-01-05T15:00:00.000Z,,Farmers markets. On a weeknight.,dc8649e7fc1482e9,
+2027-01-01T19:42:31+00:00,live,2027-01-05,A,n07-weeknight-markets,,,tiktok_scheduled,6b3801a74ded4d9c911eb642,2027-01-05T12:00:00.000Z,,,,
+2027-01-01T19:42:32+00:00,live,2027-01-05,B,n08-preorder-deadlines,,,revoice_replaced,6b338eab763edd3dfbab5e9d,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:32+00:00,live,2027-01-05,B,n08-preorder-deadlines,carousel,smart_tip,scheduled,6b3801a8392b2fb2d3dfea3c,2027-01-06T01:00:00.000Z,,Order your farm food by...,110ecb87078e6586,
+2027-01-01T19:42:33+00:00,live,2027-01-05,B,n08-preorder-deadlines,,,tiktok_scheduled,6b3801a95491fab350521c6a,2027-01-06T01:00:00.000Z,,,,
+2027-01-01T19:42:34+00:00,live,2027-01-05,V1,y08-shoppers-own-it,reel,smart_tip,scheduled,6b3801aabb0f54f22d9cc4b2,2027-01-05T14:30:00.000Z,,Shoppers own this grocery store,7b3e6067579e4b18,
+2027-01-01T19:42:34+00:00,live,2027-01-05,V1,y08-shoppers-own-it,,,tiktok_scheduled,6b3801aa5871fb99d597ff96,2027-01-05T14:30:00.000Z,,,,
+2027-01-01T19:42:35+00:00,live,2027-01-05,V2,y09-whole-animal,reel,smart_tip,scheduled,6b3801ab392b2fb2d3dfea5f,2027-01-06T03:00:00.000Z,,A butcher that buys the whole animal,ac5a1c69ff0e74a3,
+2027-01-01T19:42:35+00:00,live,2027-01-05,V2,y09-whole-animal,,,tiktok_scheduled,6b3801ab85d68a419c6109f5,2027-01-06T03:00:00.000Z,,,,
+2027-01-01T19:42:36+00:00,live,2027-01-05,S1,story-reel:n07-weeknight-markets,story,,scheduled,6b3801ac57624d7ef7ed104c,,,,,
+2027-01-01T19:42:37+00:00,live,2027-01-05,S2,story-teaser:n08-preorder-deadlines,story,,scheduled,6b3801ad5491fab350521caa,,,,,
+2027-01-01T19:42:38+00:00,live,2027-01-05,S3,story-new:n08-preorder-deadlines,story,,scheduled,6b3801ae57624d7ef7ed1107,,,,,
+2027-01-01T19:42:39+00:00,live,2027-01-06,A,n09-gym-fridge,,,revoice_replaced,6b34dedf929979eff7ba9685,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:39+00:00,live,2027-01-06,A,n09-gym-fridge,reel,smart_tip,scheduled,6b3801af57624d7ef7ed1111,2027-01-06T18:00:00.000Z,,Austin's grocery store is in a gym,56b70ec90899d5e1,
+2027-01-01T19:42:40+00:00,live,2027-01-06,A,n09-gym-fridge,,,tiktok_scheduled,6b3801b07dc5efb273684446,2027-01-07T04:00:00.000Z,,,,
+2027-01-01T19:42:40+00:00,live,2027-01-06,B,n10-open-every-day,,,revoice_replaced,6b34dee0f4fbbd13cc41dcbd,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:41+00:00,live,2027-01-06,B,n10-open-every-day,carousel,smart_tip,scheduled,6b3801b1392b2fb2d3dfec25,2027-01-07T00:00:00.000Z,,Missed the market? Open every day:,755596cfbca0dc5c,
+2027-01-01T19:42:41+00:00,live,2027-01-06,B,n10-open-every-day,,,tiktok_scheduled,6b3801b14ded4d9c911eb86e,2027-01-07T00:00:00.000Z,,,,
+2027-01-01T19:42:42+00:00,live,2027-01-06,V1,y14-farm-store-elgin,reel,smart_tip,scheduled,6b3801b24ded4d9c911eb870,2027-01-06T14:00:00.000Z,,Baked goods. At the farm.,dbef6b5a231ba4ff,
+2027-01-01T19:42:43+00:00,live,2027-01-06,V1,y14-farm-store-elgin,,,tiktok_scheduled,6b3801b257624d7ef7ed1130,2027-01-06T14:00:00.000Z,,,,
+2027-01-01T19:42:43+00:00,live,2027-01-06,V2,y15-blue-corn,reel,smart_tip,scheduled,6b3801b3bb0f54f22d9cc643,2027-01-06T21:00:00.000Z,,Real corn. Real colors.,86e76e19fdcbe1e5,
+2027-01-01T19:42:44+00:00,live,2027-01-06,V2,y15-blue-corn,,,tiktok_scheduled,6b3801b357624d7ef7ed1133,2027-01-06T21:00:00.000Z,,,,
+2027-01-01T19:42:44+00:00,live,2027-01-06,S1,story-reel:n09-gym-fridge,story,,scheduled,6b3801b44ded4d9c911eb87f,,,,,
+2027-01-01T19:42:45+00:00,live,2027-01-06,S2,story-teaser:n10-open-every-day,story,,scheduled,6b3801b557624d7ef7ed1139,,,,,
+2027-01-01T19:42:46+00:00,live,2027-01-06,S3,story-new:n10-open-every-day,story,,scheduled,6b3801b65491fab350521f28,,,,,
+2027-01-01T19:42:47+00:00,live,2027-01-07,A,n11-since-1841,,,revoice_replaced,6b36319b6fcef7f14c7a4d30,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:48+00:00,live,2027-01-07,A,n11-since-1841,reel,smart_tip,scheduled,6b3801b75491fab350521f2a,2027-01-07T15:00:00.000Z,,An Austin farm since 1841,ed8e5889311d2112,
+2027-01-01T19:42:48+00:00,live,2027-01-07,A,n11-since-1841,,,tiktok_scheduled,6b3801b8392b2fb2d3dfee12,2027-01-07T19:00:00.000Z,,,,
+2027-01-01T19:42:49+00:00,live,2027-01-07,B,n12-market-every-day,,,revoice_replaced,6b36319c1ce30ac4b76a60ab,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:49+00:00,live,2027-01-07,B,n12-market-every-day,carousel,smart_tip,scheduled,6b3801b95871fb99d59804c9,2027-01-07T19:00:00.000Z,,A farmers market 5 days a week,27e0467d80110176,
+2027-01-01T19:42:50+00:00,live,2027-01-07,B,n12-market-every-day,,,tiktok_scheduled,6b3801b957624d7ef7ed1142,2027-01-08T04:00:00.000Z,,,,
+2027-01-01T19:42:50+00:00,live,2027-01-07,V1,y11-school-lot-market,reel,smart_tip,scheduled,6b3801ba4ded4d9c911ebb0a,2027-01-07T23:00:00.000Z,,There's a market in a school parking lot,190fa45b836d8e59,
+2027-01-01T19:42:51+00:00,live,2027-01-07,V1,y11-school-lot-market,,,tiktok_scheduled,6b3801bb5871fb99d59804cd,2027-01-07T23:00:00.000Z,,,,
+2027-01-01T19:42:51+00:00,live,2027-01-07,V2,y10-three-hours,reel,smart_tip,scheduled,6b3801bb7dc5efb273684995,2027-01-08T02:00:00.000Z,,Open 3 hours a week,4d58d18ffef83dc9,
+2027-01-01T19:42:51+00:00,live,2027-01-07,V2,y10-three-hours,,,tiktok_scheduled,6b3801bbbb0f54f22d9cc66d,2027-01-08T02:00:00.000Z,,,,
+2027-01-01T19:42:52+00:00,live,2027-01-07,S1,story-reel:n11-since-1841,story,,scheduled,6b3801bc5871fb99d59804d1,,,,,
+2027-01-01T19:42:53+00:00,live,2027-01-07,S2,story-teaser:n12-market-every-day,story,,scheduled,6b3801bd5491fab350522072,,,,,
+2027-01-01T19:42:54+00:00,live,2027-01-07,S3,story-new:n12-market-every-day,story,,scheduled,6b3801be57624d7ef7ed1525,,,,,
+2027-01-01T19:42:55+00:00,live,2027-01-08,A,n13-mushroom-city,,,revoice_replaced,6b3782b05871fb99d55b03f3,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:56+00:00,live,2027-01-08,A,n13-mushroom-city,reel,smart_tip,scheduled,6b3801c04ded4d9c911ebb41,2027-01-08T12:00:00.000Z,,"1,000 lb of mushrooms a week",969bc5922e20c26d,
+2027-01-01T19:42:56+00:00,live,2027-01-08,A,n13-mushroom-city,,,tiktok_scheduled,6b3801c04ded4d9c911ebb42,2027-01-09T00:00:00.000Z,,,,
+2027-01-01T19:42:57+00:00,live,2027-01-08,B,n14-meet-five-farms,,,revoice_replaced,6b3782b14ded4d9c91e2a1a9,,,,,old-voice post removed; new render queued next
+2027-01-01T19:42:58+00:00,live,2027-01-08,B,n14-meet-five-farms,carousel,smart_tip,scheduled,6b3801c257624d7ef7ed16ca,2027-01-09T03:00:00.000Z,,Meet 5 farms at your Austin market,7df771fc0812c28b,
+2027-01-01T19:42:58+00:00,live,2027-01-08,B,n14-meet-five-farms,,,tiktok_scheduled,6b3801c27dc5efb273684e69,2027-01-09T03:00:00.000Z,,,,
+2027-01-01T19:42:58+00:00,live,2027-01-08,W,wknd-2027-01-09,,,skip_duplicate,6b3782b3bb0f54f22d5e6462,,,,,already in Buffer
+2027-01-01T19:42:59+00:00,live,2027-01-08,V1,y07-150-miles,reel,smart_tip,scheduled,6b3801c385d68a419c610d25,2027-01-08T18:00:00.000Z,,150 miles. That's the limit.,1e9b447237043cce,
+2027-01-01T19:42:59+00:00,live,2027-01-08,V1,y07-150-miles,,,tiktok_scheduled,6b3801c3392b2fb2d3dff32b,2027-01-08T18:00:00.000Z,,,,
+2027-01-01T19:43:00+00:00,live,2027-01-08,V2,y13-two-farms-one-shop,reel,smart_tip,scheduled,6b3801c44ded4d9c911ebc1e,2027-01-08T22:00:00.000Z,,Two farms opened their own store,201b4aeba70ad11a,
+2027-01-01T19:43:00+00:00,live,2027-01-08,V2,y13-two-farms-one-shop,,,tiktok_scheduled,6b3801c4bb0f54f22d9cd2fd,2027-01-08T22:00:00.000Z,,,,
+2027-01-01T19:43:01+00:00,live,2027-01-08,S1,story-reel:n13-mushroom-city,story,,scheduled,6b3801c5bb0f54f22d9cd2fe,,,,,
+2027-01-01T19:43:02+00:00,live,2027-01-08,S2,story-teaser:n14-meet-five-farms,story,,scheduled,6b3801c67dc5efb273684f34,,,,,

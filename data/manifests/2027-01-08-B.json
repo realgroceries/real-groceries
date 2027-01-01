@@ -2,186 +2,190 @@
  "key": "2027-01-08:B",
  "date": "2027-01-08",
  "slot": "B",
- "post_id": "v19-wtf-terms",
+ "post_id": "n14-meet-five-farms",
  "format": "carousel",
- "series": "better_swaps",
- "topic": "wtf is it: five confusing grocery label terms, one per slide, with the federal definition",
+ "series": "smart_tip",
+ "topic": "Five farms behind the tables at Austin markets",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "question",
-  "say": "wtf do these labels mean?",
-  "screen": "wtf do these labels mean?"
+  "style": "local",
+  "say": "Meet 5 farms at your Austin market",
+  "screen": "Meet 5 farms at your Austin market"
  },
  "hook_options": [
   {
-   "style": "question",
-   "say": "wtf do these labels mean?",
-   "screen": "wtf do these labels mean?"
+   "style": "local",
+   "say": "Meet 5 farms at your Austin market",
+   "screen": "Meet 5 farms at your Austin market"
   },
   {
    "style": "number",
-   "say": "5 grocery labels, decoded",
-   "screen": "5 grocery labels, decoded"
+   "say": "From half an acre to 80",
+   "screen": "From half an acre to 80"
   },
   {
-   "style": "myth",
-   "say": "Most label words don't mean what you think",
-   "screen": "Most label words don't mean what you think"
+   "style": "question",
+   "say": "Who grows your food?",
+   "screen": "Who grows your food?"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFive label words people pay extra for, and what they mean.\n\n5 labels worth knowing:\n\u2022 Sell-by: tells the store how long to display the product; it isn't a safety date (FSIS).\n\u2022 Pasture-raised: no federal rule sets how much pasture; a third-party certifier sets one (FSIS, 2024).\n\u2022 Natural: on meat and poultry, no artificial ingredients or added color and minimally processed (FSIS).\n\u2022 Unit price: the price per ounce or pound, for comparing sizes and brands (NIST Handbook 130).\n\u2022 Product of USA: on meat, poultry and eggs, born, raised, slaughtered and processed in the US since Jan 1, 2026 (FSIS).\n\nPhotos are stock photos.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFive farms that sell at Texas Farmers' Market: Emadi Acres (half an acre in Lockhart), Munkebo (80 acres in Manor), Bernhardt's (zero-waste in Elgin), Belle Vie (ducks and sausage in Thrall) and Smith & Smith (heritage pigs in Burlington).\n\nSay hi to them this weekend.\n\nFeaturing @munkebofarm @smithandsmithfarms08 @texasfarmersmarket\n\nWho's your favorite vendor?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Sources: FSIS Food Product Dating; FSIS Federal Register notice Sept 10, 2024; FSIS meat and poultry labeling terms; NIST Handbook 130 (2026) unit pricing; FSIS final rule Mar 18, 2024.",
- "cta": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup.",
+ "first_comment": "Source: Texas Farmers' Market vendor pages, checked Jan 1, 2027.",
+ "cta": "Who's your favorite vendor?",
  "beats": null,
  "slides": [
   {
-   "type": "photo_title",
-   "style": "wtf",
+   "type": "bold_cover",
    "title": "",
-   "sub": "5 labels, decoded",
-   "photo_query": "grocery aisle"
+   "sub": "One runs on half an acre. One runs on 80.",
+   "photos": [
+    "carrots",
+    "raw-bacon"
+   ]
   },
   {
-   "type": "photo_title",
-   "style": "wtf",
-   "title": "wtf is sell-by?",
-   "photo_query": "milk carton",
-   "sub": "A date for the store's display, not a safety date.",
-   "source": "USDA FSIS, Food Product Dating"
+   "type": "bold_item",
+   "bg": "butter",
+   "photo": "turnips",
+   "kicker": "LOCKHART",
+   "title": "Emadi Acres",
+   "tag": "1/2 ACRE",
+   "lines": [
+    "One farmer, half an acre, high tunnels for winter."
+   ]
   },
   {
-   "type": "photo_title",
-   "style": "wtf",
-   "title": "wtf is pasture-raised?",
-   "photo_query": "hens farm",
-   "sub": "No federal rule sets how much pasture. Look for a certifier.",
-   "source": "FSIS notice, Sept 10, 2024"
+   "type": "bold_item",
+   "bg": "tomato",
+   "photo": "raw-steak",
+   "kicker": "MANOR",
+   "title": "Munkebo Farm",
+   "tag": "80 ACRES",
+   "lines": [
+    "Cattle and pigs on pasture, plus heirloom fruit and vegetables."
+   ]
   },
   {
-   "type": "photo_title",
-   "style": "wtf",
-   "title": "wtf is \"natural\"?",
-   "photo_query": "raw meat",
-   "sub": "On meat and poultry: no artificial ingredients or added color, minimally processed.",
-   "source": "USDA FSIS labeling terms"
+   "type": "bold_item",
+   "bg": "sky",
+   "photo": "beets",
+   "kicker": "ELGIN",
+   "title": "Bernhardt's Farm",
+   "lines": [
+    "Calls itself zero-waste. Extra vegetables become pickles, jam and kimchi."
+   ]
   },
   {
-   "type": "photo_title",
-   "style": "wtf",
-   "title": "wtf is unit price?",
-   "photo_query": "supermarket shelf",
-   "sub": "Price per ounce or pound, so you can compare sizes and brands.",
-   "source": "NIST Handbook 130 (2026)"
+   "type": "bold_item",
+   "bg": "forest",
+   "photo": "sausage-links",
+   "kicker": "THRALL",
+   "title": "Belle Vie Farm",
+   "lines": [
+    "Ducks, chickens and pigs, and a kitchen that makes sausage and p\u00e2t\u00e9s."
+   ]
   },
   {
-   "type": "photo_title",
-   "style": "wtf",
-   "title": "wtf is Product of USA?",
-   "photo_query": "beef",
-   "sub": "On meat, poultry and eggs: born, raised, slaughtered and processed in the US.",
-   "source": "FSIS final rule, in force Jan 1, 2026"
-  },
-  {
-   "type": "cta",
-   "title": "Which label should we decode next?",
-   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
+   "type": "bold_item",
+   "bg": "orange",
+   "photo": "pork-chop",
+   "kicker": "BURLINGTON",
+   "title": "Smith & Smith Farms",
+   "lines": [
+    "Heritage pigs, plus cows, chickens and lambs."
+   ]
   }
  ],
  "sources": [
   {
-   "id": "sellby",
-   "text": "Sell-by is not a safety date",
-   "type": "definition",
+   "id": "farms",
+   "text": "Farm descriptions from the market's vendor pages",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS Food Product Dating: except infant formula, dating not required by federal rules; Best if Used By = best flavor or quality, not a purchase or safety date; Sell-By tells the store how long to display for inventory, not a safety date; Use-By = last date for peak quality, not a safety date except infant formula; product should be safe if handled properly until spoilage is evident; store eggs in the coldest part of the refrigerator, not in the door"
-    }
-   ]
-  },
-  {
-   "id": "pasture",
-   "text": "No federal pasture-raised standard",
-   "type": "definition",
-   "sources": [
+     "url": "https://texasfarmersmarket.org/mueller-market-vendors/emadi-acres-farm",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Run solely by Derek Emadi, half an acre in Lockhart, high tunnels"
+    },
     {
-     "url": "https://govinfo.gov/content/pkg/FR-2024-09-10/pdf/2024-19696.pdf",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS 2024 notice: will not codify animal-raising claim definitions; no fixed free-range/pasture rule"
-    }
-   ]
-  },
-  {
-   "id": "natural",
-   "text": "FSIS natural definition",
-   "type": "definition",
-   "sources": [
+     "url": "https://texasfarmersmarket.org/bell-vendors/munkebo-farm",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "80-acre farm in Manor, pastured cattle and pigs, heirloom produce"
+    },
     {
-     "url": "https://www.fsis.usda.gov/es/node/3311",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "FSIS labeling terms: natural = no artificial ingredient or added color, minimally processed"
-    }
-   ]
-  },
-  {
-   "id": "unit",
-   "text": "Unit price definition",
-   "type": "definition",
-   "sources": [
+     "url": "https://texasfarmersmarket.org/mueller-market-vendors/bernhardts-farm",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Elgin, zero-waste, pickles, jam, kimchi"
+    },
     {
-     "url": "https://www.nist.gov/document/2026-hb-130-section-iv-c",
-     "checked": "2026-12-02",
-     "kind": "standard",
-     "evidence": "NIST Handbook 130 (2026) uniform unit pricing: unit price per standard measure to compare sizes/brands; applies where stores provide unit pricing"
-    }
-   ]
-  },
-  {
-   "id": "pusa",
-   "text": "Product of USA rule",
-   "type": "definition",
-   "sources": [
+     "url": "https://texasfarmersmarket.org/bell-vendors/belle-vie-farm",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Thrall, ducks, chickens, turkeys, pigs; sausages and pates"
+    },
     {
-     "url": "https://www.govinfo.gov/content/pkg/FR-2024-03-18/html/2024-05479.htm",
-     "checked": "2026-12-03",
-     "kind": "standard",
-     "evidence": "FSIS final rule, Mar 18, 2024: 'Product of USA' and 'Made in the USA' on meat, poultry and egg products only if born, raised, slaughtered and processed in the US; compliance date Jan 1, 2026"
+     "url": "https://texasfarmersmarket.org/bell-vendors/smith-and-smith-farms",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Burlington, heritage pigs, cows, chickens, turkeys, lambs"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-05.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-06.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-07.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-06.jpg"
  ],
  "due_at_utc": "2027-01-09T03:00:00.000Z",
- "content_hash": "377eedcf1091b855",
+ "content_hash": "7df771fc0812c28b",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-05.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-06.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/v19-wtf-terms-07.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/B/n14-meet-five-farms-06.jpg"
   ]
  },
+ "mentions": [
+  "munkebofarm",
+  "smithandsmithfarms08",
+  "texasfarmersmarket"
+ ],
+ "user_tags": [
+  [],
+  [],
+  [
+   {
+    "handle": "munkebofarm",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [],
+  [],
+  [
+   {
+    "handle": "smithandsmithfarms08",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ]
+ ],
  "tiktok_video": "tiktok-video.mp4"
 }

@@ -2,189 +2,244 @@
  "key": "2027-01-07:B",
  "date": "2027-01-07",
  "slot": "B",
- "post_id": "v38-staples-up-down",
+ "post_id": "n12-market-every-day",
  "format": "carousel",
  "series": "smart_tip",
- "topic": "Up or down since last December: tomatoes, potatoes, rice, beef, cheddar, bananas, dried beans, eggs (BLS)",
+ "topic": "An Austin-area farmers market for most days of the week",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
   "style": "number",
-  "say": "Tomatoes up 38%. Eggs down 15%.",
-  "screen": "Tomatoes +38%, eggs -15%"
+  "say": "A farmers market for 5 days of the week",
+  "screen": "A farmers market 5 days a week"
  },
  "hook_options": [
   {
    "style": "number",
-   "say": "Tomatoes up 38%. Eggs down 15%.",
-   "screen": "Tomatoes +38%, eggs -15%"
+   "say": "A farmers market for 5 days of the week",
+   "screen": "A farmers market 5 days a week"
   },
   {
    "style": "question",
-   "say": "What went up at the grocery store this year?",
-   "screen": "What went up this year?"
+   "say": "What day do you shop?",
+   "screen": "What day do you shop?"
   },
   {
-   "style": "myth",
-   "say": "Cheddar didn't move at all this year.",
-   "screen": "Cheddar didn't move"
+   "style": "local",
+   "say": "Austin markets by day",
+   "screen": "Austin markets by day"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices from the Bureau of Labor Statistics, December 2025 vs November 2026:\n\nUp: tomatoes +38%, potatoes +13%, white rice +4%, ground beef +1%\nFlat or down: cheddar 0%, bananas -2%, dried beans -4%, eggs -15%\n\nNational averages, not Austin shelf prices.\n\nSave this for your next grocery list.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFarmers markets around Austin by day, Tuesday through Sunday. Monday and Friday are the gaps.\n\nHours from each market's own page. Bad weather can change them.\n\nFeaturing @sfcfarmersmarket @richardson_farms\n\nSaturday people or Sunday people?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Source: BLS average price data via FRED, read Dec 27, 2026.",
- "cta": "Save this for your next grocery list.",
+ "first_comment": "Sources: each market's own site, checked Dec 30, 2026 to Jan 1, 2027. Wolf Ranch hours from Richardson Farms.",
+ "cta": "Saturday people or Sunday people?",
  "beats": null,
  "slides": [
   {
-   "type": "gen_photo",
-   "photo": "oats-rice-carrots-spread",
-   "sub": "Up or down since last December?"
+   "type": "bold_cover",
+   "title": "",
+   "sub": "Austin area, by day. Save this one.",
+   "photos": [
+    "veg-crate"
+   ]
   },
   {
-   "type": "text",
-   "title": "Went up",
-   "body": "Tomatoes +38% ($1.84 to $2.53/lb)\nPotatoes +13% ($0.85 to $0.96/lb)\nRice +4% ($1.08 to $1.12/lb)\nGround beef +1% ($6.69 to $6.76/lb)",
-   "source": "BLS average prices, Dec 2025 vs Nov 2026"
+   "type": "bold_rows",
+   "bg": "lilac",
+   "title": "Midweek",
+   "photo": "honeydew",
+   "rows": [
+    [
+     "Tue",
+     "Sun City, Georgetown, 9 to noon"
+    ],
+    [
+     "Wed",
+     "Dripping Springs, 3 to 6"
+    ],
+    [
+     "Wed",
+     "Lakeway Nights, 4 to 8"
+    ],
+    [
+     "Thu",
+     "Steiner Ranch, 4 to 7"
+    ]
+   ]
   },
   {
-   "type": "text",
-   "title": "Flat or down",
-   "body": "Cheddar 0% ($5.79 to $5.78/lb)\nBananas -2% ($0.66 to $0.65/lb)\nDried beans -4% ($1.69 to $1.62/lb)\nEggs -15% ($2.71 to $2.30/dozen)",
-   "source": "BLS average prices, Dec 2025 vs Nov 2026"
+   "type": "bold_rows",
+   "bg": "orange",
+   "title": "Saturday",
+   "rows": [
+    [
+     "9 to 1",
+     "SFC at Toney Burger"
+    ],
+    [
+     "9 to 1",
+     "Barton Creek Square"
+    ],
+    [
+     "9 to 1",
+     "Bell, Cedar Park"
+    ],
+    [
+     "8:30 to 1",
+     "Wolf Ranch, Georgetown"
+    ],
+    [
+     "10 to 2",
+     "Round Rock"
+    ]
+   ]
   },
   {
-   "type": "cta",
-   "title": "What should we track next?",
-   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
+   "type": "bold_rows",
+   "bg": "sky",
+   "title": "Sunday",
+   "rows": [
+    [
+     "10 to 2",
+     "Mueller"
+    ],
+    [
+     "10 to 2",
+     "Lone Star, Springdale"
+    ],
+    [
+     "10 to 2",
+     "Bee Cave, Galleria"
+    ],
+    [
+     "10 to 2",
+     "Buda City Park"
+    ],
+    [
+     "11 to 3",
+     "Hutto, at the Lowe's (new)"
+    ]
+   ]
   }
  ],
  "sources": [
   {
-   "id": "tomatoes",
-   "text": "Tomatoes $1.840 to $2.532/lb",
+   "id": "hours",
+   "text": "Market hours by day",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
-    }
-   ]
-  },
-  {
-   "id": "potatoes",
-   "text": "Potatoes $0.847 to $0.957/lb",
-   "type": "general",
-   "sources": [
+     "url": "https://sustainablefoodcenter.org/farmers-market",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd; downtown market merged in Dec 5 2026; SNAP matched $1 for $1 up to $30"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000712112.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, potatoes, white, per lb, US city average (read 2026-12-27): Dec 2025 0.847; Nov 2026 0.957"
-    }
-   ]
-  },
-  {
-   "id": "rice",
-   "text": "Rice $1.076 to $1.115/lb",
-   "type": "general",
-   "sources": [
+     "url": "https://texasfarmersmarket.org/bell/",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park; the market that used to be at Lakeline"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000701312.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, rice, white, long grain, uncooked, per lb, US city average (read 2026-12-27): Dec 2025 1.076; Nov 2026 1.115"
-    }
-   ]
-  },
-  {
-   "id": "beef",
-   "text": "Ground beef $6.687 to $6.761/lb",
-   "type": "general",
-   "sources": [
+     "url": "https://texasfarmersmarket.org/mueller",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Sundays 10am-2pm, 2006 Philomena St, year-round; 120+ vendors; producers from within 150 miles"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, ground beef, 100% beef, per lb, US city average (read 2026-12-27): Dec 2025 6.687; Nov 2026 6.761"
-    }
-   ]
-  },
-  {
-   "id": "cheddar",
-   "text": "Cheddar $5.789 to $5.783/lb",
-   "type": "general",
-   "sources": [
+     "url": "https://lonestarfarmersmarket.com",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Steiner Ranch Thursdays 4-7pm, 2900 N Quinlan Park Rd; Springdale General Sundays 10am-2pm"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000710212.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, cheddar cheese, natural, per lb, US city average (read 2026-12-27): Dec 2025 5.789; Nov 2026 5.783"
-    }
-   ]
-  },
-  {
-   "id": "bananas",
-   "text": "Bananas $0.656 to $0.645/lb",
-   "type": "general",
-   "sources": [
+     "url": "https://lakewaynightsmarket.org",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Wednesdays 4-8pm, 2300 Lohmans Spur Rd"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000711211.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, bananas, per lb, US city average (read 2026-12-27): Dec 2025 0.656; Nov 2026 0.645"
-    }
-   ]
-  },
-  {
-   "id": "beans",
-   "text": "Dried beans $1.689 to $1.615/lb",
-   "type": "general",
-   "sources": [
+     "url": "https://www.drippingspringstx.gov/farmersmarket",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Wednesdays 3-6pm, 1042 Event Center Dr, year-round"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000714233.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec 2025 1.689; Nov 2026 1.615"
-    }
-   ]
-  },
-  {
-   "id": "eggs",
-   "text": "Eggs $2.712 to $2.301",
-   "type": "general",
-   "sources": [
+     "url": "https://farmergeorge.market",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Hutto Farmers Market, Lowe's, 201 Ed Schmidt Blvd, every Sunday 11am-3pm, grand opening Jan 3 2027; Round Rock Saturdays 10am-2pm, 2111 N I-35; South Austin last Sundays from Jan 31; Shoal Creek Lowe's first Sundays from Feb 7; RR 620 N Lowe's second Sundays from Feb 14; all 11am-3pm"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-27): Dec 2025 2.712; Nov 2026 2.301"
+     "url": "https://www.richardsonfarms.com/order-form",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Order by Friday noon for Saturday pickup at Barton Creek or Wolf Ranch market"
+    },
+    {
+     "url": "https://bartoncreekfarmersmarket.org",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Saturdays 9-1"
+    },
+    {
+     "url": "https://wilcofarmersmarket.com",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Sun City Tuesdays 9-noon"
+    },
+    {
+     "url": "https://www.pennyvproductions.com/",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Bee Cave Sundays 10-2"
+    },
+    {
+     "url": "https://budafulfarmersmarket.com",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Buda Sundays 10-2"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-04.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-04.jpg"
  ],
  "due_at_utc": "2027-01-07T19:00:00.000Z",
- "content_hash": "a7e1a884b9994c3e",
+ "content_hash": "27e0467d80110176",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/v38-staples-up-down-04.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/B/n12-market-every-day-04.jpg"
   ]
  },
+ "mentions": [
+  "sfcfarmersmarket",
+  "richardson_farms"
+ ],
+ "user_tags": [
+  [],
+  [],
+  [
+   {
+    "handle": "sfcfarmersmarket",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  []
+ ],
  "tiktok_video": "tiktok-video.mp4"
 }

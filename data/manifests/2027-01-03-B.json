@@ -2,120 +2,212 @@
  "key": "2027-01-03:B",
  "date": "2027-01-03",
  "slot": "B",
- "post_id": "v31-date-labels-myths",
+ "post_id": "n04-your-market-moved",
  "format": "carousel",
- "series": "label_breakdown",
- "topic": "Myth or fact: the dates on your food (USDA FSIS food product dating)",
+ "series": "smart_tip",
+ "topic": "Austin farmers markets that moved, switched days or just opened",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "say": "Past the date doesn't mean toss it.",
-  "screen": "Past the date \u2260 toss it"
+  "style": "warning",
+  "say": "Your farmers market may have moved",
+  "screen": "Your farmers market may have moved"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "say": "Past the date doesn't mean toss it.",
-   "screen": "Past the date \u2260 toss it"
+   "style": "warning",
+   "say": "Your farmers market may have moved",
+   "screen": "Your farmers market may have moved"
   },
   {
    "style": "number",
-   "say": "4 dates on your food, 1 about safety.",
-   "screen": "4 dates, 1 about safety"
+   "say": "5 Austin market changes to know",
+   "screen": "5 Austin market changes"
   },
   {
    "style": "question",
-   "say": "Do you toss food on the date?",
-   "screen": "Toss food on the date?"
+   "say": "Is your market still there?",
+   "screen": "Is your market still there?"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA FSIS on the dates on your food:\n\nSell-by: for the store's display, not a safety date.\nBest if used by: flavor or quality, not a safety date.\nFederal law requires dates only on infant formula.\n\nPast the date, food should still be safe if handled properly until spoilage shows. Infant formula is the exception: don't use it after its use-by date.\n\nTRUE or FALSE? Comment your answer before you swipe.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFive market changes around Austin. Downtown merged into Toney Burger (Saturdays 9 to 1). Texas Farmers' Market left Lakeline for Bell Blvd in Cedar Park. The Domain runs Sundays noon to 4. Zilker Elementary hosts one every second Sunday. Hutto gets a new Sunday market at the Lowe's.\n\nSave this before your next market run.\n\nFeaturing @texasfarmersmarket\n\nWhich market do you go to?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Source: USDA FSIS, Food Product Dating, read Dec 20, 2026.",
- "cta": "TRUE or FALSE? Comment your answer before you swipe.\nComment GUIDE and we'll reply with our free Austin grocery guide. No signup.",
+ "first_comment": "Sources: each market's own site, checked Dec 30, 2026 to Jan 1, 2027.",
+ "cta": "Which market do you go to?",
  "beats": null,
  "slides": [
   {
-   "type": "gen_photo",
-   "photo": "eggs-bacon-grits-plate",
-   "sub": "Myth or fact: the dates on your food"
+   "type": "bold_cover",
+   "title": "",
+   "sub": "5 changes around Austin. Check before you drive.",
+   "photos": [
+    "farm-stand"
+   ]
   },
   {
-   "type": "myth_fact",
-   "myth": "Past the sell-by date means toss it",
-   "fact": "Sell-by tells the store how long to display it. It isn't a safety date.",
-   "myth_query": "grocery store aisle",
-   "fact_query": "refrigerator food",
-   "source": "USDA FSIS, Food Product Dating"
+   "type": "bold_item",
+   "bg": "tomato",
+   "photo": "veg-crate",
+   "kicker": "MERGED",
+   "title": "Downtown market",
+   "lines": [
+    "Joined the Toney Burger market on Dec 5.",
+    "Saturdays 9 to 1, 3200 Jones Rd."
+   ]
   },
   {
-   "type": "myth_fact",
-   "myth": "Best if used by is a safety deadline",
-   "fact": "It's about flavor or quality. Not a purchase or safety date.",
-   "myth_query": "food label date",
-   "fact_query": "kitchen pantry",
-   "source": "USDA FSIS, Food Product Dating"
+   "type": "bold_item",
+   "bg": "forest",
+   "photo": "carrots",
+   "kicker": "MOVED",
+   "title": "Lakeline to Bell",
+   "lines": [
+    "Texas Farmers' Market is now in Cedar Park.",
+    "Saturdays 9 to 1, 200 S Bell Blvd."
+   ]
   },
   {
-   "type": "myth_fact",
-   "myth": "Federal law requires dates on food",
-   "fact": "Only infant formula. Other product dating isn't federally required.",
-   "myth_query": "grocery shopping",
-   "fact_query": "baby bottle",
-   "source": "USDA FSIS, Food Product Dating"
+   "type": "bold_item",
+   "bg": "sky",
+   "photo": "orange",
+   "kicker": "NEW DAY",
+   "title": "The Domain",
+   "lines": [
+    "Sundays noon to 4. It used to be Saturdays.",
+    "One vendor lists another move mid-January, so check first."
+   ]
   },
   {
-   "type": "text",
-   "title": "Past the date?",
-   "body": "FSIS: it should still be safe if handled properly until spoilage shows. Don't use infant formula after its use-by date.",
-   "source": "USDA FSIS, Food Product Dating"
+   "type": "bold_item",
+   "bg": "pink",
+   "photo": "herbs",
+   "kicker": "NEW",
+   "title": "Zilker Elementary",
+   "lines": [
+    "Second Sunday of the month, 10 to 2.",
+    "Next one: Jan 10, 1900 Bluebonnet Ln."
+   ]
   },
   {
-   "type": "cta",
-   "title": "Which one surprised you?",
-   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
+   "type": "bold_item",
+   "bg": "lilac",
+   "photo": "cabbage",
+   "kicker": "OPENS JAN 3",
+   "title": "Hutto, at the Lowe's",
+   "lines": [
+    "Every Sunday 11 to 3.",
+    "201 Ed Schmidt Blvd."
+   ]
   }
  ],
  "sources": [
   {
-   "id": "dating",
-   "text": "Date label meanings and the infant formula exception",
-   "type": "definition",
+   "id": "sfc",
+   "text": "Downtown market merged into Toney Burger Dec 5",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/food-product-dating",
-     "checked": "2026-12-20",
-     "kind": "standard",
-     "evidence": "FSIS Food Product Dating (read 2026-12-20): Best if Used By is about flavor or quality, 'not a purchase or safety date'; Sell-By 'tells the store how long to display the product'; Use-By is the last date for peak quality, 'not a safety date except for when used on infant formula'; Freeze-By 'not a purchase or safety date'; 'Except for infant formula, product dating is not required by Federal regulations'; past the date, food 'should still be safe and wholesome if handled properly until the time spoilage is evident'."
+     "url": "https://sustainablefoodcenter.org/farmers-market",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd; downtown market merged in Dec 5 2026; SNAP matched $1 for $1 up to $30"
+    }
+   ]
+  },
+  {
+   "id": "bell",
+   "text": "TFM Lakeline is now at Bell",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://texasfarmersmarket.org/bell/",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park; the market that used to be at Lakeline"
+    }
+   ]
+  },
+  {
+   "id": "domain",
+   "text": "Domain market Sundays 12-4",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://www.domainfarmersmarket.com",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Every Sunday 12-4 PM at the Domain"
+    }
+   ]
+  },
+  {
+   "id": "zilker",
+   "text": "Zilker market 2nd Sundays, next Jan 10",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://zilkermarket.org",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "2nd Sundays 10am-2pm, 1900 Bluebonnet Ln; next market Jan 10"
+    }
+   ]
+  },
+  {
+   "id": "hutto",
+   "text": "Hutto market opens Jan 3, Sundays 11-3",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://farmergeorge.market",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Hutto Farmers Market, Lowe's, 201 Ed Schmidt Blvd, every Sunday 11am-3pm, grand opening Jan 3 2027; Round Rock Saturdays 10am-2pm, 2111 N I-35; South Austin last Sundays from Jan 31; Shoal Creek Lowe's first Sundays from Feb 7; RR 620 N Lowe's second Sundays from Feb 14; all 11am-3pm"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-05.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-06.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-06.jpg"
  ],
  "due_at_utc": "2027-01-04T03:30:00.000Z",
- "content_hash": "d265a572c1a947e9",
+ "content_hash": "486644cd9826e68e",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-05.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/v31-date-labels-myths-06.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/B/n04-your-market-moved-06.jpg"
   ]
  },
+ "mentions": [
+  "texasfarmersmarket"
+ ],
+ "user_tags": [
+  [],
+  [],
+  [
+   {
+    "handle": "texasfarmersmarket",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ],
+  [],
+  [],
+  []
+ ],
  "tiktok_video": "tiktok-video.mp4"
 }

@@ -2,92 +2,108 @@
  "key": "2027-01-08:V1",
  "date": "2027-01-08",
  "slot": "V1",
- "post_id": "x49-thrifty-vs-liberal",
+ "post_id": "y07-150-miles",
  "format": "reel",
  "series": "smart_tip",
- "topic": "USDA's grocery budgets for two: $146 to $234",
+ "topic": "Mueller market vendors come from within 150 miles",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "USDA's grocery budgets for two: $146 to $234",
-  "say": "USDA's grocery budgets for two: $146 to $234"
+  "style": "local",
+  "screen": "150 miles. That's the limit.",
+  "say": "150 miles. That's the limit."
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "USDA's grocery budgets for two: $146 to $234",
-   "say": "USDA's grocery budgets for two: $146 to $234"
+   "style": "local",
+   "screen": "150 miles. That's the limit.",
+   "say": "150 miles. That's the limit."
   },
   {
-   "style": "myth",
-   "screen": "USDA's grocery budgets for two: $146 to $234",
-   "say": "USDA's grocery budgets for two: $146 to $234"
+   "style": "local",
+   "screen": "150 miles. That's the limit.",
+   "say": "150 miles. That's the limit."
   },
   {
-   "style": "myth",
-   "screen": "USDA's grocery budgets for two: $146 to $234",
-   "say": "USDA's grocery budgets for two: $146 to $234"
+   "style": "local",
+   "screen": "150 miles. That's the limit.",
+   "say": "150 miles. That's the limit."
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA Cost of Food, November 2026, two adults 20 to 50 with the +10% two-person adjustment: thrifty about $146 a week, low-cost $152, moderate $188, liberal $234.\n\nWhich budget are you?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nVendors at the Mueller farmers market have to come from within 150 miles, and they sell what they grow or make. More than 120 of them, Sundays 10 AM to 2 PM.\n\nFeaturing @texasfarmersmarket\n\nWhat do you always buy there?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: USDA Food and Nutrition Service, Cost of Food monthly reports, November 2026, read Dec 27, 2026.",
- "cta": "Which budget are you?",
+ "first_comment": "Source: texasfarmersmarket.org/mueller, checked Jan 1, 2027.",
+ "cta": "What do you always buy there?",
  "beats": [
   {
-   "gen": "three-plates-spread",
-   "small": "USDA thrifty plan, two adults, a week:",
-   "big": "$146",
-   "after": "Low-cost: $152.",
-   "source": "USDA Cost of Food, Nov 2026",
-   "secs": 3.6
+   "kind": "hook",
+   "bg": "lilac",
+   "text": "150 miles. That's the limit.",
+   "photo": "carrots",
+   "secs": 3.0
   },
   {
-   "gen": "three-plates-spread",
-   "small": "Liberal plan, same two adults:",
-   "big": "$234",
-   "after": "Moderate: $188.",
-   "source": "USDA Cost of Food, Nov 2026",
-   "secs": 3.4
+   "kind": "rows",
+   "bg": "butter",
+   "text": "Mueller's rule",
+   "rows": [
+    [
+     "From",
+     "within 150 miles"
+    ],
+    [
+     "Sold by",
+     "whoever made it"
+    ],
+    [
+     "Vendors",
+     "120 and up"
+    ]
+   ],
+   "source": "texasfarmersmarket.org, Jan 1, 2027",
+   "photo": "farm-stand",
+   "secs": 4.4
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "plans",
-   "text": "Couple weekly: thrifty $145.97, low-cost $151.58, moderate $187.66, liberal $234.08; thrifty family of four $237.10",
+   "id": "h",
+   "text": "150-mile, producer-only, 120+ vendors",
    "type": "general",
    "sources": [
     {
-     "url": "https://www.fna.usda.gov/research/cnpp/usda-food-plans/cost-food-monthly-reports",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "USDA Cost of Food, November 2026 (page updated Dec 16, 2026, read 2026-12-27), weekly cost per person, ages 20-50: Thrifty female $58.80, male $73.90; Low-Cost female $64.10, male $73.70; Moderate-Cost female $78.20, male $92.40; Liberal female $99.90, male $112.90. Footnote: costs are for individuals in 4-person households; 2-person households add 10% after summing. Couple with +10%: Thrifty $145.97, Low-Cost $151.58, Moderate $187.66, Liberal $234.08 a week. Thrifty reference family of four: $237.10 a week, $1,027.60 a month."
+     "url": "https://texasfarmersmarket.org/mueller",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Sundays 10am-2pm, 2006 Philomena St, year-round; 120+ vendors; producers from within 150 miles"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V1/x49-thrifty-vs-liberal.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V1/y07-150-miles.mp4"
  ],
  "due_at_utc": "2027-01-08T18:00:00.000Z",
- "content_hash": "98e5f418d51a728f",
+ "content_hash": "1e9b447237043cce",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V1/x49-thrifty-vs-liberal.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V1/y07-150-miles.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-08/V1/cover.jpg",
-  "seconds": 10.0,
+  "seconds": 9.8,
   "music": "bed-02.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
- }
+ },
+ "mentions": [
+  "texasfarmersmarket"
+ ]
 }

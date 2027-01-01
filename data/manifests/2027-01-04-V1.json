@@ -2,71 +2,82 @@
  "key": "2027-01-04:V1",
  "date": "2027-01-04",
  "slot": "V1",
- "post_id": "x46-tomatoes-up-38",
+ "post_id": "y12-new-heb",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Tomatoes went up 38% in a year",
+ "topic": "A new H-E-B is coming to Southeast Austin",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "Tomatoes went up 38% in a year",
-  "say": "Tomatoes went up 38% in a year"
+  "style": "local",
+  "screen": "Southeast Austin is getting an H-E-B",
+  "say": "Southeast Austin is getting an H-E-B"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "Tomatoes went up 38% in a year",
-   "say": "Tomatoes went up 38% in a year"
+   "style": "local",
+   "screen": "Southeast Austin is getting an H-E-B",
+   "say": "Southeast Austin is getting an H-E-B"
   },
   {
-   "style": "myth",
-   "screen": "Tomatoes went up 38% in a year",
-   "say": "Tomatoes went up 38% in a year"
+   "style": "local",
+   "screen": "Southeast Austin is getting an H-E-B",
+   "say": "Southeast Austin is getting an H-E-B"
   },
   {
-   "style": "myth",
-   "screen": "Tomatoes went up 38% in a year",
-   "say": "Tomatoes went up 38% in a year"
+   "style": "local",
+   "screen": "Southeast Austin is getting an H-E-B",
+   "say": "Southeast Austin is getting an H-E-B"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: field-grown tomatoes went from $1.84 a pound (Dec 2025) to $2.53 (Nov 2026).\n\nDid you notice tomatoes?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nH-E-B plans a store of about 115,000 square feet at McKinney Falls Parkway and William Cannon. The company said late 2027, and it hasn't set an opening date.\n\nWhat does your side of town need?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: BLS average price data via FRED (APU0000712311, APU0000708111), read Dec 27, 2026.",
- "cta": "Did you notice tomatoes?",
+ "first_comment": "Sources: Community Impact (Nov 27, 2024) and state filing TABS2026007994, checked Jan 1, 2027.",
+ "cta": "What does your side of town need?",
  "beats": [
   {
-   "photo_query": "grocery shelves",
-   "photo_id": 949913,
-   "small": "Tomatoes per lb, US average, Dec 2025:",
-   "big": "$1.84",
-   "after": "Nov 2026: $2.53.",
-   "source": "BLS average prices",
-   "secs": 3.6
+   "kind": "hook",
+   "bg": "tomato",
+   "text": "Southeast Austin is getting an H-E-B",
+   "size": 124,
+   "photo": "glass-of-milk",
+   "secs": 3.2
   },
   {
-   "photo_query": "grocery shelves",
-   "photo_id": 949913,
-   "small": "That's",
-   "big": "UP 38%",
-   "after": "The biggest jump we track.",
-   "source": "BLS average prices",
-   "secs": 3.2
+   "kind": "map",
+   "bg": "butter",
+   "text": "Here's the corner",
+   "pins": [
+    {
+     "name": "McKinney Falls & Wm Cannon",
+     "lat": 30.1846,
+     "lng": -97.7361,
+     "note": "late 2027"
+    }
+   ],
+   "secs": 3.8,
+   "source": "Community Impact; Spectrum News, Dec 2025"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "tomatoes",
-   "text": "Tomatoes $1.840 to $2.532/lb",
+   "id": "h",
+   "text": "New H-E-B at McKinney Falls and William Cannon, late 2027, 115,285 sq ft",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
-     "checked": "2026-12-27",
+     "url": "https://communityimpact.com/austin/south-central-austin/business/2024/11/27/h-e-b-to-open-new-southeast-austin-store-in-late-2027",
+     "checked": "2027-01-01",
+     "kind": "general",
+     "evidence": "H-E-B to open Southeast Austin store late 2027, McKinney Falls Pkwy and William Cannon"
+    },
+    {
+     "url": "https://www.tdlr.texas.gov/TABS/Search/Project/TABS2026007994",
+     "checked": "2027-01-01",
      "kind": "government_data",
-     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
+     "evidence": "115,285 sq ft filing; completion Oct 20 2027"
     }
    ]
   }
@@ -74,22 +85,22 @@
  "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/x46-tomatoes-up-38.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/y12-new-heb.mp4"
  ],
  "due_at_utc": "2027-01-04T14:00:00.000Z",
- "content_hash": "5da0a7bbb245096c",
+ "content_hash": "cca40141830bec25",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/x46-tomatoes-up-38.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/y12-new-heb.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V1/cover.jpg",
-  "seconds": 9.8,
+  "seconds": 9.4,
   "music": "bed-04.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
  }
 }

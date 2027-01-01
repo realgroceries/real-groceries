@@ -2,71 +2,70 @@
  "key": "2027-01-04:V2",
  "date": "2027-01-04",
  "slot": "V2",
- "post_id": "x47-potatoes-up-13",
+ "post_id": "y06-sugarcane",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Potatoes went up 13%",
+ "topic": "The Austin grocery store that presses sugar cane juice",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "Potatoes went up 13%",
-  "say": "Potatoes went up 13%"
+  "style": "local",
+  "screen": "This grocery store presses sugar cane juice",
+  "say": "This grocery store presses sugar cane juice"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "Potatoes went up 13%",
-   "say": "Potatoes went up 13%"
+   "style": "local",
+   "screen": "This grocery store presses sugar cane juice",
+   "say": "This grocery store presses sugar cane juice"
   },
   {
-   "style": "myth",
-   "screen": "Potatoes went up 13%",
-   "say": "Potatoes went up 13%"
+   "style": "local",
+   "screen": "This grocery store presses sugar cane juice",
+   "say": "This grocery store presses sugar cane juice"
   },
   {
-   "style": "myth",
-   "screen": "Potatoes went up 13%",
-   "say": "Potatoes went up 13%"
+   "style": "local",
+   "screen": "This grocery store presses sugar cane juice",
+   "say": "This grocery store presses sugar cane juice"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBLS average prices: white potatoes went from $0.85 a pound (Dec 2025) to $0.96 (Nov 2026).\n\nPotatoes still your cheap staple?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nDesi Brothers on W William Cannon and W Parmer sells South Asian groceries, with fresh roti and sugar cane juice pressed in the store, per Community Impact (2022).\n\nBest Indian grocery in Austin?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: BLS average price data via FRED (APU0000712112, APU0000714233), read Dec 27, 2026.",
- "cta": "Potatoes still your cheap staple?",
+ "first_comment": "Source: Community Impact, May 27, 2022.",
+ "cta": "Best Indian grocery in Austin?",
  "beats": [
   {
-   "photo_query": "grocery shelves",
-   "photo_id": 949913,
-   "small": "White potatoes per lb, US average, Dec 2025:",
-   "big": "85\u00a2",
-   "after": "Nov 2026: 96\u00a2.",
-   "source": "BLS average prices",
-   "secs": 3.6
+   "kind": "hook",
+   "bg": "forest",
+   "text": "This grocery store presses sugar cane juice",
+   "size": 120,
+   "photo": "sugarcane-juice",
+   "secs": 3.4
   },
   {
-   "photo_query": "grocery shelves",
-   "photo_id": 949913,
-   "small": "That's",
-   "big": "UP 13%",
-   "after": "Still under $1 a pound.",
-   "source": "BLS average prices",
-   "secs": 3.2
+   "kind": "hook",
+   "bg": "orange",
+   "text": "And makes fresh roti",
+   "source": "Community Impact, May 2022",
+   "sub": "Desi Brothers, W William Cannon and W Parmer",
+   "photo": "roti-stack",
+   "secs": 3.4
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "potatoes",
-   "text": "Potatoes $0.847 to $0.957/lb",
+   "id": "h",
+   "text": "Fresh roti and sugar cane juice at two Austin stores",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000712112.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, potatoes, white, per lb, US city average (read 2026-12-27): Dec 2025 0.847; Nov 2026 0.957"
+     "url": "https://communityimpact.com/austin/northwest-austin/2022/05/27/south-asian-grocery-store-cafeteria-has-two-austin-locations",
+     "checked": "2027-01-01",
+     "kind": "general",
+     "evidence": "Community Impact, May 27 2022: Desi Brothers, 3421 W William Cannon and 2506 W Parmer, daily 10am-9pm; fresh roti, sugar cane juice, spices, dals"
     }
    ]
   }
@@ -74,22 +73,22 @@
  "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/x47-potatoes-up-13.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/y06-sugarcane.mp4"
  ],
  "due_at_utc": "2027-01-04T17:30:00.000Z",
- "content_hash": "94e62890d79e9db3",
+ "content_hash": "9b9773f7d0e8835a",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/x47-potatoes-up-13.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/y06-sugarcane.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/V2/cover.jpg",
-  "seconds": 9.8,
+  "seconds": 9.2,
   "music": "bed-02.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
  }
 }

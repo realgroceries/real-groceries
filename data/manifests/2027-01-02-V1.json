@@ -2,94 +2,98 @@
  "key": "2027-01-02:V1",
  "date": "2027-01-02",
  "slot": "V1",
- "post_id": "x26-freezer-quality",
+ "post_id": "y02-hutto-opens",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Freezer times are for quality, not safety",
+ "topic": "A new farmers market opens in Hutto on January 3",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "Freezer times are for quality, not safety",
-  "say": "Freezer times are for quality, not safety"
+  "style": "local",
+  "screen": "New market. Opens Jan 3.",
+  "say": "New market. Opens Jan 3."
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "Freezer times are for quality, not safety",
-   "say": "Freezer times are for quality, not safety"
+   "style": "local",
+   "screen": "New market. Opens Jan 3.",
+   "say": "New market. Opens Jan 3."
   },
   {
-   "style": "myth",
-   "screen": "Freezer times are for quality, not safety",
-   "say": "Freezer times are for quality, not safety"
+   "style": "local",
+   "screen": "New market. Opens Jan 3.",
+   "say": "New market. Opens Jan 3."
   },
   {
-   "style": "myth",
-   "screen": "Freezer times are for quality, not safety",
-   "say": "Freezer times are for quality, not safety"
+   "style": "local",
+   "screen": "New market. Opens Jan 3.",
+   "say": "New market. Opens Jan 3."
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov: food kept at 0\u00b0F stays safe indefinitely; freezer times are for quality. Raw chicken pieces keep 1 to 2 days in the fridge or 9 months frozen.\n\nWhat's the oldest thing in your freezer?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nHutto gets a Sunday farmers market starting January 3: 11 AM to 3 PM at the Lowe's, 201 Ed Schmidt Blvd. Same organizer as the Round Rock market.\n\nHutto people, are you going?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
- "cta": "What's the oldest thing in your freezer?",
+ "first_comment": "Source: farmergeorge.market, checked Jan 1, 2027.",
+ "cta": "Hutto people, are you going?",
  "beats": [
   {
-   "photo_query": "raw ground beef",
-   "photo_id": 6018373,
-   "small": "Food kept at 0\u00b0F?",
-   "big": "SAFE INDEFINITELY",
-   "after": "Freezer times are about quality.",
-   "source": "FoodSafety.gov storage chart",
-   "secs": 3.4
+   "kind": "hook",
+   "bg": "tomato",
+   "text": "New market. Opens Jan 3.",
+   "photo": "cabbage",
+   "secs": 3.0
   },
   {
-   "photo_query": "raw chicken",
-   "photo_id": 7168569,
-   "small": "Raw chicken pieces in the fridge?",
-   "big": "1-2 DAYS",
-   "after": "In the freezer: up to 9 months.",
-   "source": "FoodSafety.gov storage chart",
-   "secs": 3.4
+   "kind": "map",
+   "bg": "cream",
+   "text": "Hutto, at the Lowe's",
+   "pins": [
+    {
+     "name": "201 Ed Schmidt Blvd",
+     "lat": 30.5427,
+     "lng": -97.5632,
+     "note": "Sun 11-3"
+    }
+   ],
+   "secs": 3.8,
+   "source": "farmergeorge.market, Jan 1, 2027"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "store",
-   "text": "Fridge and freezer times",
-   "type": "definition",
+   "id": "h",
+   "text": "Hutto market opens Jan 3, Sundays 11-3",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
-     "checked": "2026-12-05",
-     "kind": "standard",
-     "evidence": "FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in shell 3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2 days / 9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to 2 months; freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely"
+     "url": "https://farmergeorge.market",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Hutto Farmers Market, Lowe's, 201 Ed Schmidt Blvd, every Sunday 11am-3pm, grand opening Jan 3 2027; Round Rock Saturdays 10am-2pm, 2111 N I-35; South Austin last Sundays from Jan 31; Shoal Creek Lowe's first Sundays from Feb 7; RR 620 N Lowe's second Sundays from Feb 14; all 11am-3pm"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V1/x26-freezer-quality.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V1/y02-hutto-opens.mp4"
  ],
  "due_at_utc": "2027-01-02T16:00:00.000Z",
- "content_hash": "2ab5c5ae6d4b671e",
+ "content_hash": "62845ca9621793c3",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V1/x26-freezer-quality.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V1/y02-hutto-opens.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V1/cover.jpg",
-  "seconds": 9.8,
+  "seconds": 9.2,
   "music": "bed-03.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
  }
 }

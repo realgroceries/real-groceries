@@ -2,94 +2,109 @@
  "key": "2027-01-02:V2",
  "date": "2027-01-02",
  "slot": "V2",
- "post_id": "x27-eggs-weeks",
+ "post_id": "y03-january-tomatoes",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Raw eggs keep 3 to 5 weeks",
+ "topic": "Local tomatoes in January, grown in a hothouse",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "Raw eggs keep 3 to 5 weeks",
-  "say": "Raw eggs keep 3 to 5 weeks"
+  "style": "local",
+  "screen": "Local tomatoes. In January.",
+  "say": "Local tomatoes. In January."
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "Raw eggs keep 3 to 5 weeks",
-   "say": "Raw eggs keep 3 to 5 weeks"
+   "style": "local",
+   "screen": "Local tomatoes. In January.",
+   "say": "Local tomatoes. In January."
   },
   {
-   "style": "myth",
-   "screen": "Raw eggs keep 3 to 5 weeks",
-   "say": "Raw eggs keep 3 to 5 weeks"
+   "style": "local",
+   "screen": "Local tomatoes. In January.",
+   "say": "Local tomatoes. In January."
   },
   {
-   "style": "myth",
-   "screen": "Raw eggs keep 3 to 5 weeks",
-   "say": "Raw eggs keep 3 to 5 weeks"
+   "style": "local",
+   "screen": "Local tomatoes. In January.",
+   "say": "Local tomatoes. In January."
   }
  ],
- "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nFoodSafety.gov: raw eggs in the shell keep 3 to 5 weeks in the fridge. Don't freeze them in the shell.\n\nHow fast does a carton go at your house?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nField tomatoes don't start in Texas until April. Vermillion Farms lists hothouse tomatoes for the Mueller market on Sunday, Jan 3, 10 AM to 2 PM.\n\nFeaturing @texasfarmersmarket @munkebofarm\n\nWinter tomatoes: yes or no?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
- "cta": "How fast does a carton go at your house?",
+ "first_comment": "Sources: Texas Farmers' Market list for Jan 3 and Texas A&M availability chart, checked Jan 1, 2027.",
+ "cta": "Winter tomatoes: yes or no?",
  "beats": [
   {
-   "photo_query": "eggs carton",
-   "photo_id": 379406,
-   "small": "Raw eggs in the shell?",
-   "big": "3-5 WEEKS",
-   "after": "In the fridge.",
-   "source": "FoodSafety.gov storage chart",
+   "kind": "hook",
+   "bg": "forest",
+   "text": "Local tomatoes. In January.",
+   "photo": "tomatoes",
    "secs": 3.0
   },
   {
-   "photo_query": "eggs carton",
-   "photo_id": 379406,
-   "small": "In the freezer?",
-   "big": "NOT IN SHELL",
-   "after": "Crack them first.",
-   "source": "FoodSafety.gov storage chart",
-   "secs": 3.0
+   "kind": "hook",
+   "bg": "butter",
+   "text": "The trick: a hothouse",
+   "source": "Texas Farmers' Market list for Jan 3",
+   "sub": "Vermillion Farms lists them for Mueller. Living lettuce too.",
+   "photo": "living-lettuce",
+   "secs": 3.6
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "store",
-   "text": "Fridge and freezer times",
-   "type": "definition",
+   "id": "a",
+   "text": "Vermillion lists hothouse tomatoes for Mueller Jan 3",
+   "type": "availability",
    "sources": [
     {
-     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
-     "checked": "2026-12-05",
+     "url": "https://texasfarmersmarket.org/fresh-at-the-market",
+     "checked": "2027-01-01",
+     "kind": "market_organizer",
+     "evidence": "Lists for Bell (Sat Jan 2) and Mueller (Sun Jan 3): Munkebo Farm black garlic; Growtopia oyster, lion's mane, trumpet, chestnut mushrooms; HiFi Mycology mushrooms; Emadi Acres sunchokes, fresh ginger, citrus; Bernhardt's daikon and watermelon radish; Vermillion living lettuce, hothouse tomatoes"
+    }
+   ]
+  },
+  {
+   "id": "s",
+   "text": "Field tomatoes from April",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://foodsafety.tamu.edu/files/2016/03/English-produce-availability-handout.pdf",
+     "checked": "2027-01-01",
      "kind": "standard",
-     "evidence": "FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in shell 3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2 days / 9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to 2 months; freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely"
+     "evidence": "Texas produce availability. January: beets, broccoli, cabbage, carrots, grapefruit, greens, oranges, spinach, sweet potatoes, turnips. Strawberries from March, tomatoes from April"
     }
    ]
   }
  ],
- "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V2/x27-eggs-weeks.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V2/y03-january-tomatoes.mp4"
  ],
  "due_at_utc": "2027-01-02T20:00:00.000Z",
- "content_hash": "ba02a7bafdb7e299",
+ "content_hash": "09a5874a412ae666",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V2/x27-eggs-weeks.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V2/y03-january-tomatoes.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/V2/cover.jpg",
   "seconds": 9.0,
   "music": "bed-03.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
- }
+ },
+ "mentions": [
+  "texasfarmersmarket",
+  "munkebofarm"
+ ]
 }

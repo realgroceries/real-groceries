@@ -2,131 +2,147 @@
  "key": "2027-01-06:A",
  "date": "2027-01-06",
  "slot": "A",
- "post_id": "v33-tomatoes-up-38",
+ "post_id": "n09-gym-fridge",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Tomatoes went up 38% in a year while eggs fell 15% (BLS averages)",
+ "topic": "The Austin grocery pickup that's inside a gym",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "Eggs got cheaper. Tomatoes went up 38%.",
-  "screen": "Tomatoes: up 38%"
+  "style": "local",
+  "say": "There's a grocery store in Austin inside a jiu-jitsu gym.",
+  "screen": "Austin's grocery store is in a gym"
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "Eggs got cheaper. Tomatoes went up 38%.",
-   "screen": "Tomatoes: up 38%"
+   "style": "local",
+   "say": "There's a grocery store in Austin inside a jiu-jitsu gym.",
+   "screen": "Austin's grocery store is in a gym"
   },
   {
    "style": "question",
-   "say": "What got way more expensive this year?",
-   "screen": "What went up the most?"
+   "say": "Would you buy your steak at a gym?",
+   "screen": "Steak from a gym fridge?"
   },
   {
-   "style": "myth",
-   "say": "Not every price went down with eggs.",
-   "screen": "Not everything got cheaper"
+   "style": "number",
+   "say": "A quarter cow costs $1,250.",
+   "screen": "A quarter cow: $1,250"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUS average prices from the Bureau of Labor Statistics:\n\nField-grown tomatoes: $1.84/lb (Dec 2025) to $2.53/lb (Nov 2026), up 38%\nEggs, grade A large: $2.71 to $2.30 a dozen, down 15%\n\nNational averages, not Austin shelf prices.\n\nWhat did you pay for tomatoes this week, and where?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.\n\nGuerrilla Grocers sells local beef, eggs and produce from fridges inside 10th Planet Austin, a jiu-jitsu gym at 4509 Freidrich Ln. Reserve online, then grab it. Mon to Fri 6 AM to 8 PM, Sat and Sun 9 to 2.\n\nA quarter cow was listed at $1,250 on Jan 1.\n\nFeaturing @guerrillagrocers\n\nWould you buy your steak at a gym?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Source: BLS average price data via FRED (APU0000712311, APU0000708111), read Dec 27, 2026.",
- "cta": "What did you pay for tomatoes this week, and where?",
+ "first_comment": "Source: guerrillagrocers.com, checked Jan 1, 2027.",
+ "cta": "Would you buy your steak at a gym?",
  "beats": [
   {
-   "visual": "bars",
-   "screen": "Tomatoes, a pound",
-   "data": [
-    {
-     "label": "Dec 2025",
-     "value": 1.84
-    },
-    {
-     "label": "Nov 2026",
-     "value": 2.53,
-     "hi": true
-    }
-   ],
-   "source": "BLS average price, tomatoes, field grown, US city average (FRED)",
-   "say": "Tomatoes went up thirty-eight percent. A dollar eighty-four a pound... now two fifty-three."
+   "kind": "hook",
+   "bg": "sky",
+   "text": "These groceries are inside a gym",
+   "photo": "open-fridge",
+   "say": "You can buy local beef in Austin... from a fridge inside a jiu-jitsu gym. I'm not kidding."
   },
   {
-   "visual": "bars",
-   "screen": "Eggs, a dozen",
-   "data": [
-    {
-     "label": "Dec 2025",
-     "value": 2.71
-    },
-    {
-     "label": "Nov 2026",
-     "value": 2.3,
-     "hi": true
-    }
+   "kind": "rows",
+   "bg": "butter",
+   "text": "How it works",
+   "rows": [
+    [
+     "1. Reserve",
+     "on their site"
+    ],
+    [
+     "2. Walk in",
+     "Freidrich Ln, South Austin"
+    ],
+    [
+     "3. Grab it",
+     "from the fridge"
+    ]
    ],
-   "source": "BLS average price, eggs, grade A large, US city average (FRED)",
-   "say": "Eggs went the other way. Down fifteen."
+   "photo": "eggs-carton",
+   "say": "It's called Guerrilla Grocers. You reserve online, walk in, and grab it from the fridge."
   },
   {
-   "visual": "cta",
-   "screen": "Noticed tomatoes?",
-   "sub": "National averages, BLS",
-   "say": "Did you notice?"
+   "kind": "hook",
+   "bg": "tomato",
+   "text": "A quarter cow",
+   "sub": "Yes, they list one.",
+   "photo": "ribeye-raw",
+   "price": "$1,250",
+   "say": "They even list a quarter cow. Twelve hundred and fifty dollars."
+  },
+  {
+   "kind": "rows",
+   "bg": "forest",
+   "text": "Open 7 days",
+   "photo": "raw-steak",
+   "source": "guerrillagrocers.com, Jan 1, 2027",
+   "rows": [
+    [
+     "Mon-Fri",
+     "6 AM to 8 PM"
+    ],
+    [
+     "Sat-Sun",
+     "9 AM to 2 PM"
+    ]
+   ],
+   "say": "Weekdays it's open at six in the morning. Would you buy your steak at a gym?"
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "tomatoes",
-   "text": "Tomatoes $1.840 to $2.532/lb",
+   "id": "how",
+   "text": "Fridges inside 10th Planet Austin, hours",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
+     "url": "https://guerrillagrocers.com",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Reserve online, pick up from fridges inside 10th Planet Austin, 4509 Freidrich Ln Ste 210; Mon-Fri 6am-8pm, Sat-Sun 9am-2pm; quarter cow $1,250"
     }
    ]
   },
   {
-   "id": "eggs",
-   "text": "Eggs $2.712 to $2.301",
-   "type": "general",
+   "id": "price",
+   "text": "Quarter cow $1,250",
+   "type": "price",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000708111.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, eggs, grade A large, per dozen, US city average (read 2026-12-27): Dec 2025 2.712; Nov 2026 2.301"
+     "url": "https://guerrillagrocers.com",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Reserve online, pick up from fridges inside 10th Planet Austin, 4509 Freidrich Ln Ste 210; Mon-Fri 6am-8pm, Sat-Sun 9am-2pm; quarter cow $1,250"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MEAT to receive our free Austin local meat guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MEAT to receive our free Austin local meat guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/v33-tomatoes-up-38-elOF8ayc-m4.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/n09-gym-fridge.mp4"
  ],
  "due_at_utc": "2027-01-06T18:00:00.000Z",
- "content_hash": "d139989108760585",
+ "content_hash": "56b70ec90899d5e1",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/v33-tomatoes-up-38-elOF8ayc-m4.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/n09-gym-fridge.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/A/cover.jpg",
-  "seconds": 10.6,
-  "thumbnail_offset_ms": 500,
-  "length_ok": false,
+  "seconds": 22.8,
+  "music": "bed-01.mp3",
+  "stock_photos": false,
   "voice_engine": "elevenlabs",
   "voice_id": "OF8aycveTXJGiYWzf5IN",
-  "voice_model": "eleven_v4",
-  "photos": {},
-  "photo_search": true,
-  "music": "bed-01.mp3",
-  "style": "m4"
- }
+  "style": "m4",
+  "format_style": "bold",
+  "photo_search": true
+ },
+ "mentions": [
+  "guerrillagrocers"
+ ]
 }

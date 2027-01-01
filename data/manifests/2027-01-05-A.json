@@ -2,114 +2,132 @@
  "key": "2027-01-05:A",
  "date": "2027-01-05",
  "slot": "A",
- "post_id": "f12-tags-us-average-chili",
+ "post_id": "n07-weeknight-markets",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Price-tag Reel: chili for four at US average prices, November 2026 ($12.36, BLS)",
+ "topic": "Farmers markets near Austin on Wednesday and Thursday afternoons",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "Chili for four at America's average prices: $12.36.",
-  "screen": "Chili for 4: $12.36"
+  "style": "myth",
+  "say": "Farmers markets aren't only a weekend thing.",
+  "screen": "Farmers markets. On a weeknight."
  },
  "hook_options": [
   {
-   "style": "number",
-   "say": "Chili for four at America's average prices: $12.36.",
-   "screen": "Chili for 4: $12.36"
+   "style": "myth",
+   "say": "Farmers markets aren't only a weekend thing.",
+   "screen": "Farmers markets. On a weeknight."
+  },
+  {
+   "style": "local",
+   "say": "Three markets you can hit after work.",
+   "screen": "3 markets after work"
   },
   {
    "style": "question",
-   "say": "What does a pot of chili cost at average US prices?",
-   "screen": "What does chili cost?"
-  },
-  {
-   "style": "myth",
-   "say": "Tomatoes went up 38%. Chili still costs about $3 a bowl.",
-   "screen": "Chili: about $3 a bowl"
+   "say": "Did you know you can go on a Wednesday?",
+   "screen": "A market on a Wednesday?"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\n1 lb ground beef $6.76 + 1 lb dried beans $1.62 + 1 lb tomatoes $2.53 + 4 oz cheddar $1.45 = $12.36 for four, $3.09 a bowl.\n\nBLS US city average prices for November 2026: ground beef $6.76/lb, dried beans $1.62/lb, field-grown tomatoes $2.53/lb, cheddar $5.78/lb. Spices and onions not included. National averages, not Austin shelf prices.\n\nWhat goes in your chili?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nWeeknight farmers markets around Austin:\nWed 3 to 6 PM, Dripping Springs Ranch Park\nWed 4 to 8 PM, Lakeway Nights, 2300 Lohmans Spur\nThu 4 to 7 PM, Lone Star at Steiner Ranch\n\nCheck the market's page if the weather looks bad.\n\nWhich one's closest to you?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": true,
- "first_comment": "Source: BLS average price data via FRED (APU0000703112, APU0000714233, APU0000712311, APU0000710212), read Dec 27, 2026.",
- "cta": "What goes in your chili?",
- "beats": null,
+ "first_comment": "Sources: each market's own site, checked Dec 30, 2026.",
+ "cta": "Which one's closest to you?",
+ "beats": [
+  {
+   "kind": "hook",
+   "bg": "forest",
+   "text": "Farmers markets. On a weeknight.",
+   "photo": "broccoli",
+   "say": "You don't have to get up on Saturday. There are farmers markets around here... on weeknights."
+  },
+  {
+   "kind": "map",
+   "bg": "lilac",
+   "text": "Three to try this week",
+   "pins": [
+    {
+     "name": "Dripping Springs",
+     "lat": 30.2189,
+     "lng": -98.0879,
+     "note": "Wed 3-6 PM"
+    },
+    {
+     "name": "Lakeway",
+     "lat": 30.338,
+     "lng": -97.9716,
+     "note": "Wed 4-8 PM"
+    },
+    {
+     "name": "Steiner Ranch",
+     "lat": 30.3688,
+     "lng": -97.893,
+     "note": "Thu 4-7 PM"
+    }
+   ],
+   "say": "Wednesday, Dripping Springs, three to six. Also Wednesday, Lakeway, four to eight. And Thursday, Steiner Ranch, four to seven."
+  },
+  {
+   "kind": "hook",
+   "bg": "orange",
+   "text": "Who's going?",
+   "sub": "No alarm clock needed.",
+   "photos": [
+    "carrots",
+    "eggs-carton"
+   ],
+   "say": "No alarm clock needed. Which one's closest to you?"
+  }
+ ],
  "slides": null,
  "sources": [
   {
-   "id": "beef",
-   "text": "US average ground beef $6.761/lb, Nov 2026",
+   "id": "hours",
+   "text": "Weekday market days and hours",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, ground beef, 100% beef, per lb, US city average (read 2026-12-27): Dec 2025 6.687; Nov 2026 6.761"
-    }
-   ]
-  },
-  {
-   "id": "beans",
-   "text": "US average dried beans $1.615/lb, Nov 2026",
-   "type": "general",
-   "sources": [
+     "url": "https://www.drippingspringstx.gov/farmersmarket",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Wednesdays 3-6pm, 1042 Event Center Dr, year-round"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000714233.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, beans, dried, any type, per lb, US city average (read 2026-12-27): Dec 2025 1.689; Nov 2026 1.615"
-    }
-   ]
-  },
-  {
-   "id": "tomatoes",
-   "text": "US average tomatoes $2.532/lb, Nov 2026",
-   "type": "general",
-   "sources": [
+     "url": "https://lakewaynightsmarket.org",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Wednesdays 4-8pm, 2300 Lohmans Spur Rd"
+    },
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, tomatoes, field grown, per lb, US city average (read 2026-12-27): Dec 2025 1.840; Sep 2026 1.992; Oct 2026 2.084; Nov 2026 2.532"
-    }
-   ]
-  },
-  {
-   "id": "cheddar",
-   "text": "US average cheddar $5.783/lb, Nov 2026",
-   "type": "general",
-   "sources": [
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000710212.txt",
-     "checked": "2026-12-27",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, cheddar cheese, natural, per lb, US city average (read 2026-12-27): Dec 2025 5.789; Nov 2026 5.783"
+     "url": "https://lonestarfarmersmarket.com",
+     "checked": "2026-12-30",
+     "kind": "market_organizer",
+     "evidence": "Steiner Ranch Thursdays 4-7pm, 2900 N Quinlan Park Rd; Springdale General Sundays 10am-2pm"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/f12-tags-us-average-chili.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/n07-weeknight-markets.mp4"
  ],
  "due_at_utc": "2027-01-05T15:00:00.000Z",
- "content_hash": "5f56679e4eb42107",
+ "content_hash": "dc8649e7fc1482e9",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/f12-tags-us-average-chili.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/n07-weeknight-markets.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/A/cover.jpg",
-  "seconds": 25.3,
+  "seconds": 20.9,
   "music": "bed-04.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "elevenlabs",
   "voice_id": "CJwaa6QLx3f9LXu0uBeq",
   "style": "m4",
-  "format_style": "tags",
+  "format_style": "bold",
   "photo_search": true
  }
 }

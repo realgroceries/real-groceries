@@ -2,94 +2,108 @@
  "key": "2027-01-03:V1",
  "date": "2027-01-03",
  "slot": "V1",
- "post_id": "x28-bacon-ground-beef",
+ "post_id": "y04-honor-store",
  "format": "reel",
  "series": "smart_tip",
- "topic": "How long bacon and ground beef keep",
+ "topic": "Coyote Creek Farm's egg store has no cashier",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "How long bacon and ground beef keep",
-  "say": "How long bacon and ground beef keep"
+  "style": "local",
+  "screen": "This egg store has no cashier",
+  "say": "This egg store has no cashier"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "How long bacon and ground beef keep",
-   "say": "How long bacon and ground beef keep"
+   "style": "local",
+   "screen": "This egg store has no cashier",
+   "say": "This egg store has no cashier"
   },
   {
-   "style": "myth",
-   "screen": "How long bacon and ground beef keep",
-   "say": "How long bacon and ground beef keep"
+   "style": "local",
+   "screen": "This egg store has no cashier",
+   "say": "This egg store has no cashier"
   },
   {
-   "style": "myth",
-   "screen": "How long bacon and ground beef keep",
-   "say": "How long bacon and ground beef keep"
+   "style": "local",
+   "screen": "This egg store has no cashier",
+   "say": "This egg store has no cashier"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov: raw ground meat keeps 1 to 2 days in the fridge or 3 to 4 months frozen; bacon keeps 1 week in the fridge or 1 month frozen.\n\nWhich one do you always forget about?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nCoyote Creek Farm in Elgin runs a self-serve honor store. Open every day from 9 AM to sunset at 13817 Klaus Ln. Nobody at the register, because there isn't one.\n\nFeaturing @feedmillatcoyotecreek\n\nWould this work in your neighborhood?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: FoodSafety.gov Cold Food Storage Chart, checked Dec 5, 2026.",
- "cta": "Which one do you always forget about?",
+ "first_comment": "Source: coyotecreekfarm.com, checked Dec 30, 2026.",
+ "cta": "Would this work in your neighborhood?",
  "beats": [
   {
-   "photo_query": "raw ground beef",
-   "photo_id": 783564,
-   "small": "Raw ground beef?",
-   "big": "1-2 DAYS",
-   "after": "In the fridge. Freezer: 3-4 months.",
-   "source": "FoodSafety.gov storage chart",
-   "secs": 3.2
+   "kind": "hook",
+   "bg": "butter",
+   "text": "This egg store has no cashier",
+   "photo": "eggs-carton",
+   "secs": 3.0
   },
   {
-   "photo_query": "raw bacon slices",
-   "photo_id": 1110577,
-   "small": "Bacon?",
-   "big": "1 WEEK",
-   "after": "In the fridge. Freezer: 1 month.",
-   "source": "FoodSafety.gov storage chart",
-   "secs": 3.0
+   "kind": "rows",
+   "bg": "forest",
+   "text": "You just...",
+   "rows": [
+    [
+     "Walk in",
+     "any day, 9 to sunset"
+    ],
+    [
+     "Grab",
+     "your eggs"
+    ],
+    [
+     "Pay",
+     "the box"
+    ]
+   ],
+   "source": "Coyote Creek Farm, Elgin",
+   "photo": "farm-stand",
+   "secs": 4.4
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "store",
-   "text": "Fridge and freezer times",
-   "type": "definition",
+   "id": "h",
+   "text": "Self-serve honor store, daily 9 to sunset",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
-     "checked": "2026-12-05",
-     "kind": "standard",
-     "evidence": "FoodSafety.gov cold food storage chart (fridge 40 F or below, freezer 0 F or below): raw eggs in shell 3 to 5 weeks, do not freeze in shell; ground meat 1 to 2 days / 3 to 4 months; chicken pieces 1 to 2 days / 9 months; bacon 1 week / 1 month; luncheon meat opened 3 to 5 days, unopened 2 weeks, freezer 1 to 2 months; freezer guidelines are for quality only, food kept at 0 F can be kept indefinitely"
+     "url": "https://www.coyotecreekfarm.com",
+     "checked": "2026-12-30",
+     "kind": "farm_storefront",
+     "evidence": "Self-serve honor store on the farm, 13817 Klaus Ln, Elgin, daily 9am to sunset"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/V1/x28-bacon-ground-beef.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/V1/y04-honor-store.mp4"
  ],
  "due_at_utc": "2027-01-03T17:00:00.000Z",
- "content_hash": "33da3644b815f2a2",
+ "content_hash": "69f5a3d3ddedf6c5",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/V1/x28-bacon-ground-beef.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/V1/y04-honor-store.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-03/V1/cover.jpg",
-  "seconds": 9.2,
+  "seconds": 9.8,
   "music": "bed-02.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
- }
+ },
+ "mentions": [
+  "feedmillatcoyotecreek"
+ ]
 }

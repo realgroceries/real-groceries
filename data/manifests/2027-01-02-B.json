@@ -2,176 +2,145 @@
  "key": "2027-01-02:B",
  "date": "2027-01-02",
  "slot": "B",
- "post_id": "f11-tiers-us-average-meat",
+ "post_id": "n02-texas-january",
  "format": "carousel",
  "series": "smart_tip",
- "topic": "Budget, middle or splurge at US average prices: chicken and beef cuts per lb (BLS)",
+ "topic": "What Texas farms grow in January",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "number",
-  "say": "Chicken: $1.70 or $4.02 a pound?",
-  "screen": "Chicken: $1.70 or $4.02?"
+  "style": "local",
+  "say": "What Texas is growing right now",
+  "screen": "Texas is growing this right now"
  },
  "hook_options": [
   {
+   "style": "local",
+   "say": "What Texas is growing right now",
+   "screen": "Texas is growing this right now"
+  },
+  {
    "style": "number",
-   "say": "Chicken: $1.70 or $4.02 a pound?",
-   "screen": "Chicken: $1.70 or $4.02?"
+   "say": "10 Texas crops in season in January",
+   "screen": "10 Texas crops in season"
   },
   {
    "style": "question",
-   "say": "Which cut gives you the most for your money?",
-   "screen": "Most for your money?"
-  },
-  {
-   "style": "myth",
-   "say": "Steak costs 2x ground beef. Here's the math.",
-   "screen": "Steak costs 2x ground beef"
+   "say": "Is that grapefruit from Texas?",
+   "screen": "Is that grapefruit from Texas?"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nBudget, middle or splurge, at US average prices from the Bureau of Labor Statistics.\n\nChicken (Nov 2026): bone-in legs $1.70/lb, whole $2.01/lb, boneless breast $4.02/lb\nBeef: ground beef $6.76/lb (Nov), Choice boneless chuck roast $9.08/lb and sirloin steak $13.85/lb (Oct, latest)\n\nNational averages, not Austin shelf prices.\n\nWhich tier do you usually buy?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nIn season in Texas in January: grapefruit, oranges, beets, broccoli, cabbage, carrots, greens, spinach, sweet potatoes and turnips. Strawberries start in March and field tomatoes in April.\n\nBuying local this weekend? This is your list.\n\nWhat's the best thing you've bought at an Austin market lately?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Source: BLS average price data via FRED, read Dec 20, 2026.",
- "cta": "Which tier do you usually buy?",
+ "first_comment": "Source: Texas A&M produce availability chart, checked Jan 1, 2027.",
+ "cta": "What's the best thing you've bought at an Austin market lately?",
  "beats": null,
  "slides": [
   {
-   "type": "gen_photo",
-   "photo": "raw-ground-beef-bacon-chicken",
-   "sub": "Budget, middle or splurge? US average prices per pound"
+   "type": "bold_cover",
+   "title": "",
+   "sub": "January edition. Save it for the market.",
+   "photos": [
+    "grapefruit",
+    "beets",
+    "carrots"
+   ]
   },
   {
-   "type": "tiers",
-   "title": "Chicken",
-   "photo_query": "raw chicken",
-   "columns": [
-    {
-     "photo_query": "raw chicken drumsticks",
-     "price": "$1.70",
-     "unit": "per lb",
-     "name": "Chicken legs, bone-in"
-    },
-    {
-     "photo_query": "whole raw chicken",
-     "price": "$2.01",
-     "unit": "per lb",
-     "name": "Whole chicken"
-    },
-    {
-     "photo_query": "raw chicken breast",
-     "photo_id": 7168569,
-     "price": "$4.02",
-     "unit": "per lb",
-     "name": "Chicken breast, boneless"
-    }
+   "type": "bold_item",
+   "bg": "pink",
+   "photo": "grapefruit",
+   "kicker": "CITRUS",
+   "title": "Grapefruit and oranges",
+   "lines": [
+    "Both are on the Texas list for January."
+   ]
+  },
+  {
+   "type": "bold_item",
+   "bg": "forest",
+   "photo": "collard-greens",
+   "kicker": "GREENS",
+   "title": "Greens, spinach, cabbage",
+   "lines": [
+    "Cool-weather crops. Broccoli too."
+   ]
+  },
+  {
+   "type": "bold_item",
+   "bg": "butter",
+   "photo": "beets",
+   "kicker": "ROOTS",
+   "title": "Beets, carrots, turnips",
+   "lines": [
+    "Sweet potatoes are on the list as well."
+   ]
+  },
+  {
+   "type": "bold_split",
+   "bg": "sky",
+   "title": "Now vs. later",
+   "heads": [
+    "JANUARY",
+    "WAIT"
    ],
-   "takeaway": "Legs cost less than half of breast"
-  },
-  {
-   "type": "tiers",
-   "title": "Beef",
-   "photo_query": "raw beef",
-   "columns": [
-    {
-     "photo_query": "raw ground beef",
-     "photo_id": 783564,
-     "price": "$6.76",
-     "unit": "per lb",
-     "name": "Ground beef, 100% beef (Nov)"
-    },
-    {
-     "photo_query": "chuck roast raw",
-     "price": "$9.08",
-     "unit": "per lb",
-     "name": "Chuck roast, Choice, boneless (Oct)"
-    },
-    {
-     "photo_query": "raw sirloin steak",
-     "price": "$13.85",
-     "unit": "per lb",
-     "name": "Sirloin steak, Choice, boneless (Oct)"
-    }
+   "left": [
+    "Grapefruit",
+    "Oranges",
+    "Beets",
+    "Broccoli",
+    "Carrots",
+    "Spinach"
    ],
-   "takeaway": "Sirloin is 2x ground beef per pound"
-  },
-  {
-   "type": "cta",
-   "title": "Want Austin prices?",
-   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
+   "right": [
+    [
+     "Strawberries",
+     "from March"
+    ],
+    [
+     "Tomatoes",
+     "from April"
+    ]
+   ],
+   "source": "Texas A&M AgriLife produce availability chart. Field crops; hothouses differ."
   }
  ],
  "sources": [
   {
-   "id": "chicken",
-   "text": "Chicken legs $1.698, whole $2.014, breast $4.021 per lb",
+   "id": "season",
+   "text": "Texas January produce list; strawberries from March, tomatoes from April",
    "type": "general",
    "sources": [
     {
-     "url": "https://fred.stlouisfed.org/data/APU0000706212.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chicken legs, bone-in, per lb, US city average (read 2026-12-20): Dec 2025 1.725; Nov 2026 1.698"
-    },
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000706111.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chicken, fresh, whole, per lb, US city average (read 2026-12-20): Dec 2025 2.020; Nov 2026 2.014"
-    },
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000FF1101.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chicken breast, boneless, per lb, US city average (read 2026-12-20): Dec 2025 4.153; Nov 2026 4.021"
-    }
-   ]
-  },
-  {
-   "id": "beef",
-   "text": "Ground beef $6.761 (Nov), chuck $9.083, sirloin $13.848 (Oct) per lb",
-   "type": "general",
-   "sources": [
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000703112.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, ground beef 100% beef, per lb, US city average (read 2026-12-20): Dec 2025 6.687; Nov 2026 6.761"
-    },
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000703213.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, chuck roast, USDA Choice, boneless, per lb, US city average (read 2026-12-20): Oct 2026 9.083 (latest)"
-    },
-    {
-     "url": "https://fred.stlouisfed.org/data/APU0000703613.txt",
-     "checked": "2026-12-20",
-     "kind": "government_data",
-     "evidence": "BLS average price via FRED, steak, sirloin, USDA Choice, boneless, per lb, US city average (read 2026-12-20): Oct 2026 13.848 (latest)"
+     "url": "https://foodsafety.tamu.edu/files/2016/03/English-produce-availability-handout.pdf",
+     "checked": "2027-01-01",
+     "kind": "standard",
+     "evidence": "Texas produce availability. January: beets, broccoli, cabbage, carrots, grapefruit, greens, oranges, spinach, sweet potatoes, turnips. Strawberries from March, tomatoes from April"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-04.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-05.jpg"
  ],
  "due_at_utc": "2027-01-03T03:30:00.000Z",
- "content_hash": "81c8c28b41bc1c1d",
+ "content_hash": "db555f89c2b2b6f4",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/f11-tiers-us-average-meat-04.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-02/B/n02-texas-january-05.jpg"
   ]
  },
  "tiktok_video": "tiktok-video.mp4"

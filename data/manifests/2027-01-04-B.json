@@ -2,130 +2,187 @@
  "key": "2027-01-04:B",
  "date": "2027-01-04",
  "slot": "B",
- "post_id": "d14b-free-guide",
+ "post_id": "n06-not-the-big-store",
  "format": "carousel",
- "series": "ask_austin",
- "topic": "Free Austin local food guide (demand test: link taps and DMs)",
- "hook_index": 1,
- "hook_reason": "style 'question' beat the carousel median 2 times",
+ "series": "smart_tip",
+ "topic": "Austin food shops that do one thing well",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
  "hook": {
-  "style": "question",
-  "say": "Want one list of Austin markets, farms and pickups?",
-  "screen": "Want one list of Austin markets, farms and pickups?"
+  "style": "local",
+  "say": "5 Austin shops that do one thing well",
+  "screen": "5 Austin shops that do one thing well"
  },
  "hook_options": [
   {
    "style": "local",
-   "say": "Free: the Austin local food guide",
-   "screen": "Free: the Austin local food guide"
+   "say": "5 Austin shops that do one thing well",
+   "screen": "5 Austin shops that do one thing well"
   },
   {
    "style": "question",
-   "say": "Want one list of Austin markets, farms and pickups?",
-   "screen": "Want one list of Austin markets, farms and pickups?"
+   "say": "Where do you buy fish in Austin?",
+   "screen": "Where do you buy fish in Austin?"
   },
   {
    "style": "number",
-   "say": "4 markets, 2 farm preorders, 1 free guide",
-   "screen": "4 markets, 2 farm preorders, 1 free guide"
+   "say": "5 stops that aren't the big store",
+   "screen": "5 stops that aren't the big store"
   }
  ],
- "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nThe free Austin local food guide is live on the link in bio. No signup, no email. DM us GUIDE with what you want added next.\n\nFeaturing @sfcfarmersmarket @texasfarmersmarket @bartoncreekfarmersmarket\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFive Austin stops for one good thing: fish at Quality Seafood, whole-animal butchery at Radius, fresh roti at Desi Brothers, tortillas at El Milagro, and farm meat at Local Pastures.\n\nHours change, so check before you go.\n\nFeaturing @localpastures @shirttailcreekfarm\n\nWhat's the best specialty food shop we left out?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": null,
- "cta": "Get the free guide from the link in bio.",
+ "first_comment": "Sources: each shop's own site, checked Jan 1, 2027; Desi Brothers from Community Impact (May 2022).",
+ "cta": "What's the best specialty food shop we left out?",
  "beats": null,
  "slides": [
   {
-   "type": "cover",
+   "type": "bold_cover",
    "title": "",
-   "sub": "Markets, farm preorders and real prices"
-  },
-  {
-   "type": "list",
-   "title": "What's in it",
-   "items": [
-    {
-     "text": "Austin-area market days and addresses"
-    },
-    {
-     "text": "Farms with preorder pickup"
-    },
-    {
-     "text": "Dated grocery vs farm prices"
-    },
-    {
-     "text": "What other shoppers saw sold out"
-    }
+   "sub": "For the thing you can't find at the big store.",
+   "photos": [
+    "whole-snapper",
+    "corn-tortillas",
+    "ribeye-raw"
    ]
   },
   {
-   "type": "cta",
-   "title": "Free, no signup: link in bio",
-   "body": "DM us GUIDE with what you want added."
+   "type": "bold_item",
+   "bg": "tomato",
+   "photo": "whole-snapper",
+   "kicker": "FISH",
+   "title": "Quality Seafood",
+   "lines": [
+    "5621 Airport Blvd",
+    "Fish market Wed to Sat, 10:30 to 5"
+   ]
+  },
+  {
+   "type": "bold_item",
+   "bg": "forest",
+   "photo": "ribeye-raw",
+   "kicker": "MEAT",
+   "title": "Radius",
+   "lines": [
+    "1912 E 7th St, daily 10 to 8",
+    "Whole-animal butcher with a Texas-farm grocery"
+   ]
+  },
+  {
+   "type": "bold_item",
+   "bg": "butter",
+   "photo": "roti-stack",
+   "kicker": "INDIAN",
+   "title": "Desi Brothers",
+   "lines": [
+    "W William Cannon and W Parmer",
+    "Fresh roti, spices, dals"
+   ]
+  },
+  {
+   "type": "bold_item",
+   "bg": "orange",
+   "photo": "corn-tortillas",
+   "kicker": "TORTILLAS",
+   "title": "El Milagro",
+   "lines": [
+    "905 E 7th St",
+    "Corn, flour, fresh masa"
+   ]
+  },
+  {
+   "type": "bold_item",
+   "bg": "pink",
+   "photo": "eggs-carton",
+   "kicker": "FARM STORE",
+   "title": "Local Pastures",
+   "lines": [
+    "5501 N Lamar and 1301 W Oltorf",
+    "Run by two farms: pork, duck, chicken, beef"
+   ]
   }
  ],
  "sources": [
   {
-   "id": "markets",
-   "text": "market schedules",
+   "id": "shops",
+   "text": "Shop addresses, hours and what they sell",
    "type": "general",
    "sources": [
     {
-     "url": "https://sustainablefoodcenter.org/farmers-market",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "SFC: from Sat Dec 5, 2026 one market, Saturdays 9am-1pm, Toney Burger Center, 3200 Jones Rd"
+     "url": "https://qualityseafoodmarket.com/austin-quality-seafood-market-market",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Fish market Wed-Sat 10:30am-5pm, 5621 Airport Blvd"
     },
     {
-     "url": "https://texasfarmersmarket.org/mueller",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Mueller: Sundays 10am-2pm, 2006 Philomena St, year-round"
+     "url": "https://www.eatradius.com",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "'A farmer's market every day'; whole-animal butcher and grocery, 1912 E 7th St, daily 10am-8pm"
     },
     {
-     "url": "https://bartoncreekfarmersmarket.org",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "Barton Creek Farmers Market: Saturdays 9am-1pm, 2901 S Capital of Texas Hwy"
+     "url": "https://communityimpact.com/austin/northwest-austin/2022/05/27/south-asian-grocery-store-cafeteria-has-two-austin-locations",
+     "checked": "2027-01-01",
+     "kind": "general",
+     "evidence": "Community Impact, May 27 2022: Desi Brothers, 3421 W William Cannon and 2506 W Parmer, daily 10am-9pm; fresh roti, sugar cane juice, spices, dals"
     },
     {
-     "url": "https://texasfarmersmarket.org/bell/",
-     "checked": "2026-12-02",
-     "kind": "market_organizer",
-     "evidence": "TFM at Bell: Saturdays 9am-1pm, 200 S Bell Blvd, Cedar Park"
+     "url": "https://order.online/store/tortilleria-el-milagro-austin-2819579",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Tortilleria El Milagro, 905 E 7th St, online order prices: yellow corn tortillas 72 ct $5.20, 30 ct $2.60; fresh masa $5.50; homestyle flour 8 in 10 ct $3.41"
+    },
+    {
+     "url": "https://www.localpastures.farm/",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Farm store from Belle Vie Farm and Shirttail Creek Farm; 5501 N Lamar B110 daily 9am-7pm; 1301 W Oltorf"
     }
    ]
   }
  ],
- "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/d14b-free-guide-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/d14b-free-guide-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/d14b-free-guide-03.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-04.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-05.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-06.jpg"
  ],
  "due_at_utc": "2027-01-05T02:00:00.000Z",
- "content_hash": "fdaa0fc55e5f5268",
+ "content_hash": "b6b786815326fbe1",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/d14b-free-guide-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/d14b-free-guide-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/d14b-free-guide-03.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-04.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-05.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/B/n06-not-the-big-store-06.jpg"
   ]
  },
  "mentions": [
-  "sfcfarmersmarket",
-  "texasfarmersmarket",
-  "bartoncreekfarmersmarket"
+  "localpastures",
+  "shirttailcreekfarm"
  ],
  "user_tags": [
   [],
   [],
-  []
+  [],
+  [],
+  [],
+  [
+   {
+    "handle": "localpastures",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ]
  ],
  "tiktok_video": "tiktok-video.mp4"
 }

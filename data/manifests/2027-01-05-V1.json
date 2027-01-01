@@ -2,71 +2,82 @@
  "key": "2027-01-05:V1",
  "date": "2027-01-05",
  "slot": "V1",
- "post_id": "x52-made-with-organic",
+ "post_id": "y08-shoppers-own-it",
  "format": "reel",
- "series": "label_breakdown",
- "topic": "\"Made with organic\" can't use the USDA seal",
+ "series": "smart_tip",
+ "topic": "Wheatsville Co-op is an Austin grocery store owned by its shoppers",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "\"Made with organic\" can't use the USDA seal",
-  "say": "\"Made with organic\" can't use the USDA seal"
+  "style": "local",
+  "screen": "Shoppers own this grocery store",
+  "say": "Shoppers own this grocery store"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "\"Made with organic\" can't use the USDA seal",
-   "say": "\"Made with organic\" can't use the USDA seal"
+   "style": "local",
+   "screen": "Shoppers own this grocery store",
+   "say": "Shoppers own this grocery store"
   },
   {
-   "style": "myth",
-   "screen": "\"Made with organic\" can't use the USDA seal",
-   "say": "\"Made with organic\" can't use the USDA seal"
+   "style": "local",
+   "screen": "Shoppers own this grocery store",
+   "say": "Shoppers own this grocery store"
   },
   {
-   "style": "myth",
-   "screen": "\"Made with organic\" can't use the USDA seal",
-   "say": "\"Made with organic\" can't use the USDA seal"
+   "style": "local",
+   "screen": "Shoppers own this grocery store",
+   "say": "Shoppers own this grocery store"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA AMS: 'made with organic' products need at least 70% organic ingredients and can't show the USDA organic seal.\n\nDo you look for the seal?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nWheatsville is a community-owned grocery co-op. It started in 1976, and the S Lamar store is open 7 AM to 10 PM.\n\nAre you an owner?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Source: USDA AMS, Labeling Organic Products (ams.usda.gov), read Dec 27, 2026.",
- "cta": "Do you look for the seal?",
+ "first_comment": "Source: wheatsville.coop, checked Jan 1, 2027.",
+ "cta": "Are you an owner?",
  "beats": [
   {
-   "photo_query": "grocery shelves",
-   "photo_id": 949913,
-   "small": "\"Made with organic\"?",
-   "big": "70%",
-   "after": "At least 70% organic ingredients.",
-   "source": "USDA AMS organic labeling",
-   "secs": 3.4
+   "kind": "hook",
+   "bg": "pink",
+   "text": "Shoppers own this grocery store",
+   "photo": "bananas",
+   "secs": 3.0
   },
   {
-   "photo_query": "grocery shelves",
-   "photo_id": 949913,
-   "small": "The USDA organic seal?",
-   "big": "NOT ALLOWED",
-   "after": "Only 95% and up can use it.",
-   "source": "USDA AMS organic labeling",
-   "secs": 3.4
+   "kind": "rows",
+   "bg": "forest",
+   "text": "Wheatsville Co-op",
+   "rows": [
+    [
+     "Since",
+     "1976"
+    ],
+    [
+     "Where",
+     "4001 S Lamar"
+    ],
+    [
+     "Open",
+     "7 AM to 10 PM"
+    ]
+   ],
+   "source": "wheatsville.coop, Jan 1, 2027",
+   "photo": "avocado",
+   "secs": 4.4
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "organic",
-   "text": "100% organic, organic (95%+), made with organic (70%+, no seal)",
-   "type": "definition",
+   "id": "h",
+   "text": "Community owned since 1976, 4001 S Lamar, 7am-10pm",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.ams.usda.gov/rules-regulations/organic/labeling",
-     "checked": "2026-12-27",
-     "kind": "standard",
-     "evidence": "USDA AMS organic labeling (read 2026-12-27): '100 percent organic' = 100% organic ingredients (excluding salt and water); 'organic' = at least 95% organic ingredients; both may show the USDA organic seal. 'Made with organic ___' = at least 70% organic ingredients; must not show the USDA seal anywhere. Under 70%: may list organic ingredients but no seal and no 'organic' on the main panel."
+     "url": "https://wheatsville.coop/co-op",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Community owned and operated since 1976; 4001 S Lamar, 7am-10pm"
     }
    ]
   }
@@ -74,22 +85,22 @@
  "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
  "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/x52-made-with-organic.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/y08-shoppers-own-it.mp4"
  ],
  "due_at_utc": "2027-01-05T14:30:00.000Z",
- "content_hash": "aea0c2869921ec05",
+ "content_hash": "7b3e6067579e4b18",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/x52-made-with-organic.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/y08-shoppers-own-it.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-05/V1/cover.jpg",
   "seconds": 9.8,
   "music": "bed-03.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
  }
 }

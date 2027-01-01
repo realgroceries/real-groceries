@@ -2,120 +2,214 @@
  "key": "2027-01-06:B",
  "date": "2027-01-06",
  "slot": "B",
- "post_id": "v37-leftovers-myths",
+ "post_id": "n10-open-every-day",
  "format": "carousel",
  "series": "smart_tip",
- "topic": "Myth or fact: leftovers (USDA FSIS)",
+ "topic": "Farm stores around Austin that are open every day",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "say": "Leftovers don't last a week.",
-  "screen": "Leftovers don't last a week"
+  "style": "local",
+  "say": "Missed the market? These farm stores are open daily",
+  "screen": "Missed the market? Open every day:"
  },
  "hook_options": [
   {
-   "style": "myth",
-   "say": "Leftovers don't last a week.",
-   "screen": "Leftovers don't last a week"
-  },
-  {
-   "style": "question",
-   "say": "Do you let food cool before the fridge?",
-   "screen": "Cool it first?"
+   "style": "local",
+   "say": "Missed the market? These farm stores are open daily",
+   "screen": "Missed the market? Open every day:"
   },
   {
    "style": "number",
-   "say": "3 leftover myths, 1 number to remember: 165\u00b0F.",
-   "screen": "3 leftover myths"
+   "say": "4 farm stores open 7 days",
+   "screen": "4 farm stores open 7 days"
+  },
+  {
+   "style": "question",
+   "say": "Need farm eggs on a Tuesday?",
+   "screen": "Farm eggs on a Tuesday?"
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nUSDA FSIS on leftovers:\n\nFridge: 3 to 4 days. Freezer: 3 to 4 months for best quality.\nRefrigerate within 2 hours, or 1 hour above 90\u00b0F.\nFrozen leftovers stay safe indefinitely but lose moisture and flavor.\nReheat to 165\u00b0F; soups and gravies to a rolling boil.\n\nTRUE or FALSE? Comment your answer before you swipe.\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nFour places to buy local food any day of the week: Local Pastures on N Lamar (9 to 7), Radius on E 7th (10 to 8), Guerrilla Grocers on Freidrich Ln (reserve online) and Coyote Creek Farm's honor store in Elgin (9 to sunset).\n\nSave it for the week you miss the market.\n\nFeaturing @localpastures @guerrillagrocers @feedmillatcoyotecreek @shirttailcreekfarm\n\nWhich one's on your side of town?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "carousel",
  "ai_voice": false,
- "first_comment": "Source: USDA FSIS, Leftovers and Food Safety, read Dec 27, 2026.",
- "cta": "TRUE or FALSE? Comment your answer before you swipe.\nComment GUIDE and we'll reply with our free Austin grocery guide. No signup.",
+ "first_comment": "Sources: each store's own site, checked Dec 30, 2026 to Jan 1, 2027.",
+ "cta": "Which one's on your side of town?",
  "beats": null,
  "slides": [
   {
-   "type": "gen_photo",
-   "photo": "holiday-ham-dinner",
-   "sub": "Myth or fact: leftovers"
+   "type": "bold_cover",
+   "title": "",
+   "sub": "4 places for local food, 7 days a week",
+   "photos": [
+    "eggs-carton",
+    "raw-steak"
+   ]
   },
   {
-   "type": "myth_fact",
-   "myth": "Leftovers are good for a week",
-   "fact": "3 to 4 days in the fridge. Freeze them for longer.",
-   "myth_query": "refrigerator food",
-   "fact_query": "food storage containers",
-   "source": "USDA FSIS, Leftovers and Food Safety"
+   "type": "bold_map",
+   "bg": "cream",
+   "title": "Where they are",
+   "pins": [
+    {
+     "name": "Local Pastures, N Lamar",
+     "lat": 30.3232,
+     "lng": -97.728,
+     "note": "9 to 7"
+    },
+    {
+     "name": "Radius, E 7th",
+     "lat": 30.2626,
+     "lng": -97.7218,
+     "note": "10 to 8"
+    },
+    {
+     "name": "Guerrilla Grocers",
+     "lat": 30.2077,
+     "lng": -97.751,
+     "note": "6 to 8, wknd 9 to 2"
+    },
+    {
+     "name": "Coyote Creek, Elgin",
+     "lat": 30.3613,
+     "lng": -97.4294,
+     "note": "9 to sunset"
+    }
+   ]
   },
   {
-   "type": "myth_fact",
-   "myth": "Let food cool on the counter first",
-   "fact": "Refrigerate within 2 hours. 1 hour above 90\u00b0F.",
-   "myth_query": "kitchen counter food",
-   "fact_query": "refrigerator",
-   "source": "USDA FSIS, Leftovers and Food Safety"
+   "type": "bold_rows",
+   "bg": "butter",
+   "title": "What they sell",
+   "photo": "pork-chop",
+   "rows": [
+    [
+     "Local Pastures",
+     "pork, chicken, duck, beef"
+    ],
+    [
+     "Radius",
+     "Texas meat, produce, dairy"
+    ],
+    [
+     "Guerrilla",
+     "beef, eggs, produce"
+    ],
+    [
+     "Coyote Creek",
+     "pasture-raised eggs"
+    ]
+   ]
   },
   {
-   "type": "myth_fact",
-   "myth": "Frozen leftovers go bad",
-   "fact": "They're safe indefinitely. They lose moisture and flavor over time.",
-   "myth_query": "freezer food",
-   "fact_query": "frozen food containers",
-   "source": "USDA FSIS, Leftovers and Food Safety"
-  },
-  {
-   "type": "text",
-   "title": "Reheating?",
-   "body": "Bring leftovers to 165\u00b0F. Bring soups, sauces and gravy to a rolling boil.",
-   "source": "USDA FSIS, Leftovers and Food Safety"
-  },
-  {
-   "type": "cta",
-   "title": "Which one surprised you?",
-   "body": "Comment GUIDE and we'll reply with our free Austin grocery guide. No signup."
+   "type": "bold_item",
+   "bg": "forest",
+   "photo": "eggs-carton",
+   "kicker": "GOOD TO KNOW",
+   "title": "Two work differently",
+   "lines": [
+    "Guerrilla: reserve online first.",
+    "Coyote Creek: no cashier. Pay the box."
+   ]
   }
  ],
  "sources": [
   {
-   "id": "leftovers",
-   "text": "Leftover times, 2-hour rule, freezing, reheating",
-   "type": "definition",
+   "id": "stores",
+   "text": "Hours and goods at four daily farm stores",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety",
-     "checked": "2026-12-27",
-     "kind": "standard",
-     "evidence": "FSIS Leftovers and Food Safety (read 2026-12-27): refrigerate leftovers within 2 hours; discard perishables left out more than 2 hours, or 1 hour above 90\u00b0F; leftovers keep 3 to 4 days in the fridge or 3 to 4 months frozen; frozen leftovers are safe indefinitely but lose moisture and flavor; reheat to 165\u00b0F; bring sauces, soups and gravies to a rolling boil."
+     "url": "https://www.localpastures.farm/",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Farm store from Belle Vie Farm and Shirttail Creek Farm; 5501 N Lamar B110 daily 9am-7pm; 1301 W Oltorf"
+    },
+    {
+     "url": "https://www.eatradius.com",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "'A farmer's market every day'; whole-animal butcher and grocery, 1912 E 7th St, daily 10am-8pm"
+    },
+    {
+     "url": "https://guerrillagrocers.com",
+     "checked": "2027-01-01",
+     "kind": "farm_storefront",
+     "evidence": "Reserve online, pick up from fridges inside 10th Planet Austin, 4509 Freidrich Ln Ste 210; Mon-Fri 6am-8pm, Sat-Sun 9am-2pm; quarter cow $1,250"
+    },
+    {
+     "url": "https://www.coyotecreekfarm.com",
+     "checked": "2026-12-30",
+     "kind": "farm_storefront",
+     "evidence": "Self-serve honor store on the farm, 13817 Klaus Ln, Elgin, daily 9am to sunset"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-01.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-02.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-03.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-04.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-05.jpg",
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-06.jpg"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-03.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-04.jpg"
  ],
  "due_at_utc": "2027-01-07T00:00:00.000Z",
- "content_hash": "fedb3769dfabd7c8",
+ "content_hash": "755596cfbca0dc5c",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
   "images": [
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-01.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-02.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-03.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-04.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-05.jpg",
-   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/v37-leftovers-myths-06.jpg"
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-03.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/B/n10-open-every-day-04.jpg"
   ]
  },
+ "mentions": [
+  "localpastures",
+  "guerrillagrocers",
+  "feedmillatcoyotecreek",
+  "shirttailcreekfarm"
+ ],
+ "user_tags": [
+  [],
+  [
+   {
+    "handle": "localpastures",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "guerrillagrocers",
+    "x": 0.4,
+    "y": 0.88
+   },
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.6,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "localpastures",
+    "x": 0.2,
+    "y": 0.88
+   },
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.4,
+    "y": 0.88
+   }
+  ],
+  [
+   {
+    "handle": "feedmillatcoyotecreek",
+    "x": 0.2,
+    "y": 0.88
+   }
+  ]
+ ],
  "tiktok_video": "tiktok-video.mp4"
 }

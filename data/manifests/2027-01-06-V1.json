@@ -2,93 +2,105 @@
  "key": "2027-01-06:V1",
  "date": "2027-01-06",
  "slot": "V1",
- "post_id": "x60-bacon-sausage",
+ "post_id": "y14-farm-store-elgin",
  "format": "reel",
  "series": "smart_tip",
- "topic": "Raw sausage lasts 2 days, bacon lasts a week",
+ "topic": "Headlong Farm's store in Elgin opens Fridays and Saturdays",
  "hook_index": 0,
  "hook_reason": "fixed in post file",
  "hook": {
-  "style": "myth",
-  "screen": "Raw sausage lasts 2 days, bacon lasts a week",
-  "say": "Raw sausage lasts 2 days, bacon lasts a week"
+  "style": "local",
+  "screen": "Baked goods. At the farm.",
+  "say": "Baked goods. At the farm."
  },
  "hook_options": [
   {
-   "style": "myth",
-   "screen": "Raw sausage lasts 2 days, bacon lasts a week",
-   "say": "Raw sausage lasts 2 days, bacon lasts a week"
+   "style": "local",
+   "screen": "Baked goods. At the farm.",
+   "say": "Baked goods. At the farm."
   },
   {
-   "style": "myth",
-   "screen": "Raw sausage lasts 2 days, bacon lasts a week",
-   "say": "Raw sausage lasts 2 days, bacon lasts a week"
+   "style": "local",
+   "screen": "Baked goods. At the farm.",
+   "say": "Baked goods. At the farm."
   },
   {
-   "style": "myth",
-   "screen": "Raw sausage lasts 2 days, bacon lasts a week",
-   "say": "Raw sausage lasts 2 days, bacon lasts a week"
+   "style": "local",
+   "screen": "Baked goods. At the farm.",
+   "say": "Baked goods. At the farm."
   }
  ],
- "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nFoodSafety.gov: bacon keeps 1 week in the fridge and 1 month frozen; raw sausage 1 to 2 days and 1 to 2 months frozen.\n\nBacon or sausage this weekend?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nHeadlong Farm in Elgin has a store on the farm with eggs, vegetables and baked goods. Friday and Saturday, 10 AM to 4 PM, 965 FM 3000. Year-round.\n\nFarm bread or bakery bread?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
  "kind": "reel",
  "ai_voice": false,
- "first_comment": "Sources: USDA FSIS and FoodSafety.gov, checked Dec 27, 2026.",
- "cta": "Bacon or sausage this weekend?",
+ "first_comment": "Source: Headlong Farm store page, checked Dec 30, 2026.",
+ "cta": "Farm bread or bakery bread?",
  "beats": [
   {
-   "photo_query": "raw bacon slices",
-   "photo_id": 1110577,
-   "small": "Bacon in the fridge:",
-   "big": "1 WEEK",
-   "after": "Freezer: 1 month.",
-   "source": "FoodSafety.gov cold storage chart",
-   "secs": 3.4
+   "kind": "hook",
+   "bg": "cream",
+   "text": "Baked goods. At the farm.",
+   "photo": "cookie-box",
+   "secs": 3.0
   },
   {
-   "gen": "pork-sausage-plate",
-   "small": "Raw sausage in the fridge:",
-   "big": "1-2 DAYS",
-   "after": "Freezer: 1 to 2 months.",
-   "source": "FoodSafety.gov cold storage chart",
-   "secs": 3.4
+   "kind": "rows",
+   "bg": "pink",
+   "text": "Headlong Farm store",
+   "rows": [
+    [
+     "Where",
+     "965 FM 3000, Elgin"
+    ],
+    [
+     "Open",
+     "Fri and Sat, 10 to 4"
+    ],
+    [
+     "Buy",
+     "eggs, veg, baked goods"
+    ]
+   ],
+   "source": "headlongfarm.myshopify.com, Dec 30, 2026",
+   "photo": "spinach-raw",
+   "secs": 4.4
   }
  ],
  "slides": null,
  "sources": [
   {
-   "id": "fs",
-   "text": "Bacon and sausage storage",
-   "type": "definition",
+   "id": "h",
+   "text": "On-farm store Fri-Sat 10-4",
+   "type": "general",
    "sources": [
     {
-     "url": "https://www.foodsafety.gov/food-safety-charts/cold-food-storage-charts",
-     "checked": "2026-12-27",
-     "kind": "standard",
-     "evidence": "Cold food storage chart (read 2026-12-27), fridge / freezer: raw eggs in shell 3-5 weeks / don't freeze in shell; hard-cooked eggs 1 week / don't freeze; bacon 1 week / 1 month; raw sausage 1-2 days / 1-2 months; pizza 3-4 days / 1-2 months; cooked meat or poultry leftovers 3-4 days / 2-6 months; whole chicken or turkey 1-2 days / 1 year; poultry pieces 1-2 days / 9 months; steaks, chops, roasts 3-5 days / 4-12 months; ground meats 1-2 days / 3-4 months; hot dogs opened 1 week / 1-2 months; luncheon meat opened or deli sliced 3-5 days / 1-2 months. Freezer times are for quality; food kept at 0\u00b0F can be kept indefinitely."
+     "url": "https://headlongfarm.myshopify.com/pages/farm-store",
+     "checked": "2026-12-30",
+     "kind": "farm_storefront",
+     "evidence": "Farm store Fri-Sat 10-4, year-round: eggs, vegetables, baked goods; 965 FM 3000, Elgin"
     }
    ]
   }
  ],
- "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
- "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
  "files": [
-  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/x60-bacon-sausage.mp4"
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/y14-farm-store-elgin.mp4"
  ],
  "due_at_utc": "2027-01-06T14:00:00.000Z",
- "content_hash": "777ea99005421cbb",
+ "content_hash": "dbef6b5a231ba4ff",
  "swapped_from": null,
  "swap_reason": null,
  "media": {
-  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/x60-bacon-sausage.mp4",
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/y14-farm-store-elgin.mp4",
   "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-06/V1/cover.jpg",
   "seconds": 9.8,
   "music": "bed-01.mp3",
-  "stock_photos": true,
+  "stock_photos": false,
   "voice_engine": "none",
   "voice_id": null,
   "style": "m4",
-  "format_style": "just",
+  "format_style": "bold",
   "photo_search": true
  }
 }
