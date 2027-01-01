@@ -5104,3 +5104,5 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2027-01-01T14:29:14+00:00,live,2027-01-01,V3,x33-whole-chicken-vs-breast,,,published,6b2e47023b7750b7ea8265d1,,https://tiktok.com/@realgroceries/video/7725840210944085278,,,
 2027-01-01T15:27:47+00:00,live,2027-01-01,W,wknd-2027-01-02,,,published,6b36318ebb0f54f22dceb21c,,https://www.instagram.com/p/DhqGK17lP88/,,,
 2027-01-01T16:25:33+00:00,live,2027-01-01,W,wknd-2027-01-02,,,tiktok_published,6b36318f066df54c8202e7f4,,https://tiktok.com/@realgroceries/video/7725870606255770894,,,
+2027-01-01T19:24:20+00:00,live,2027-01-01,V1,x16-gravy-boil,,,tiktok_published,6b2e4700b153ef714d1ebcf9,,https://tiktok.com/@realgroceries/video/7725903066892963085,,,
+2027-01-01T19:24:21+00:00,live,2027-01-01,V1,x16-gravy-boil,,,published,6b2e47003b7750b7ea826133,,https://www.instagram.com/reel/DhqbAMahn8H/,,,
