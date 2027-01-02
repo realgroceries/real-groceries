@@ -4,7 +4,7 @@
 // how: walk (walk in), market (farmers market stand), preorder (order ahead, pick up), delivery.
 // Sources here are seller sites only. localcutguide.com and Reddit were used as leads, never as data.
 // To add or fix a seller: edit this list, keep src + checked honest, and run tests/test_eggs_page.py.
-window.RG_EGGS_CHECKED = "Dec 7-9, 2026";
+window.RG_EGGS_CHECKED = "Dec 7-16, 2026";
 window.RG_EGGS_BASELINE = {
   store: "H-E-B South Congress (heb.com, online prices)", checked: "2026-12-04",
   src: "https://www.heb.com/product-detail/central-market-pasture-raised-large-brown-eggs-12-ct/2089028",
@@ -39,7 +39,7 @@ window.RG_EGGS = [
     src: "https://austinfarmersmarket.com/collections/dairy-eggs", checked: "2026-12-08" },
   { id: "shirttail", name: "Shirttail Creek Farm", where: "Preorder, pick up at Mueller market", what: "Pastured eggs, corn and soy free, 1 dozen",
     price: 9.75, count: 12, status: "verified", how: ["preorder", "market"],
-    also: "In stock on their shop Dec 9 (sold out Dec 7). Shoppers tell us $9-9.75 at Local Pastures and the Mueller market, and that they sell out fast.",
+    also: "In stock on their shop Dec 9 (sold out Dec 7). Local Pastures sells them by size, $8.75-10.75 a dozen (store manager, Dec 16). Shoppers say they sell out fast.",
     buy: "Preorder on their site by Friday 3pm, pick up at Texas Farmers' Market at Mueller, Sundays 10am-2pm. Eggs are pickup only, never shipped.",
     addr: "Mary Elizabeth Branch Park, 2006 Philomena St, Austin",
     src: "https://shirttailcreekfarm.com/collections/pasture-raised-eggs", checked: "2026-12-09" },
@@ -71,11 +71,13 @@ window.RG_EGGS = [
     addr: "",
     src: "https://motheracres.com/collections/all", checked: "2026-12-07" },
 
-  { id: "localpastures", name: "Local Pastures", where: "Farm stores on Oltorf and North Lamar", what: "Pasture-raised eggs from Shirttail Creek and Belle Vie",
-    price: null, reportedPrice: "$9-9.75", reported: "$9-9.75 a dozen for Shirttail eggs, told to us Dec 7-8 (their online shop lists no chicken eggs)", status: "reported", how: ["walk", "delivery"],
+  { id: "localpastures", name: "Local Pastures", where: "Farm stores on Oltorf and North Lamar", what: "Pasture-raised eggs from Shirttail Creek and Belle Vie, 1 dozen",
+    price: 8.75, count: 12, priceFrom: true, status: "verified", how: ["walk", "delivery"],
+    via: "the store's manager by email",
+    also: "Price depends on size: medium $8.75, large $9.75, jumbo $10.75 a dozen.",
     buy: "Walk in. Oltorf: Mon-Fri 11am-6pm, Sat-Sun 10am-4pm. North Lamar: every day 9am-7pm. Or order online for curbside pickup or delivery.",
     addr: "1301 W Oltorf St, Austin, TX 78704",
-    src: "https://localpastures.farm", checked: "2026-12-08" },
+    src: "https://localpastures.farm", checked: "2026-12-16" },
   { id: "boggy", name: "Boggy Creek Farm", where: "Farm stand, East Austin", what: "Their own eggs, plus produce",
     price: null, status: "ask", how: ["walk"],
     buy: "Walk-up farm stand, Wednesday to Saturday 8am-1pm.",

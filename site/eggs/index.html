@@ -205,7 +205,9 @@
       price = '<div class="price"><strong class="num">' + money(e.price) + "</strong><small>pack size not listed</small></div>";
     }
     const dir = e.addr ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(e.name + ", " + e.addr) : "";
-    const chk = e.status === "reported"
+    const chk = e.via
+      ? '<p class="chk">Price from ' + esc(e.via) + ", " + esc(md(e.checked)) + "</p>"
+      : e.status === "reported"
       ? '<p class="chk rep">Price reported by a shopper: ' + esc(e.reported) + ". Store details checked " + esc(md(e.checked)) + " on " + esc(host(e.src)) + "</p>"
       : '<p class="chk">' + (e.price != null ? "Price checked " : "Checked ") + esc(md(e.checked)) + " on " + esc(host(e.src)) + "</p>";
     return '<article class="egg" id="e-' + esc(e.id) + '" data-how="' + esc(e.how.join(" ")) + '">' +
