@@ -15,7 +15,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from . import alerts, basket, budget, clips, grids, hooks, posts, render, stories, tiktok_fallback, tts, variety, verify, weekend
+from . import alerts, ask, basket, budget, clips, grids, hooks, posts, render, stories, tiktok_fallback, tts, variety, verify, weekend
 from . import tags as autotag
 from .config import DATA, OUT, ROOT
 from .ledger import Ledger
@@ -50,7 +50,9 @@ def slots_for(cfg, date: dt.date | None = None) -> list[str]:
     vs = clips.slots_for(cfg, date) if date is not None else []
     # G: the daily 3x3 food photo grid carousel (rg/grids.py, John Dec 14 2026: one a day)
     g = date is not None and grids.runs_on(cfg, date)
-    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else []) + (["G"] if g else []) + vs
+    # Q: the Ask Austin question carousel, twice a week (rg/ask.py, John Jan 2 2027: "This should be posted often")
+    q = [ask.SLOT] if date is not None and ask.runs_on(cfg, date) else []
+    return ["A", "B"] + (["C"] if extra else []) + (["W"] if wk else []) + (["K"] if bk else []) + q + (["G"] if g else []) + vs
 
 
 def tiktok_only(cfg, slot: str) -> bool:
@@ -331,7 +333,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             manifests.append(existing)
             continue
         is_clip = clips.is_clip_slot(slot)
-        post = posts.for_slot(n, slot) if n and slot not in ("W", "K", grids.SLOT) and not is_clip else None
+        post = posts.for_slot(n, slot) if n and slot not in ("W", "K", ask.SLOT, grids.SLOT) and not is_clip else None
         if slot == grids.SLOT:
             post = grids.pick(cfg, ledger, date, used_today)
             if post is None:  # no evergreen fallback: an empty grid slot simply doesn't post
@@ -354,6 +356,8 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
             post = _basket_post(cfg, date, live, key)
             if post is None:
                 continue
+        if slot == ask.SLOT:
+            post = ask.build(cfg, date)
         if slot == "C" and post is None and tiktok_only(cfg, slot):
             # Keep evergreen posts as the safety net for A and B; the TikTok-only slot
             # only runs when the calendar has a post written for it.
@@ -403,7 +407,7 @@ def prepare(cfg, date: dt.date, live: bool, engine: str | None = None, today: dt
         mcfg = cfg.get("music", {})
         track = render.pick_track(f"{date}:{slot}") if mcfg.get("enabled", True) else None
         kind = post["format"]
-        if kind == "carousel" and slot not in ("W", "K", grids.SLOT) and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
+        if kind == "carousel" and slot not in ("W", "K", ask.SLOT, grids.SLOT) and track and post.get("style") != "tiers" and render.slideshow_ok(post) and _slideshow_day(cfg, n, slot):
             kind = "slideshow"
         if kind == "reel":
             media = _render_narrated(cfg, post if post.get("style") in FORMAT_STYLES else with_keyword_end(cfg, post), out_dir, engine, track if mcfg.get("under_voice", True) else None,
@@ -822,6 +826,7 @@ def revoice(cfg, live: bool, client, now: dt.datetime | None = None, lead_min: i
         manifest = load_manifest(e["manifest"])
         moved = (_weekend_changed(cfg, key, manifest) if key.endswith(":W")
                  else _basket_changed(cfg, key, manifest) if key.endswith(":K")
+                 else _ask_changed(cfg, key, manifest) if key.endswith(":" + ask.SLOT)
                  else _calendar_moved(cfg, key, e, manifest) or _slides_changed(key, e, manifest))
         if not moved:
             moved = _format_switched(cfg, key, manifest)
@@ -964,9 +969,20 @@ def _basket_changed(cfg, key, manifest) -> str | None:
     return post["id"] + " (basket prices changed)"
 
 
+def _ask_changed(cfg, key, manifest) -> str | None:
+    """A queued Ask Austin post whose text in content/ask.yaml changed since gets rebuilt."""
+    try:
+        post = ask.build(cfg, dt.date.fromisoformat(key[:10]))
+    except Exception:  # noqa: BLE001
+        return None
+    if post is None or posts.content_hash(post) == manifest.get("content_hash"):
+        return None
+    return post["id"] + " (question changed)"
+
+
 def _slides_changed(key, e, manifest) -> str | None:
     """A queued carousel whose slides were rewritten since (e.g. new generated food photos) gets rebuilt."""
-    if manifest.get("format") != "carousel" or manifest.get("kind") != "carousel" or key[11:] in ("W", "K"):
+    if manifest.get("format") != "carousel" or manifest.get("kind") != "carousel" or key[11:] in ("W", "K", ask.SLOT):
         return None
     try:
         post = grids.find(e.get("post_id")) if key[11:] == grids.SLOT else posts.find(e.get("post_id"))

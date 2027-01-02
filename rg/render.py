@@ -1569,6 +1569,9 @@ def slide_cuts(spec, idx, n, post):
     return img
 
 
+ASK_COLORS = {"field": PALETTE["field"], "navy": "#1F3F7A", "plum": "#6B2D5C", "teal": "#0F5C63", "brick": "#7A2E1D"}
+
+
 def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image.Image:
     kind = spec.get("type", "text")
     if kind.startswith("bold_"):  # grocery-flyer look (rg/bold.py, Jan 1 2027)
@@ -1620,6 +1623,8 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
         return slide_basket(spec, idx, n, post)
     bg = "field" if kind in ("cover", "cta") else "cream"
     img = new_canvas(SLIDE_SIZE, bg)
+    if spec.get("bg") in ASK_COLORS:  # Ask Austin posts (rg/ask.py) rotate the cover color
+        img = Image.new("RGB", SLIDE_SIZE, hexrgb(ASK_COLORS[spec["bg"]]))
     d = ImageDraw.Draw(img)
     fg = PALETTE["cream"] if bg == "field" else PALETTE["field"]
     W = SLIDE_SIZE[0] - 160
@@ -1633,6 +1638,11 @@ def slide(spec: dict, idx: int, n: int, post: dict, swipe: bool = True) -> Image
             for ln in wrap(d, spec["sub"], ff, W):
                 d.text((80, y), ln, font=ff, fill=PALETTE["butter"])
                 y += 58
+        if spec.get("photo"):
+            from .bold import cutout, label, paste
+            paste(img, cutout(spec["photo"], 560, int(1215 - y - 30)), 740, (y + 30 + 1215) / 2)
+            label(img, "AI image", 1000, 1268, fg=PALETTE["cream"], anchor="rm")
+            d = ImageDraw.Draw(img)
         handle_tag(d, 80, 1250)
         if swipe:
             d.text((830, 1250), "Swipe  →", font=font("semi", 34), fill=PALETTE["butter"])

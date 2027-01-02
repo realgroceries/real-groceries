@@ -43,7 +43,7 @@ def test_every_clip_loads_and_verifies():
 def test_slots_and_networks():
     c = cfg()
     slots = pipeline.slots_for(c, MON)
-    assert slots == ["A", "B", "V1", "V2"]
+    assert slots == ["A", "B", "Q", "V1", "V2"]  # Q: Ask Austin on Mondays (rg/ask.py)
     assert not pipeline.tiktok_only(c, "V1") and not pipeline.tiktok_only(c, "V2")
     assert pipeline.tiktok_only(c, "V3")  # a clip slot not listed in instagram_slots
     c["clips"]["enabled"] = False

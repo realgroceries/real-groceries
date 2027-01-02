@@ -1,0 +1,85 @@
+# "Ask Austin" posts, slot Q (rg/ask.py). John, Jan 2 2027, about the Jan 1 post: "This should be posted often".
+# `main`: John's post. Same question and message each time, with a new color, second card and caption.
+# `others`: a narrower question, same look. Both lists run top to bottom, then start over.
+# Keep every line a question or a prompt: this post makes no claims about a store, price or market.
+sub: We're building a free guide to farms, stands and markets
+question: What do you wish you could find locally in Austin?
+main:
+- name: wish-place
+  bg: navy
+  title: Name a place
+  items: [A farm stand near your house, A market that fits your work week, A butcher you can ask questions, A shop with your family's food]
+  caption: Which kind of place is missing near you? We're building a free Austin guide to farms, stands and markets. Comment your neighborhood and what you'd want there.
+- name: wish-help
+  bg: plum
+  title: Tell us what you'd use
+  items: [Which markets are open this weekend, "Who sells eggs, meat or produce direct", Preorder cutoffs and pickup spots, What sold out early]
+  caption: What would make buying local easier for you? We're building a free Austin guide to farms, stands and markets. Comment or DM us and we'll work on it.
+- name: wish-stopped
+  bg: teal
+  title: What gets in the way?
+  items: [The hours, The drive, The price, Not knowing who sells it]
+  caption: What stops you from buying more food from Austin farms? We're building a free guide to farms, stands and markets, and we want it to fix the annoying parts.
+- name: wish-foods
+  bg: field
+  title: Name one food
+  items: [A fruit or vegetable you grew up with, A cut of meat no store carries, Bread worth the drive, Something you order online now]
+  caption: Tell us one food you wish you could buy from someone local. We're building a free Austin guide to farms, stands and markets, and your answers decide what we look for next.
+others:
+- name: eggs
+  bg: plum
+  photo: eggs-carton
+  question: Where do you buy your eggs in Austin?
+  keyword: EGGS
+  title: Pick one
+  items: [A farm stand, A farmers market, A neighbor with hens, The grocery store]
+  caption: Farm stand, market, neighbor or grocery store? Name your egg spot so we can check it for our free Austin guide.
+- name: know-about
+  bg: teal
+  photo: farm-stand
+  question: Which Austin farm stand should everyone know about?
+  title: Tell us three things
+  items: [The name, The part of town, The thing to buy first]
+  caption: Shout out a farm, stand or market table that deserves more customers. We'll look into it for our free Austin guide.
+- name: preorder
+  bg: brick
+  photo: veg-crate
+  question: What would you preorder from a local farm every week?
+  title: Build your order
+  items: [Eggs, Greens, Ground beef, Whatever is in season]
+  caption: You get one box from a local farm every week. What goes in it?
+- name: new-market
+  bg: navy
+  photo: heirloom-corn
+  question: Which part of Austin needs a farmers market?
+  title: Make your case
+  items: [Your neighborhood, The best day, The best hour, The first thing you'd buy]
+  caption: Put a new farmers market anywhere in Austin. Where does it go, and on which day?
+- name: tortillas
+  bg: plum
+  photo: corn-tortillas
+  question: Who makes the best tortillas in Austin?
+  title: Settle it
+  items: [Corn or flour, The shop or the stand, How many you eat in the car]
+  caption: Corn or flour, name the place. We're collecting answers for our free Austin guide.
+- name: drive-across
+  bg: teal
+  photo: ribeye-raw
+  question: What food do you drive across Austin for?
+  title: Be specific
+  items: [The food, The place, How far you drive]
+  caption: Everybody has one food that's worth the traffic. What's yours, and who sells it?
+- name: market-day
+  bg: brick
+  photo: tomatoes
+  question: Which day would you shop a farmers market?
+  title: Pick your day
+  items: [A weeknight after work, Saturday morning, Sunday at noon, I want all of them]
+  caption: Weeknight, Saturday morning or Sunday at noon? Your answer helps us build our free Austin guide.
+- name: first-buy
+  bg: navy
+  photo: lions-mane
+  question: What's the first thing you buy at a farmers market?
+  title: Be honest
+  items: [Vegetables, Something for breakfast, Coffee and nothing else, The thing I've never cooked before]
+  caption: First stop, no thinking. What do you walk straight to?
