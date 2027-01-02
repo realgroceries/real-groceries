@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Austin grocery basket tracker | Real Groceries</title>
+<meta name="description" content="The same 15 groceries priced every week at H-E-B, Walmart, Whole Foods and Central Market in Austin. Week-by-week totals, item prices with links, and the date each price was read.">
+<meta name="theme-color" content="#1F5E3B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Austin grocery basket tracker">
+<meta property="og:description" content="Same 15 groceries at Austin's big grocery stores, priced every week. Free, no signup.">
+<meta property="og:image" content="https://realgroceries.github.io/real-groceries/avatar.png">
+<link rel="icon" href="../avatar.png">
+<link rel="apple-touch-icon" href="../avatar.png">
+<link rel="preload" href="../fonts/InterDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Inter Display"; font-weight: 900; font-display: swap; src: url(../fonts/InterDisplay-Black.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(../fonts/Inter-Regular.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 600 700; font-display: swap; src: url(../fonts/Inter-SemiBold.woff2) format("woff2"); }
+  :root {
+    --field: #1F5E3B; --cream: #FFF6E5; --tomato: #E2482D; --butter: #F6C94C;
+    --ink: #1B1B1B; --sage: #DCE8D2; --muted: #5a5a52; --line: rgba(27,27,27,.1);
+    --display: "Inter Display", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    /* chart series: validated categorical order (dataviz reference palette, slots 1-4) */
+    --s-heb: #257de0; --s-walmart: #f47230; --s-wf: #00b894; --s-cm: #f2a600;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--cream); color: var(--ink); overflow-x: clip;
+         font: 400 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+         padding-bottom: env(safe-area-inset-bottom); }
+  a { color: inherit; }
+  .wrap { max-width: 640px; margin: 0 auto; padding: 0 18px; }
+  .num { font-variant-numeric: tabular-nums; }
+  .top { position: sticky; top: 0; z-index: 10; background: var(--field); color: var(--cream); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .brand img { width: 34px; height: 34px; border-radius: 50%; }
+  .brand small { display: block; font-weight: 400; font-size: 12px; opacity: .75; line-height: 1.1; }
+  .pill-btn { display: inline-flex; align-items: center; min-height: 36px; background: var(--butter); color: var(--ink);
+              font-weight: 700; font-size: 14px; text-decoration: none; padding: 8px 14px; border-radius: 999px; }
+  .hero { background: var(--field); color: var(--cream); padding: 14px 0 20px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; width: 200px; height: 200px; border-radius: 50%;
+                 background: var(--tomato); right: -90px; top: -110px; }
+  .tag { display: inline-block; background: var(--butter); color: var(--ink); font: 900 12px/1 var(--display);
+         letter-spacing: .06em; text-transform: uppercase; padding: 8px 12px; border-radius: 999px; position: relative; z-index: 1; }
+  h1 { font: 900 clamp(30px, 9vw, 46px)/1.02 var(--display); letter-spacing: -.02em; margin: 12px 0 8px; position: relative; z-index: 1; }
+  h1 em { font-style: normal; color: var(--butter); }
+  .lede { margin: 0 0 14px; opacity: .92; position: relative; z-index: 1; }
+  .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; position: relative; z-index: 1; }
+  .vs div { background: var(--cream); color: var(--ink); border-radius: 16px; padding: 12px 12px 10px; }
+  .vs .k { display: block; font-size: 12.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .vs b { display: block; font: 900 30px/1.05 var(--display); margin: 4px 0 2px; color: var(--field); }
+  .vs span.s { display: block; font-size: 13px; color: var(--muted); line-height: 1.3; }
+  h2 { font: 900 22px/1.15 var(--display); margin: 26px 0 4px; }
+  .sub { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px; }
+
+  .stores { display: grid; gap: 8px; }
+  .st { display: grid; grid-template-columns: 14px 1fr auto auto; gap: 10px; align-items: center; background: #fff;
+        border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; }
+  .st.best { border: 2px solid var(--field); }
+  .st i { width: 12px; height: 12px; border-radius: 50%; display: block; }
+  .st b { font-size: 16px; display: block; line-height: 1.2; }
+  .st small { color: var(--muted); font-size: 12.5px; }
+  .st .t { font: 900 24px/1 var(--display); font-variant-numeric: tabular-nums; }
+  .chg { font-weight: 700; font-size: 13px; padding: 4px 9px; border-radius: 999px; background: var(--sage); color: var(--field); white-space: nowrap; }
+  .chg.up { background: #FBE1DB; color: #9b2a14; }
+
+  .chart { position: relative; }
+  .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+  .chart .grid line { stroke: rgba(27,27,27,.08); }
+  .chart text { font: 600 12px Inter, sans-serif; fill: var(--muted); font-variant-numeric: tabular-nums; }
+  .chart .lbl { font-weight: 700; fill: var(--ink); }
+  .legend { display: flex; flex-wrap: wrap; gap: 6px 14px; margin: 0 0 10px; font-size: 13px; font-weight: 600; }
+  .legend span { display: inline-flex; align-items: center; gap: 6px; }
+  .legend i { width: 14px; height: 3px; border-radius: 2px; display: inline-block; }
+  .tip { position: absolute; pointer-events: none; background: var(--ink); color: #fff; border-radius: 10px; padding: 8px 10px;
+         font-size: 12.5px; line-height: 1.45; white-space: nowrap; transform: translate(-50%, -100%); display: none; z-index: 2; }
+  .tip b { font-weight: 700; }
+  .note { font-size: 12.5px; color: var(--muted); margin: 8px 2px 0; }
+
+  .tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; background: #fff; border: 1px solid var(--line); border-radius: 18px; }
+  table { border-collapse: collapse; width: 100%; font-size: 13.5px; }
+  table { font-size: 13px; }
+  th, td { padding: 8px 5px; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  th:first-child, td:first-child { text-align: left; white-space: normal; position: sticky; left: 0; background: #fff; min-width: 96px; padding-left: 10px; }
+  th:last-child, td:last-child { padding-right: 10px; }
+  thead th { font-size: 12px; color: var(--muted); white-space: normal; vertical-align: bottom; }
+  td a { text-decoration: none; font-variant-numeric: tabular-nums; font-weight: 600; }
+  td a:hover { text-decoration: underline; }
+  td.lo a { background: var(--butter); padding: 2px 6px; border-radius: 6px; }
+  td small { display: block; color: var(--muted); font-size: 10.5px; font-weight: 400; white-space: normal; line-height: 1.25; max-width: 64px; margin-left: auto; }
+  td.na { color: #9a9a90; font-size: 12px; }
+  tfoot td { font-weight: 700; border-bottom: 0; background: var(--sage); }
+  tfoot td:first-child { background: var(--sage); }
+  .weeks { display: flex; gap: 8px; overflow-x: auto; margin: 0 0 10px; scrollbar-width: none; }
+  .weeks button { appearance: none; flex: none; border: 1.5px solid var(--line); background: #fff; border-radius: 999px; min-height: 38px;
+                  padding: 0 14px; font: 700 13.5px/1 Inter, sans-serif; cursor: pointer; color: var(--ink); }
+  .weeks button[aria-pressed="true"] { background: var(--field); color: var(--cream); border-color: var(--field); }
+
+  .items { display: grid; gap: 6px; font-size: 14px; }
+  .items div { display: grid; grid-template-columns: 1fr; background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; }
+  .items small { color: var(--muted); }
+  .how { background: var(--sage); border-radius: 18px; padding: 14px 16px; margin-top: 18px; font-size: 14.5px; }
+  .how h3 { font: 900 17px/1.2 var(--display); margin: 0 0 6px; color: var(--field); }
+  .how p { margin: 0 0 6px; } .how p:last-child { margin: 0; }
+  .how a { color: var(--field); font-weight: 700; }
+  .empty { background: #fff; border: 1.5px dashed rgba(27,27,27,.25); border-radius: 18px; padding: 16px; font-size: 15px; }
+  .tell { background: var(--field); color: var(--cream); border-radius: 20px; padding: 18px; margin: 26px 0 8px; }
+  .tell h2 { margin: 0 0 6px; font-size: 24px; }
+  .tell p { margin: 0 0 12px; opacity: .92; }
+  .tell a { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; background: var(--butter);
+            color: var(--ink); text-decoration: none; font-weight: 700; font-size: 16px; }
+  footer { font-size: 13px; color: var(--muted); padding: 8px 0 28px; }
+  footer a { color: var(--field); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../" data-tap="basket-back"><img src="../avatar.png" alt="" width="34" height="34"><span>Real Groceries<small>&larr; Back to the guide</small></span></a>
+    <a class="pill-btn" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="basket-follow">Follow</a>
+  </div>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Weekly basket tracker</span>
+    <h1>What 15 groceries cost in <em>Austin</em> this week</h1>
+    <p class="lede">Same items every week at H-E-B, Walmart, Whole Foods and Central Market. Each price read on the store's own site, with that Austin store selected.</p>
+    <div class="vs">
+      <div><span class="k">Cheapest this week</span><b class="num" id="h-low">&nbsp;</b><span class="s" id="h-low-s">&nbsp;</span></div>
+      <div><span class="k">Vs last week</span><b class="num" id="h-chg">&nbsp;</b><span class="s" id="h-chg-s">&nbsp;</span></div>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <p class="empty" id="loading">Loading prices&hellip;</p>
+</main>
+<div class="wrap">
+  <div class="how">
+    <h3>How we price it</h3>
+    <p>Every Sunday we open each store's website with one Austin store picked: H-E-B South Congress, Walmart E Ben White, Whole Foods East Austin and Central Market North Lamar. These are online prices, which can differ from the shelf. Sale prices count when everyone gets them; member and coupon prices don't.</p>
+    <p>We pick the cheapest store-brand version of each item and keep the same product every week. When a store only sells a bigger pack, we scale its price to the basket amount by unit price.</p>
+    <p id="left-out"></p>
+    <p>Store totals only add up items every store had that week, so they compare the same basket. Tap any price to open the product page we read.</p>
+  </div>
+  <section class="tell">
+    <h2>What should we add?</h2>
+    <p>Tell us the item you buy every week. We'll price it at every store.</p>
+    <a href="https://ig.me/m/realgroceries" rel="noopener" data-tap="basket-dm">DM us on Instagram</a>
+  </section>
+  <footer>
+    <p>Independent. Not affiliated with any store. No affiliate links. Prices change daily; check the store before you shop. More free guides: <a href="../" data-tap="basket-guide">grocery guide</a>, <a href="../map/" data-tap="basket-map">market-day map</a>, <a href="../eggs/" data-tap="basket-eggs">local eggs</a>.</p>
+    <p>Follow <a href="https://www.instagram.com/realgroceries/" rel="noopener">@realgroceries</a> on Instagram and <a href="https://www.tiktok.com/@realgroceries" rel="noopener">TikTok</a>.</p>
+  </footer>
+</div>
+<script src="../tap.js"></script>
+<script>
+{
+  const UNITS = { ct: ["ct", 1], each: ["ct", 1], oz: ["oz", 1], lb: ["oz", 16], floz: ["floz", 1], "fl oz": ["floz", 1],
+                  gal: ["floz", 128], qt: ["floz", 32], "half gal": ["floz", 64] };
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const money = (n) => "$" + n.toFixed(2);
+  const signed = (n) => Math.abs(n) < 0.005 ? "$0.00" : (n > 0 ? "+" : "−") + money(Math.abs(n));
+  const md = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  const COLOR = (id) => "var(--s-" + id + ")";
+
+  function cost(item, p) {
+    if (!p || p.price == null) return null;
+    const [k1, m1] = UNITS[item.unit], [k2, m2] = UNITS[p.unit] || [];
+    if (k1 !== k2) return null;
+    return Math.round(p.price / (p.size * m2) * item.qty * m1 * 100) / 100;
+  }
+
+  fetch("basket.json", { cache: "no-cache" }).then((r) => r.json()).then(draw).catch(() => {
+    document.getElementById("loading").textContent = "Couldn't load the prices. Refresh to try again.";
+  });
+
+  function draw(D) {
+    const main = document.getElementById("main");
+    const weeks = (D.weeks || []).slice().sort((a, b) => a.week < b.week ? -1 : 1);
+    if (!weeks.length) {
+      main.innerHTML = '<p class="empty">The first week of prices is on its way. Follow <a href="https://www.instagram.com/realgroceries/">@realgroceries</a> and we\'ll post it.</p>';
+      document.getElementById("h-low").textContent = "Soon";
+      return;
+    }
+    const C = weeks.map((w) => {
+      const c = {};
+      D.stores.forEach((s) => {
+        const pr = ((w.stores[s.id] || {}).prices) || {};
+        c[s.id] = {}; D.items.forEach((it) => { c[s.id][it.id] = cost(it, pr[it.id]); });
+      });
+      return c;
+    });
+    const active = (wi) => D.stores.filter((s) => D.items.some((it) => C[wi][s.id][it.id] != null)).map((s) => s.id);
+    const common = (wi, ids) => D.items.filter((it) => ids.length && ids.every((s) => C[wi][s][it.id] != null)).map((it) => it.id);
+    const sum = (wi, s, items) => Math.round(items.reduce((a, i) => a + C[wi][s][i], 0) * 100) / 100;
+    const last = weeks.length - 1;
+    const lo_ = D.stores.filter((s) => s.note && !weeks[weeks.length - 1].stores[s.id]);
+    if (lo_.length) document.getElementById("left-out").textContent = lo_.map((s) => s.name + ": " + s.note).join(" ");
+    const ids = active(last), same = common(last, ids);
+    const name = (id) => D.stores.find((s) => s.id === id);
+    const checked = (w) => Object.values(w.stores).map((s) => s.checked).filter(Boolean).sort();
+    const range = (w) => { const c = checked(w); return c[0] === c[c.length - 1] ? md(c[0]) : md(c[0]) + "–" + md(c[c.length - 1]); };
+
+    // like-for-like change per store vs the week before
+    function change(s) {
+      if (last < 1) return null;
+      const both = D.items.map((i) => i.id).filter((i) => C[last][s][i] != null && C[last - 1][s] && C[last - 1][s][i] != null);
+      if (!both.length) return null;
+      return Math.round((sum(last, s, both) - sum(last - 1, s, both)) * 100) / 100;
+    }
+    const tot = {}; ids.forEach((s) => { tot[s] = sum(last, s, same); });
+    const order = ids.slice().sort((a, b) => tot[a] - tot[b]);
+    const low = order[0];
+    document.getElementById("h-low").textContent = money(tot[low]);
+    document.getElementById("h-low-s").textContent = name(low).name + " " + name(low).where + ", " + same.length + " items";
+    const chs = ids.map(change).filter((x) => x != null);
+    if (chs.length) {
+      const avg = chs.reduce((a, b) => a + b, 0) / chs.length;
+      document.getElementById("h-chg").textContent = signed(avg);
+      document.getElementById("h-chg-s").textContent = "Average across stores, same items";
+    } else {
+      document.getElementById("h-chg").textContent = "Week 1";
+      document.getElementById("h-chg-s").textContent = "Changes start next week";
+    }
+
+    let html = '<h2>This week\'s totals</h2><p class="sub">Week of ' + md(weeks[last].week) + ", checked " + range(weeks[last]) + ". " +
+      (same.length === D.items.length ? "All " + same.length + " items" : "The " + same.length + " items every store had") + ", cheapest first.</p><div class=\"stores\">";
+    order.forEach((s, k) => {
+      const ch = change(s), st = name(s);
+      html += '<div class="st' + (k === 0 ? " best" : "") + '"><i style="background:' + COLOR(s) + '"></i><span><b>' + esc(st.name) + "</b><small>" + esc(st.where) +
+        (k === 0 ? " · cheapest" : "") + '</small></span><span class="t">' + money(tot[s]) + "</span>" +
+        (ch == null ? '<span class="chg">new</span>' : '<span class="chg' + (ch > 0 ? " up" : "") + '">' + signed(ch) + "</span>") + "</div>";
+    });
+    html += "</div>";
+
+    // Chart: totals over time, items priced at every store in every week shown
+    const allIds = D.stores.map((s) => s.id).filter((s) => weeks.every((w, wi) => active(wi).includes(s)));
+    const steady = D.items.map((i) => i.id).filter((i) => weeks.every((w, wi) => allIds.every((s) => C[wi][s][i] != null)));
+    if (weeks.length >= 2 && allIds.length && steady.length) {
+      html += '<h2>Week by week</h2><p class="sub">Basket total for the ' + steady.length + " items every store had every week.</p>" +
+        '<div class="card"><div class="legend">' + allIds.map((s) => '<span><i style="background:' + COLOR(s) + '"></i>' + esc(name(s).short) + "</span>").join("") +
+        '</div><div class="chart" id="chart"></div></div>';
+    }
+
+    // Table, one week at a time
+    html += '<h2>Item by item</h2><p class="sub">Price for the basket amount. Cheapest per row highlighted. Tap a price for the product page.</p>';
+    if (weeks.length > 1) {
+      html += '<div class="weeks" id="weeks" role="group" aria-label="Week">' + weeks.map((w, i) =>
+        '<button type="button" data-w="' + i + '" aria-pressed="' + (i === last) + '">' + md(w.week) + "</button>").slice().reverse().join("") + "</div>";
+    }
+    html += '<div class="tbl-wrap"><table id="tbl"></table></div><p class="note" id="tbl-note"></p>';
+    html += '<h2>What\'s in the basket</h2><p class="sub">Cheapest store brand of each, same product every week.</p><div class="items">' +
+      D.items.map((i) => "<div><b>" + esc(i.label) + "</b><small>" + esc(i.spec) + "</small></div>").join("") + "</div>";
+    main.innerHTML = html;
+
+    function table(wi) {
+      const w = weeks[wi], sids = active(wi), cm = common(wi, sids);
+      let t = "<thead><tr><th>Item</th>" + sids.map((s) => "<th>" + esc(name(s).short) + "</th>").join("") + "</tr></thead><tbody>";
+      D.items.forEach((it) => {
+        const vals = sids.map((s) => C[wi][s][it.id]);
+        const real = vals.filter((v) => v != null), lo = Math.min(...real);
+        t += "<tr><td>" + esc(it.label) + "</td>" + sids.map((s, j) => {
+          const p = ((w.stores[s] || {}).prices || {})[it.id];
+          if (vals[j] == null) return '<td class="na" title="' + esc(p && p.missing || "not priced") + '">n/a</td>';
+          const pack = money(p.price) + " for " + p.size + " " + p.unit;
+          const best = vals[j] === lo && real.filter((v) => v === lo).length < real.length;
+          return '<td' + (best ? ' class="lo"' : "") + '><a href="' + esc(p.url) + '" rel="noopener nofollow" title="' + esc(p.product) + '" data-tap="basket-item">' +
+            money(vals[j]) + "</a>" + (Math.abs(vals[j] - p.price) > 0.004 ? "<small>" + esc(pack) + "</small>" : "") + "</td>";
+        }).join("") + "</tr>";
+      });
+      t += "</tbody><tfoot><tr><td>" + (cm.length === D.items.length ? "Total" : cm.length + " items in common") + "</td>" +
+        sids.map((s) => "<td>" + money(sum(wi, s, cm)) + "</td>").join("") + "</tr></tfoot>";
+      document.getElementById("tbl").innerHTML = t;
+      document.getElementById("tbl-note").textContent = sids.map((s) => name(s).name + " " + md(w.stores[s].checked)).join(" · ") +
+        ". Small grey text: the pack we read, when it isn't the basket amount.";
+    }
+    table(last);
+    const wb = document.getElementById("weeks");
+    if (wb) wb.addEventListener("click", (ev) => {
+      const b = ev.target.closest("button"); if (!b) return;
+      wb.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+      if (window.rgTap) window.rgTap("basket-week");
+      table(+b.dataset.w);
+    });
+
+    const box = document.getElementById("chart");
+    if (box) chart(box, weeks, allIds, steady);
+
+    function chart(box, weeks, sids, items) {
+      const Wd = Math.max(300, Math.round(box.clientWidth || 600)), Ht = 240, L = 40, R = 78, T = 12, B = 24;
+      const series = sids.map((s) => ({ id: s, pts: weeks.map((w, wi) => sum(wi, s, items)) }));
+      const all = series.flatMap((s) => s.pts);
+      let lo = Math.min(...all), hi = Math.max(...all);
+      const pad = Math.max(1, (hi - lo) * 0.15); lo = Math.floor((lo - pad) / 5) * 5; hi = Math.ceil((hi + pad) / 5) * 5;
+      const x = (i) => L + (weeks.length === 1 ? (Wd - L - R) / 2 : i * (Wd - L - R) / (weeks.length - 1));
+      const y = (v) => T + (hi - v) / (hi - lo) * (Ht - T - B);
+      const ticks = []; const step = Math.max(5, Math.ceil((hi - lo) / 4 / 5) * 5);
+      for (let v = lo; v <= hi + 0.01; v += step) ticks.push(v);
+      let svg = '<svg viewBox="0 0 ' + Wd + " " + Ht + '" role="img" aria-label="Basket total by week for each store"><g class="grid">' +
+        ticks.map((v) => '<line x1="' + L + '" x2="' + (Wd - R) + '" y1="' + y(v) + '" y2="' + y(v) + '"/>').join("") + "</g>" +
+        ticks.map((v) => '<text x="' + (L - 6) + '" y="' + (y(v) + 4) + '" text-anchor="end">$' + v + "</text>").join("");
+      const every = Math.ceil(weeks.length / 6);
+      weeks.forEach((w, i) => { if (i % every === 0 || i === weeks.length - 1) svg += '<text x="' + x(i) + '" y="' + (Ht - 6) + '" text-anchor="middle">' + md(w.week) + "</text>"; });
+      // end labels, nudged apart so they don't collide
+      const ends = series.map((s) => ({ id: s.id, v: s.pts[s.pts.length - 1], y: y(s.pts[s.pts.length - 1]) })).sort((a, b) => a.y - b.y);
+      for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 14) ends[i].y = ends[i - 1].y + 14;
+      series.forEach((s) => {
+        svg += '<polyline fill="none" stroke="' + COLOR(s.id) + '" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" points="' +
+          s.pts.map((v, i) => x(i) + "," + y(v)).join(" ") + '"/>';
+        s.pts.forEach((v, i) => { svg += '<circle cx="' + x(i) + '" cy="' + y(v) + '" r="4" fill="' + COLOR(s.id) + '" stroke="#fff" stroke-width="2"/>'; });
+      });
+      ends.forEach((e) => { svg += '<text class="lbl" x="' + (Wd - R + 8) + '" y="' + (e.y + 4) + '">' + esc(name(e.id).short) + "</text>"; });
+      svg += '<line id="xh" y1="' + T + '" y2="' + (Ht - B) + '" stroke="rgba(27,27,27,.35)" stroke-width="1" visibility="hidden"/>' +
+        '<rect x="' + L + '" y="0" width="' + (Wd - L - R) + '" height="' + Ht + '" fill="transparent" id="hit"/></svg><div class="tip" id="tip"></div>';
+      box.innerHTML = svg;
+      const sv = box.querySelector("svg"), tip = box.querySelector("#tip"), xh = box.querySelector("#xh");
+      function show(ev) {
+        const r = sv.getBoundingClientRect(), px = (ev.clientX - r.left) / r.width * Wd;
+        let i = Math.round((px - L) / ((Wd - L - R) / Math.max(1, weeks.length - 1)));
+        i = Math.max(0, Math.min(weeks.length - 1, i));
+        xh.setAttribute("x1", x(i)); xh.setAttribute("x2", x(i)); xh.setAttribute("visibility", "visible");
+        const rows = series.slice().sort((a, b) => a.pts[i] - b.pts[i]);
+        tip.innerHTML = "<b>Week of " + md(weeks[i].week) + "</b><br>" + rows.map((s) => esc(name(s.id).short) + " " + money(s.pts[i])).join("<br>");
+        tip.style.left = (x(i) / Wd * r.width) + "px"; tip.style.top = "8px"; tip.style.display = "block";
+      }
+      sv.addEventListener("pointermove", show);
+      sv.addEventListener("pointerdown", show);
+      sv.addEventListener("pointerleave", () => { tip.style.display = "none"; xh.setAttribute("visibility", "hidden"); });
+    }
+  }
+}
+</script>
+</body>
+</html>

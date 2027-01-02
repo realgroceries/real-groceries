@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Where to buy local meat in Austin | Real Groceries</title>
+<meta name="description" content="Austin-area ranches and farms selling beef, chicken and pork direct: price per pound for ground beef, whole chicken, breast, pork chops, ground pork and bacon, next to H-E-B. Each price checked on the seller's own site, with the date.">
+<meta name="theme-color" content="#1F5E3B">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Where to buy local meat in Austin, price per pound">
+<meta property="og:description" content="Local ground beef, chicken and pork from Austin-area farms, ranked by price per pound next to H-E-B. Every price checked on the seller's site. Free, no signup.">
+<meta property="og:image" content="https://realgroceries.github.io/real-groceries/avatar.png">
+<link rel="icon" href="../avatar.png">
+<link rel="apple-touch-icon" href="../avatar.png">
+<link rel="preload" href="../fonts/InterDisplay-Black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+  @font-face { font-family: "Inter Display"; font-weight: 900; font-display: swap; src: url(../fonts/InterDisplay-Black.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(../fonts/Inter-Regular.woff2) format("woff2"); }
+  @font-face { font-family: Inter; font-weight: 600 700; font-display: swap; src: url(../fonts/Inter-SemiBold.woff2) format("woff2"); }
+  :root {
+    --field: #1F5E3B; --cream: #FFF6E5; --tomato: #E2482D; --butter: #F6C94C;
+    --ink: #1B1B1B; --sage: #DCE8D2; --muted: #5a5a52; --line: rgba(27,27,27,.1);
+    --display: "Inter Display", Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --r: 20px;
+  }
+  * { box-sizing: border-box; min-width: 0; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; background: var(--cream); color: var(--ink); overflow-x: clip;
+         font: 400 16px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+         padding-bottom: env(safe-area-inset-bottom); }
+  a { color: inherit; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 18px; }
+  .num { font-variant-numeric: tabular-nums; }
+
+  .top { position: sticky; top: 0; z-index: 10; background: var(--field); color: var(--cream); }
+  .top .wrap { display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 700; font-size: 15px; }
+  .brand img { width: 34px; height: 34px; border-radius: 50%; }
+  .brand small { display: block; font-weight: 400; font-size: 12px; opacity: .75; line-height: 1.1; }
+  .pill-btn { display: inline-flex; align-items: center; min-height: 36px; background: var(--butter); color: var(--ink);
+              font-weight: 700; font-size: 14px; text-decoration: none; padding: 8px 14px; border-radius: 999px; }
+
+  .hero { background: var(--field); color: var(--cream); padding: 14px 0 20px; position: relative; overflow: hidden; }
+  .hero::after { content: ""; position: absolute; width: 200px; height: 200px; border-radius: 50%;
+                 background: var(--tomato); right: -90px; top: -110px; }
+  .tag { display: inline-block; background: var(--butter); color: var(--ink); font: 900 12px/1 var(--display);
+         letter-spacing: .06em; text-transform: uppercase; padding: 8px 12px; border-radius: 999px; position: relative; z-index: 1; }
+  h1 { font: 900 clamp(30px, 9vw, 46px)/1.02 var(--display); letter-spacing: -.02em; margin: 12px 0 8px; position: relative; z-index: 1; }
+  h1 em { font-style: normal; color: var(--butter); }
+  .lede { margin: 0 0 14px; opacity: .92; position: relative; z-index: 1; }
+
+  .vs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; position: relative; z-index: 1; }
+  .vs div { background: var(--cream); color: var(--ink); border-radius: 16px; padding: 12px 12px 10px; }
+  .vs .k { display: block; font-size: 12.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+  .vs b { display: block; font: 900 30px/1.05 var(--display); margin: 4px 0 2px; }
+  .vs span.s { display: block; font-size: 13px; color: var(--muted); line-height: 1.3; }
+  .vs .farm b { color: var(--field); }
+
+  .filters { display: flex; gap: 8px; overflow-x: auto; padding: 14px 18px 4px; max-width: 560px; margin: 0 auto;
+             scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .filters::-webkit-scrollbar { display: none; }
+  .filters button { appearance: none; flex: none; border: 1.5px solid var(--line); background: #fff; color: var(--ink);
+                    border-radius: 999px; min-height: 40px; padding: 0 14px; font: 700 14px/1 Inter, sans-serif; cursor: pointer; }
+  .filters button[aria-pressed="true"] { background: var(--field); color: var(--cream); border-color: var(--field); }
+  .filters button:focus-visible { outline: 3px solid var(--butter); outline-offset: 2px; }
+
+  h2 { font: 900 22px/1.15 var(--display); margin: 22px 0 4px; }
+  .sub { margin: 0 0 12px; color: var(--muted); font-size: 14px; }
+  .list { display: grid; gap: 10px; }
+  .egg { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 14px 14px 12px; }
+  .egg .hd { display: grid; grid-template-columns: 1fr auto; gap: 10px; align-items: start; }
+  .egg b.n { display: block; font-size: 17px; line-height: 1.25; }
+  .egg .where { display: block; font-size: 14px; color: var(--muted); }
+  .price { text-align: right; }
+  .price strong { display: block; font: 900 26px/1 var(--display); color: var(--field); }
+  .price small { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; white-space: nowrap; }
+  .price.ask strong { font-size: 15px; color: var(--muted); font-family: Inter, sans-serif; font-weight: 700; line-height: 1.2; }
+  .price.rep strong { color: var(--tomato); font-size: 20px; }
+  .what { margin: 8px 0 6px; font-size: 14px; font-weight: 600; }
+  .hows { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 8px; }
+  .hows span { font-size: 12px; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: var(--sage); color: var(--field); }
+  .buy { margin: 0 0 6px; font-size: 14px; color: #33332e; }
+  .also { margin: 0 0 8px; font-size: 13.5px; color: #33332e; background: #FFF9EC; border-left: 3px solid var(--butter); padding: 6px 10px; border-radius: 0 8px 8px 0; }
+  .acts { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+  .acts.one { grid-template-columns: 1fr; }
+  .acts a { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 12px; text-decoration: none;
+            font-weight: 700; font-size: 14px; }
+  .acts .site { background: var(--field); color: var(--cream); }
+  .acts .go { background: var(--sage); color: var(--field); }
+  .chk { margin: 8px 0 0; font-size: 12.5px; color: var(--muted); }
+  .chk::before { content: "✓ "; color: var(--field); font-weight: 700; }
+  .chk.rep::before { content: "! "; color: var(--tomato); }
+  .none { background: #fff; border: 1.5px dashed rgba(27,27,27,.25); border-radius: 18px; padding: 14px; font-size: 15px; }
+
+  .base { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 6px 14px 10px; }
+  .base .r { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+  .base .r:last-of-type { border-bottom: 0; }
+  .base .r b { font-variant-numeric: tabular-nums; }
+  .base .r small { display: block; color: var(--muted); font-size: 12.5px; }
+  .src { font-size: 12.5px; color: var(--muted); margin: 8px 2px 0; }
+
+  .tip { background: var(--sage); border-radius: 18px; padding: 14px 16px; margin-top: 18px; font-size: 14.5px; }
+  .tip h3 { font: 900 17px/1.2 var(--display); margin: 0 0 6px; color: var(--field); }
+  .tip p { margin: 0 0 6px; } .tip p:last-child { margin: 0; }
+  .tip a { color: var(--field); font-weight: 700; }
+
+  .tell { background: var(--field); color: var(--cream); border-radius: var(--r); padding: 18px; margin: 26px 0 8px; }
+  .tell h2 { margin: 0 0 6px; font-size: 24px; }
+  .tell p { margin: 0 0 12px; opacity: .92; }
+  .tell a { display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 14px; background: var(--butter);
+            color: var(--ink); text-decoration: none; font-weight: 700; font-size: 16px; }
+  footer { font-size: 13px; color: var(--muted); padding: 8px 0 28px; }
+  footer a { color: var(--field); font-weight: 600; }
+
+  .cuts { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 10px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .cuts::-webkit-scrollbar { display: none; }
+  .cuts button { appearance: none; flex: none; border: 1.5px solid var(--line); background: #fff; color: var(--ink);
+                 border-radius: 999px; min-height: 40px; padding: 0 14px; font: 700 14px/1 Inter, sans-serif; cursor: pointer; }
+  .cuts button[aria-pressed="true"] { background: var(--tomato); color: #fff; border-color: var(--tomato); }
+  .cuts button:focus-visible { outline: 3px solid var(--butter); outline-offset: 2px; }
+  .rank { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 4px 14px; }
+  .rank .r { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: center; }
+  .rank .r:last-child { border-bottom: 0; }
+  .rank .r b { display: block; font-size: 15px; line-height: 1.25; }
+  .rank .r small { display: block; font-size: 12.5px; color: var(--muted); line-height: 1.3; }
+  .rank .r a { color: inherit; text-decoration: none; }
+  .rank .pl { text-align: right; font: 900 20px/1 var(--display); color: var(--field); white-space: nowrap; }
+  .rank .pl small { font: 600 11.5px/1.2 Inter, sans-serif; color: var(--muted); margin-top: 3px; }
+  .rank .r.store b { color: var(--muted); }
+  .rank .r.store .pl { color: var(--ink); }
+  .rank .r.out { opacity: .55; }
+  .badge { display: inline-block; font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; margin-left: 4px; vertical-align: 1px; }
+  .badge.heb { background: #eee; color: var(--ink); }
+  .badge.so { background: #FBE3DD; color: var(--tomato); }
+  .items { margin: 6px 0 8px; padding: 0; list-style: none; font-size: 14px; }
+  .items li { display: grid; grid-template-columns: 1fr auto; gap: 10px; padding: 5px 0; border-bottom: 1px dashed var(--line); }
+  .items li:last-child { border-bottom: 0; }
+  .items li b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .raised { display: block; font-size: 13px; color: var(--field); font-weight: 700; margin-top: 2px; }
+</style>
+</head>
+<body>
+<div class="top">
+  <div class="wrap">
+    <a class="brand" href="../" data-tap="meat-back"><img src="../avatar.png" alt="" width="34" height="34"><span>Real Groceries<small>&larr; Back to the guide</small></span></a>
+    <a class="pill-btn" href="https://www.instagram.com/realgroceries/" rel="noopener" data-tap="meat-follow">Follow</a>
+  </div>
+</div>
+<header class="hero">
+  <div class="wrap">
+    <span class="tag">Local meat guide</span>
+    <h1>Where to buy <em>local meat</em> in Austin</h1>
+    <p class="lede">Beef, chicken and pork straight from Austin-area farms, ranked by price per pound. Every price read on the seller's own site, with the date.</p>
+    <div class="vs">
+      <div class="farm"><span class="k">Local grass-fed ground beef</span><b class="num" id="lowfarm"></b><span class="s" id="lowfarm-s"></span></div>
+      <div><span class="k">H-E-B grass-fed ground beef</span><b class="num" id="hebgrass"></b><span class="s">per lb, 85% lean, 1 lb pack</span></div>
+    </div>
+  </div>
+</header>
+<main>
+<div class="wrap">
+  <h2>Price per pound</h2>
+  <p class="sub">Pick a cut. Farms are ranked cheapest first, with H-E-B in grey for comparison. "About" means the farm sells packs in a weight range, so we used the middle of the range.</p>
+  <div class="cuts" id="cuts" role="group" aria-label="Cut"></div>
+  <div class="rank" id="rank" aria-live="polite"></div>
+
+  <h2 id="count">Where to buy</h2>
+  <p class="sub">Every farm's prices and how to get it. Filter by how you want to buy.</p>
+</div>
+<div class="filters" id="filters" role="group" aria-label="How you want to buy">
+  <button type="button" data-f="all" aria-pressed="true">All</button>
+  <button type="button" data-f="walk" aria-pressed="false">Walk in</button>
+  <button type="button" data-f="market" aria-pressed="false">At a market</button>
+  <button type="button" data-f="preorder" aria-pressed="false">Preorder pickup</button>
+  <button type="button" data-f="delivery" aria-pressed="false">Delivery</button>
+</div>
+<div class="wrap">
+  <div class="list" id="priced"></div>
+
+  <h2>Ask at the counter</h2>
+  <p class="sub">These sell local meat but don't post prices online. Tell us what you paid and we'll add it.</p>
+  <div class="list" id="ask"></div>
+
+  <h2>The grocery baseline</h2>
+  <p class="sub">The closest H-E-B match for each cut, per pound.</p>
+  <div class="base" id="base"></div>
+  <p class="src" id="base-src"></p>
+
+  <div class="tip">
+    <h3>Before you go</h3>
+    <p>Farm meat sells out, and most of it is frozen. Preorder when you can, and tap <b>Seller's page</b> to confirm what's in stock.</p>
+    <p>Buying a lot? Most farms knock 10-13% off 10 lb bundles, and some sell quarter or half animals.</p>
+    <p>Farm eggs too? <a href="../eggs/" data-tap="meat-eggs">Local egg prices &rarr;</a> Pair it with a market run: <a href="../map/" data-tap="meat-map">what's open each day &rarr;</a></p>
+  </div>
+
+  <section class="tell">
+    <h2>Know a ranch we missed?</h2>
+    <p>DM us the name, or what you paid at a stand. We check it on the farm's own site before it goes on this page.</p>
+    <a href="https://ig.me/m/realgroceries" rel="noopener" data-tap="meat-dm-missing">DM us on Instagram</a>
+  </section>
+  <footer>
+    <p>Prices checked on each seller's own site on <b id="checked"></b>. Per-pound figures for packs sold in a weight range are our estimate from the middle of the range. Prices and stock change every week, so confirm before you drive out.</p>
+    <p>Independent. Not affiliated with any farm or store. No affiliate links. Follow <a href="https://www.instagram.com/realgroceries/" rel="noopener">@realgroceries</a> on Instagram and <a href="https://www.tiktok.com/@realgroceries" rel="noopener">TikTok</a>.</p>
+  </footer>
+</div>
+</main>
+<script src="meat.js"></script>
+<script src="../tap.js"></script>
+<script>
+{
+  const MEAT = window.RG_MEAT || [];
+  const CUTS = window.RG_MEAT_CUTS || {};
+  const BASE = window.RG_MEAT_BASELINE || { items: [] };
+  const HOW = { walk: "Walk in", market: "Market stand", preorder: "Preorder pickup", delivery: "Delivery" };
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const money = (n) => "$" + n.toFixed(2);
+  const lbs = (i) => i.lb || (i.lbLo + i.lbHi) / 2;
+  const perLb = (i) => i.price / lbs(i);
+  const est = (i) => !i.lb;
+  const md = (iso) => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  const host = (u) => u.replace(/^https?:\/\/(www\.)?/, "").split("/")[0];
+  document.getElementById("checked").textContent = window.RG_MEAT_CHECKED || "";
+
+  // Ranked view per cut: farm items plus H-E-B rows.
+  let cut = "beef_ground";
+  const cutsEl = document.getElementById("cuts");
+  cutsEl.innerHTML = Object.keys(CUTS).map((k) =>
+    '<button type="button" data-c="' + esc(k) + '" aria-pressed="' + (k === cut) + '">' + esc(CUTS[k]) + "</button>").join("");
+  function rank() {
+    const rows = [];
+    MEAT.forEach((s) => s.items.filter((i) => i.cut === cut).forEach((i) =>
+      rows.push({ v: perLb(i), name: s.name, label: i.label, est: est(i), out: i.soldOut, href: i.src || s.src, id: s.id })));
+    BASE.items.filter((i) => i.cut === cut).forEach((i) =>
+      rows.push({ v: i.perLb, name: i.name, label: (i.note ? i.note + ". " : "") + "H-E-B online price", store: true, href: i.src, id: "heb" }));
+    rows.sort((a, b) => (a.out - b.out) || (a.v - b.v));
+    document.getElementById("rank").innerHTML = rows.map((r) =>
+      '<div class="r' + (r.store ? " store" : "") + (r.out ? " out" : "") + '"><a href="' + esc(r.href) + '" rel="noopener" data-tap="meat-rank-' + esc(r.id) + '"><b>' + esc(r.name) +
+      (r.store ? '<span class="badge heb">Store</span>' : "") + (r.out ? '<span class="badge so">Sold out</span>' : "") + "</b><small>" + esc(r.label) + "</small></a>" +
+      '<div class="pl num">' + (r.est ? '<small style="display:inline">about </small>' : "") + money(r.v) + "<small>per lb</small></div></div>").join("");
+  }
+  cutsEl.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button"); if (!b) return;
+    cut = b.dataset.c;
+    cutsEl.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    if (window.rgTap) window.rgTap("meat-cut-" + cut);
+    rank();
+  });
+
+  function card(s) {
+    const dir = s.addr ? "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(s.name + ", " + s.addr) : "";
+    const items = s.items.length ? '<ul class="items">' + s.items.map((i) =>
+      "<li><span>" + esc(i.label) + (i.soldOut ? '<span class="badge so">Sold out</span>' : "") + "</span><b>" +
+      (est(i) ? "about " : "") + money(perLb(i)) + "/lb</b></li>").join("") + "</ul>" : "";
+    const priced = s.status === "verified";
+    return '<article class="egg" id="m-' + esc(s.id) + '" data-how="' + esc(s.how.join(" ")) + '">' +
+      '<div class="hd"><span><b class="n">' + esc(s.name) + '</b><span class="where">' + esc(s.where) + '</span><span class="raised">' + esc(s.raised) + "</span></span>" +
+      (priced ? "" : '<div class="price ask"><strong>Ask at<br>the counter</strong></div>') + "</div>" +
+      items +
+      '<div class="hows">' + s.how.map((h) => "<span>" + esc(HOW[h]) + "</span>").join("") + "</div>" +
+      '<p class="buy">' + esc(s.buy) + "</p>" +
+      (s.also ? '<p class="also">' + esc(s.also) + "</p>" : "") +
+      '<div class="acts' + (dir ? "" : " one") + '"><a class="site" href="' + esc(s.src) + '" rel="noopener" data-tap="meat-src-' + esc(s.id) + '">Seller\'s page</a>' +
+      (dir ? '<a class="go" href="' + esc(dir) + '" rel="noopener" data-tap="meat-dir-' + esc(s.id) + '">Directions</a>' : "") + "</div>" +
+      '<p class="chk">' + (priced ? "Prices checked " : "Checked ") + esc(md(s.checked)) + " on " + esc(host(s.src)) + "</p></article>";
+  }
+
+  const groundBeef = (s) => s.items.filter((i) => i.cut === "beef_ground" && !i.soldOut).map(perLb);
+  const priced = MEAT.filter((s) => s.status === "verified").sort((a, b) => {
+    const pa = Math.min(...groundBeef(a), 999), pb = Math.min(...groundBeef(b), 999);
+    return pa - pb || b.items.length - a.items.length;
+  });
+  const ask = MEAT.filter((s) => s.status !== "verified");
+  let filter = "all";
+  function render() {
+    const keep = (s) => filter === "all" || s.how.includes(filter);
+    const p = priced.filter(keep), a = ask.filter(keep);
+    document.getElementById("priced").innerHTML = p.length ? p.map(card).join("") : '<p class="none">None with online prices for this filter. Check the list below.</p>';
+    document.getElementById("ask").innerHTML = a.length ? a.map(card).join("") : '<p class="none">None for this filter.</p>';
+    document.getElementById("count").textContent = (p.length + a.length) + " places to buy local meat";
+  }
+  document.getElementById("filters").addEventListener("click", (ev) => {
+    const b = ev.target.closest("button"); if (!b) return;
+    filter = b.dataset.f;
+    document.querySelectorAll("#filters button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    if (window.rgTap) window.rgTap("meat-filter-" + filter);
+    render();
+  });
+
+  // Hero: computed from the data so it never goes stale by hand.
+  let low = null;
+  MEAT.forEach((s) => s.items.forEach((i) => {
+    if (i.cut === "beef_ground" && i.grass && !i.soldOut && i.lb && (!low || perLb(i) < low.v)) low = { v: perLb(i), s };
+  }));
+  if (low) {
+    document.getElementById("lowfarm").textContent = money(low.v);
+    document.getElementById("lowfarm-s").textContent = "per lb at " + low.s.name + ", the cheapest we found";
+  }
+  const hg = BASE.items.find((i) => i.cut === "beef_ground" && i.grass);
+  if (hg) document.getElementById("hebgrass").textContent = money(hg.perLb);
+
+  document.getElementById("base").innerHTML = BASE.items.map((i) =>
+    '<div class="r"><span>' + esc(i.name) + (i.note ? "<small>" + esc(i.note) + "</small>" : "") + "</span><b>" + money(i.perLb) + "/lb</b></div>").join("");
+  document.getElementById("base-src").textContent = BASE.store + ", checked " + md(BASE.checked) + ", 2026. " + (BASE.note || "");
+  rank();
+  render();
+}
+</script>
+</body>
+</html>
