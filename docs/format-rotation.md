@@ -14,6 +14,9 @@ instructions stored in a scheduled task's prompt** (weekly tags/just/tiers slots
 4. **Retired topics. Don't write these:** fridge and freezer times, the 2-hour rule, cooking temperatures, date labels,
    egg and meat label definitions, organic tiers, fiber or vitamin lists, monthly BLS recaps. They filled December and
    reached almost nobody (TikTok: 133 views over 30 posts in the week of Dec 21).
+   Exception: **Ask Austin** (slot Q, `rg/ask.py`). John, Jan 2 2027, about "What do you wish you could find locally in
+   Austin?": "This should be posted often." It runs twice a week in its own plain look: Thursday is that question with a
+   new color, second card and caption, Monday is a narrower question. Add entries to `content/ask.yaml`, questions only.
 5. **An empty slot stays empty.** Never fill a slot by reposting. Fewer good posts beat more filler.
 6. Every claim has a source fetched that week, with the date. Date old sources on screen. Never invent anything.
 
@@ -25,6 +28,7 @@ instructions stored in a scheduled task's prompt** (weekly tags/just/tiers slots
 | B, daily | Carousel, 3 to 6 slides | Instagram + TikTok |
 | V1, V2, daily | Music-only clip, 6 to 12 s | Instagram + TikTok |
 | W, Friday | Open this weekend (built from the map) | Instagram + TikTok |
+| Q, Monday + Thursday | Ask Austin question (`content/ask.yaml`) | Instagram + TikTok |
 | K, Tuesday | Basket prices (only with fresh prices) | Instagram + TikTok |
 
 Slot C, clips V3/V4 and the daily grid are off since Jan 1 2027. Turn one back on in `config.yaml` only when

@@ -19,6 +19,7 @@ slots:                  # fallback times; slots_by_weekday wins, and data/slot_t
   B: "18:00"
   C: "20:30"
   W: "09:00"            # Fridays only: "Open this weekend" carousel (see weekend: below)
+  Q: "15:00"            # Mondays and Thursdays: Ask Austin question carousel (see ask: below)
   K: "11:00"            # Tuesdays only: weekly Austin grocery basket carousel (see basket: below)
 # Dec 4, 2026 starting schedule (Central time). A = Reel, B = carousel, C = TikTok-only Reel.
 # IG: Buffer's 2026 study of 9.6M posts (audience local time), top times per weekday.
@@ -80,6 +81,10 @@ basket:                 # weekly Austin grocery basket (rg/basket.py, site/baske
   max_age_days: 4       # newest price check must be this fresh on the post date, or no post that week
   min_stores: 3         # stores with prices needed for a post
   min_items: 10         # items priced at every one of those stores needed for a post
+ask:                    # "Ask Austin" question carousel, slot Q (rg/ask.py, content/ask.yaml; John Jan 2 2027: "This should be posted often")
+  enabled: true         # adds slot Q twice a week on Instagram and TikTok; false takes queued ones out of Buffer
+  main_day: thu         # "What do you wish you could find locally in Austin?"
+  other_day: mon        # a narrower question in the same look
 time_tuning:
   min_posts_per_hour: 2   # an hour needs this many 48 h snapshots before it counts
   min_lift: 1.2           # best hour must beat the slot's median reach by 20%...
