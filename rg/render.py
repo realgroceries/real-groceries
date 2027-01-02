@@ -1177,6 +1177,8 @@ def _bottle_outline(x, y, w, h, neck):
 def slide_inside(spec, idx, n, post):
     """'What's actually inside': the product drawn on the left, a clear bottle on the right with every
     ingredient as its own layer (label order, top = first), and a labelled pill per layer."""
+    if ing_photos_ok(spec, spec["items"]) and _inside_photo_ok(spec):
+        return slide_inside_photo(spec, idx, n, post)
     W, H = SLIDE_SIZE
     img = new_canvas(SLIDE_SIZE, "sage")
     d = ImageDraw.Draw(img)
@@ -1249,6 +1251,194 @@ def slide_inside(spec, idx, n, post):
         yy = cy - ph / 2 + 6
         for ln in lines:
             d.text((px + 14, yy), ln, font=fpi, fill=PALETTE["ink"])
+            yy += fpi.size + 2
+    note = spec.get("source", "")
+    sf = font("regular", 24)
+    yy = H - 30 - 28 * len(wrap(d, note, sf, W - 120))
+    for ln in wrap(d, note, sf, W - 120):
+        d.text((60, yy), ln, font=sf, fill=PALETTE["ink"])
+        yy += 28
+    return img
+
+
+# Photo look for 'what's inside' (Dec 17): AI product photos in content/gen/library/inside/, the clear glass
+# bottle filled with the ingredients' own photo textures, on a soft studio backdrop.
+GLASS_BODY = (0.22, 0.93)  # fill band of glass-bottle.png, as a share of its height (shoulder to inner base)
+
+
+def _inside_dir():
+    from .formats import GEN_DIR
+    return GEN_DIR / "library" / "inside"
+
+
+def _inside_photo_ok(spec):
+    INSIDE_DIR = _inside_dir()
+    prod = spec["product"].get("photo")
+    return (INSIDE_DIR / "glass-bottle.png").exists() and bool(prod) and (INSIDE_DIR / f"{prod}.png").exists()
+
+
+def _studio_bg(W, H, floor_y, base):
+    """Soft studio sweep in the slide colour: lighter top, gentle vignette, a slightly darker floor."""
+    import numpy as np
+    b = np.array(hexrgb(PALETTE[base]), dtype=np.float32)
+    yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
+    v = 1.06 - 0.10 * (yy / H)
+    v -= 0.07 * (((xx - W / 2) / (W / 2)) ** 2)
+    v -= 0.07 * np.clip((yy - floor_y + 40) / 140, 0, 1)  # floor: a soft darker sweep, no hard horizon
+    out = np.clip(b[None, None, :] * v[:, :, None], 0, 255).astype(np.uint8)
+    return Image.fromarray(out, "RGB")
+
+
+def _contact_shadow(img, cx, y, w):
+    from PIL import ImageFilter
+    pad = 60
+    sh = Image.new("L", (int(w) + 2 * pad, 80 + 2 * pad), 0)
+    ImageDraw.Draw(sh).ellipse((pad, pad + 20, pad + w, pad + 60), fill=120)
+    sh = sh.filter(ImageFilter.GaussianBlur(14))
+    img.paste((40, 45, 35), (int(cx - w / 2 - pad), int(y - 40 - pad)), sh)
+
+
+def _wavy(x0, x1, y, amp, seed, n=40):
+    import math
+    import random
+    rnd = random.Random(seed)
+    ph1, ph2 = rnd.uniform(0, 6.3), rnd.uniform(0, 6.3)
+    f1, f2 = rnd.uniform(1.0, 1.8), rnd.uniform(2.5, 4.0)
+    return [(x0 + (x1 - x0) * i / n,
+             y + amp * (0.7 * math.sin(f1 * 6.283 * i / n + ph1) + 0.3 * math.sin(f2 * 6.283 * i / n + ph2)))
+            for i in range(n + 1)]
+
+
+def _glass_fill(items, w, h, top, bot, seed):
+    """The bottle's contents as one w x h RGB image: a photo-textured band per ingredient (label order, top =
+    first), sand-art wavy edges for powders, flat edges for liquids, cylinder shading and a seam shadow."""
+    import numpy as np
+    from PIL import ImageFilter
+    fill = Image.new("RGB", (w, h), (236, 242, 240))
+    lh = (bot - top) / len(items)
+    edges = []
+    for k in range(len(items) + 1):
+        y = top + k * lh
+        if k in (0, len(items)):
+            edges.append([(0, y), (w, y)])
+            continue
+        grainy = any(g in items[k - 1].lower() for g in GRAINY) or any(g in items[k].lower() for g in GRAINY)
+        edges.append(_wavy(-4, w + 4, y, min(9, lh * 0.18) if grainy else 1.5, f"{seed}-{k}"))
+    seam = Image.new("L", (w, h), 0)
+    sd = ImageDraw.Draw(seam)
+    for k, it in enumerate(items):
+        tex = _texture(it, w, int(lh * 2) + 30)
+        poly = edges[k] + list(reversed(edges[k + 1]))
+        m = Image.new("L", (w, h), 0)
+        ImageDraw.Draw(m).polygon(poly, fill=255)
+        y0 = max(0, int(top + k * lh - lh * 0.5) - 10)
+        fill.paste(tex, (0, y0), m.crop((0, y0, w, y0 + tex.size[1])))
+        if 0 < k:
+            sd.line(edges[k], fill=110, width=3)
+    sd.line([(0, top + 1), (w, top + 1)], fill=0, width=1)
+    seam = seam.filter(ImageFilter.GaussianBlur(3))
+    ImageDraw.Draw(fill).line([(0, top + 2), (w, top + 2)], fill=(250, 252, 252), width=3)  # surface glint
+    arr = np.array(fill).astype(np.float32)
+    arr *= (1 - 0.35 * np.array(seam, dtype=np.float32)[:, :, None] / 255)
+    xs = (np.arange(w, dtype=np.float32) - w / 2) / (w / 2)
+    shade = 1.0 - 0.38 * np.abs(xs) ** 2.2 + 0.05 * np.exp(-((xs + 0.35) / 0.12) ** 2)
+    arr *= shade[None, :, None]
+    return Image.fromarray(np.clip(arr, 0, 255).astype(np.uint8), "RGB")
+
+
+def slide_inside_photo(spec, idx, n, post):
+    import numpy as np
+    INSIDE_DIR = _inside_dir()
+    from PIL import ImageFilter
+    W, H = SLIDE_SIZE
+    floor_y = 1150
+    img = _studio_bg(W, H, floor_y, "sage")
+    d = ImageDraw.Draw(img)
+    if not spec.get("_reel") and idx > 1:
+        d.text((60, 30), f"{idx} / {n}", font=font("semi", 28), fill=PALETTE["field"])
+    title = spec.get("heading", "what's actually inside:")
+    ft = font("black", 68)
+    tw = d.textlength(title, font=ft)
+    d.rectangle(((W - tw) / 2 - 24, 70, (W + tw) / 2 + 24, 170), fill=(255, 255, 255))
+    d.text(((W - tw) / 2, 80), title, font=ft, fill=PALETTE["ink"])
+    prod, items = spec["product"], spec["items"]
+    bh = 900
+    top = floor_y - bh
+    # left: the product photo, its name printed on the blank wrap label
+    pim = Image.open(INSIDE_DIR / f"{prod['photo']}.png").convert("RGBA")
+    pw = int(pim.size[0] * bh / pim.size[1])
+    pim = pim.resize((pw, bh), Image.LANCZOS)
+    px0 = 24
+    _contact_shadow(img, px0 + pw / 2, floor_y, pw * 0.9)
+    pa = np.array(pim)
+    lum = pa[:, :, :3].mean(2)
+    col = pa[:, pw // 2]
+    rows = np.where((lum[:, pw // 2] > 170) & (col[:, 3] > 200) & (np.abs(col[:, 0].astype(int) - col[:, 2]) < 25))[0]
+    img.paste(pim, (px0, top), pim)
+    d = ImageDraw.Draw(img)
+    runs = np.split(rows, np.where(np.diff(rows) > 3)[0] + 1) if len(rows) else []
+    run = max(runs, key=len) if len(runs) else []
+    if len(run) > 40:  # the longest light run down the middle is the blank wrap label
+        ly0, ly1 = top + run[0], top + run[-1]
+        cx = px0 + pw / 2
+        fn = font("black", 36)
+        lines = wrap(d, prod["name"], fn, pw * 0.72)[:4]
+        fs = font("semi", 26)
+        block = len(lines) * 40 + 36
+        yy = (ly0 + ly1) / 2 - block / 2
+        for ln in lines:
+            lw = d.textlength(ln, font=fn)
+            d.text((cx - lw / 2, yy), ln, font=fn, fill=PALETTE["ink"])
+            yy += 40
+        lw = d.textlength(prod.get("size", ""), font=fs)
+        d.text((cx - lw / 2, yy + 6), prod.get("size", ""), font=fs, fill=PALETTE["ink"])
+    # right: the clear glass bottle, filled with every ingredient, then the glass laid back over it
+    gim = Image.open(INSIDE_DIR / "glass-bottle.png").convert("RGBA")
+    gw = int(gim.size[0] * bh / gim.size[1])
+    gim = gim.resize((gw, bh), Image.LANCZOS)
+    gx0 = 330
+    _contact_shadow(img, gx0 + gw / 2, floor_y, gw * 0.9)
+    ga = np.array(gim)
+    sil = Image.fromarray(((ga[:, :, 3] > 30) * 255).astype(np.uint8), "L")
+    inner = sil.filter(ImageFilter.MinFilter(19)).filter(ImageFilter.GaussianBlur(1.5))
+    ftop, fbot = int(bh * GLASS_BODY[0]), int(bh * GLASS_BODY[1])
+    band = Image.new("L", (gw, bh), 0)
+    ImageDraw.Draw(band).rectangle((0, ftop, gw, fbot), fill=255)
+    m = Image.fromarray(np.minimum(np.array(inner), np.array(band)), "L")
+    fill = _glass_fill(items, gw, bh, ftop, fbot, post["id"])
+    img.paste(fill, (gx0, top), m)
+    inside = np.array(m, dtype=np.float32) / 255
+    ga[:, :, 3] = (ga[:, :, 3] * (1 - 0.75 * inside)).astype(np.uint8)  # thin the frost over the contents
+    glass = Image.fromarray(ga, "RGBA")
+    img.paste(glass, (gx0, top), glass)
+    d = ImageDraw.Draw(img)
+    _ai_tag(d, W - 30, 190)
+    # pills, evenly spaced, each led by a line to the middle of its layer
+    lh = (fbot - ftop) / len(items)
+    p_top, p_bot = 245, floor_y - 10
+    ps = (p_bot - p_top) / len(items)
+    rr = int(min(28, ps / 2 - 3))
+    gx1 = gx0 + gw
+    rx = gx1 + 40
+    pxl = rx + 2 * rr + 12
+    fp = font("xbold", 29 if len(items) <= 12 else 25)
+    for k, it in enumerate(items):
+        ly = int(top + ftop + (k + 0.5) * lh)
+        cy = int(p_top + (k + 0.5) * ps)
+        row = np.where(np.array(m)[ly - top] > 128)[0]
+        lx = gx0 + (row.max() if len(row) else gw - 20) - 14
+        d.ellipse((lx - 6, ly - 6, lx + 6, ly + 6), fill=(255, 255, 255), outline=hexrgb(PALETTE["ink"]), width=2)
+        d.line((lx + 6, ly, gx1 + 10, ly, rx, cy), fill=hexrgb(PALETTE["ink"]), width=2)
+        _paste_ramekin(img, rx + rr, cy, rr, it)
+        d = ImageDraw.Draw(img)
+        fpi = font("xbold", fp.size - 3) if len(it) > 20 else fp
+        lines = wrap(d, it.lower(), fpi, W - pxl - 24)[:2]
+        ph = len(lines) * (fpi.size + 2) + 14
+        pw2 = max(d.textlength(ln, font=fpi) for ln in lines) + 28
+        d.rounded_rectangle((pxl, cy - ph / 2, pxl + pw2, cy + ph / 2), radius=14, fill=(255, 255, 255))
+        yy = cy - ph / 2 + 6
+        for ln in lines:
+            d.text((pxl + 14, yy), ln, font=fpi, fill=PALETTE["ink"])
             yy += fpi.size + 2
     note = spec.get("source", "")
     sf = font("regular", 24)

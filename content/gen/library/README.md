@@ -17,3 +17,17 @@ no text, no spoons, no packaging, no people, no hands."
 `grid/` (Dec 14, 2026): transparent PNG cutouts for `food_grid` slides, one food per file, three-quarter studio
 view, glass bowls or white plates. Cut from 4x3 transparent "contact sheets" with `scripts/cut_grid.py`; prompt
 and settings in docs/format-rotation.md "Food grid carousels".
+
+## inside/
+
+Transparent product photos for the `inside` slide (Dec 17, 2026), cut from one gpt-image-2.5-sunburst
+transparent-background generation (two bottles side by side, ~211 credits):
+
+- `glass-bottle.png`: the empty clear glass bottle. The slide fills it with the ingredients' ramekin textures
+  (band `GLASS_BODY` in rg/render.py), then lays the glass back on top.
+- `sports-drink-red.png`: unbranded red sports drink, orange cap, blank wrap label (the slide prints the
+  product name on it).
+
+Set `product.photo: <file name without .png>` on an `inside` slide with `photos: true` to use the photo look.
+Without it, or if any ingredient lacks a ramekin photo, the slide stays drawn. For another product, generate
+its own unbranded cutout (no logos, blank label) and add it here.
