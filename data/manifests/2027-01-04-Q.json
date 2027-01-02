@@ -1,0 +1,106 @@
+{
+ "key": "2027-01-04:Q",
+ "date": "2027-01-04",
+ "slot": "Q",
+ "post_id": "ask-eggs-2027-01-04",
+ "format": "carousel",
+ "series": "ask_austin",
+ "topic": "Austin local food",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "Where do you buy your eggs in Austin?",
+  "screen": "Where do you buy your eggs in Austin?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "Where do you buy your eggs in Austin?",
+   "screen": "Where do you buy your eggs in Austin?"
+  },
+  {
+   "style": "question",
+   "say": "Where do you buy your eggs in Austin?",
+   "screen": "Where do you buy your eggs in Austin?"
+  },
+  {
+   "style": "question",
+   "say": "Where do you buy your eggs in Austin?",
+   "screen": "Where do you buy your eggs in Austin?"
+  }
+ ],
+ "caption": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.\n\nFarm stand, market, neighbor or grocery store? Name your egg spot so we can check it for our free Austin guide.\n\n#austin #atx #austinfood #shoplocal",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Where do you buy your eggs in Austin?",
+   "sub": "We're building a free guide to farms, stands and markets",
+   "bg": "plum",
+   "photo": "eggs-carton"
+  },
+  {
+   "type": "list",
+   "title": "Pick one",
+   "items": [
+    {
+     "text": "A farm stand"
+    },
+    {
+     "text": "A farmers market"
+    },
+    {
+     "text": "A neighbor with hens"
+    },
+    {
+     "text": "The grocery store"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tell us in the comments",
+   "bg": "plum",
+   "body": "Your answers shape our free guide to Austin farms, stands and markets."
+  }
+ ],
+ "sources": [
+  {
+   "id": "guide",
+   "type": "general",
+   "text": "our Austin guide is free",
+   "sources": [
+    {
+     "url": "https://realgroceries.github.io/real-groceries/",
+     "checked": "2027-01-02",
+     "kind": "own_site",
+     "evidence": "site/index.html: free, no signup"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment EGGS to receive our free Austin local egg guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment EGGS to receive our free Austin local egg guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/Q/ask-eggs-2027-01-04-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/Q/ask-eggs-2027-01-04-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/Q/ask-eggs-2027-01-04-03.jpg"
+ ],
+ "due_at_utc": "2027-01-04T21:00:00.000Z",
+ "content_hash": "f417adc83f43ccf8",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/Q/ask-eggs-2027-01-04-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/Q/ask-eggs-2027-01-04-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-04/Q/ask-eggs-2027-01-04-03.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}

@@ -1,0 +1,102 @@
+{
+ "key": "2027-01-09:V1",
+ "date": "2027-01-09",
+ "slot": "V1",
+ "post_id": "y16-tomato-price",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Tomatoes cost 38% more than a year ago",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "local",
+  "screen": "Tomatoes: up 38% in a year",
+  "say": "Tomatoes: up 38% in a year"
+ },
+ "hook_options": [
+  {
+   "style": "local",
+   "screen": "Tomatoes: up 38% in a year",
+   "say": "Tomatoes: up 38% in a year"
+  },
+  {
+   "style": "local",
+   "screen": "Tomatoes: up 38% in a year",
+   "say": "Tomatoes: up 38% in a year"
+  },
+  {
+   "style": "local",
+   "screen": "Tomatoes: up 38% in a year",
+   "say": "Tomatoes: up 38% in a year"
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nA pound of field-grown tomatoes averaged $1.84 in December 2025 and $2.53 in November 2026. US city average, so your store may differ.\n\nWhat are you paying?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average prices via FRED, checked Dec 27, 2026.",
+ "cta": "What are you paying?",
+ "beats": [
+  {
+   "kind": "hook",
+   "bg": "sky",
+   "text": "Tomatoes: up 38% in a year",
+   "photo": "tomatoes",
+   "secs": 3.0
+  },
+  {
+   "kind": "rows",
+   "bg": "tomato",
+   "text": "A pound of tomatoes",
+   "rows": [
+    [
+     "Dec 2025",
+     "$1.84"
+    ],
+    [
+     "Nov 2026",
+     "$2.53"
+    ]
+   ],
+   "source": "BLS, US city average",
+   "photo": "stewed-tomatoes",
+   "secs": 4.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "h",
+   "text": "Tomatoes $1.84 to $2.53 a pound",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712311.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED: Dec 2025 1.840; Nov 2026 2.532"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/V1/y16-tomato-price.mp4"
+ ],
+ "due_at_utc": "2027-01-09T16:00:00.000Z",
+ "content_hash": "072bce1cbcd8044e",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/V1/y16-tomato-price.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/V1/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-02.mp3",
+  "stock_photos": false,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "bold",
+  "photo_search": true
+ }
+}

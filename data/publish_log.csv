@@ -5328,3 +5328,47 @@ logged_at_utc,mode,date,slot,post_id,format,series,event,buffer_id,due_at_utc,pe
 2027-01-01T22:13:03+00:00,live,2027-01-01,V2,y01-domain-noon,,,tiktok_published,6b38018b5871fb99d597f86d,,https://tiktok.com/@realgroceries/video/7725962528274107662,,,
 2027-01-01T22:13:03+00:00,live,2027-01-01,V2,y01-domain-noon,,,published,6b38018a5871fb99d597f81d,,https://www.instagram.com/reel/Dhq049UHQi6/,,,
 2027-01-02T00:08:46+00:00,live,2027-01-01,A,v28-2026-in-groceries,,,tiktok_published,6b2e46fb2b0a871074c52003,,https://tiktok.com/@realgroceries/video/7725994652339391757,,,
+2027-01-02T10:36:06+00:00,live,2027-01-03,A,n03-taxed-or-not,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-03,B,n04-your-market-moved,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-03,V1,y04-honor-store,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-03,V2,y05-fish-counter,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-04,A,n05-72-tortillas,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-04,B,n06-not-the-big-store,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-04,Q,ask-eggs-2027-01-04,carousel,ask_austin,prepared,,2027-01-04T21:00:00.000Z,,Where do you buy your eggs in Austin?,f417adc83f43ccf8,
+2027-01-02T10:36:06+00:00,live,2027-01-04,V1,y12-new-heb,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:06+00:00,live,2027-01-04,V2,y06-sugarcane,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-05,A,n07-weeknight-markets,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-05,B,n08-preorder-deadlines,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-05,K,,,,no_post,,,,,,no fresh basket prices
+2027-01-02T10:36:07+00:00,live,2027-01-05,V1,y08-shoppers-own-it,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-05,V2,y09-whole-animal,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-06,A,n09-gym-fridge,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-06,B,n10-open-every-day,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-06,V1,y14-farm-store-elgin,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-06,V2,y15-blue-corn,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-07,A,n11-since-1841,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-07,B,n12-market-every-day,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-07,Q,ask-wish-place-2027-01-07,carousel,ask_austin,prepared,,2027-01-07T21:00:00.000Z,,What do you wish you could find locally in Austin?,b581b96f4eb3fc17,
+2027-01-02T10:36:07+00:00,live,2027-01-07,V1,y11-school-lot-market,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-07,V2,y10-three-hours,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-08,A,n13-mushroom-city,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-08,B,n14-meet-five-farms,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-08,W,wknd-2027-01-09,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-08,V1,y07-150-miles,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:36:07+00:00,live,2027-01-08,V2,y13-two-farms-one-shop,,,skip_already_handled,,,,,,scheduled
+2027-01-02T10:37:00+00:00,live,2027-01-09,A,n15-thirty-free,reel,smart_tip,prepared,,2027-01-10T02:00:00.000Z,,$30 buys $60 of produce,a017a5be6ba4d244,
+2027-01-02T10:37:00+00:00,live,2027-01-09,B,n16-worth-the-drive,carousel,smart_tip,prepared,,2027-01-10T03:30:00.000Z,,Small-town markets worth the drive,3add7ae41c2b1470,
+2027-01-02T10:37:22+00:00,live,2027-01-09,V1,y16-tomato-price,reel,smart_tip,prepared,,2027-01-09T16:00:00.000Z,,Tomatoes: up 38% in a year,072bce1cbcd8044e,
+2027-01-02T10:37:43+00:00,live,2027-01-09,V2,y17-potatoes-beans,reel,smart_tip,prepared,,2027-01-09T20:00:00.000Z,,One went up. One went down.,76e9a52ef89c3ecd,
+2027-01-02T10:37:43+00:00,live,2027-01-09,S1,story-reel:n15-thirty-free,story,,prepared,,2027-01-10T02:20:00.000Z,,,,
+2027-01-02T10:37:43+00:00,live,2027-01-09,S2,story-teaser:n16-worth-the-drive,story,,prepared,,2027-01-09T13:30:00.000Z,,,,
+2027-01-02T10:37:43+00:00,live,2027-01-09,S3,story-new:n16-worth-the-drive,story,,prepared,,2027-01-10T03:40:00.000Z,,,,
+2027-01-02T10:37:48+00:00,live,2027-01-04,Q,ask-eggs-2027-01-04,,,tiktok_video_ready,,,,,,
+2027-01-02T10:37:53+00:00,live,2027-01-07,Q,ask-wish-place-2027-01-07,,,tiktok_video_ready,,,,,,
+2027-01-02T10:37:58+00:00,live,2027-01-09,B,n16-worth-the-drive,,,tiktok_video_ready,,,,,,
+2027-01-02T10:39:08+00:00,live,2027-01-03,A,n03-taxed-or-not,,,skip_duplicate,6b3801967dc5efb273683f14,,,,,already in Buffer
+2027-01-02T10:39:08+00:00,live,2027-01-03,B,n04-your-market-moved,,,skip_duplicate,6b3801985871fb99d597fb7d,,,,,already in Buffer
+2027-01-02T10:39:08+00:00,live,2027-01-03,V1,y04-honor-store,,,skip_duplicate,6b3801995871fb99d597fb81,,,,,already in Buffer
+2027-01-02T10:39:08+00:00,live,2027-01-03,V2,y05-fish-counter,,,skip_duplicate,6b38019a5871fb99d597fb82,,,,,already in Buffer
+2027-01-02T10:39:08+00:00,live,2027-01-04,A,n05-72-tortillas,,,skip_duplicate,6b38019e5491fab3505219bf,,,,,already in Buffer
+2027-01-02T10:39:08+00:00,live,2027-01-04,B,n06-not-the-big-store,,,skip_duplicate,6b3801a0392b2fb2d3dfe723,,,,,already in Buffer

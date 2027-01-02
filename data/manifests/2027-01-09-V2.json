@@ -1,0 +1,111 @@
+{
+ "key": "2027-01-09:V2",
+ "date": "2027-01-09",
+ "slot": "V2",
+ "post_id": "y17-potatoes-beans",
+ "format": "reel",
+ "series": "smart_tip",
+ "topic": "Potatoes went up while dried beans got cheaper",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "local",
+  "screen": "One went up. One went down.",
+  "say": "One went up. One went down."
+ },
+ "hook_options": [
+  {
+   "style": "local",
+   "screen": "One went up. One went down.",
+   "say": "One went up. One went down."
+  },
+  {
+   "style": "local",
+   "screen": "One went up. One went down.",
+   "say": "One went up. One went down."
+  },
+  {
+   "style": "local",
+   "screen": "One went up. One went down.",
+   "say": "One went up. One went down."
+  }
+ ],
+ "caption": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.\n\nPotatoes went from $0.85 to $0.96 a pound between December 2025 and November 2026. Dried beans went from $1.69 to $1.62. US city average.\n\nPotato night or bean night?\n\nSources in the first comment.\n\n#austin #atx #austinfood #groceryshopping",
+ "kind": "reel",
+ "ai_voice": false,
+ "first_comment": "Source: BLS average prices via FRED, checked Dec 27, 2026.",
+ "cta": "Potato night or bean night?",
+ "beats": [
+  {
+   "kind": "hook",
+   "bg": "lilac",
+   "text": "One went up. One went down.",
+   "photos": [
+    "potatoes-raw",
+    "pinto-beans"
+   ],
+   "secs": 3.0
+  },
+  {
+   "kind": "versus",
+   "bg": "orange",
+   "bg2": "cream",
+   "left": {
+    "photo": "potatoes-raw",
+    "label": "Potatoes, a pound",
+    "stamp": "UP 13%"
+   },
+   "right": {
+    "photo": "pinto-beans",
+    "label": "Dried beans, a pound",
+    "stamp": "DOWN 4%",
+    "ok": true
+   },
+   "source": "BLS, US city average, Dec 2025 to Nov 2026",
+   "secs": 4.4
+  }
+ ],
+ "slides": null,
+ "sources": [
+  {
+   "id": "h",
+   "text": "Potatoes +13%, dried beans -4%",
+   "type": "general",
+   "sources": [
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000712112.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED: potatoes Dec 2025 0.847; Nov 2026 0.957"
+    },
+    {
+     "url": "https://fred.stlouisfed.org/data/APU0000714233.txt",
+     "checked": "2026-12-27",
+     "kind": "government_data",
+     "evidence": "BLS average price via FRED: dried beans Dec 2025 1.689; Nov 2026 1.615"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment GUIDE to receive our free Austin grocery guide. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment GUIDE to receive our free Austin grocery guide.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/V2/y17-potatoes-beans.mp4"
+ ],
+ "due_at_utc": "2027-01-09T20:00:00.000Z",
+ "content_hash": "76e9a52ef89c3ecd",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "video": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/V2/y17-potatoes-beans.mp4",
+  "cover": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/V2/cover.jpg",
+  "seconds": 9.8,
+  "music": "bed-01.mp3",
+  "stock_photos": false,
+  "voice_engine": "none",
+  "voice_id": null,
+  "style": "m4",
+  "format_style": "bold",
+  "photo_search": true
+ }
+}

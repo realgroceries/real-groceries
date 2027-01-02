@@ -4531,6 +4531,14 @@
   "tiktok_id": null,
   "updated_at_utc": "2027-01-01T19:32:37+00:00"
  },
+ "2027-01-04:Q": {
+  "content_hash": "f417adc83f43ccf8",
+  "due_at_utc": "2027-01-04T21:00:00.000Z",
+  "manifest": "data/manifests/2027-01-04-Q.json",
+  "post_id": "ask-eggs-2027-01-04",
+  "state": "pending",
+  "updated_at_utc": "2027-01-02T10:39:09+00:00"
+ },
  "2027-01-04:S1": {
   "alt": "New Reel: 72 corn tortillas. $5.20.",
   "buffer_id": "6b3801a35491fab350521b9c",
@@ -5014,6 +5022,14 @@
   "tiktok_id": null,
   "updated_at_utc": "2027-01-01T19:32:48+00:00"
  },
+ "2027-01-07:Q": {
+  "content_hash": "b581b96f4eb3fc17",
+  "due_at_utc": "2027-01-07T21:00:00.000Z",
+  "manifest": "data/manifests/2027-01-07-Q.json",
+  "post_id": "ask-wish-place-2027-01-07",
+  "state": "prepared",
+  "updated_at_utc": "2027-01-02T10:36:07+00:00"
+ },
  "2027-01-07:S1": {
   "alt": "New Reel: An Austin farm since 1841",
   "buffer_id": "6b3801bc5871fb99d59804d1",
@@ -5288,5 +5304,76 @@
   "tiktok_due_utc": "2027-01-08T16:00:00.000Z",
   "tiktok_id": "6b3782b457624d7ef7ae184d",
   "updated_at_utc": "2027-01-01T10:40:52+00:00"
+ },
+ "2027-01-09:A": {
+  "content_hash": "a017a5be6ba4d244",
+  "due_at_utc": "2027-01-10T02:00:00.000Z",
+  "manifest": "data/manifests/2027-01-09-A.json",
+  "post_id": "n15-thirty-free",
+  "state": "prepared",
+  "updated_at_utc": "2027-01-02T10:37:00+00:00"
+ },
+ "2027-01-09:B": {
+  "content_hash": "3add7ae41c2b1470",
+  "due_at_utc": "2027-01-10T03:30:00.000Z",
+  "manifest": "data/manifests/2027-01-09-B.json",
+  "post_id": "n16-worth-the-drive",
+  "state": "prepared",
+  "updated_at_utc": "2027-01-02T10:37:00+00:00"
+ },
+ "2027-01-09:S1": {
+  "alt": "New Reel: $30 buys $60 of produce",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-10T02:20:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-reel:n15-thirty-free",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/S1/story-reel-n15-thirty-free.jpg",
+  "updated_at_utc": "2027-01-02T10:37:43+00:00"
+ },
+ "2027-01-09:S2": {
+  "alt": "Tonight at 9:30 PM: Small-town markets worth the drive",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-09T13:30:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-teaser:n16-worth-the-drive",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/S2/story-teaser-n16-worth-the-drive.jpg",
+  "updated_at_utc": "2027-01-02T10:37:43+00:00"
+ },
+ "2027-01-09:S3": {
+  "alt": "New post: Small-town markets worth the drive",
+  "buffer_id": null,
+  "due_at_utc": "2027-01-10T03:40:00.000Z",
+  "kind": "story",
+  "poll": false,
+  "poll_pinged": false,
+  "post_id": "story-new:n16-worth-the-drive",
+  "replaces": null,
+  "state": "prepared",
+  "story_file": "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-09/S3/story-new-n16-worth-the-drive.jpg",
+  "updated_at_utc": "2027-01-02T10:37:43+00:00"
+ },
+ "2027-01-09:V1": {
+  "content_hash": "072bce1cbcd8044e",
+  "due_at_utc": "2027-01-09T16:00:00.000Z",
+  "manifest": "data/manifests/2027-01-09-V1.json",
+  "post_id": "y16-tomato-price",
+  "state": "prepared",
+  "updated_at_utc": "2027-01-02T10:37:22+00:00"
+ },
+ "2027-01-09:V2": {
+  "content_hash": "76e9a52ef89c3ecd",
+  "due_at_utc": "2027-01-09T20:00:00.000Z",
+  "manifest": "data/manifests/2027-01-09-V2.json",
+  "post_id": "y17-potatoes-beans",
+  "state": "prepared",
+  "updated_at_utc": "2027-01-02T10:37:43+00:00"
  }
 }

@@ -1,0 +1,105 @@
+{
+ "key": "2027-01-07:Q",
+ "date": "2027-01-07",
+ "slot": "Q",
+ "post_id": "ask-wish-place-2027-01-07",
+ "format": "carousel",
+ "series": "ask_austin",
+ "topic": "Austin local food",
+ "hook_index": 0,
+ "hook_reason": "fixed in post file",
+ "hook": {
+  "style": "question",
+  "say": "What do you wish you could find locally in Austin?",
+  "screen": "What do you wish you could find locally in Austin?"
+ },
+ "hook_options": [
+  {
+   "style": "question",
+   "say": "What do you wish you could find locally in Austin?",
+   "screen": "What do you wish you could find locally in Austin?"
+  },
+  {
+   "style": "question",
+   "say": "What do you wish you could find locally in Austin?",
+   "screen": "What do you wish you could find locally in Austin?"
+  },
+  {
+   "style": "question",
+   "say": "What do you wish you could find locally in Austin?",
+   "screen": "What do you wish you could find locally in Austin?"
+  }
+ ],
+ "caption": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.\n\nWhich kind of place is missing near you? We're building a free Austin guide to farms, stands and markets. Comment your neighborhood and what you'd want there.\n\n#austin #atx #austinfood #shoplocal",
+ "kind": "carousel",
+ "ai_voice": false,
+ "first_comment": null,
+ "cta": "",
+ "beats": null,
+ "slides": [
+  {
+   "type": "cover",
+   "title": "What do you wish you could find locally in Austin?",
+   "sub": "We're building a free guide to farms, stands and markets",
+   "bg": "navy"
+  },
+  {
+   "type": "list",
+   "title": "Name a place",
+   "items": [
+    {
+     "text": "A farm stand near your house"
+    },
+    {
+     "text": "A market that fits your work week"
+    },
+    {
+     "text": "A butcher you can ask questions"
+    },
+    {
+     "text": "A shop with your family's food"
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "title": "Tell us in the comments",
+   "bg": "navy",
+   "body": "Your answers shape our free guide to Austin farms, stands and markets."
+  }
+ ],
+ "sources": [
+  {
+   "id": "guide",
+   "type": "general",
+   "text": "our Austin guide is free",
+   "sources": [
+    {
+     "url": "https://realgroceries.github.io/real-groceries/",
+     "checked": "2027-01-02",
+     "kind": "own_site",
+     "evidence": "site/index.html: free, no signup"
+    }
+   ]
+  }
+ ],
+ "keyword_line": "Comment MAP to receive our free Austin market-day map. It's also the link in our bio.",
+ "keyword_line_tiktok": "Comment MAP to receive our free Austin market-day map.",
+ "files": [
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/Q/ask-wish-place-2027-01-07-01.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/Q/ask-wish-place-2027-01-07-02.jpg",
+  "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/Q/ask-wish-place-2027-01-07-03.jpg"
+ ],
+ "due_at_utc": "2027-01-07T21:00:00.000Z",
+ "content_hash": "b581b96f4eb3fc17",
+ "swapped_from": null,
+ "swap_reason": null,
+ "media": {
+  "images": [
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/Q/ask-wish-place-2027-01-07-01.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/Q/ask-wish-place-2027-01-07-02.jpg",
+   "/home/runner/work/real-groceries/real-groceries/out/live/2027-01-07/Q/ask-wish-place-2027-01-07-03.jpg"
+  ]
+ },
+ "tiktok_video": "tiktok-video.mp4"
+}
