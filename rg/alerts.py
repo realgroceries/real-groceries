@@ -40,6 +40,16 @@ def send(title: str, body: str, live: bool, level: str = "warning", label: str =
         print("alert channel errors:", errors)
 
 
+def sent_within(title: str, live: bool, hours: float) -> bool:
+    """Was an alert with this title already sent in the last `hours`? (alerts.log is committed after each run.)"""
+    log = (DATA if live else DATA / "dryrun") / "alerts.log"
+    if not log.exists():
+        return False
+    since = dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=hours)
+    return any(a.get("title") == title and dt.datetime.fromisoformat(a["at"]) >= since
+               for a in map(json.loads, filter(str.strip, log.read_text().splitlines())))
+
+
 def push(title: str, body: str, live: bool, click: str | None = None) -> None:
     """Phone push only (ntfy), for to-dos like adding a poll sticker. No GitHub issue, no email."""
     stamp = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")

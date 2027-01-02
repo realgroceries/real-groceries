@@ -20,6 +20,7 @@ Each step names the screen and the action. Never paste a password or key into ch
 4. **Create a free Buffer account** at buffer.com with the brand email. In Buffer: *Channels* > *Connect a channel* >
    *Instagram* > sign in to Instagram in the window that opens > *Allow*. Then go to developers.buffer.com >
    *Get API Key* > create a personal key and keep the page open for step 6.
+   Pick the 1-year expiration: the default is 30 days, and the pipeline stops queuing posts when the key expires.
 5. **Create a GitHub account** with the brand email, then connect it to Claude at https://claude.ai/connect-github.
    Tell me in the thread when that's done. I'll ask you once before I create the repository and push the code.
    The repo should be **public**: free accounts only get free Pages hosting and unlimited Actions minutes on public

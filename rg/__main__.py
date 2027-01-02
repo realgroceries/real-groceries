@@ -34,7 +34,7 @@ from pathlib import Path
 
 from . import budget, metrics, pipeline, posts, render, review, tts, verify
 from .config import OUT, load
-from .publisher import BufferClient, FakeBuffer
+from .publisher import BufferAuthError, BufferClient, FakeBuffer
 
 
 def client_for(cfg):
@@ -43,7 +43,33 @@ def client_for(cfg):
     return FakeBuffer()
 
 
+BUFFER_KEY_ALERT = "Buffer key not accepted"
+
+
+def buffer_key_refused(cmd: str, live: bool, err: Exception) -> int:
+    """One alert a day instead of a crash per run. The hourly confirm ends green so GitHub doesn't email every
+    hour; the other commands exit 1 so the steps after them don't run on a half-done job."""
+    from . import alerts
+    print("Buffer refused the API key:", err, file=sys.stderr)
+    if not alerts.sent_within(BUFFER_KEY_ALERT, live, hours=23):
+        alerts.send(BUFFER_KEY_ALERT,
+                    "Buffer no longer accepts the API key, most likely because it expired. Posts already queued "
+                    "should still go out, but new ones can't be added and failed ones won't be noticed.\n\n"
+                    "1. https://publish.buffer.com/settings/api > Personal Access > the three dots next to the key > "
+                    "Regenerate. Pick a 1-year expiration and copy the key.\n"
+                    "2. Save it as BUFFER_API_KEY: https://github.com/realgroceries/real-groceries/settings/secrets/"
+                    "actions/BUFFER_API_KEY", live, "error")
+    return 0 if cmd == "confirm" else 1
+
+
 def main(argv=None):
+    try:
+        return _main(argv)
+    except BufferAuthError as err:
+        return buffer_key_refused((argv or sys.argv[1:])[0], load()["live_mode"], err)
+
+
+def _main(argv=None):
     ap = argparse.ArgumentParser(prog="rg")
     ap.add_argument("cmd")
     ap.add_argument("sub", nargs="?")

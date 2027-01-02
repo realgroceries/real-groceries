@@ -18,6 +18,12 @@ import uuid
 API = "https://api.buffer.com"
 
 
+class BufferAuthError(Exception):
+    """Buffer refuses the API key (expired, revoked or mistyped). Deliberately not a PublishError: code that
+    treats a PublishError as "this one post failed" or "already gone from Buffer" must not guess from it,
+    because the queued posts are still there and would go out twice. The command line stops and alerts once."""
+
+
 class PublishError(Exception):
     pass
 
@@ -169,8 +175,13 @@ class BufferClient:
             with urllib.request.urlopen(req, timeout=60) as r:
                 data = json.loads(r.read())
         except urllib.error.HTTPError as e:
-            raise PublishError(f"Buffer HTTP {e.code}: {e.read()[:300]!r}") from e
+            detail = e.read()[:300]
+            if e.code == 401:
+                raise BufferAuthError(f"Buffer HTTP 401: {detail!r}") from e
+            raise PublishError(f"Buffer HTTP {e.code}: {detail!r}") from e
         if data.get("errors"):
+            if any((x.get("extensions") or {}).get("code") == "UNAUTHENTICATED" for x in data["errors"]):
+                raise BufferAuthError(f"Buffer error: {data['errors']}")
             raise PublishError(f"Buffer error: {data['errors']}")
         return data["data"]
 

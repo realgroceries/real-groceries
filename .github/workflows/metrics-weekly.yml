@@ -8,6 +8,7 @@ permissions: {contents: write, issues: write}
 env:
   RG_LIVE_MODE: ${{ vars.RG_LIVE_MODE }}
   BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+  RG_NTFY_TOPIC: ${{ secrets.RG_NTFY_TOPIC }}
   GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 jobs:
   run:

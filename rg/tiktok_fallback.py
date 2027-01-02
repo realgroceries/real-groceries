@@ -23,7 +23,7 @@ from PIL import Image
 from . import alerts, render
 from .brand import REEL_SIZE, new_canvas
 from .config import DATA, OUT
-from .publisher import PublishError, tiktok_text
+from .publisher import BufferAuthError, PublishError, tiktok_text
 
 VIDEO = "tiktok-video.mp4"
 PHOTO_OUTAGE = "experiencing issues with publishing photo"
@@ -232,6 +232,8 @@ def _safe_retry(cfg, ledger, client, key, e, msg, live, now) -> str:
     """retry() that never stops confirm: an unexpected error (bad config, network) counts as 'waiting'."""
     try:
         return retry(cfg, ledger, client, key, e, msg, live, now)
+    except BufferAuthError:
+        raise  # no Buffer call can work: stop and alert
     except Exception as err:  # noqa: BLE001 - confirm must keep recording the other posts
         ledger.log(date=key[:10], slot=key[11:], post_id=e.get("post_id"), event="tiktok_retry_error",
                    detail=str(err)[:300])
